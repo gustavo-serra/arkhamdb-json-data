@@ -30,7 +30,8 @@
         "shroud": 4,
         "text": "<b>Forced</b> - After you discover 1 or more clues at Warren Observatory: Discard 3 cards from the top of your deck for each clue just discovered.",
         "traits": "Miskatonic.",
-        "type_code": "location"
+        "type_code": "location",
+        "victory": 1
     },
     {
         "code": "51014",
@@ -215,7 +216,7 @@
         "victory": 0
     },
     {
-        "back_text": "- Remove Agenda 1a - \"A Tear in Reality,\" from the game and replace it with the new Agenda 0a - \"Where There's Smoke\" and the new Agenda 1a - \"A Tear in Reality (v.II).\" (When you construct the agenda deck, agenda 0a should be on top.)\n- When choosing 6 Train Car locations to put into play at random, include the 2 new Train Car locations in this encounter set, for a total of 10 possible cards.\n- When choosing an Engine Car location to put into play at random, include the new Engine Car location in this encounter set, for a total of 4 possible cards.\nSet the Engineer story asset aside, out of play.",
+        "back_text": "- Remove Agenda 1a - \"A Tear in Reality,\" from the game and replace it with the new Agenda 0a - \"Where There's Smoke\" and the new Agenda 1a - \"A Tear in Reality (v. II).\" (When you construct the agenda deck, agenda 0a should be on top.)\n- When choosing 6 Train Car locations to put into play at random, include the 2 new Train Car locations in this encounter set, for a total of 10 possible cards.\n- When choosing an Engine Car location to put into play at random, include the new Engine Car location in this encounter set, for a total of 4 possible cards.\nSet the Engineer story asset aside, out of play.",
         "code": "51025",
         "double_sided": true,
         "encounter_code": "return_to_the_essex_county_express",
@@ -277,7 +278,7 @@
         "faction_code": "mythos",
         "flavor": "The force of the gate grows with the presence of the winged beast. Several of the rearmost train cars are pulled backward, and there is a dreadful metallic crunch as they are detached. The train cars topple upward and into the rift in the sky. Nearby passengers are panicking, others are cowering in their seats, and one elderly man has fainted in fear.",
         "illustrator": "Matt Bradbury",
-        "name": "A Tear in Reality (v.II)",
+        "name": "A Tear in Reality (v. II)",
         "pack_code": "rtdwl",
         "position": 27,
         "quantity": 1,
@@ -617,7 +618,7 @@
         "position": 45,
         "quantity": 1,
         "subname": "Amorphous Terror",
-        "text": "Massive. Retaliate.\nBrood of Yog-Sothoth gets +1 [per_investigator] health and cannot be damaged or attacked except using the ability on Esoteric Formula.\n<b>Forced</b> - After Brood of Yog-Sothoth enters your location, or vice versa: Test [willpower] (3). If you fail, take 1 horror.",
+        "text": "Massive.\nBrood of Yog-Sothoth gets +1 [per_investigator] health and cannot be damaged or attacked except using the ability on Esoteric Formula.\n<b>Forced</b> - After Brood of Yog-Sothoth enters your location, or vice versa: Test [willpower] (3). If you fail, take 1 horror.",
         "traits": "Monster. Abomination.",
         "type_code": "enemy",
         "victory": 1
@@ -653,7 +654,7 @@
     {
         "back_flavor": "The long slope of Sentinel Hill rises before you, cresting in the jagged edges of Sentinel Peak.",
         "back_illustrator": "Patrick McEvoy",
-        "back_subname": "Warped and Twisted",
+        "back_subname": "",
         "clues": 3,
         "clues_fixed": true,
         "code": "51048",
@@ -673,10 +674,10 @@
         "type_code": "location"
     },
     {
-        "back_flavor": "When you try to follow the path leading farther up Sentinel Hill, you somehow end up walking in a perpetual loop. Each time you stop to get your bearings, you find yourself back at the base of the hill again.",
+        "back_flavor": "When you try to follow the path leading further up Sentinel Hill, you somehow end up walking in a perpetual loop. Each time you stop to find your bearings, you find yourself back at the base of the hill again.",
         "back_illustrator": "Patrick McEvoy",
-        "back_subname": "Warped and Twisted",
-        "back_text": "The path leading farther up the hill is masked. You cannot move into Ascending Path.",
+        "back_subname": "",
+        "back_text": "The path leading further up the hill is masked. You cannot move into Ascending Path.",
         "clues": 3,
         "clues_fixed": true,
         "code": "51049",

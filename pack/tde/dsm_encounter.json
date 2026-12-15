@@ -61,7 +61,7 @@
         "encounter_code": "dark_side_of_the_moon",
         "encounter_position": 4,
         "faction_code": "mythos",
-        "flavor": "The entirety of the Moon’s denizens are raised against you now. Behind every corner, a group of Corsairs lies in wait, or a pack of hunting cats lurks to herd you toward its vicious masters. The skies above swarm with winged beasts and black galleys. If you cannot find a way back to Earth, you will surely be captured.",
+        "flavor": "The entirety of the Moon’s denizens are set against you now. Behind every corner, a group of Corsairs lies in wait, or a pack of hunting cats lurks to herd you toward its vicious masters. The skies above swarm with winged beasts and black galleys. If you cannot find a way back to Earth, you will surely be captured.",
         "illustrator": "Régis Moulun",
         "name": "They Are Upon You!",
         "pack_code": "dsm",
@@ -94,7 +94,7 @@
     {
         "back_flavor": "While the majority of this temple is dedicated to an idol the moon-dwelling creatures refer to as the \"Moon Lizard,\" you also find several references to some kind of lake of primordial black ooze not far beneath the surface, that binds together the core of the Moon. \"These texts imply that the whole of the Moon's surface is connected by this 'core' across multiple dimensions. Perhaps we can use it to cross over to the Moon's other side,\" Randolph suggests.\n\"Or to the afterlife,\" Virgil adds.\n\"Yes, one or the other,\" Randolph replies nonchalantly. \"It is still our only option.\"",
         "back_name": "Through the Center",
-        "back_text": "\nPut the set-aside Caverns Beneath the Moon <i>(Dark Side)</i> and The Black Core locations into play.\nSpawn the set-aside Moon Lizard at The Black Core, exhausted.\nShuffle the encounter discard pile into the encounter deck.",
+        "back_text": "Put the set-aside Caverns Beneath the Moon <i>(Dark Side)</i> and The Black Core locations into play.\nSpawn the set-aside Moon Lizard at The Black Core, exhausted.\nShuffle the encounter discard pile into the encounter deck.",
         "clues": 1,
         "code": "06211",
         "double_sided": true,
@@ -333,7 +333,7 @@
         "position": 222,
         "quantity": 1,
         "shroud": 5,
-        "text": "[action]: Test [intellect] (1) or [agility] (1) to attempt to hide among the ruins. For every 3 points you succeed by, reduce your alarm level by 1. (Limit one success per round.)",
+        "text": "[action]: Test [intellect] (1) or [agility] (1) to attempt to hide among the ruins. For every 3 points you succeed by, reduce your alarm level by 1. (Limit 1 success per round.)",
         "traits": "Surface. Ruins.",
         "type_code": "location",
         "victory": 2
