@@ -2,42 +2,42 @@
     {
         "code": "05197",
         "name": "Pelo Bem Maior",
-        "text": "FÁCIL / MÉDIO\n[skull]: -X. X é o maior número de perdições sobre um inimigo <b>Cultista</b> em jogo.\n[cultist]: -2. Revele outra ficha.\n[tablet]: -3. Se você falhar, coloque 1 perdição sobre o inimigo <b>Cultista</b> mais próximo.\n[elder_thing]: -3. Se você falhar, mova 1 perdição do inimigo <b>Cultista</b> mais próximo para a agenda atual.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é o número total de perdições entre os inimigos <b>Cultistas</b> em jogo.\n[cultist]: -2. Revele outra ficha.\n[tablet]: -3. Se você falhar, coloque 1 perdição sobre cada inimigo <b>Cultista</b> em jogo. Se não houver inimigos <b>Cultistas</b> em jogo, revele outra ficha.\n[elder_thing]: -3. Se você falhar, mova todas as perdições do inimigo <b>Cultista</b> com mais perdições sobre ele para a agenda atual. Se nenhum inimigo <b>Cultista</b> em jogo tiver perdições sobre ele, revele outra ficha."
+        "text": "Fácil / Médio\n[skull]: -X. X é o maior número de perdições sobre um inimigo [[Cultista]] em jogo.\n[cultist]: -2. Revele outra ficha.\n[tablet]: -3. Se você falhar, coloque 1 perdição sobre o inimigo [[Cultista]] mais próximo.\n[elder_thing]: -3. Se você falhar, mova 1 perdição do inimigo [[Cultista]] mais próximo para a agenda atual.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é o número total de perdições entre os inimigos [[Cultistas]] em jogo.\n[cultist]: -2. Revele outra ficha.\n[tablet]: -3. Se você falhar, coloque 1 perdição sobre cada inimigo [[Cultista]] em jogo. Se não houver inimigos [[Cultistas]] em jogo, revele outra ficha.\n[elder_thing]: -3. Se você falhar, mova todas as perdições do inimigo [[Cultista]] com mais perdições sobre ele para a agenda atual. Se nenhum inimigo [[Cultista]] em jogo tiver perdições sobre ele, revele outra ficha."
     },
     {
         "code": "05198",
-        "flavor": "ADAPTE SUAS CRENÇAS E ESTEJA ABERTO A NOVAS VERDADES.\nESPERA-SE QUE VOCÊ SE ADEQUE.\nNÃO SE DESVE DO CAMINHO.",
+        "flavor": "ADAPTE SUAS CRENÇAS E ESTEJA ABERTO A NOVAS VERDADES.\nESPERA-SE QUE VOCÊ SE ADEQUE.\nNÃO SE DESVIE DO CAMINHO.",
         "name": "O HIEROFANTE · V",
-        "text": "<b>Forçado</b> - Quando você derrotar um inimigo <b>Crepúsculo Prateado</b>: Você deixa para trás algumas evidências da briga. Mova 1 perdição de cada inimigo nesse local para a agenda atual.",
+        "text": "<b>Forçado</b> - Quando você derrotar um inimigo [[Crepúsculo Prateado]]: Você deixa para trás algumas evidências da briga. Mova 1 perdição de cada inimigo nesse local para a agenda atual.",
         "back_name": "Um Encontro de Mentes",
         "back_flavor": "Ao explorar o local, você quase dá de cara com uma discussão acalorada entre vários membros da Loja em um corredor próximo. Vendo uma oportunidade de descobrir mais, você se esconde e fica escutando a conversa. \"As ordens do Sr. Sanford são para completar a armadilha para geists a qualquer custo,\" diz um deles com firmeza. \"Se isso significa que precisamos colocar nossas vidas em risco, que seja. O bem de muitos é mais importante do que o bem de poucos, você sabe disso.\"\nOutro membro, uma mulher, bate na parede. \"Não! Nossa primeira opção não pode ser o derramamento de sangue. Deve ter algum outro jeito.\"\n\"Não há tempo,\" responde o primeiro, e os demais murmuram em concordância. \"Está bastante claro que você não tem o que é preciso para seguir em frente. Levem-na embora. Que ela veja em primeira mão os sacrifícios que precisam ser feitos para o bem maior.\"\n\"Não! Vocês não podem fazer isso!\", grita a mulher. Você estremece enquanto o grito dela ecoa pelo corredor. O que eles estão planejando fazer?",
-        "back_text": "Descarte as 5 cartas do topo do baralho de encontros. Na ordem dos jogadores, cada investigador deve comprar um inimigo <b>Cultista</b> descartado desta maneira."
+        "back_text": "Descarte as 5 cartas do topo do baralho de encontros. Na ordem dos jogadores, cada investigador deve comprar um inimigo [[Cultista]] descartado desta maneira."
     },
     {
         "code": "05199",
         "flavor": "A Loja recorrerá a medidas drásticas para atingir os objetivos dela. Se você não agir rápido, sangue será derramado.",
         "name": "Fins e Meios",
-        "text": "Cada inimigo <b>Crepúsculo Prateado</b> em um local <b>Sanctum</b> perde arredio.\n<b>Forçado</b> - Quando você derrotar um inimigo <b>Crepúsculo Prateado</b>: Você deixa para trás algumas evidências da briga. Mova 1 perdição de cada inimigo nesse local para a agenda atual.",
+        "text": "Cada inimigo [[Crepúsculo Prateado]] em um local [[Sanctum]] perde arredio.\n<b>Forçado</b> - Quando você derrotar um inimigo [[Crepúsculo Prateado]]: Você deixa para trás algumas evidências da briga. Mova 1 perdição de cada inimigo nesse local para a agenda atual.",
         "back_name": "O Bem Maior",
-        "back_text": "<b>Revelação</b> - Substitua os baralhos de atos e de agendas por O Bem Maior. Faça surgir o inimigo Fera Invocada previamente separado no local da Caixa de Quebra-Cabeças (ou qualquer local <b>Sanctum</b>, se a Caixa de Quebra-Cabeças não estiver em jogo) e remova a Caixa de Quebra-Cabeças do jogo."
+        "back_text": "<b>Revelação</b> - Substitua os baralhos de atos e de agendas por O Bem Maior. Faça surgir o inimigo Fera Invocada previamente separado no local da Caixa de Quebra-Cabeças (ou qualquer local [[Sanctum]], se a Caixa de Quebra-Cabeças não estiver em jogo) e remova a Caixa de Quebra-Cabeças do jogo."
     },
     {
         "code": "05200",
-        "flavor": "You have arrived at the Lodge’s manor in French Hill to see if they can help you piece together the evidence you’ve collected. Perhaps you can even speak with the president of the Lodge again. But as you approach the manor, you begin to wonder if this was a test of your loyalty all along.",
-        "name": "Warm Welcome",
-        "back_name": "The Initiation",
-        "back_flavor": "\"Ah, it's you.\" You are approached by a member of the Lodge whom you recognize: one of Carl Sanford's bodyguards from your previous meeting with the president. \"I regret to inform you that Mr. Sanford and the other members of the Lodge are busy with an important task at the moment. I would suggest you come back at a later time.\" You tell the man that your task is important, and offer to help in return for a meeting with Mr. Sanford. He considers you for a moment, then nods. \"All right. We are attempting to open a device which we believe will help us bind the revenant you encountered earlier. You'll want to speak with Nathan Wick if you want to help. You can find him in the library upstairs.\" You thank him and turn to leave, but he grabs your arm and stops you, adding one final warning: \"You should know that we intend to open this device at any cost. If you cannot stomach the consequences, once again, I suggest you leave.\"",
-        "back_text": "If the Library is not in play, put it into play.\nSpawn the set-aside Nathan Wick enemy in the Library, <i>(Master of Initiation)</i> side faceup. Attach the set-aside Puzzle Box story asset to him."
+        "flavor": "Você foi até a mansão da Loja em French Hill para ver se eles podem ajudá-lo a juntar as evidências que você coletou. Talvez você até consiga falar com o líder da Loja novamente. Mas ao se aproximar do local, você começa a se perguntar se isso não foi um teste de lealdade desde o princípio.",
+        "name": "Boas-Vindas Calorosas",
+        "back_name": "A Iniciação",
+        "back_flavor": "\"Ah, é você.\" Você é abordado por um membro da Loja que você reconhece: um dos guarda-costas de Carl Sanford, de seu encontro anterior com o presidente. \"Lamento informar que o Sr. Sanford e os outros membros da Loja no momento estão ocupados com uma tarefa muito importante. Eu sugeriria que você viesse mais tarde.\" Você diz ao homem que a sua tarefa é importante, e oferece ajuda em troca de uma reunião com o Sr. Sanford. Ele pondera por um instante e então acena. \"Certo. Estamos tentando abrir um dispositivo que acreditamos que nos ajudará a aprisionar o retornado que você encontrou. É melhor falar com Nathan Wick, se quiser mesmo ajudar. Ele está na biblioteca, lá em cima.\" Você agradece e se vira para ir embora, mas ele segura o seu braço e o impede, dando um último alerta: \"É bom que saiba que pretendemos abrir esse dispositivo a todo custo. Se não tiver estômago para as consequências, novamente, sugiro que vá embora.\"",
+        "back_text": "Se a Biblioteca não estiver em jogo, coloque-a em jogo.\nFaça surgir o inimigo Nathan Wick previamente separado na Biblioteca, com o lado <i>(Mestre da Iniciação)</i> virado para cima. Anexe a ele o ativo de história Caixa de Quebra-Cabeças previamente separado."
     },
     {
         "code": "05201",
-        "flavor": "A Loja está armando algo — você tem certeza disso. Você não sabe exatamente qual é o plano deles, mas suas suspeitas se mostraram corretas até então. Você decidiu se infiltrar na mansão da Loja em French Hill para descobrir o que eles estão tramando.",
+        "flavor": "A Loja está armando algo - você tem certeza disso. Você não sabe exatamente qual é o plano deles, mas suas suspeitas se mostraram corretas até então. Você decidiu se infiltrar na mansão da Loja em French Hill para descobrir o que eles estão tramando.",
         "name": "Infiltrando-se na Loja",
         "text": "[reaction] Após você evadir um inimigo: Remova todas as perdições dele.",
         "back_name": "A Doutrinação",
-        "back_flavor": "“Nossa janela de tempo mudou. Precisamos completar a armadilha esta noite à meia-noite. O dispositivo que encontramos nos ajudará a aprisionar o retornado, portanto é imperativo que descubramos uma forma de abri-lo antes do início da cerimônia. Não podemos desperdiçar tempo com prudência ou covardia. Reporte-se a Nathan Wick, na biblioteca, de imediato.”\n\nVocê fica com mais perguntas do que respostas.",
-        "back_text": "Se o Sanctum Interno não estiver em jogo, coloque-o em jogo.\nFaça surgir o inimigo Nathan Wick previamente separado no Sanctum Interno, com o lado (Mestre da Doutrinação) virado para cima. Anexe a ele o ativo de história Caixa de Quebra-Cabeças previamente separado.\nPelo restante do jogo, o ato atual ganha: \"[reaction] Após você evadir um inimigo: Remova todas as perdições dele.\" Coloque esta carta próxima ao baralho de atos como um lembrete, então avance para o ato 2a."
+        "back_flavor": "A princípio, sua investigação trouxe poucas respostas. De fato, haverá alguma reunião na mansão esta noite, embora você não tenha certeza do porquê. Finalmente, você faz uma pausa. Em uma mesa próxima, um convite explica o motivo do encontro desta noite:\n\"Nossa janela de tempo mudou. Precisamos completar a armadilha esta noite à meia-noite. O dispositivo que encontramos nos ajudará a aprisionar o retornado, portanto é imperativo que descubramos uma forma de abri-lo antes do início da cerimônia. Não podemos desperdiçar tempo com prudência ou covardia. Reporte-se a Nathan Wick, no sanctum, de imediato.\"\nVocê fica com mais perguntas do que respostas.",
+        "back_text": "Se o Sanctum Interno não estiver em jogo, coloque-o em jogo.\nFaça surgir o inimigo Nathan Wick previamente separado no Sanctum Interno, com o lado <i>(Mestre da Doutrinação)</i> virado para cima. Anexe a ele o ativo de história Caixa de Quebra-Cabeças previamente separado.\nPelo restante do jogo, o ato atual ganha: \"[reaction] Após você evadir um inimigo: Remova todas as perdições dele.\" Coloque esta carta próxima ao baralho de atos como um lembrete, então avance para o ato 2a."
     },
     {
         "code": "05202",
@@ -45,8 +45,7 @@
         "name": "Obtendo o Dispositivo",
         "text": "<b>Objetivo</b> - Se Nathan Wick for adicionado ao painel de vitórias por quaisquer meios, escolha um investigador para assumir o controle do ativo Caixa de Quebra-Cabeças anexado a ele, e avance.",
         "back_name": "A Caixa de Quebra-Cabeças",
-        "back_text": "<b>Se você avançou por ter derrotado Nathan Wick:</b>\nVocê rapidamente arranca o dispositivo das mãos de Nathan e foge antes de ser notado.\n<hr>\n<b>Se você avançou por ter evadido Nathan Wick:</b>\nVocê espera até que Nathan não esteja olhando, então se apressa e rouba o dispositivo que está na mesa ao lado dele. Você já estará longe quando ele perceber o que aconteceu.\n<hr>\n<b>Se você avançou por ter negociado com Nathan Wick:</b>\n\"Certo, preste atenção\", explica Nathan calmamente. \"A verdade é que provavelmente tem uma forma mais segura de abrir o dispositivo. Esta mansão esconde muitos segredos, mais do que você poderia imaginar. Mas o tempo está acabando, e o Sr. Sanford quer abri-lo à meia-noite. Se você conseguir abrir antes, ótimo. Se não, bem... Se eu fosse você, eu não estaria por perto quando tentarmos abrir isso à base da força.\" Ele entrega o dispositivo e vai embora, deixando você em silêncio.",
-        "subname": "Ato 2a"
+        "back_text": "<b>Se você avançou por ter derrotado Nathan Wick:</b>\n<blockquote><i>Você rapidamente arranca o dispositivo das mãos de Nathan e foge antes de ser notado.</i></blockquote>\n<hr><b>Se você avançou por ter evadido Nathan Wick:</b>\n<blockquote><i>Você espera até que Nathan não esteja olhando, então se apressa e rouba o dispositivo que está na mesa ao lado dele. Você já estará longe quando ele perceber o que aconteceu.</i></blockquote>\n<hr><b>Se você avançou por ter negociado com Nathan Wick:</b>\n<blockquote><i>\"Certo, preste atenção,\" explica Nathan calmamente. \"A verdade é que provavelmente tem uma forma mais segura de abrir o dispositivo. Esta mansão esconde muitos segredos, mais do que você poderia imaginar. Mas o tempo está acabando, e o Sr. Sanford quer abri-lo à meia-noite. Se você conseguir abrir antes, ótimo. Se não, bem... Se eu fosse você, eu não estaria por perto quando tentarmos abrir isso à base da força.\" Ele entrega o dispositivo e vai embora, deixando você em silêncio.</i></blockquote>"
     },
     {
         "code": "05203",
@@ -54,37 +53,35 @@
         "name": "As Quatro Chaves",
         "text": "<b>Objetivo</b> - Se os investigadores no mesmo local controlarem a Caixa de Quebra-Cabeças, a chave [skull], a chave [cultist], a chave [tablet] e a chave [elder_thing], avance.",
         "back_name": "Abrindo a Caixa",
-        "back_flavor": "Though the box itself seems to fight you at every turn, with all four key components in your possession, you finally manage to piece together how to open the contraption. First, you twist and contort the box's many mechanical devices until the image on its lid lines up perfectly with the diagram in your possession ([tablet]). Next, you chant the Latin incantation inscribed on the small wooden plaque you found ([cultist]). It takes a few tries to get it right, but eventually you hear a click as the surface of the wooden container shifts and changes. A round indentation has appeared on the side of the box, matching the size of your mysterious block onyx coin ([elder_thing]). As soon as you place the coin inside, another wooden panel opens on the other side, revealing a keyhole. Finally, you insert the key of bone ([skull]) into the keyhole and turn it. The lid begins to open, and suddenly the entirety of the room is engulfed in a rush of air as all light, color, sound, and matter is sucked into the box.",
-        "back_text": "Embora a própria caixa pareça combater os seus esforços, com todas as quatro chaves em sua posse, você finalmente consegue entender como abrir o dispositivo. Primeiro você torce e gira os muitos componentes mecânicos, até que a imagem na tampa esteja idêntica ao diagrama que descobriu ([tablet]). Em seguida, você entoa um encantamento em latim inscrito em uma pequena plaqueta de madeira que encontrou ([cultist]). Você faz algumas tentativas de acertar, mas eventualmente ouve um estalo conforme a superfície do recipiente de madeira começa a se alterar: Uma reentrância redonda apareceu na lateral da caixa, correspondendo ao tamanho da sua misteriosa moeda de ônix negra ([elder_thing]). Assim que você coloca a moeda, outro painel de madeira se abre no lado oposto, revelando uma fechadura. Finalmente, você insere a chave de osso ([skull]) na fechadura e abre a caixa. A tampa começa a se abrir, e subitamente o recinto inteiro é engolido por uma ventania conforme todas as luzes, cores, sons e matéria são sugados para dentro da caixa.\n\nVerifique o Registro da Campanha.\n- Se os investigadores forem membros da Loja, (→R1).\n- Caso contrário, (→R2)."
+        "back_flavor": "Embora a própria caixa pareça combater os seus esforços, com todas as quatro chaves em sua posse, você finalmente consegue entender como abrir o dispositivo. Primeiro você torce e gira os muitos componentes mecânicos, até que a imagem na tampa esteja idêntica ao diagrama que descobriu ([tablet]). Em seguida, você entoa um encantamento em latim inscrito em uma pequena plaqueta de madeira que encontrou ([cultist]). Você faz algumas tentativas antes de acertar, mas eventualmente ouve um estalo conforme a superfície do recipiente de madeira começa a se alterar. Uma reentrância redonda apareceu na lateral da caixa, correspondendo ao tamanho da sua misteriosa moeda de ônix negra ([elder_thing]). Assim que você coloca a moeda, outro painel de madeira se abre no lado oposto, revelando uma fechadura. Finalmente, você insere a chave de osso ([skull]) na fechadura e abre a caixa. A tampa começa a se abrir, e subitamente o recinto inteiro é engolido por uma ventania conforme todas as luzes, cores, sons e matéria são sugados para dentro da caixa.",
+        "back_text": "Verifique o Registro da Campanha.\n- <i>Se os investigadores forem membros da Loja,</i> <b>(→R1)</b>.\n- Caso contrário, <b>(→R2)</b>."
     },
     {
         "code": "05204",
         "flavor": "A sede da Loja do Crepúsculo Prateado é uma belíssima mansão vitoriana em French Hill, com vista para boa parte da cidade. Luzes piscam além de sua proeminente porta de vitral.",
         "name": "Portões da Loja",
         "subname": "Estávamos à Sua Espera",
-        "text": "Os inimigos não podem surgir nos Portões da Loja.\n[action]: <b>Renuncie.</b> Pensando bem, talvez vir aqui tenha sido uma péssima ideia.",
+        "text": "Os inimigos não podem surgir nos Portões da Loja.\n[action]: <b>Renúncia.</b> Pensando bem, talvez vir aqui tenha sido uma péssima ideia.",
         "traits": "Loja.",
-        "back_flavor": "Ao se aproximar dos portões da mansão da Loja em French Hill, você se surpreende ao ver vários automóveis estacionados na rua. Diversas janelas do local estão com a luz acesa. Estaria havendo algum tipo de reunião esta noite?",
-        "back_traits": "Loja."
+        "back_flavor": "Ao se aproximar dos portões da mansão da Loja em French Hill, você se surpreende ao ver vários automóveis estacionados na rua. Diversas janelas do local estão com a luz acesa. Estaria havendo algum tipo de reunião esta noite?"
     },
     {
         "code": "05205",
         "flavor": "A sede da Loja do Crepúsculo Prateado é uma belíssima mansão vitoriana em French Hill, com vista para boa parte da cidade. Luzes piscam além de sua proeminente porta de vitral.",
         "name": "Portões da Loja",
         "subname": "Somente para Membros",
-        "text": "Os inimigos não podem surgir nos Portões da Loja.\n[action]: <b>Renuncie.</b> Pensando bem, talvez vir aqui tenha sido uma péssima ideia.",
+        "text": "Os inimigos não podem surgir nos Portões da Loja.\n[action]: <b>Renúncia.</b> Pensando bem, talvez vir aqui tenha sido uma péssima ideia.",
         "traits": "Loja.",
-        "back_flavor": "Ao se aproximar dos portões da mansão da Loja em French Hill, você se surpreende ao ver vários automóveis estacionados na rua. Diversas janelas do local estão com a luz acesa. Estaria havendo algum tipo de reunião esta noite?",
-        "back_traits": "Loja."
+        "back_flavor": "Ao se aproximar dos portões da mansão da Loja em French Hill, você se surpreende ao ver vários automóveis estacionados na rua. Diversas janelas do local estão com a luz acesa. Estaria havendo algum tipo de reunião esta noite?"
     },
     {
         "code": "05206",
-        "flavor": "The guards step aside and allow you to enter the lobby. \"Mr. Sanford has been expecting you,\" one of them says cryptically. The interior of the mansion is clean and well-kept, as you would expect from Arkham's most prestigious social club. Plaques, pictures, and other trinkets adorn the wooden walls, hinting at the Lodge's long and storied history.",
-        "name": "Lobby",
-        "subname": "We’ve Been Expecting You",
-        "traits": "Lodge.",
-        "back_flavor": "The front entrance to the Lodge’s manor is guarded by two men in trenchcoats, who nod to you as you approach.",
-        "back_text": "The entrance to the Silver Twilight Lodge is guarded. You cannot enter the Lobby.\nLodge Gates gains: \"[action]: <b>Parley.</b> The guards recognize you from the Meiger estate and let you pass. Reveal the Lobby.\""
+        "flavor": "Os guardas abrem passagem e deixam você entrar no saguão. \"O Sr. Sanford está esperando por você,\" diz um deles enigmaticamente. O interior da mansão está limpo e bem conservado, como você esperaria do clube social mais prestigiado de Arkham. Placas, retratos e outros adereços adornam as paredes de madeira, indicando a longa e movimentada história da Loja.",
+        "name": "Saguão",
+        "subname": "Estávamos à Sua Espera",
+        "traits": "Loja.",
+        "back_flavor": "A entrada principal da mansão da Loja é guardada por dois homens de sobretudo, que acenam quando você se aproxima.",
+        "back_text": "A entrada da Loja do Crepúsculo Prateado é vigiada. Você não pode entrar no Saguão.\nOs Portões da Loja ganham \"[action]: <b>Negociata.</b> Os guardas reconhecem você da mansão Meiger e o deixam passar. Revele o Saguão.\""
     },
     {
         "code": "05207",
@@ -102,17 +99,16 @@
         "subname": "Estávamos à Sua Espera",
         "text": "<b>Forçado</b> - Após a Adega da Loja ser revelada: Coloque nela 1 chave aleatória previamente separada.",
         "traits": "Loja.",
-        "back_flavor": "Diversas janelas trancadas ao longo do nível do porão da mansão revelam uma adega escura.",
-        "back_traits": "Loja."
+        "back_flavor": "Diversas janelas trancadas ao longo do nível do porão da mansão revelam uma adega escura."
     },
     {
         "code": "05209",
-        "flavor": "You slip through an unlocked window into the building's cellar. It contains only a large wine rack and several unmarked barrels. A heavy steel door bars your passage deeper into the basement. You almost don't want to know what lies beyond it. Almost.",
-        "name": "Lodge Cellar",
-        "subname": "Members Only",
-        "traits": "Lodge.",
-        "back_flavor": "Several windows along the basement level of the manor reveal the dark cellar within.",
-        "back_text": "The rear entrance to the Silver Twilight Lodge is hidden. You cannot enter the Lodge Cellar.\nLodge Gates gains: \"[action] Investigators at the Lodge Gates spend 1 [per_investigator] clues, as a group: Reveal the Lodge Cellar.\""
+        "flavor": "Você se esgueira por uma janela destrancada e chega à adega da mansão. Ela contém apenas uma grande prateleira de vinhos e vários barris sem identificação. Uma pesada porta de aço impede que você avance pelo porão. Você quase não quer saber o que há além dela. Quase.",
+        "name": "Adega da Loja",
+        "subname": "Somente para Membros",
+        "traits": "Loja.",
+        "back_flavor": "Diversas janelas ao longo do nível do porão da mansão revelam uma adega escura.",
+        "back_text": "A entrada dos fundos da Loja do Crepúsculo Prateado está escondida. Você não pode entrar na Adega da Loja.\nOs Portões da Loja ganham \"[action] Os investigadores nos Portões da Loja gastam 1 [per_investigator] pistas, em grupo: Revele a Adega da Loja.\""
     },
     {
         "code": "05210",
@@ -124,13 +120,12 @@
     },
     {
         "code": "05211",
-        "flavor": "Este recinto simples e sem adornos contém muitas prateleiras e armários de arquivo, onde são mantidos documentos e registros importantes relacionados à Loja. Um pequeno cofre de combinação está escondido no canto da sala.\nVocê se pergunta que segredos poderia descobrir se tivesse mais tempo.",
+        "flavor": "Este recinto simples e sem adornos contém muitas prateleiras e armários de arquivo, onde são mantidos documentos e registros importantes relacionados à Loja. Um pequeno cofre de combinação está escondido no canto da sala. Você se pergunta que segredos poderia descobrir se tivesse mais tempo.",
         "name": "Cofre",
-        "text": "<b>Forçado</b> - Após o Cofre ser revelado:\nColoque nele 1 chave aleatória previamente separada.",
+        "text": "<b>Forçado</b> - Após o Cofre ser revelado: Coloque nele 1 chave aleatória previamente separada.",
         "traits": "Loja.",
         "back_flavor": "Uma pesada porta de madeira com uma janela com barras de ferro parece levar para um pequeno cofre. O recinto está fechado e protegido contra olhares curiosos.",
-        "back_text": "A porta para o Cofre está trancada. Você não pode entrar no Cofre, a menos que controle a chave [elder_thing].",
-        "back_traits": "Loja."
+        "back_text": "A porta para o Cofre está trancada. Você não pode entrar no Cofre, a menos que controle a chave [elder_thing]."
     },
     {
         "code": "05212",
@@ -138,37 +133,33 @@
         "name": "Biblioteca",
         "text": "Enquanto você estiver investigando a Biblioteca, se você controlar a chave [tablet], a Biblioteca recebe -3 de véu.",
         "traits": "Loja.",
-        "back_flavor": "Um corredor estreito e sem janelas sobe a partir do lounge, levando você a uma porta alta de madeira.",
-        "back_traits": "Loja."
+        "back_flavor": "Um corredor estreito e sem janelas sobe a partir do lounge, levando você a uma porta alta de madeira."
     },
     {
         "code": "05213",
-        "flavor": "Além da porta de aço, corredores de pedra iluminados por tochas levam para cada vez mais fundo. Comparada à madeira polida do restante da mansão, esta área parece bastante suja. \nQue diabos de lugar é este?",
+        "flavor": "Além da porta de aço, corredores de pedra iluminados por tochas levam para cada vez mais fundo. Comparada à madeira polida do restante da mansão, esta área parece bastante suja. Que diabos de lugar é este?",
         "name": "Catacumbas da Loja",
         "text": "<b>Forçado</b> - Quando as Catacumbas da Loja forem reveladas: Coloque em jogo o local Sanctum Interno e cada um dos locais Porta do Sanctum previamente separados.",
         "traits": "Loja. Sanctum.",
         "back_flavor": "Uma porta de aço sem janelas bloqueia seu caminho em direção ao desconhecido. Você tem a impressão de que o porão é muito maior do que parece.",
-        "back_text": "A porta para das catacumbas está trancada. Você não pode entrar nas Catacumbas da Loja, a menos que controle pelo menos 1 chave ([skull]/[cultist]/[tablet]/[elder_thing]).",
-        "back_traits": "Loja. Sanctum."
+        "back_text": "A porta das catacumbas está trancada. Você não pode entrar nas Catacumbas da Loja, a menos que controle pelo menos 1 chave ([skull]/[cultist]/[tablet]/[elder_thing])."
     },
     {
         "code": "05214",
         "flavor": "No centro desta sala está um altar ornamentado que foi entalhado na pedra. Sangue escorre do altar através de uma série de canais, indo para o mosaico no chão de pedra.",
         "name": "Sala Cerimonial",
-        "text": "<b>Forçado</b> - Quando a rodada terminar: Cada investigador e cada ativo de <i>Aliado</i> na Sala Cerimonial sofre 1 de horror direto. Cancele este efeito se um investigador na Sala Cerimonial controlar a chave [skull].",
+        "text": "<b>Forçado</b> - Quando a rodada terminar: Cada investigador e cada ativo de [[Aliado]] na Sala Cerimonial sofre 1 de horror direto. Cancele este efeito se um investigador na Sala Cerimonial controlar a chave [skull].",
         "traits": "Loja. Sanctum.",
         "back_name": "Porta do Sanctum",
-        "back_flavor": "Além de um arco de pedra está uma porta de ferro sem identificação, zombando de você com segredos inauditos e verdades ocultas.",
-        "back_traits": "Loja. Sanctum."
+        "back_flavor": "Além de um arco de pedra está uma porta de ferro sem identificação, zombando de você com segredos inauditos e verdades ocultas."
     },
     {
         "code": "05215",
         "name": "Celas",
-        "text": "<b>Forçado</b> - Após as Celas serem reveladas: Procure no baralho e na pilha de descarte de encontros um inimigo <i>Cultista</i> e faça-o surgir nas Celas. Embaralhe o baralho de encontros.",
+        "text": "<b>Forçado</b> - Após as Celas serem reveladas: Procure no baralho e na pilha de descarte de encontros um inimigo [[Cultista]] e faça-o surgir nas Celas. Embaralhe o baralho de encontros.",
         "traits": "Loja. Sanctum.",
         "back_name": "Porta do Sanctum",
-        "back_flavor": "Além de um arco de pedra está uma porta de ferro sem identificação, zombando de você com segredos inauditos e verdades ocultas.",
-        "back_traits": "Loja. Sanctum."
+        "back_flavor": "Além de um arco de pedra está uma porta de ferro sem identificação, zombando de você com segredos inauditos e verdades ocultas."
     },
     {
         "code": "05216",
@@ -176,7 +167,7 @@
         "name": "Sanctum Interno",
         "text": "<b>Forçado</b> - Após o Sanctum Interno ser revelado: Coloque nele 1 chave aleatória previamente separada.",
         "traits": "Loja. Sanctum.",
-        "back_flavor": "No final das catacumbas há um conjunto de portas de ferro adornadas com o símbolo da Loja do Crepúsculo Prateado — três flechas apontando para cima. Obviamente, elas estão bem trancadas.",
+        "back_flavor": "No final das catacumbas há um conjunto de portas de ferro adornadas com o símbolo da Loja do Crepúsculo Prateado - três flechas apontando para cima. Obviamente, elas estão bem trancadas.",
         "back_text": "A porta para o Sanctum Interno está trancada. Você não pode entrar no Sanctum Interno, a menos que controle a chave [cultist]."
     },
     {
@@ -196,20 +187,20 @@
     {
         "code": "05218",
         "name": "Carcereiro da Loja",
-        "text": "<b>Surgir</b> – Qualquer local <i>Sanctum</i>.\nArredio.\n<b>Forçado</b> – Após Carcereiro da Loja entrar em jogo: Coloque sobre ele 2 perdições e 1 chave aleatória previamente separada.\n[action]: <b>Negociata.</b> Teste [intellect] (3). Se você tiver sucesso, remova 1 perdição de Carcereiro da Loja, ou assuma o controle da chave dele.",
+        "text": "<b>Surgir</b> - Qualquer local [[Sanctum]].\nArredio.\n<b>Forçado</b> - Após Carcereiro da Loja entrar em jogo: Coloque sobre ele 2 perdições e 1 chave aleatória previamente separada.\n[action]: <b>Negociata.</b> Teste [intellect] (3). Se você tiver sucesso, remova 1 perdição de Carcereiro da Loja, ou assuma o controle da chave dele.",
         "traits": "Humanoide. Cultista. Crepúsculo Prateado."
     },
     {
         "code": "05219",
         "name": "Guarda das Celas",
-        "text": "Surgir - Qualquer local <i>Sanctum</i>.\nAlerta.\n<b>Forçado</b> - Após Guarda das Celas entrar em jogo: Coloque sobre ele 2 perdições e 1 chave aleatória previamente separada.\n<b>Forçado</b> - Quando você evadir Guarda das Celas por 2 ou mais: Assuma o controle da chave dele.",
+        "text": "<b>Surgir</b> - Qualquer local [[Sanctum]].\nAlerta.\n<b>Forçado</b> - Após Guarda das Celas entrar em jogo: Coloque sobre ele 2 perdições e 1 chave aleatória previamente separada.\n<b>Forçado</b> - Quando você evadir Guarda das Celas por 2 ou mais: Assuma o controle da chave dele.",
         "traits": "Humanoide. Cultista. Crepúsculo Prateado."
     },
     {
         "code": "05220",
         "name": "Fera Invocada",
         "subname": "Guardião da Armadilha",
-        "text": "Retaliação. Caçador.\nFera Invocada recebe +1 de luta, +1 de evasão, +1 de dano e +1 de horror para cada 2 perdições em jogo.\n<b>Forced</b> - No início da fase dos inimigos: Fera Invocada derrota cada inimigo <i>Humanóide</i> no local dela. Mova toda as perdições de cada um desses inimigos para Fera Invocada.\n<b>Objetivo</b> - Se este inimigo for derrotado, (→ R3).",
+        "text": "Retaliação. Caçador.\nFera Invocada recebe +1 de luta, +1 de evasão, +1 de dano e +1 de horror para cada 2 perdições em jogo.\n<b>Forçado</b> - No início da fase dos inimigos: Fera Invocada derrota cada inimigo [[Humanoide]] no local dela. Mova todas as perdições de cada um desses inimigos para Fera Invocada.\n<b>Objetivo</b> - Se este inimigo for derrotado, <b>(→R3)</b>.",
         "traits": "Monstro. Crepúsculo Prateado. Elite."
     },
     {
@@ -221,19 +212,19 @@
     {
         "code": "05222",
         "name": "Cavaleiro do Vazio Externo",
-        "text": "<b>Surgir</b> — Qualquer local conectado ao seu.\nArredio. Perigo. Retaliação.\n<b>Revelação</b> — Após Cavaleiro do Vazio Externo surgir, coloque 1 ou 2 perdições sobre ele.\n[action]: <b>Negociata.</b> Teste [willpower] ou [intellect] (4). Se você tiver sucesso, assuma o controle de 1 perdição sobre Cavaleiro do Vazio Externo e vire-a para o lado de pista. Se você falhar, Cavaleiro do Vazio Externo ataca você.",
+        "text": "<b>Surgir</b> - Qualquer local conectado ao seu.\nArredio. Perigo. Retaliação.\n<b>Revelação</b> - Após Cavaleiro do Vazio Externo surgir, coloque 1 ou 2 perdições sobre ele.\n[action]: <b>Negociata.</b> Teste [willpower] ou [intellect] (4). Se você tiver sucesso, assuma o controle de 1 perdição sobre Cavaleiro do Vazio Externo e vire-a para o lado de pista. Se você falhar, Cavaleiro do Vazio Externo ataca você.",
         "traits": "Humanoide. Cultista. Crepúsculo Prateado."
     },
     {
         "code": "05223",
         "name": "Chamado à Ordem",
-        "text": "<b>Revelação</b> – Encontre os 2 inimigos <i>Cultistas</i> mais acima da pilha de descarte de encontros e faça-os surgir no local vazio com mais pistas restantes. Se nenhum inimigo <i>Cultista</i> surgir por este efeito, Chamado à Ordem ganha ímpeto.",
+        "text": "<b>Revelação</b> - Encontre os 2 inimigos [[Cultistas]] mais acima da pilha de descarte de encontros e faça-os surgir no local vazio com mais pistas restantes. Se nenhum inimigo [[Cultista]] surgir por este efeito, Chamado à Ordem ganha ímpeto.",
         "traits": "Esquema."
     },
     {
         "code": "05224",
         "name": "Expulsão",
-        "text": "<b>Revelação</b> – Se não houver inimigos <i>Cultistas</i> em jogo, Expulsão ganha ímpeto. Caso contrário, o inimigo <i>Cultista</i> mais próximo é preparado, se move (um local de cada vez) até chegar ao seu local, engaja com você e ataca imediatamente. Então, coloque cada chave ([skull]/[cultist]/[tablet]/[elder_thing]) que você controla nesse inimigo.",
+        "text": "<b>Revelação</b> - Se não houver inimigos [[Cultistas]] em jogo, Expulsão ganha ímpeto. Caso contrário, o inimigo [[Cultista]] mais próximo é preparado, se move (um local de cada vez) até chegar ao seu local, engaja com você e ataca imediatamente. Então, coloque cada chave ([skull]/[cultist]/[tablet]/[elder_thing]) que você controla nesse inimigo.",
         "traits": "Esquema."
     },
     {
@@ -258,7 +249,7 @@
     },
     {
         "code": "05228",
-        "name": "A Caixa de Quebra-Cabeças",
+        "name": "Caixa de Quebra-Cabeças",
         "subname": "Dispositivo Misterioso",
         "text": "<b>Forçado</b> - Quando você for derrotado: Dê o controle de Caixa de Quebra-Cabeças para outro investigador.\n[action]: Apague um braseiro em seu local, esgote O Observador Espectral, ou cause 5 de dano a O Observador Espectral se ele estiver esgotado. Esta ação não provoca ataques de oportunidade de O Observador Espectral. (Limite de grupo de uma vez por jogo).",
         "traits": "Item. Relíquia."

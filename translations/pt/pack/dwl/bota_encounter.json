@@ -2,32 +2,32 @@
     {
         "code": "02195",
         "name": "Sangue no Altar",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 para cada local em jogo que não tenha uma carta de encontro embaixo (máximo de -4).\n[cultist]: -2. Se você falhar, adicione 1 pista da reserva de fichas ao seu local.\n[tablet]: -2. Se você estiver na Câmara Secreta, revele outra ficha.\n[elder_thing]: -3. Se você falhar, coloque 1 de perdição na agenda atual.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -1 para cada local em jogo que não tenha uma carta de encontro embaixo.\n[cultist]: -4. Se você falhar, adicione 1 pista da reserva de fichas ao seu local.\n[tablet]: -3. Revele outra ficha.\n[elder_thing]: -3. Coloque 1 de perdição na agenda atual."
+        "text": "Fácil / Médio\n[skull]: -1 para cada local em jogo que não tenha uma carta de encontro embaixo (máximo de -4).\n[cultist]: -2. Se você falhar, adicione 1 pista da reserva de fichas ao seu local.\n[tablet]: -2. Se você estiver na Câmara Secreta, revele outra ficha.\n[elder_thing]: -3. Se você falhar, coloque 1 de perdição na agenda atual.",
+        "back_text": "Difícil / Experiente\n[skull]: -1 para cada local em jogo que não tenha uma carta de encontro embaixo.\n[cultist]: -4. Se você falhar, adicione 1 pista da reserva de fichas ao seu local.\n[tablet]: -3. Revele outra ficha.\n[elder_thing]: -3. Coloque 1 de perdição na agenda atual."
     },
     {
         "code": "02196",
-        "flavor": "Your welcome in Dunwich has been cold. A string of disappearances has left the already aloof townsfolk on edge. Most of them look at you with distrust, and few are willing to help in your investigation. Who knows what will happen if you don’t find the location of the missing townsfolk soon...",
-        "name": "Strange Disappearances",
-        "back_name": "First Blood",
-        "back_flavor": "Whippoorwills gather along the gambrel roofs of Dunwich and begin to shriek in jubilation. The people of Dunwich believe that the presence of whippoorwills foreshadows somebody’s imminent death. Do they long for your death? Or is the victim someone else?",
-        "back_text": "If there are 3 or more potential sacrifices, choose one of them at random and place it underneath the agenda deck, without looking at it."
+        "flavor": "A recepção de vocês em Dunwich foi fria. Uma série de desaparecimentos deixou os moradores, já arredios, com os nervos à flor da pele. A maioria olha para vocês com desconfiança, e poucos estão dispostos a ajudar nas investigações. Quem sabe o que vai acontecer se vocês não encontrarem as pessoas desaparecidas logo...",
+        "name": "Estranhos Desaparecimentos",
+        "back_name": "Primeira Morte",
+        "back_flavor": "Curiangos se juntam ao longo das mansardas de Dunwich e começam a guinchar, cheios de júbilo. O povo de Dunwich acredita que a presença dessas aves prenuncia a morte iminente de alguém. Estariam eles indicando a morte de vocês? Ou a vítima é outra pessoa?",
+        "back_text": "Se houver 3 ou mais sacrifícios em potencial, escolha um deles aleatoriamente e coloque-o no fundo do baralho de agendas, sem olhar a carta."
     },
     {
         "code": "02197",
-        "flavor": "As the sun sets, the frightened townsfolk retreat into their homes and lock their doors. It is clear to you that many of them know more than they are letting on. A sickening feeling turns over in your stomach as the village’s true nature becomes clear.",
-        "name": "The Old Ones Hunger",
-        "back_name": "Abandoned Streets",
-        "back_flavor": "More whippoorwills flock to Dunwich village as the night progresses. The other townsfolk, notoriously superstitious, are terrified by the birds’ presence. With the doors around you shut and locked, you find yourself alone in the streets of Dunwich.",
-        "back_text": "\nIf there are 2 or more potential sacrifices, choose one of them at random and place it underneath the agenda deck, without looking at it."
+        "flavor": "Conforme o sol se põe, os moradores assustados recuam para suas casas e trancam as portas. Está claro para vocês que muitos deles sabem mais do que estão compartilhando. Uma sensação nauseante revira-lhes o estômago conforme a verdadeira natureza do vilarejo fica clara.",
+        "name": "Os Antigos Têm Fome",
+        "back_name": "Ruas Abandonadas",
+        "back_flavor": "Mais curiangos se reúnem no vilarejo de Dunwich conforme a noite avança. Os outros moradores, notoriamente supersticiosos, estão aterrorizados pela presença dos pássaros. Com as portas ao seu redor fechadas e trancadas, vocês se veem sozinhos nas ruas de Dunwich.",
+        "back_text": "Se houver 2 ou mais sacrifícios em potencial, escolha um deles aleatoriamente e coloque-o no fundo do baralho de agendas, sem olhar a carta."
     },
     {
         "code": "02198",
-        "flavor": "The rhythmic screeching of the whippoorwills fills the night. If the superstitions of Dunwich are correct, their song portends impending death... But for whom?",
-        "name": "Feed the Beast",
-        "back_name": "Blood on the Altar",
-        "back_flavor": "The whippoorwills that have been cawing through the night scatter in unison, as if they are somehow satisfied with the turn of events.",
-        "back_text": "Each investigator must immediately resign."
+        "flavor": "O guinchar rítmico dos curiangos preenche a noite. Se os supersticiosos moradores de Dunwich estiverem corretos, a canção deles anuncia uma morte iminente... Mas de quem?",
+        "name": "Alimentando a Besta",
+        "back_name": "Sangue no Altar",
+        "back_flavor": "Os curiangos que estavam crocitando à noite se espalham em uníssono, como se estivessem de alguma forma satisfeitos com os acontecimentos.",
+        "back_text": "Todos os investigadores devem renunciar imediatamente."
     },
     {
         "code": "02199",
@@ -35,48 +35,46 @@
         "name": "Buscando por Respostas",
         "text": "<b>Objetivo</b> - Quando um investigador entrar em A Câmara Secreta, avance.",
         "back_name": "Aquilo Que Foi Ocultado",
-        "back_flavor": "Vocês conseguem chegar à câmara secreta onde acreditam que as pessoas desaparecidas estão presas, mas os horrores que lá encontram parecem roer os limites de sua sanidade. Presa por correntes em um canto isolado da sala, há uma criatura indescritível cujo rosto é o de um homem. Ela arqueja e se debate, tentando se libertar quando nota a entrada de vocês. As muitas bocas que cobrem o corpo da monstruosidade estão cobertas de sangue e pedaços de carne, como se tivessem se alimentado recentemente.\n\nCom um coachar horrendo, a criatura fala com sete bocas. \"Ss... se... eth...?\" Então ela se lança adiante, como se para agarrá-los, e várias das correntes se rompem.",
+        "back_flavor": "Vocês conseguem chegar à câmara secreta onde acreditam que as pessoas desaparecidas estão presas, mas os horrores que lá encontram parecem roer os limites de sua sanidade. Presa por correntes em um canto isolado da sala, há uma criatura indescritível cujo rosto é o de um homem. Ela arqueja e se debate, tentando se libertar quando nota a entrada de vocês. As muitas bocas que cobrem o corpo da monstruosidade estão cobertas de sangue e pedaços de carne, como se tivessem se alimentado recentemente.\nCom um coachar horrendo, a criatura fala com sete bocas. \"Ss... se... eth...?\" Então ela se lança adiante, como se para agarrá-los, e várias das correntes se rompem.",
         "back_text": "Revele cada local não revelado.\nMova todas as pistas em jogo (incluindo as pistas nos investigadores) para A Câmara Secreta.\nA carta de inimigo Silas Bishop previamente separada surge em A Câmara Secreta."
     },
     {
         "code": "02200",
-        "flavor": "The pitiful beast lunges to grab you with slimy arms, its many jaws snapping in hunger. Killing it would be merciful. But perhaps there is something else to discover about this creature…",
-        "name": "The Chamber of the Beast",
-        "text": "<b>Objective</b> - If Silas Bishop is defeated: <b>(→R1)\nObjective</b> - If there are no clues in the Hidden Chamber, advance.",
-        "back_name": "Banishing the Creature",
-        "back_flavor": "Despite the danger, you brave the beast's horrifying presence and investigate further before killing it. What you find confirms your worst suspicions. Several journal entries written by a \"Seth Bishop\" describe the process of feeding the creature in horrifying detail - tomatoes at first, then small game, then cattle, and then finally 'human sacrifices'. But the most disturbing part is that Seth calls the creature by name: 'Silas.'",
-        "back_text": "If The Necronomicon is in play: <b>(→R2)\n</b>Otherwise: <b>(→R3)</b>"
+        "flavor": "A besta deplorável investe para tentar agarrá-los com braços gosmentos, e suas muitas bocarras se fecham, esfomeadas. Matar essa coisa seria misericordioso. Mas talvez exista algo mais para se descobrir sobre a criatura...",
+        "name": "A Câmara da Besta",
+        "text": "<b>Objetivo</b> - Se Silas Bishop for derrotado: <b>(→R1)</b>\n<b>Objetivo</b> - Se não houver pistas em A Câmara Secreta, avance.",
+        "back_name": "Banindo a Criatura",
+        "back_flavor": "Apesar do perigo, vocês encaram a presença horripilante da besta e seguem investigando, sem matá-la. O que vocês descobrem confirma suas piores suspeitas. Diversas entradas de diário escritas por um \"Seth Bishop\" descrevem o processo de alimentar a criatura em horríveis detalhes - tomates primeiro, então animais pequenos, depois gado, e, finalmente, \"sacrifícios humanos.\" Mas a parte mais perturbadora é que Seth chama a criatura pelo nome: \"Silas.\"",
+        "back_text": "Se O Necronomicon <i>(Tradução de Olaus Wormius)</i> estiver em jogo: <b>(→R2)</b>\nCaso contrário: <b>(→R3)</b>"
     },
     {
         "code": "02201",
-        "flavor": "... as casas esparsamente espalhadas apresentavam um aspecto surpreendentemente uniforme de velhice, miséria e deterioração.\n—H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "... as casas esparsamente espalhadas apresentavam um aspecto surpreendentemente uniforme de velhice, miséria e deterioração.\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Ruas do Vilarejo",
         "text": "[action] <b>Renúncia.</b> \"Isso é suicídio! Melhor passarmos a noite escondidos.\"",
         "traits": "Dunwich. Central.",
-        "back_flavor": "... é difícil ignorar a impressão de que há um leve odor maligno nas ruas do vilarejo, como se fosse derivado do acúmulo de séculos de mofo e podridão.\n—H. P. Lovecraft, \"O Horror de Dunwich\"",
-        "back_traits": "Dunwich. Central."
+        "back_flavor": "... é difícil ignorar a impressão de que há um leve odor maligno nas ruas do vilarejo, como se fosse derivado do acúmulo de séculos de mofo e podridão.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02202",
-        "name": "Bishop's Brook",
-        "text": "Each enemy at Bishop's Brook deals +1 horror while it is attacking.\n[free] If there are no clues here: Draw the encounter card underneath Bishop's Brook. (Group limit once per game).",
+        "name": "Córrego do Bispo",
+        "text": "Cada inimigo em Córrego do Bispo causa +1 de horror quando está atacando.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Córrego do Bispo. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "One dreads to trust the tenebrous tunnel of the bridge, yet there is no way to avoid it.\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "É apavorante ter de confiar no tenebroso túnel da ponte, no entanto, não há como evitá-lo.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02203",
         "name": "Córrego do Bispo",
         "text": "Se houver um investigador em Córrego do Bispo, outros investigadores não podem entrar em Córrego do Bispo.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Córrego do Bispo. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "É apavorante ter de confiar no tenebroso túnel da ponte, no entanto, não há como evitá-lo.\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
-        "back_traits": "Dunwich."
+        "back_flavor": "É apavorante ter de confiar no tenebroso túnel da ponte, no entanto, não há como evitá-lo.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02204",
-        "name": "Burned Ruins",
-        "text": "Each enemy in the Burned Ruins gets +1 evade.\n[free] If there are no clues here: Draw the encounter card underneath Burned Ruins. (Group limit once per game).",
+        "name": "Ruínas Queimadas",
+        "text": "Cada inimigo em Ruínas Queimadas recebe +1 de evasão.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Ruínas Queimadas. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "It is not reassuring to see, on a closer glance, that most of the houses are deserted and falling to ruin...\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "Não é reconfortante perceber que, olhando mais de perto, a maioria das casas está deserta e em ruínas...\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02205",
@@ -87,65 +85,65 @@
     },
     {
         "code": "02206",
-        "name": "Osborn's General Store",
-        "text": "You cannot gain resources while you are in Osborn's General Store.\n[free] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game).",
+        "name": "Empório do Osborn",
+        "text": "Você não pode ganhar recursos enquanto estiver no Empório do Osborn.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Empório do Osborn. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "From the air of hushed fright at Osborn’s store they knew something hideous had happened...\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "Pelo ar de abafado pavor que havia na loja de Osborn, eles sabiam que algo de horrendo acontecera...\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02207",
-        "name": "Osborn's General Store",
-        "text": "[action]Spend 1 resource: Search the top 3 cards of your deck for an [[Item]] card and add it to your hand. Shuffle your deck.\n[free] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game).",
+        "name": "Empório do Osborn",
+        "text": "[action] Gaste 1 recurso: Procure por uma carta [[Item]] nas 3 cartas do topo do seu baralho e adicione-a à sua mão. Embaralhe o seu baralho.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Empório do Osborn. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "From the air of hushed fright at Osborn’s store they knew something hideous had happened...\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "Pelo ar de abafado pavor que havia na loja de Osborn, eles sabiam que algo de horrendo acontecera...\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02208",
-        "name": "Congregational Church",
-        "text": "<b>Forced</b> - After Congregational Church is revealed: Search the encounter deck for a [[Humanoid]] enemy and spawn it at the Village Commons. Shuffle the encounter deck.\n[free] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game).",
+        "name": "Igreja Congregacional",
+        "text": "<b>Forçado</b> - Após Igreja Congregacional ser revelada: Procure por um inimigo [[Humanoide]] no baralho de encontros, ele surge em Ruas do Vilarejo. Embaralhe o baralho de encontros.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Igreja Congregacional. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "\"I my self did not more than a Fortnight ago catch a very plain Discourse of evill Powers in the Hill behind my House; wherein there were a Rattling and Rolling, Groaning, Screeching, and Hissing, such as no Things of this Earth cou’d raise up...\"\n-H.P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "\"E num faz mais que uma quinzena que ouvi um danado de um Discurso de Poderes do diabo na Colina atrás de minha Casa; tinha lá um Chacoalhar e um Rolar, uns Gemido, uns Guincho, uns Sibilar, que nem Coisa nenhuma nessa Terra ia fazer...\"\n-H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02209",
-        "name": "Congregational Church",
-        "text": "[action] Choose and discard a card from your hand: Gain 2 resources.\n[free] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game).",
+        "name": "Igreja Congregacional",
+        "text": "[action] Escolha e descarte uma carta da sua mão: Ganhe 2 recursos.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Igreja Congregacional. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "\"I my self did not more than a Fortnight ago catch a very plain Discourse of evill Powers in the Hill behind my House; wherein there were a Rattling and Rolling, Groaning, Screeching, and Hissing, such as no Things of this Earth cou’d raise up...\"\n-H.P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "\"E num faz mais que uma quinzena que ouvi um danado de um Discurso de Poderes do diabo na Colina atrás de minha Casa; tinha lá um Chacoalhar e um Rolar, uns Gemido, uns Guincho, uns Sibilar, que nem Coisa nenhuma nessa Terra ia fazer...\"\n-H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02210",
-        "name": "House in the Reeds",
-        "text": "While you are in the House in the Reeds, you cannot play events.\n[free] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game).",
+        "name": "Casa nos Juncos",
+        "text": "Enquanto você estiver em Casa nos Juncos, você não pode jogar eventos.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Casa nos Juncos. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "Even the locals stay away from this half-sunken hovel."
+        "back_flavor": "Até mesmo os moradores locais ficam longe desse casebre meio afundado."
     },
     {
         "code": "02211",
-        "name": "House in the Reeds",
-        "text": "<b>Forced</b> - After House in the Reeds is revealed: Search the encounter deck for a [[Nightgaunt]] enemy and spawn it in the Village Commons. Shuffle the encounter deck.\n[free] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game).",
+        "name": "Casa nos Juncos",
+        "text": "<b>Forçado</b> - Após Casa nos Juncos ser revelada: procure por um inimigo [[Noctétrico]] no baralho de encontros, ele surge nas Ruas do Vilarejo. Embaralhe o baralho de encontros.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Casa nos Juncos. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "Even the locals stay away from this half-sunken hovel."
+        "back_flavor": "Até mesmo os moradores locais ficam longe desse casebre meio afundado."
     },
     {
         "code": "02212",
-        "name": "Schoolhouse",
-        "text": "While you are in the Schoolhouse, you cannot commit skill cards to skill tests.\n[free] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game).",
+        "name": "Escola",
+        "text": "Enquanto você estiver em Escola, você não pode comprometer cartas de perícia a testes de perícia.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Escola. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "With its crumbling rooftop and rat-infested walls, this is hardly even a house, let alone a schoolhouse."
+        "back_flavor": "Com seu teto desabando e paredes infestadas por ratos, mal pode-se afirmar que é uma casa, quanto mais uma escola."
     },
     {
         "code": "02213",
-        "name": "Schoolhouse",
-        "text": "You cannot discover clues here except by investigating.\n[free] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game).",
+        "name": "Escola",
+        "text": "Você não pode descobrir pistas aqui, exceto investigando.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Escola. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "With its crumbling rooftop and rat-infested walls, this is hardly even a house, let alone a schoolhouse."
+        "back_flavor": "Com seu teto desabando e paredes infestadas por ratos, mal pode-se afirmar que é uma casa, quanto mais uma escola."
     },
     {
         "code": "02214",
         "name": "A Câmara Secreta",
         "subname": "Prisão da Besta",
-        "text": "<b>Revelação</b> – Coloque A Câmara Secreta em jogo.\nA Câmara Secreta e o local do qual ela foi comprada estão conectados um ao outro.\nA porta para A Câmara Secreta está trancada. Você não pode entrar em A Câmara Secreta a menos que Chave para a Câmara esteja anexada em A Câmara Secreta.",
+        "text": "<b>Revelação</b> - Coloque A Câmara Secreta em jogo.\nA Câmara Secreta e o local do qual ela foi comprada estão conectados um ao outro.\nA porta para A Câmara Secreta está trancada. Você não pode entrar em A Câmara Secreta a menos que Chave para a Câmara esteja anexada em A Câmara Secreta.",
         "traits": "Dunwich."
     },
     {
@@ -157,10 +155,10 @@
     },
     {
         "code": "02216",
-        "flavor": "O que andava pelas montanhas naquela noite de maio? Que horror abrira caminho para o mundo, travestido de carne e sangue humano, naquele dia da Festa da Cruz?\n—H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "O que andava pelas montanhas naquela noite de maio?\nQue horror abrira caminho para o mundo, travestido de carne e sangue humano, naquele dia da Festa da Cruz?\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Silas Bishop",
         "subname": "Infundido Com O Mal",
-        "text": "<b>Massivo.</b>\nSilas Bishop não pode fazer ataques de oportunidade.",
+        "text": "Massivo.\nSilas Bishop não pode fazer ataques de oportunidade.",
         "traits": "Monstro. Abominação. Elite."
     },
     {
@@ -170,7 +168,7 @@
         "subname": "Recordando-se de Coisas Antigas",
         "text": "Você recebe +1 [willpower].\n[reaction] Após você ter sucesso em um teste [willpower] de uma carta de traição, esgote Zebulon Whateley: Compre 1 carta.",
         "traits": "Aliado. Dunwich.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "02218",
@@ -179,43 +177,43 @@
         "subname": "Mais Esperto Do Que Parece",
         "text": "Você recebe +1 [agility].\n[reaction] Após você evadir um inimigo, esgote Earl Sawyer: Compre 1 carta.",
         "traits": "Aliado. Dunwich.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "02219",
-        "name": "Powder of Ibn Ghazi",
-        "subname": "Seeing Things Unseen",
-        "text": "Powder of Ibn Ghazi enters play with X clues on it, where X is the number of characters who \"survived the Dunwich Legacy\" in your Campaign Log.\n[free]: Move 1 clue from Powder of Ibn Ghazi to an exhausted Brood of Yog-Sothoth at your location.",
+        "name": "Pó de Ibn-Ghazi",
+        "subname": "Vendo Coisas Invisíveis",
+        "text": "Pó de Ibn-Ghazi entra em jogo com X pistas sobre ele, onde X é o número de personagens que \"sobreviveram a O Legado de Dunwich\" no Registro da Campanha.\n[fast]: Mova 1 pista de Pó de Ibn-Ghazi para uma Prole de Yog-Sothoth esgotada em seu local.",
         "traits": "Item."
     },
     {
         "code": "02220",
         "name": "Sequestrado!",
-        "text": "<b>Revelação</b> – Teste [willpower] (4) ou [agility] (4). Se você falhar, adicione um ativo <i>Aliado</i> que você controla, à pilha de sacrifícios em potencial. Então, anexe Sequestrado! à agenda atual. Se você não tiver nenhum ativo <i>Aliado</i>, em vez disso sofra 2 de dano e descarte Sequestrado!\n<b>Forçado</b> – Quando a agenda anexada avançar: Escolha um sacrifício em potencial aleatoriamente e coloque embaixo do baralho de agendas."
+        "text": "<b>Revelação</b> - Teste [willpower] (4) ou [agility] (4). Se você falhar, adicione um ativo [[Aliado]] que você controla à pilha de sacrifícios em potencial. Então, anexe Sequestrado! à agenda atual. Se você não tiver nenhum ativo [[Aliado]], em vez disso sofra 2 de dano e descarte Sequestrado!\n<b>Forçado</b> - Quando a agenda anexada avançar: Escolha um sacrifício em potencial aleatoriamente e coloque-o embaixo do baralho de agendas."
     },
     {
         "code": "02221",
         "name": "Canção do Psicopompo",
-        "text": "Ímpeto. Perigo.\n<b>Revelação</b> – Adicione Canção do Psicopompo à área de ameaças de qualquer investigador.\n<b>Forçado</b> – Quando você for sofrer 1 ou mais de dano: Sofra 2 de dano adicional e descarte Canção do Psicopompo.",
+        "text": "Ímpeto. Perigo.\n<b>Revelação</b> - Adicione Canção do Psicopompo à área de ameaças de qualquer investigador.\n<b>Forçado</b> - Quando você for sofrer 1 ou mais de dano: Sofra 2 de dano adicional e descarte Canção do Psicopompo.",
         "traits": "Presságio."
     },
     {
         "code": "02222",
         "name": "Estranhos Sinais",
-        "text": "<b>Revelação</b> – Teste [intellect] (3). Se você falhar, adicione 1 pista da reserva de pistas ao seu local (2 pistas se, em vez disso, houver 3 ou 4 investigadores no jogo).",
+        "text": "<b>Revelação</b> - Teste [intellect] (3). Se você falhar, adicione 1 pista da reserva de fichas ao seu local (2 pistas se, em vez disso, houver 3 ou 4 investigadores no jogo).",
         "traits": "Presságio."
     },
     {
         "code": "02223",
         "flavor": "Uma visão perturbadora e sanguinolenta faz você ter ânsias. Pelo menos você não é parte do cenário.",
         "name": "Restos Putrefatos",
-        "text": "<b>Revelação</b> – Teste [willpower] (3). Para cada ponto que você falhar, sofra 1 de horror.",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Para cada ponto que você falhar, sofra 1 de horror.",
         "traits": "Terror."
     },
     {
         "code": "02224",
         "name": "Servo do Muitas Bocas",
-        "text": "<b>Surgir</b> – Qualquer local vazio.\nRetaliação.\n[reaction] Após você derrotar Servo do Muitas Bocas: Descubra 1 pista em qualquer local.",
+        "text": "<b>Surgir</b> - Qualquer local vazio.\nRetaliação.\n[reaction] Após você derrotar Servo do Muitas Bocas: Descubra 1 pista em qualquer local.",
         "traits": "Humanoide."
     }
 ]

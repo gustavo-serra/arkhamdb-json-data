@@ -2,23 +2,23 @@
     {
         "code": "02274",
         "name": "Onde a Perdição Aguarda",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3, em vez disso, se você estiver em um local <b>Alterado</b>).\n[cultist]: Revele outra ficha. Cancele os efeitos e ícones de cada carta de perícia comprometida a este teste.\n[tablet]: -2 (-4, em vez disso, se for a Agenda 2).\n[elder_thing]: -X. Descarte as 2 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (-5, em vez disso, se você estiver em um local <b>Alterado</b>).\n[cultist]: Revele outra ficha. Cancele os efeitos e ícones de cada carta de perícia comprometida a este teste.\n[tablet]: -3. Se for a Agenda 2, em vez disso você falha automaticamente no teste.\n[elder_thing]: -X. Descarte as 3 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas."
+        "text": "Fácil / Médio\n[skull]: -1 (-3, em vez disso, se você estiver em um local [[Alterado]]).\n[cultist]: Revele outra ficha. Cancele os efeitos e ícones de cada carta de perícia comprometida a este teste.\n[tablet]: -2 (-4, em vez disso, se for a Agenda 2).\n[elder_thing]: -X. Descarte as 2 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-5, em vez disso, se você estiver em um local [[Alterado]]).\n[cultist]: Revele outra ficha. Cancele os efeitos e ícones de cada carta de perícia comprometida a este teste.\n[tablet]: -3. Se for a Agenda 2, em vez disso você falha automaticamente no teste.\n[elder_thing]: -X. Descarte as 3 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas."
     },
     {
         "code": "02275",
-        "flavor": "As you approach Sentinel Hill, you hear ancient Latin rites bellowed across the night. The time for action has come. If you cannot stop the sorcerers in Dunwich, who knows what terrors they might unleash upon the world?",
-        "name": "Calling Forth the Old Ones",
-        "back_name": "The World is Altered",
-        "back_flavor": "As you explore the paths surrounding Sentinel Hill, the chanting at the hilltop rises to a crescendo and takes an otherworldly quality, reverberating through the trees as if carried by unseen currents.\nThe world begins to change. The grass and trees dissolve like sugar in a cup of tea. A vast endless sky slices through the reality you see before you, and you feel drawn to it, terrified and awestruck. The arcane power becomes distorted and seeps around you, creating strange alterations in the land.",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck."
+        "flavor": "Conforme vocês se aproximam da Colina Sentinela, ouvem ritos proferidos em latim antigo emanando através da noite. Chegou o momento da ação. Se vocês não conseguirem impedir os feiticeiros em Dunwich, quem sabe que terrores eles poderão libertar contra o mundo?",
+        "name": "Evocando os Antigos",
+        "back_name": "O Mundo é Alterado",
+        "back_flavor": "Conforme vocês exploram as veredas que circundam a Colina Sentinela, os cânticos no cume se intensificam e adquirem uma sonoridade sobrenatural, reverberando pelas árvores como se fossem carregados por correntes invisíveis.\nO mundo começa a mudar. A grama e as árvores dissolvem como açúcar numa xícara de chá. Um céu vasto e infinito atravessa a realidade que vocês contemplam diante de vocês, fazendo com que se sintam atraídos a ele, aterrorizados e pasmados. O poder arcano se distorce e infiltra-se ao seu redor, criando alterações estranhas na terra.",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "02276",
-        "flavor": "The Old Ones were, the Old Ones are, and the Old Ones shall be. Not in the spaces we know, but between them, They walk serene and primal, undimensioned and to us unseen. Yog-Sothoth knows the gate. Yog-Sothoth is the gate. Yog-Sothoth is the key and guardian of the gate. Past, present, future, all are one in Yog-Sothoth. He knows where the Old Ones broke through of old, and where They shall break through again. He knows where They have trod earth’s fields, and where They still tread them, and why no one can behold Them",
-        "name": "Beckoning for Power",
-        "back_name": "The Reward for Servitude",
-        "back_flavor": "The chanting reaches its climax, and at the summit of Sentinel Hill, a tear opens across the fabric of the sky, parting the clouds and slicing through the very air itself.\nYou watch as an indescribable entity - spheres, eyes, mouths, ooze - pours out of the rift. The sorcerers call its name as its form seeps into the sky, spreading forth above the earth.\"Ia! Ia! Yog-Sothoth! Ia! Ia! Yog-Sothoth!\"\nBefore their jubilant chant can continue, they are smothered by the growing mass, and are heard no more.\nTo your horror, the expansion of the mass does not cease.",
+        "flavor": "Os Antigos foram, os Antigos são e os Antigos serão. Não nos espaços que conhecemos, mas entre eles, andam os Antigos serenos e primordiais, imensuráveis e invisíveis para nós. Yog-Sothoth conhece o portão, Yog-Sothoth é o portão, Yog-Sothoth é a chave, o guardião do portão. Passado, presente e futuro, todos são uno em Yog-Sothoth. Ele sabe onde os Antigos se libertaram através do passado, e também onde Eles libertar-se-ão novamente. Ele sabe onde Eles trilharam campos terrenos, e onde Eles ainda os trilham, e por que ninguém os pode contemplar.",
+        "name": "Recebendo o Poder",
+        "back_name": "Uma Recompensa pela Servidão",
+        "back_flavor": "O cântico chega ao seu clímax e, no cume da Colina Sentinela, uma fenda se abre ao longo da tessitura do céu, partindo as nuvens e cortando através do próprio ar.\nVocês observam conforme uma entidade indescritível - esferas, olhos, bocas, gosma - vaza a si mesma pela fenda. Os feiticeiros convocam seu nome conforme a coisa singra pelo céu, espalhando-se acima da Terra. \"Iä! Iä! Yog-Sothoth! Iä! Iä! Yog-Sothoth!\"\nAntes que seu cântico de júbilo possa continuar, eles são esmagados pela massa em crescimento, nunca mais ouvidos.\nPara seu horror, a massa não para de se expandir.",
         "back_text": "<b>(→R2)</b>"
     },
     {
@@ -28,37 +28,34 @@
         "text": "<b>Objetivo</b> - Quando os investigadores tiverem coletado a quantidade necessária de pistas, devem gastá-las imediatamente e avançar.",
         "back_name": "Um Sacrifício Feito",
         "back_flavor": "Enquanto vasculham pelas trilhas arborizadas ao sopé da Colina Sentinela, vocês se deparam com uma vista inquietante. Um rebanho de ovelhas jaz morto em uma clareira isolada, com suas carcaças ensanguentadas dispostas em um padrão estranho, mas cuidadoso. Prendendo a respiração para evitar o fedor da morte, vocês andam por sobre ovelhas destroçadas para chegar ao centro da estranha formação.\nNo centro do rebanho há o cadáver de um homem. Uma joia brilhante foi firmemente pressionada em sua testa, afundando a frente de seu crânio. Seus olhos estão arregalados, o rosto contorcido em uma visão de medo, como se clamasse pela misericórdia de vocês. Embora saibam que não há esperanças, vocês checam o pulso dele. Quando tocam na pele do homem, a joia dissolve-se e a mata ao redor parece se abrir.",
-        "back_text": "Remova todas as pistas de cada local em jogo.\nA presença arcana mascarando o caminho colina acima desvaneceu-se. Revele Caminho da Subida."
+        "back_text": "Remova todas as pistas de cada local em jogo. A presença arcana mascarando o caminho colina acima desvaneceu-se. Revele Caminho da Subida."
     },
     {
         "code": "02278",
         "flavor": "Conforme vocês sobem a colina, o ambiente ao redor vai ficando cada vez mais estranho e sobrenatural. A energia arcana parece ainda mais forte aqui, estalando no ar e rastejando por sua pele.",
-        "name": "Subindo a Colina",
-        "text": "Pistas não podem ser colocadas em locais não <b>Alterado</b>.\n<b>Objetivo</b> - Quando um investigador entrar em Pico Sentinela, avance.",
+        "name": "Subindo a Colina (v. I)",
+        "text": "Pistas não podem ser colocadas em locais não [[Alterado]].\n<b>Objetivo</b> - Quando um investigador entrar em Pico Sentinela, avance.",
         "back_name": "Atrapalhando o Padrão",
-        "back_flavor": "Aproximando-se do pico da Colina Sentinela, vocês são confrontados por vários cidadãos de Dunwich. O homem no centro do círculo deles entoa algo em latim enquanto os outros baixam a cabeça em reverência. \"Seth Bishop?\" um de vocês pergunta. O homem ao centro ergue o olhar em resposta, confirmando suas suspeitas. Vocês imploram ao homem para que pare com essa loucura, mas ele não responde. Um de vocês pega o pingente de constelação prateado que encontraram no corpo de Silas e apresentam a Seth. \"Isso foi tudo o que restou de seu irmão,\" vocês gritam acima do vento uivante. \"É esse o destino que quer para si? Para todos nós?\" Um de vocês joga o pingente no chão. Aturdido pela visão do objetivo, ele tropeça para trás e cai sobre o encantamento, com olhos arregalados. Enquanto cai, o altar atrás dele se abre e uma torrente de energia despeja da pedra, rodopiando para formar um portal aberto que engole o homem por inteiro. Vocês mal conseguem plantar os pés e se segurarem em rochas próximas a tempo de evitarem serem puxados pelo portal.",
-        "back_text": "Remova do jogo o inimigo Seth Bishop previamente separado.",
-        "subname": "v. I"
+        "back_flavor": "Aproximando-se do pico da Colina Sentinela, vocês são confrontados por vários cidadãos de Dunwich. O homem no centro do círculo deles entoa algo em latim enquanto os outros baixam a cabeça em reverência. \"Seth Bishop?\" um de vocês pergunta. O homem ao centro ergue o olhar em resposta, confirmando suas suspeitas. Vocês imploram ao homem para que pare com essa loucura, mas ele não responde. Um de vocês pega o pingente de constelação prateado que encontraram no corpo de Silas e apresentam a Seth. \"Isso foi tudo o que restou de seu irmão,\" vocês gritam acima do vento uivante. \"É esse o destino que quer para si? Para todos nós?\" Um de vocês joga o pingente no chão. Aturdido pela visão do pingente, ele tropeça para trás e cai sobre o encantamento, com olhos arregalados. Enquanto cai, o altar atrás dele se abre e uma torrente de energia despeja da pedra, rodopiando para formar um portal aberto que engole o homem por inteiro. Vocês mal conseguem plantar os pés e se segurarem em rochas próximas a tempo de evitarem serem puxados pelo portal.",
+        "back_text": "Remova do jogo o inimigo Seth Bishop previamente separado."
     },
     {
         "code": "02279",
         "flavor": "Conforme vocês sobem a colina, o ambiente ao redor vai ficando cada vez mais estranho e sobrenatural. A energia arcana parece ainda mais forte aqui, estalando no ar e rastejando por sua pele.",
-        "name": "Subindo a Colina",
-        "text": "Pistas não podem ser colocadas em locais não <b>Alterado</b>.\n<b>Objetivo</b> - Quando um investigador entrar em Pico Sentinela, avance.",
+        "name": "Subindo a Colina (v. II)",
+        "text": "Pistas não podem ser colocadas em locais não [[Alterado]].\n<b>Objetivo</b> - Quando um investigador entrar em Pico Sentinela, avance.",
         "back_name": "Girando a Chave",
-        "back_flavor": "Aproximando-se do pico da Colina Sentinela, vocês são confrontados por vários cidadãos de Dunwich. O homem no centro do círculo lhes saúda com uma risada maníaca. Vocês o reconhecem — Seth Bishop — a partir da descrição que os moradores do vilarejo deram. Atrás dele, diversos outros homens e mulheres abaixam a cabeça em reverência, proferindo cânticos em latim. \"Conseguimos!\" ele ri. \"Conseguimos fazer o que o Velho Whateley e seu filho não conseguiram!\" Vocês observam cheios de repulsa conforme os olhos dele passam de um lado para o outro e piscam, como se lessem algo invisível. \"Consigo ver agora... Finalmente consigo ver!\" Ele ergue as mãos ao céu e a pedra do altar atrás dele se parte em duas. Um jorro de energia verde da pedra, coalescendo na forma de um portal aberto. Seth se agarra à pedra diante dele, evitando ser sugado pelo portal, mas diversos outros moradores acabam se assustando e são puxados por ele. Vocês mal conseguem plantar os pés e se segurarem em rochas próximas a tempo de evitarem serem puxados pelo portal. Seth se ergue, seu rosto traz uma expressão de orgulho.",
-        "back_text": "Coloque em jogo no Pico Sentinela o inimigo Seth Bishop previamente separado.",
-        "subname": "v. II"
+        "back_flavor": "Aproximando-se do pico da Colina Sentinela, vocês são confrontados por vários cidadãos de Dunwich. O homem no centro do círculo lhes saúda com uma risada maníaca. Vocês o reconhecem - Seth Bishop - a partir da descrição que os moradores do vilarejo deram. Atrás dele, diversos outros homens e mulheres abaixam a cabeça em reverência, proferindo cânticos em latim. \"Conseguimos!\" ele ri. \"Conseguimos fazer o que o Velho Whateley e seu filho não conseguiram!\" Vocês observam cheios de repulsa conforme os olhos dele passam de um lado para o outro e piscam, como se lessem algo invisível. \"Consigo ver agora... Finalmente consigo ver!\" Ele ergue as mãos ao céu e a pedra do altar atrás dele se parte em duas. Um jorro de energia verte da pedra, coalescendo na forma de um portal aberto. Seth se agarra à pedra diante dele, evitando ser sugado pelo portal, mas diversos outros moradores acabam se assustando e são puxados por ele. Vocês mal conseguem plantar os pés e se segurarem em rochas próximas a tempo de evitarem serem puxados pelo portal. Seth se ergue, seu rosto traz uma expressão de orgulho.",
+        "back_text": "Coloque em jogo no Pico Sentinela o inimigo Seth Bishop previamente separado."
     },
     {
         "code": "02280",
         "flavor": "Conforme vocês sobem a colina, o ambiente ao redor vai ficando cada vez mais estranho e sobrenatural. A energia arcana parece ainda mais forte aqui, estalando no ar e rastejando por sua pele.",
-        "name": "Subindo a Colina",
-        "text": "Pistas não podem ser colocadas em locais não <b>Alterado</b>.\n<b>Objetivo</b> - Quando um investigador entrar em Pico Sentinela, avance.",
+        "name": "Subindo a Colina (v. III)",
+        "text": "Pistas não podem ser colocadas em locais não [[Alterado]].\n<b>Objetivo</b> - Quando um investigador entrar em Pico Sentinela, avance.",
         "back_name": "Canalizando a Mudança",
-        "back_flavor": "Aproximando-se do pico da Colina Sentinela, vocês são confrontados por vários cidadãos de Dunwich. O homem no centro do círculo tenta desesperadamente completar um encantamento em latim. \"Isso não tá funcionando, Seth!\" grita um dos outros homens. \"O que vamos fazer?\" O homem no centro para de entoar e saca uma faca de sapateiro. \"O pai exige um sacrifício de sangue\", declara ele, e seu rosto se distorce em uma expressão enlouquecida. Antes que vocês possam reagir, ele corta o pulso esquerdo com a faca, caindo de joelhos em agonia. A pedra do altar atrás dele quebra e se abre. Um jorro de energia verte da pedra, coalescendo na forma de um portal aberto. Seth se agarra à pedra diante dele, evitando de ser sugado pelo portal, mas diversos outros moradores acabam se assustando e são puxados por ele. Vocês mal conseguem se plantar os pés e se segurarem em rochas próximas a tempo de evitarem serem puxados pelo portal. Seth se ergue, ferido, mas vivo. Uma expressão de orgulho se mistura ao seu rosto agonizado.",
-        "back_text": "Coloque em jogo o inimigo Seth Bishop previamente separado, com 1 [per_investigator] de dano sobre ele.",
-        "subname": "(v. III)"
+        "back_flavor": "Aproximando-se do pico da Colina Sentinela, vocês são confrontados por vários cidadãos de Dunwich. O homem no centro do círculo tenta desesperadamente completar um encantamento em latim. \"Isso não tá funcionando, Seth!\" grita um dos outros homens. \"O que vamos fazer?\" O homem no centro para de entoar e saca uma faca de sapateiro. \"O pai exige um sacrifício de sangue,\" declara ele, e seu rosto se distorce em uma expressão enlouquecida. Antes que vocês possam reagir, ele corta o pulso esquerdo com a faca, caindo de joelhos em agonia. A pedra do altar atrás dele quebra e se abre. Um jorro de energia verte da pedra, coalescendo na forma de um portal aberto. Seth se agarra à pedra diante dele, evitando de ser sugado pelo portal, mas diversos outros moradores acabam se assustando e são puxados por ele. Vocês mal conseguem plantar os pés e se segurarem em rochas próximas a tempo de evitarem serem puxados pelo portal. Seth se ergue, ferido, mas vivo. Uma expressão de orgulho se mistura ao seu rosto agoniado.",
+        "back_text": "Coloque em jogo em Pico Sentinela o inimigo Seth Bishop previamente separado, com 1 [per_investigator] de dano sobre ele."
     },
     {
         "code": "02281",
@@ -67,15 +64,14 @@
         "text": "<b>Objetivo</b> - Apenas investigadores no Pico Sentinela podem gastar a quantidade necessária de pistas, em grupo, para avançar.",
         "back_name": "Perscrutando o Abismo",
         "back_flavor": "Vocês não sabem como fechar o portal rodopiante que está à sua frente e, a cada instante, a força de dentro dele fica mais poderosa. Vocês temem que a entidade invocada do além pelos feiticeiros esteja se aproximando. Sem tempo a perder, vocês abrem o tomo que está sobre o altar de pedra, desesperados por respostas.",
-        "back_text": "(→R1)"
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "02282",
         "name": "Base da Colina",
         "text": "Base da Colina está conectada a cada cópia de Caminho Divergente.\n[action]: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir pistas, coloque em jogo um Caminho Divergente aleatório previamente separado. (Limite de uma vez por rodada.)\n[action]: <b>Renúncia.</b> \"Isso já é demais para mim!\"",
         "traits": "Dunwich. Colina Sentinela.",
-        "back_flavor": "A longa encosta da Colina Sentinela ergue-se diante de vocês, formando uma coroa nas bordas entrecortadas do Pico Sentinela.",
-        "back_traits": "Dunwich. Colina Sentinela."
+        "back_flavor": "A longa encosta da Colina Sentinela ergue-se diante de vocês, formando uma coroa nas bordas entrecortadas do Pico Sentinela."
     },
     {
         "code": "02283",
@@ -83,27 +79,24 @@
         "text": "Caminho da Subida está conectado a cada cópia de Caminho Alterado.\n[action]: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir pistas, coloque em jogo um Caminho Alterado aleatório previamente separado. (Limite de uma vez por rodada.)",
         "traits": "Dunwich. Colina Sentinela.",
         "back_flavor": "Quando vocês tentam seguir o caminho que sobe pela Colina Sentinela, de alguma forma acabam andando em um ciclo incessante. Toda vez que param para tentar se situar, percebem que estão na base da colina novamente.",
-        "back_text": "O caminho que sobe a colina está disfarçado.\nVocê não pode entrar no Caminho da Subida.",
-        "back_traits": "Dunwich. Colina Sentinela."
+        "back_text": "O caminho que sobe a colina está disfarçado. Você não pode entrar no Caminho da Subida."
     },
     {
         "code": "02284",
         "flavor": "Era aqui que os Whateley costumavam fazer suas piras infernais e entoar seus ritos infernais...\n-H.P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Pico Sentinela",
-        "text": "<b>Forçado</b> - Quando um investigador que estiver neste local comprar uma carta <b>Sortilégio</b>: Esse investigador sofre 1 de dano.",
+        "text": "<b>Forçado</b> - Quando um investigador que estiver neste local comprar uma carta [[Sortilégio]]: Esse investigador sofre 1 de dano.",
         "traits": "Dunwich. Colina Sentinela.",
         "back_flavor": "Uma parede arcana bloqueia o caminho para o topo da colina.",
-        "back_text": "Como um custo adicional para entrar no Pico Sentinela, os investigadores precisam gastar 2 [per_investigator] pistas, em grupo.",
-        "back_traits": "Dunwich. Colina Sentinela."
+        "back_text": "Como um custo adicional para entrar no Pico Sentinela, os investigadores precisam gastar 2 [per_investigator] pistas, em grupo."
     },
     {
         "code": "02285",
         "name": "Mata Chacinada",
-        "text": "<b>Forçado</b> - Após você revelar Mata Chacinada: \nSofra 2 de horror se você não tiver ações restantes.",
+        "text": "<b>Forçado</b> - Após você revelar Mata Chacinada: Sofra 2 de horror se você não tiver ações restantes.",
         "traits": "Dunwich. Floresta.",
         "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela."
     },
     {
         "code": "02286",
@@ -112,8 +105,7 @@
         "text": "<b>Forçado</b> - Após você revelar Clareira Sinistra: Descarte as 2 cartas do topo do seu baralho para cada ação restante que você tiver.",
         "traits": "Dunwich. Floresta.",
         "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela."
     },
     {
         "code": "02287",
@@ -121,8 +113,7 @@
         "text": "<b>Forçado</b> - Após você revelar Caminho Destruído: Coloque 1 [per_investigator] perdição sobre ele.\n[action]: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir pistas, remova 1 perdição de Caminho Destruído.",
         "traits": "Dunwich. Floresta.",
         "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela."
     },
     {
         "code": "02288",
@@ -131,82 +122,77 @@
         "text": "<b>Forçado</b> - Após você revelar Nascente Congelada: Perca suas ações restantes e encerre seu turno imediatamente.",
         "traits": "Dunwich. Floresta.",
         "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela."
     },
     {
         "code": "02289",
         "name": "Fresta Dimensional",
-        "text": "<b>Forçado</b> - Após você revelar Fresta Dimensional: Descarte cartas do topo do baralho de encontros até um inimigo ser descartado.\nO inimigo descartado surge neste local (em vez do local onde ele normalmente surgiria).",
+        "text": "<b>Forçado</b> - Após você revelar Fresta Dimensional: Descarte cartas do topo do baralho de encontros até um inimigo ser descartado. O inimigo descartado surge neste local (em vez do local onde ele normalmente surgiria).",
         "traits": "Dunwich. Floresta. Alterado.",
-        "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_name": "Caminho Alterado",
+        "back_flavor": "Um calafrio percorre sua espinha quando você avança por este caminho, sua rota tocada por um bizarro poder arcano."
     },
     {
         "code": "02290",
         "name": "Uma Fenda no Caminho",
         "text": "<b>Forçado</b> - Após você revelar Uma Fenda no Caminho: Sofra 2 de dano se você não tiver ações restantes.",
         "traits": "Dunwich. Floresta. Alterado.",
-        "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_name": "Caminho Alterado",
+        "back_flavor": "Um calafrio percorre sua espinha quando você avança por este caminho, sua rota tocada por um bizarro poder arcano."
     },
     {
         "code": "02291",
         "name": "Mata Desenraizada",
         "text": "<b>Forçado</b> - Após você revelar Mata Desenraizada: Descarte as 5 cartas do topo do seu baralho se você não tiver ações restantes.",
         "traits": "Dunwich. Floresta. Alterado.",
-        "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_name": "Caminho Alterado",
+        "back_flavor": "Um calafrio percorre sua espinha quando você avança por este caminho, sua rota tocada por um bizarro poder arcano."
     },
     {
         "code": "02292",
-        "flavor": "Não... Não, isso não deveria estar aqui!\nIsso <b>não pode</b> estar aqui!",
+        "flavor": "Não... Não, isso não deveria estar aqui! Isso <b>não pode</b> estar aqui!",
         "name": "Memórias Perdidas",
         "text": "<b>Forçado</b> - Após você revelar Memórias Perdidas: Sofra 1 de horror para cada ação restante que você tiver.",
         "traits": "Dunwich. Floresta. Alterado.",
-        "back_name": "Caminho Divergente",
-        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela.",
-        "back_traits": "Dunwich. Floresta."
+        "back_name": "Caminho Alterado",
+        "back_flavor": "Um calafrio percorre sua espinha quando você avança por este caminho, sua rota tocada por um bizarro poder arcano."
     },
     {
         "code": "02293",
-        "flavor": "\"E ele disse, disse sim, o sinhô Corey, ele carecia de cuidá das vaca de Seth, mas ficô foi assustado; achô os bicho lá num pasto perto do Pátio do Diabo e tava tudo foi de um jeito triste de se ver. Metade dos bicho tinha foi sumido e a outra metade tava era quase sem sangue nenhum, com uns machucado...\"\n-H.P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "\"E ele disse, disse sim, o sinhô Corey, ele carecia de cuidá das vaca de Seth, mas ficô foi assustado; achô os bicho lá num pasto perto do Pátio do Diabo e tava tudo foi de um jeito triste de se ver. Metade dos bicho tinha foi sumido e a outra metade tava era quase sem sangue ninhum, com uns machucado...\"\n-H.P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Seth Bishop",
         "subname": "Feiticeiro de Dunwich",
-        "text": "<b>Retaliação.</b>",
+        "text": "Retaliação.",
         "traits": "Humanoide. Feiticeiro. Elite."
     },
     {
         "code": "02294",
         "name": "Devoto da Chave",
-        "text": "<b>Surgir</b> – Base da Colina.\n<b>Forçado</b> – No final da fase dos inimigos, Devoto da Chave move-se uma vez em direção ao Pico Sentinela. Se Devoto da Chave já estiver no Pico Sentinela, descarte-o e adicione 2 perdição à agenda atual em vez disso.",
+        "text": "<b>Surgir</b> - Base da Colina.\n<b>Forçado</b> - No final da fase dos inimigos, Devoto da Chave move-se uma vez em direção ao Pico Sentinela. Se Devoto da Chave já estiver no Pico Sentinela, descarte-o e adicione 2 perdição à agenda atual em vez disso.",
         "traits": "Humanoide. Feiticeiro."
     },
     {
         "code": "02295",
         "name": "Shoggoth Enlouquecido",
-        "text": "<b>Surgir</b> – Local <b>Alterado</b> mais próximo.\n<b>Forçado</b> – Quando Shoggoth Enlouquecido atacar: Se este ataque for derrotar um investigador, em vez disso o investigador morre.",
+        "text": "<b>Surgir</b> - Local [[Alterado]] mais próximo.\n<b>Forçado</b> - Quando Shoggoth Enlouquecido atacar: Se este ataque for derrotar um investigador, em vez disso o investigador morre.",
         "traits": "Monstro. Shoggoth."
     },
     {
         "code": "02296",
         "name": "Ritos Uivantes",
-        "text": "<b>Revelação</b> – Descarte as três cartas do topo de cada baralho de investigador. Cada investigador em um local <i>Alterado</i> embaralha cada fraqueza que estiver em sua própria pilha de descarte de volta em seu próprio baralho.",
+        "text": "<b>Revelação</b> - Descarte as três cartas do topo de cada baralho de investigador. Cada investigador em um local [[Alterado]] embaralha cada fraqueza que estiver em sua própria pilha de descarte de volta em seu próprio baralho.",
         "traits": "Sortilégio."
     },
     {
         "code": "02297",
         "name": "Os Espaços Entre",
-        "text": "<b>Revelação</b> – Vire cada local não <b>Colina Sentinela</b> em jogo para o lado não revelado de cada um, removendo todas as pistas sobre eles. Cada investigador e inimigo em um local virado dessa forma deve se mover imediatamente para o local <b>Colina Sentinela</b> mais próximo. Embaralhe os locais não <b>Colina Sentinela</b>, para que os jogadores não saibam qual é qual.",
+        "text": "<b>Revelação</b> - Vire cada local não [[Colina Sentinela]] em jogo para o lado não revelado de cada um, removendo todas as pistas sobre eles. Cada investigador e inimigo em um local virado dessa forma deve se mover imediatamente para o local [[Colina Sentinela]] mais próximo. Embaralhe os locais não [[Colina Sentinela]], para que os jogadores não saibam qual é qual.",
         "traits": "Sortilégio. Risco."
     },
     {
         "code": "02298",
         "name": "Vórtice do Tempo",
-        "text": "<b>Revelação</b> – Cada investigador em um local <b>Colina Sentinela</b> testa [willpower] (4).\nCada investigador que falhar sofre 2 de dano.",
+        "text": "<b>Revelação</b> - Cada investigador em um local [[Colina Sentinela]] testa [willpower] (4). Cada investigador que falhar sofre 2 de dano.",
         "traits": "Sortilégio. Risco."
     }
 ]

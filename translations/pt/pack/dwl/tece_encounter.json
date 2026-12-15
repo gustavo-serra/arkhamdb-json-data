@@ -1,49 +1,49 @@
 [
     {
         "code": "02159",
-        "name": "Essex County Express",
-        "text": "Easy / Standard\n[skull]: -X. X is the current Agenda #.\n[cultist]: -1. If you fail and it is your turn, lose all remaining actions and end your turn immediately.\n[tablet]: -2. Add 1 doom token to the nearest Cultist enemy.\n[elder_thing]: -3. If you fail, choose and discard a card from your hand.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is 1 more than the current Agenda #. \n[cultist]: Reveal another token. If you fail and it is your turn, lose all remaining actions and end your turn immediately.\n[tablet]: -4. Add 1 doom token to each Cultist enemy in play.\n[elder_thing]: -3. If you fail, choose and discard a card from your hand for each point you failed by."
+        "name": "O Expresso do Condado de Essex",
+        "text": "Fácil / Médio\n[skull]: -X. X é o número da Agenda atual.\n[cultist]: -1. Se você falhar e for seu turno, perca todas as ações remanescentes e finalize seu turno imediatamente.\n[tablet]: -2. Adicione 1 ficha de perdição ao inimigo [[Cultista]] mais próximo.\n[elder_thing]: -3. Se você falhar, escolha e descarte uma carta da sua mão.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é igual a 1 mais o número da Agenda atual.\n[cultist]: Revele outra ficha. Se você falhar e for seu turno, perca todas as ações remanescentes e finalize seu turno imediatamente.\n[tablet]: -4. Adicione uma ficha de perdição a cada inimigo [[Cultista]] em jogo.\n[elder_thing]: -3. Se você falhar, escolha e descarte uma carta da sua mão para cada ponto que você falhar."
     },
     {
         "code": "02160",
-        "flavor": "As the train to Dunwich comes to a jarring stop, you look out the window behind you and see an immense tear in the sky, like a rip in a piece of cloth. Several of the rearmost train cars are pulled backwards, and there is a dreadful metallic crunch as they are detached. The train cars topple upwards and into the rift in the sky. Nearby passengers are panicking, others are cowering in their seats, and one elderly man has fainted in fear.",
-        "name": "A Tear in Reality",
-        "back_name": "Keep Moving!",
-        "back_flavor": "The rearmost car of the train detaches as it is pulled backwards. To your horror, it rises off the tracks and is consumed by the gate above you.",
-        "back_text": "Remove the leftmost location from the game (or place it in the victory display if it has Victory X and no clues on it). Each investigator at that location is defeated. Each enemy and asset at that location is discarded.\nDiscard all clues controlled by the investigators."
+        "flavor": "Conforme o trem para Dunwich faz uma parada brusca, vocês olham pela janela de trás e veem uma fenda imensa no céu, como um rasgo em um pedaço de tecido. Vários dos carros traseiros são puxados para trás, e há um ruído pavoroso de trituração quando eles se desconectam. Os carros do trem são puxados para cima, em direção à fenda no céu. Os passageiros próximos estão entrando em pânico, outros estão encolhidos em seus assentos, e um idoso desmaiou de medo.",
+        "name": "Uma Fenda na Realidade",
+        "back_name": "Continuem Andando!",
+        "back_flavor": "O carro traseiro do trem se desconecta e é puxado para trás. Para seu horror, ele é erguido dos trilhos e consumido pelo portal acima.",
+        "back_text": "Remova do jogo o local mais à esquerda (ou coloque-o no Painel de Vitórias, se ele tiver Vitória X e não houver nenhuma pista nele). Os investigadores que estiverem nesse local são derrotados. Todos os inimigos e ativos que estiverem nesse local são descartados.\nDescarte todas as pistas controladas pelos investigadores."
     },
     {
         "code": "02161",
-        "flavor": "The tear grows larger, and you can feel the rearmost car of the train shaking as it is pulled backwards. The situation threatens to erupt into chaos as more passengers realize the danger they are in. Some passengers are looking for places to hide, while others are running about the compartments in terror.",
-        "name": "The Maw Widens",
-        "back_name": "Don't Stop!",
-        "back_flavor": "The next train car is ripped backwards with violent force. A middle-aged man hangs from his fingertips as the car flies unhindered toward the rift. In moments, the car is consumed whole, and the man lets go rather than be pulled into the void. He starts to fall, but is caught by the rift's force and pulled inside it anyway.",
-        "back_text": "Remove the leftmost location from the game (or place it in the victory display if it has Victory X and no clues on it). Each investigator at that location is defeated. Each enemy and asset at that location is discarded.\nDiscard all clues controlled by the investigators."
+        "flavor": "A fenda fica maior, e vocês conseguem sentir o carro traseiro do trem estremecendo conforme é puxado para trás. A situação ameaça irromper em caos à medida que mais passageiros percebem o perigo em que se encontram. Alguns deles estão procurando lugares para se esconder, enquanto outros correm pelos compartimentos, aterrorizados.",
+        "name": "A Bocarra Se Abre",
+        "back_name": "Não Pare!",
+        "back_flavor": "O próximo carro do trem é arrancado para trás com uma força violenta. Um homem de meia-idade se segura pelas pontas dos dedos enquanto o veículo é lançado para a fenda. Em alguns instantes, o vagão é consumido por inteiro, e o homem se deixa cair, em vez de ir junto para o vazio. Ele começa a cair em direção ao chão, mas é atraído pela força da fenda e puxado para dentro dela mesmo assim.",
+        "back_text": "Remova do jogo o local mais à esquerda (ou coloque-o no Painel de Vitórias, se ele tiver Vitória X e não houver nenhuma pista nele). Os investigadores que estiverem nesse local são derrotados. Todos os inimigos e ativos que estiverem nesse local são descartados.\nDescarte todas as pistas controladas pelos investigadores."
     },
     {
         "code": "02162",
-        "flavor": "The pull of the rift in the sky seems to grow stronger, and the entire train begins to roll backwards along the tracks. The rearmost cars of the train begin to rattle, the force of the rift threatening to detach them. You must get out of these cars as fast as you can!",
-        "name": "Rolling Backwards",
-        "back_name": "It's Getting Faster!",
-        "back_flavor": "Two of the train cars closest to the gate are severed from the rest of the train by a sheet of impossibly hot steam, which slices through metal like a knife through butter. The cars are sucked upwards and fly into the gate. Something above the train lets out a terrible screech, though to your ears it is like the shrill sound of a broken steam pipe.",
-        "back_text": "Remove each of the two leftmost locations from the game (or place it in the victory display if either one has Victory X and no clues on it). Each investigator at those locations is defeated. Each enemy and asset at those locations is discarded.\nDiscard all clues controlled by the investigators."
+        "flavor": "A atração da fenda no céu parece ficar ainda mais forte, e o trem inteiro começa a ser puxado para trás, seguindo os trilhos. Os carros do fundo começam a chacoalhar com a força da fenda ameaçando desconectá-los. Vocês precisam sair desses carros o mais rápido possível!",
+        "name": "Rolando Para Trás",
+        "back_name": "Está Ficando Mais Rápido!",
+        "back_flavor": "Dois dos carros mais próximos do portal são separados do resto do trem por uma camada de vapor impossivelmente quente, que corta através do metal como faca quente na manteiga. Os carros são sugados para cima e voam para o portal. Algo acima do trem emite um grito penetrante, mas aos seus ouvidos soa como o sibilar estridente de um cano de vapor quebrado.",
+        "back_text": "Remova do jogo cada um dos dois locais mais à esquerda (ou coloque no Painel de Vitórias os que tiverem Vitória X e nenhuma pista sobre eles). Os investigadores que estiverem nesses locais são derrotados. Todos os inimigos e ativos que estiverem nesses locais são descartados.\nDescarte todas as pistas controladas pelos investigadores."
     },
     {
         "code": "02163",
-        "flavor": "The gate crackles with power as its strength increases. Dirt and rocks from the edge of the bridge behind you are torn from the ground and trees are uprooted, pulled in by the gate. One younger passenger smashes the window of your car and shouts, “We gotta get outta here!” He leaps out of the window, but before he lands in the river below, he is snatched in the talons of a swift flying creature, and carried out of sight. A trail of steam is left in the creature’s wake.",
-        "name": "Drawn In",
-        "back_name": "Nowhere is Safe",
-        "back_flavor": "The two rearmost train cars begin to melt as they are filled with superheated steam. The metal warps, and the passengers inside scream in agony. The cars are ripped from the train tracks along with rail slats and chunks of the bridge behind you.",
-        "back_text": "Remove each of the two leftmost locations from the game (or place it in the victory display if either one has Victory X and no clues on it). Each investigator at those locations is defeated. Each enemy and asset at those locations is discarded.\nDiscard all clues controlled by the investigators."
+        "flavor": "O portal estala com poder conforme sua força aumenta. Terra e pedras próximas à extremidade da ponte atrás de vocês são arrancadas do chão e as árvores são desenraizadas, puxadas pela fenda. Um passageiro mais jovem quebra a janela do carro e grita, \"Precisamos sair daqui!\" Ele salta pela janela, mas antes de cair no rio abaixo, ele é arrebatado pelas garras de uma veloz criatura voadora e levado embora, para além da vista. Uma trilha de vapor é deixada pelo rastro da monstruosidade.",
+        "name": "Atraídos",
+        "back_name": "Lugar Algum é Seguro",
+        "back_flavor": "Os dois carros mais ao fundo começam a derreter conforme são preenchidos por vapor superaquecido. O metal se deforma e os passageiros dele gritam de agonia. Os carros são arrancados dos trilhos, junto às ripas de madeira e pedaços da ponte atrás de vocês.",
+        "back_text": "Remova do jogo cada um dos dois locais mais à esquerda (ou coloque no Painel de Vitórias os que tiverem Vitória X e nenhuma pista sobre eles). Os investigadores que estiverem nesses locais são derrotados. Todos os inimigos e ativos que estiverem nesses locais são descartados.\nDescarte todas as pistas controladas pelos investigadores."
     },
     {
         "code": "02164",
-        "flavor": "The rift in the sky twists and shakes, completely distorted. Its size is now massive, its shape warping and shifting, as if it is about to explode.",
-        "name": "Out of Time",
-        "back_name": "Sucked In",
-        "back_flavor": "The entire bridge cracks under the pressure of the gate, and breaks apart. Instead of plummeting into the river, the remaining train cars are pulled into the sky, toward the rift. You hang on for dear life and scream in horror as you are pulled into the gate. Then, everything goes black.",
-        "back_text": "Each investigator is immediately defeated and takes 1 mental trauma. <b>(→R2)</b>"
+        "flavor": "A fenda no céu estremece e deforma, completamente distorcida. Seu tamanho é massivo agora, sua forma se perverte e desfigura, como se estivesse prestes a explodir.",
+        "name": "Sem Tempo",
+        "back_name": "Sugados",
+        "back_flavor": "A ponte inteira estala sob a pressão do portal, quebrando-se. Em vez de cair no rio, os carros remanescentes são atraídos para o céu, em direção à fenda. Vocês se seguram o máximo que podem e gritam de horror enquanto são puxados para o portal. Então, tudo fica escuro.",
+        "back_text": "Cada investigador sobrevivente é imediatamente derrotado e recebe 1 trauma mental. <b>(→R2)</b>"
     },
     {
         "code": "02165",
@@ -51,8 +51,7 @@
         "name": "Corram!",
         "text": "<b>Objetivo</b> - Se um investigador entrar na Locomotiva, avance imediatamente.",
         "back_name": "Asas de Vapor",
-        "back_text": "O investigador que entrar na Locomotiva deve ler o seguinte (em voz alta):\n\nUm vagão-reboque cheio de carvão bloqueia o caminho até a locomotiva. Engolindo o medo, você sai pela janela mais próxima e escala para o teto do trem, avançando pelo vagão-reboque. O trem faz um movimento constante para trás, o que torna difícil manter-se em pé. Conforme você se aproxima, uma criatura alada desce do céu, seu corpo composto por vapor quente e sibilante.\n\nVocê deve decidir (escolha um):\n- [action] Teste [agility] (3) para tentar desviar da criatura. Se você falhar, acaba saltando longe demais e por pouco se agarra à lateral do trem, segurando-se por sua vida. Embora consiga se levantar, a experiência é aterrorizante. Você sofre 1 trauma mental.\n- [action] Teste [combat] (3) para tentar resistir ao calor extremo da criatura. Se você falhar, a criatura voa através de você e o calor lhe queima. Você sofre 1 trauma físico.",
-        "subname": "Ato 1a"
+        "back_text": "<b>O investigador que entrar na Locomotiva deve ler o seguinte (em voz alta):</b>\n<blockquote><i>Um vagão-reboque cheio de carvão bloqueia o caminho até a locomotiva. Engolindo o medo, você sai pela janela mais próxima e escala para o teto do trem, avançando pelo vagão-reboque. O trem faz um movimento constante para trás, o que torna difícil manter-se em pé. Conforme você se aproxima, uma criatura alada desce do céu, seu corpo composto por vapor quente e sibilante.</i></blockquote>\nVocê deve decidir (escolha um):\n- Teste [agility] (3) para tentar desviar da criatura. Se você falhar, acaba saltando longe demais e por pouco se agarra à lateral do trem, segurando-se por sua vida. Embora consiga se levantar, a experiência é aterrorizante. Você sofre 1 trauma mental.\n- Teste [combat] (3) para tentar resistir ao calor extremo da criatura. Se você falhar, a criatura voa através de você e o calor lhe queima. Você sofre 1 trauma físico."
     },
     {
         "code": "02166",
@@ -61,7 +60,7 @@
         "text": "<b>Objetivo</b> - Se não houver pistas em Locomotiva, avance imediatamente.",
         "back_name": "Movendo-se Adiante",
         "back_flavor": "O motor ruge de volta à vida e começa a girar as rodas. Vocês colocam carvão na fornalha do motor e ficam aliviados ao ver que o trem está andando para frente mais uma vez.",
-        "back_text": "(→R1)"
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "02167",
@@ -69,8 +68,7 @@
         "text": "Carro de Passageiros está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - Após você entrar em Carro de Passageiros: Você deve descartar cartas da sua mão com pelo menos um total de 2 ícones [agility] ou sofrer 2 de dano.",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02168",
@@ -78,8 +76,7 @@
         "text": "Carro de Passageiros está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - Após você entrar em Carro de Passageiros: Você deve descartar cartas da sua mão com pelo menos um total de 2 ícones [combat] ou sofrer 2 de dano.",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02169",
@@ -87,8 +84,7 @@
         "text": "Carro de Passageiros está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - Após você entrar em Carro de Passageiros: Você deve descartar cartas da sua mão com pelo menos um total de 2 ícones [willpower] ou sofrer 2 de horror.",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02170",
@@ -96,26 +92,23 @@
         "text": "Carro de Passageiros está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - Após você entrar em Carro de Passageiros: Você deve descartar cartas da sua mão com pelo menos um total de 2 ícones [intellect] ou sofrer 2 de horror.",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02171",
         "name": "Carro de Passageiros",
-        "text": "Carro de Passageiros está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - Após você entrar em Carro de Passageiros: Você deve descartar uma carta da sua mão com pelo menos um ícone 1 [wild] ou sofrer 1 de dano e 1 de horror.",
+        "text": "Carro de Passageiros está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - Após você entrar em Carro de Passageiros: Você deve descartar uma carta da sua mão com pelo menos um ícone [wild] ou sofrer 1 de dano e 1 de horror.",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02172",
         "name": "Carro-Dormitório",
-        "text": "Carro-Dormitório está conectado aos locais à direita e à esquerda de si.\n[action]: Ganhe 3 recursos. Lembre-se de que você “roubou a mala de um passageiro.” (Limite de grupo de uma vez por jogo).",
+        "text": "Carro-Dormitório está conectado aos locais à direita e à esquerda de si.\n[action]: Ganhe 3 recursos. Lembre-se de que você \"roubou a mala de um passageiro.\" (Limite de grupo de uma vez por jogo).",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02173",
@@ -131,8 +124,7 @@
         "text": "Carro-Salão está conectado aos locais à direita e à esquerda de si.\nCarro-Salão não pode ser investigado.\n[action] Gaste 3 recursos: Descubra 1 pista em Carro-Salão.",
         "traits": "Trem.",
         "back_name": "Carro do Trem",
-        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "02175",
@@ -140,8 +132,7 @@
         "name": "Locomotiva",
         "text": "Locomotiva está conectada ao local à esquerda dela.",
         "traits": "Trem.",
-        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas."
     },
     {
         "code": "02176",
@@ -149,23 +140,21 @@
         "name": "Locomotiva",
         "text": "Locomotiva está conectada ao local à esquerda dela.\n<b>Forçado</b> - Após você revelar Locomotiva: Procure por Horror Agarrador no baralho de encontros e na pilha de descarte e compre-o. Embaralhe o baralho de encontros.",
         "traits": "Trem.",
-        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas."
     },
     {
         "code": "02177",
         "flavor": "O cadáver do condutor está jogado ao longo dos vários mecanismos de controle da locomotiva.",
         "name": "Locomotiva",
-        "text": "Locomotiva está conectada ao local à esquerda dela.\n<b>Forçado</b> – Após você revelar Locomotiva: Compre as 3 cartas do topo do baralho de encontros.",
+        "text": "Locomotiva está conectada ao local à esquerda dela.\n<b>Forçado</b> - Após você revelar Locomotiva: Compre as 3 cartas do topo do baralho de encontros.",
         "traits": "Trem.",
-        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas.",
-        "back_traits": "Trem."
+        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas."
     },
     {
         "code": "02178",
         "flavor": "O que aconteceu no outro lado?",
         "name": "Através do Espaço e do Tempo",
-        "text": "<b>Revelação</b> – Descarte as 3 cartas do topo do seu baralho.",
+        "text": "<b>Revelação</b> - Descarte as 3 cartas do topo do seu baralho.",
         "traits": "Loucura."
     },
     {
@@ -177,27 +166,27 @@
     {
         "code": "02180",
         "name": "Garras de Vapor",
-        "text": "<b>Revelação</b> – Teste [willpower] (3). Se você falhar, sofra 2 de dano e você não pode se mover deste local nesta rodada. O dano deste efeito deve ser atribuído aos seus ativos primeiro, se possível.",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Se você falhar, sofra 2 de dano e você não pode se mover deste local nesta rodada. O dano deste efeito deve ser atribuído aos seus ativos primeiro, se possível.",
         "traits": "Poder."
     },
     {
         "code": "02181",
         "flavor": "Seu carro do trem começa a estremecer e chacoalhar violentamente pelos trilhos, jogando-os no chão.",
         "name": "Trilhos Quebrados",
-        "text": "<b>Revelação</b> – Cada investigador no seu local perde 1 ação. Cada investigador no seu local com 4 ou mais de dano também deve descartar um ativo que controla.",
+        "text": "<b>Revelação</b> - Cada investigador no seu local perde 1 ação. Cada investigador no seu local com 4 ou mais de dano também deve descartar um ativo que controla.",
         "traits": "Risco."
     },
     {
         "code": "02182",
         "name": "Horror Agarrador",
-        "text": "<b>Caçador.</b>\nEnquanto você estiver engajado com Horror Agarrador, você não pode se mover.",
+        "text": "Caçador.\nEnquanto você estiver engajado com Horror Agarrador, você não pode se mover.",
         "traits": "Monstro. Abominação."
     },
     {
         "code": "02183",
         "flavor": "A criatura irrompe de baixo de um dos assentos, aumentando em massa e volume sem parar, ameaçando envolver o compartimento inteiro.",
         "name": "Monstruosidade Emergente",
-        "text": "<b>Surgir</b> – O local à sua direita (ou o seu local, se não houver local à sua direita).\nMonstruosidade Emergente entra em jogo esgotada.",
+        "text": "<b>Surgir</b> - O local à sua direita (ou o seu local, se não houver local à sua direita).\nMonstruosidade Emergente entra em jogo esgotada.",
         "traits": "Monstro. Abominação."
     }
 ]

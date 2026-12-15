@@ -1,325 +1,299 @@
 [
-  {
-    "code": "05161",
-    "name": "Os Ordenados do Pecado",
-    "text": "FÁCIL / MÉDIO\n[skull]: -X. X é 1 a mais que o número de cópias de Negócios Inacabados no painel de vitórias.\n[cultist]: -3. Até o final da rodada, cada inimigo Herege em jogo recebe +1 de luta e +1 de evasão.\n[tablet]: -3. Se você falhar, ative a habilidade forçada de uma cópia de Negócios Inacabados em sua área de ameaças como se fosse o final da rodada.\n[elder_thing]: -2. Se você falhar e for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.",
-    "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é o número de cópias de Negócios Inacabados no painel de vitórias. Revele outra ficha.\n[cultist]: -4. Até o final da rodada, cada inimigo Herege em jogo recebe +1 de luta e +1 de evasão.\n[tablet]: -4. Se você falhar, ative a habilidade forçada de uma cópia de Negócios Inacabados em sua área de ameaças como se fosse o final da rodada.\n[elder_thing]: -2. Se for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local."
-  },
-  {
-    "code": "05162",
-    "flavor": "SURRENDER YOURSELF TO THE PATH OF SACRIFICE.\nCONSIDER THE GOOD OF ALL BEFORE YOU ACT.\nLET GO.",
-    "name": "THE HANGED MAN · XII",
-    "back_name": "Death's Descent",
-    "back_flavor": "The sobs of the dead echo throughout the woods, accompanied by murmured promises and whispered threats. But when the spectral mist blots out the sky, all turns quiet and still. Your hair stands on end, and you begin to tremble. Every fiber of your being screams flight.\nThe hunter has smelled the blood of its prey, and now it has come to claim your fate.",
-    "back_text": "Flip each location to its [[Spectral]] side.\nPut the set-aside The Spectral Watcher enemy into play at Hangman's Brook.\nShuffle the remainder of the set-aside <i>The Watcher</i> encounter set into the spectral encounter deck, along with the spectral discard pile."
-  },
-  {
-    "code": "05163",
-    "flavor": "A Colina do Carrasco é tomada pelas trevas conforme as brumas espectrais invadem cada centímetro da mata e da capela. Em algum lugar em meio a elas, o observador espia sua presa com olhos tão vazios quanto covas.",
-    "name": "O Avanço da Morte",
-    "text": "Os locais não podem ser virados para o lado não Espectral.",
-    "back_name": "O Abraço da Morte",
-    "back_flavor": "A luz desvanece conforme a anomalia se aproxima de você. Árvores, túmulos, paredes — tudo é envolvido pela bruma sobrenatural. Nas profundezas do negrume, a mundos de distância, mas se aproximando cada vez mais, a fria luz do olhar do observador irradia diante de você. É hora do acerto de contas.",
-    "back_text": "[action]R2"
-  },
-  {
-    "code": "05164",
-    "flavor": "Você foi até a Colina do Carrasco investigar relatos de avistamentos de fantasmas e atividades estranhas na mata durante as últimas noites, além de tentar descobrir mais sobre as bruxas que se escondiam no passado de Arkham — bruxas que desde então saíram das sombras em busca de algum objetivo macabro.",
-    "name": "Em Busca dos Mortos",
-    "text": "Os locais não podem ser virados para o lado Espetral.",
-    "back_name": "A Barreira Intermediária",
-    "back_flavor": "Cânticos suaves guiam você até uma clareira sombria perto da capela abandonada. Um círculo de erva-de-bruxa envolve o lugar, balançando gentilmente com a brisa. No centro da clareira, uma mulher encapuzada se ajoelha diante de uma cova anônima, longe do restante do cemitério. Você observa em silêncio por alguns minutos, enquanto a mulher canta uma melodia antiga e triste. O canto lembra um pouco uma canção de ninar — tranquilizante, mas com um peso sombrio que trai o seu propósito. Assim que a canção termina, a capa da mulher se dissolve em brumas e ela desaparece em um redemoinho de sombras.",
-    "back_text": "Faça surgir 1 inimigo Herege previamente separado em cada um dos seguintes locais: A Forca, Túmulos dos Hereges, Sótão da Capela e Cripta da Capela. Adicione 2 [per_investigator] pistas em cada um desses locais. Adicione 1 [per_investigator] pistas em cada outro local.\nVerifique o Registro da Campanha. Se houver 3 ou mais lembranças listadas em \"Lembranças Descobertas\": Você compreende a letra trágica por trás da canção da bruxa. Cada investigador coloca em jogo 1 ativo Teia Espetral previamente separado, sob o controle dele.",
-    "subname": "Ato 1a"
-  },
-  {
-    "code": "05165",
-    "flavor": "With the mist comes the revenants of the past: witches who were executed hundreds of years ago, and whose hateful spirits have returned to wreak vengeance upon the living. If you can banish them, you might learn more of the coven’s secrets.",
-    "name": "In Pursuit of the Living",
-    "text": "[free]: Flip your location over. (Group limit once per round at each location.)\nClues cannot be discovered at non-[[Spectral]] locations.\n<b>Objective</b> - Banish as many Heretics as you can. If there are 4 copies of Unfinished Business in the victory display, advance.",
-    "back_name": "Was it Worth It?",
-    "back_flavor": "When the last of the ghosts vanishes, she leaves behind a remembrance: something which does not fade along with the rest of her ephemeral form. Curious, you step forward and examine the object. It is a corn husk doll wearing a black cloak, with locks of hair made of red-dyed yarn. You're not sure what significance the doll holds, if any... nonetheless, a pyrrhic truth speaks to you from its expressionless face.\n<u>\"Was it worth it?\"</u> The doll seems to say.",
-    "back_text": "In your Campaign Log, under \"Mementos Discovered,\" record <i>Corn Husk Doll</i>.\n<b>(→R1)</b>"
-  },
-  {
-    "code": "05166",
-    "flavor": "Originando-se de um manancial próximo ao pico da Colina do Carrasco, este riacho estreito e raso preenche a mata circundante com um murmurar de água agradável e pacífico. O riacho serpenteia pela colina em direção ao sul, formando a fronteira oeste do distrito Uptown de Arkham.",
-    "name": "Riacho do Carrasco",
-    "text": "[action]: <b>Renuncie.</b> \"De quem foi mesmo essa brilhante ideia?\"",
-    "back_traits": "Espectral.",
-    "back_text": "[action]: <b>Renuncie.</b> \"De quem foi mesmo essa brilhante ideia?\"\n<b>Assombrado</b> – Sofra 1 de dano. Até o final da rodada, a habilidade renuncie acima não pode ser ativada."
-  },
-  {
-    "code": "05166b",
-    "name": "Riacho do Carrasco",
-    "text": "[action]: <b>Renuncie.</b> \"De quem foi mesmo essa brilhante ideia?\"\n<b>Assombrado</b> - Sofra 1 de dano. Até o final da rodada, a habilidade renuncie acima não pode ser ativada.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05167",
-    "flavor": "Poucas criaturas chamam de lar a mata que circunda a Colina do Carrasco. Campos de flores escuras e pontudas de erva-de-bruxa sufocaram toda a flora local, e vestígios de uma névoa fina e cinzenta espalham-se pelo ar, como longos dedos buscando algo para agarrar.",
-    "name": "Campos Assombrados",
-    "text": "Cada inimigo <b>Espectral</b> nos Campos Assombrados recebe +1 de valor de horror.",
-    "back_text": "Espectral.\nCada inimigo <b>Espectral</b> nos Campos Assombrados recebe +1 de valor de horror.\n<b>Assombrado</b> – Mova o inimigo <b>Espectral</b> mais próximo uma vez em direção aos Campos Assombrados.",
-    "back_flavor": "Este reino não tolera nada vivo."
-  },
-  {
-    "code": "05167b",
-    "flavor": "Este reino não tolera nada vivo.",
-    "name": "Campos Assombrados",
-    "text": "Cada inimigo <b>Espectral</b> nos Campos Assombrados recebe +1 de valor de horror.\n<b>Assombrado</b> - Mova o inimigo <b>Espectral</b> mais próximo uma vez em direção aos Campos Assombrados.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05168",
-    "flavor": "Esta velha e arruinada capela já está abandonada há algumas décadas. Talvez já tenha sido um local sacro. Hoje em dia, apenas uma fonte de profunda melancolia.",
-    "name": "Capela Abandonada",
-    "text": "Durante a fase do mythos, cada investigador na Capela Abandonada recebe -1 em cada perícia.",
-    "back_traits": "Espectral.",
-    "back_text": "Durante a fase do mythos, cada investigador na Capela Abandonada recebe -1 em cada perícia.\n<b>Assombrado</b> – Até o final da rodada, você recebe -1 em cada perícia.",
-    "back_flavor": "Na vida, prevaricação. Na morbidez, reconciliação.\nNa morte, reverência."
-  },
-  {
-    "code": "05168b",
-    "flavor": "Na vida, prevaricação. Na morbidez, reconciliação. Na morte, reverência.",
-    "name": "Capela Abandonada",
-    "text": "Durante a fase do mythos, cada investigador na Capela Abandonada recebe -1 em cada perícia.\n<b>Assombrado</b> - Até o final da rodada, você recebe -1 em cada perícia.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05169",
-    "flavor": "A forca foi descomissionada em 1901, após a execução do assassino em série Piper Thomassan. Mesmo assim, sua plataforma de madeira ainda persiste no topo da Colina do Carrasco, um memorial dedicado à brutalidade dos seres humanos.",
-    "name": "A Forca",
-    "text": "A Forca recebe +1 de véu para cada inimigo <b>Bruxa</b> em jogo.",
-    "back_text": "Espectral.\nA Forca recebe +1 de véu para cada inimigo <b>Bruxa</b> em jogo.\n<b>Assombrado</b> – Descarte as 3 cartas do topo do baralho de encontros padrão. Se um inimigo <b>Bruxa</b> for descartado por este efeito, compre-o.",
-    "back_flavor": "Um último suspiro."
-  },
-  {
-    "code": "05169b",
-    "flavor": "Um último suspiro.",
-    "name": "A Força",
-    "text": "A Força recebe +1 de véu para cada inimigo <i>Bruxa</i> em jogo.\n<b>Assombrado</b> - Descarte as 3 cartas do topo do baralho de encontros padrão. Se um inimigo <i>Bruxa</i> for descartado por este efeito, compre-o.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05170",
-    "flavor": "A forca foi descomissionada em 1901, após a execução do assassino em série Piper Thomassan. Mesmo assim, sua plataforma de madeira ainda persiste no topo da Colina do Carrasco, um memorial dedicado à brutalidade dos seres humanos.",
-    "name": "A Forca",
-    "text": "X é o número de inimigos <b>Geist</b> em jogo.",
-    "back_traits": "Espectral.",
-    "back_text": "X é o número de inimigos <b>Geist</b> em jogo.\n<b>Assombrado</b> – Descarte as 3 cartas do topo do baralho de encontros espectral. Se um inimigo <b>Geist</b> for descartado por este efeito, compre-o.",
-    "back_flavor": "Um último suspiro."
-  },
-  {
-    "code": "05170b",
-    "flavor": "Um último suspiro.",
-    "name": "A Forca",
-    "text": "X é o número de inimigos <i>Geist</i> em jogo.\n<b>Assombrado</b> — Descarte as 3 cartas do topo do baralho de encontros espectral. Se um inimigo <i>Geist</i> for descartado por este efeito, compre-o.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05171",
-    "flavor": "Apenas bruxas e criminosos ocupam esses túmulos. As lápides deles foram deixadas sem nome ou indicação alguma, para que a memória de seus feitos nefastos fosse para sempre apagada.",
-    "name": "Túmulos dos Hereges",
-    "text": "Enquanto estiver investigando os Túmulos dos Hereges, adicione seu valor de [willpower] ao seu valor de perícia nessa investigação.",
-    "back_text": "<b>Espectral.</b>\nEnquanto estiver investigando os Túmulos dos Hereges, adicione seu valor de [willpower] ao seu valor de perícia nessa investigação.\n<b>Assombrado</b> – Reduza sua [willpower] base para 1 até o final do seu próximo turno.",
-    "back_flavor": "Será que você vai ser lembrado?"
-  },
-  {
-    "code": "05171b",
-    "flavor": "Será que você vai ser lembrado?",
-    "name": "Túmulos dos Hereges",
-    "text": "Enquanto estiver investigando os Túmulos dos Hereges, adicione seu valor de [willpower] ao seu valor de perícia nessa investigação.\n<b>Assombrado</b> - Reduza sua [willpower] base para 1 até o final do seu próximo turno.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05172",
-    "flavor": "Apenas bruxas e criminosos ocupam esses túmulos. As lápides deles foram deixadas sem nome ou indicação alguma, para que a memória de seus feitos nefastos fosse para sempre apagada.",
-    "name": "Túmulos dos Hereges",
-    "text": "<b>Forçado</b> - Após um inimigo <b>Bruxa</b> ser derrotado nos Túmulos dos Hereges: Descarte as 2 cartas do topo do baralho de encontros padrão.",
-    "back_traits": "Espectral.",
-    "back_text": "<b>Forçado</b> - Após um inimigo <b>Bruxa</b> ser derrotado nos Túmulos dos Hereges: Descarte as 2 cartas do topo do baralho de encontros padrão.\n<b>Assombrado</b> - Cure 1 de dano de cada inimigo Herege e cada inimigo <b>Bruxa</b> em jogo.",
-    "back_flavor": "Será que você vai ser lembrado?"
-  },
-  {
-    "code": "05172b",
-    "flavor": "Será que você vai ser lembrado?",
-    "name": "Túmulos dos Hereges",
-    "text": "<b>Forçado</b> — Após um inimigo <i>Bruxa</i> ser derrotado nos Túmulos dos Hereges: Descarte as 2 cartas do topo do baralho de encontros padrão.\n<b>Assombrado</b> — Cure 1 de dano de cada inimigo Herege e cada inimigo <i>Bruxa</i> em jogo.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05173",
-    "flavor": "Uma escadaria de pedra estreita leva até as entranhas da capela, onde as pessoas de boa reputação recebiam enterros \"adequados\". No canto mais longe da câmara, uma engenhoca estranha e empoeirada está conectada a um dos túmulos, tão morta quanto tudo o mais no lugar.",
-    "name": "Cripta da Capela",
-    "text": "Enquanto não houver inimigos preparados na Cripta da Capela, ela recebe -3 de véu.",
-    "back_traits": "Espectral.",
-    "back_text": "Enquanto não houver inimigos preparados na Cripta da Capela, ela recebe -3 de véu.\n<b>Assombrado</b> – Faça surgir a carta do topo do seu baralho, virada para baixo e engajada com você. Trate essa carta como um inimigo Morto Reanimado com 1 de luta, 1 de vida, 1 de evasão, 1 de dano e a propriedade <b>Monstro</b>."
-  },
-  {
-    "code": "05173b",
-    "name": "Cripta da Capela",
-    "text": "Enquanto não houver inimigos preparados na Cripta da Capela, ela recebe -3 de véu.\n<b>Assombrado</b> - Faça surgir a carta do topo do seu baralho, virada para baixo e engajada com você. Trate essa carta como um inimigo Morto Reanimado com 1 de luta, 1 de vida, 1 de evasão, 1 de dano e a propriedade <i>Monstro</i>.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05174",
-    "flavor": "Uma escadaria de pedra estreita leva até as entranhas da capela, onde as pessoas de boa reputação recebiam enterros \"adequados\". No canto mais longe da câmara, uma engrenagem estranha e empoeirada está conectada a um dos túmulos, tão morta quanto tudo o mais no lugar.",
-    "name": "Cripta da Capela",
-    "text": "Enquanto não houver traições de <i>Sortilégio</i> nas áreas de ameaças dos investigadores que estão na Cripta da Capela, este local recebe -3 de véu.",
-    "back_traits": "Espectral.",
-    "back_text": "Enquanto não houver traições de <i>Sortilégio</i> nas áreas de ameaças dos investigadores que estão na Cripta da Capela, este local recebe -3 de véu.\n<b>Assombrado</b> - Encontre a traição de <i>Sortilégio</i> mais acima na pilha de descarte de encontros padrão e coloque-a em jogo em sua área de ameaças."
-  },
-  {
-    "code": "05174b",
-    "name": "Cripta da Capela",
-    "text": "Enquanto não houver traições de <i>Sortilégio</i> nas áreas de ameaças dos investigadores que estão na Cripta da Capela, este local recebe -3 de véu.\n<b>Assombrado</b> - Encontre a traição de <i>Sortilégio</i> mais acima na pilha de descarte de encontros padrão e coloque-a em jogo em sua área de ameaças.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05175",
-    "name": "Sótão da Capela",
-    "text": "<b>Forçado</b> - Após você comprar uma carta não fraqueza do seu baralho enquanto estiver no Sótão da Capela: Coloque essa carta, voltada para baixo, embaixo de Sótão da Capela, fora de jogo.\n[reaction] Após você investigar com sucesso o Sótão da Capela: Adicione cada carta embaixo deste local à mão do seu dono.",
-    "back_traits": "Espectral.",
-    "back_text": "<b>Forçado</b> - Após você comprar uma carta não fraqueza do seu baralho enquanto estiver no Sótão da Capela: Coloque essa carta, voltada para baixo, embaixo de Sótão da Capela, fora de jogo.\n[reaction] Após você investigar com sucesso o Sótão da Capela: Adicione cada carta embaixo deste local à mão do seu dono.\n<b>Assombrado</b> - Descarte uma carta aleatória que esteja embaixo do Sótão da Capela."
-  },
-  {
-    "code": "05175b",
-    "name": "Sótão da Capela",
-    "text": "<b>Forçado</b> - Após você comprar uma carta não fraqueza do seu baralho enquanto estiver no Sótão da Capela: Coloque essa carta, voltada para baixo, embaixo de Sótão da Capela, fora de jogo.\n[reaction] Após você investigar com sucesso o Sótão da Capela: Adicione cada carta embaixo deste local à mão do seu dono.\n<b>Assombrado</b> - Descarte uma carta aleatória que esteja embaixo do Sótão da Capela.",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05176",
-    "name": "Sótão da Capela",
-    "text": "Enquanto estiver investigando o Sótão da Capela, adicione o número de cartas na sua mão ao seu valor de perícia nessa investigação.",
-    "back_traits": "Espectral.",
-    "back_text": "Enquanto estiver investigando o Sótão da Capela, adicione o número de cartas na sua mão ao seu valor de perícia nessa investigação.\n<b>Assombrado</b> – Descarte uma carta aleatória da sua mão (2 cartas, em vez disso, se você tiver 5 ou mais cartas na mão)."
-  },
-  {
-    "code": "05176b",
-    "name": "Sótão da Capela",
-    "text": "Enquanto estiver investigando o Sótão da Capela, adicione o número de cartas na sua mão ao seu valor de perícia nessa investigação.\n<b>Assombrado</b> — Descarte uma carta aleatória da sua mão (2 cartas, em vez disso, se você tiver 5 ou mais cartas na mão).",
-    "traits": "Espectral."
-  },
-  {
-    "code": "05177",
-    "name": "Teia Espectral",
-    "text": "[action] Os investigadores em seu local gastam 1-3 pistas, em grupo: <b>Lute.</b> Use esta habilidade apenas para atacar um inimigo <i>Geist</i>. Você pode escolher usar [willpower] em vez de [combat] neste ataque. Você recebe +X de valor de perícia e causa +X de dano neste ataque, onde X é a quantidade de pistas gastas para ativar esta habilidade.",
-    "traits": "Magia."
-  },
-  {
-    "code": "05178a",
-    "name": "Herege",
-    "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não <i>Espectral</i>, ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
-    "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
-  },
-  {
-    "code": "05178b",
-    "flavor": "LEVE-ME ATÉ ELE... QUERO VER MEU AMOR MAIS UMA VEZ...",
-    "name": "Negócios Inacabados",
-    "text": "<blockquote><i>A coisa geme e lamenta com tristeza, entre prantos vazios que ecoam pelo lugar. Deve haver alguma forma de trazer paz ao seu espírito.</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> – No final da rodada: Você deve sofrer 1 de horror ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver na Cripta da Capela e não houver pistas nela: Teste [intellect] ou [combat] (4). Se você tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Você encontra um caixão não marcado e remove a tampa. O espírito entra em prantos enquanto estende a mão para tocar o cadáver descoberto, recordando-se do amor que certa vez habitou o seu coração.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
-  },
-  {
-    "code": "05178c",
-    "name": "Herege",
-    "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não <i>Espectral</i>, ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
-    "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
-  },
-  {
-    "code": "05178d",
-    "flavor": "QUE QUEIME... DEIXE QUEIMAR... QUE TUDO QUEIME...\n\nEsta fantasma carbonizada se debate e uiva em agonia, como se estivesse em um constante estado de tormento. Você não tem como aplacar seu sofrimento, mas talvez consiga trazer-lhe justiça.",
-    "name": "Negócios Inacabados",
-    "text": "Mantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No final da rodada: Você deve sofrer 1 de dano ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver em A Força e não houver pistas nela: Teste [willpower] ou [agility] (4). Se você tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<i>O fogo se espalha bem rápido, consumindo com avidez a velha plataforma de madeira. A forma do espírito se retorce com uma estranha satisfação.</i>\nAdicione esta carta ao painel de vitórias."
-  },
-  {
-    "code": "05178e",
-    "name": "Herege",
-    "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não <i>Espectral</i>, ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
-    "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
-  },
-  {
-    "code": "05178f",
-    "flavor": "ELES ROUBARAM DE MIM... DEVOLVAM O QUE ROUBARAM...",
-    "name": "Negócios Inacabados",
-    "text": "<blockquote><i>O espírito vasculha os arredores em desespero e olha para você com olhos desesperados. Ele deve ter perdido algo importante — mas o quê?</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> – No final da rodada: Você deve perder 2 recursos ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver no Sótão da Capela e não houver pistas nele: Teste [intellect] ou [agility] (4). Se você tiver sucesso, a fantasma é “banida” (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser “banida.”</b>\n<blockquote><i>Em um velho baú cheio de teias, você encontra uma série de objetos que pertenciam aos mortos. O vislumbre de um amuleto com um crânio de corvo coberto de metal faz a fantasma arfar. “Me desculpe, minha irmã, me desculpe...” chora a fantasma.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
-  },
-  {
-    "code": "05178g",
-    "name": "Herege",
-    "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não <i>Espectral</i>, ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
-    "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
-  },
-  {
-    "code": "05178h",
-    "flavor": "MEUS OSSOS... O QUE ELES FIZERAM COM OS MEUS OSSOS...",
-    "name": "Negócios Inacabados",
-    "text": "<blockquote><i>O espectro está lacerado e destroçado, quase irreconhecível. Algo rasgou as suas vísceras e dilacerou a sua alma.</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> – No final da rodada: Você deve escolher e descartar 2 cartas da sua mão ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver nos Túmulos dos Hereges e não houver pistas neles: Teste [willpower] ou [combat] (4). Se você tiver sucesso, a fantasma é “banida” (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser “banida.”</b>\n<blockquote><i>Desenterrar os ossos foi um trabalho pesado, mas conforme o espírito fita sua cova aberta, você consegue ver a forma humanoide dele com clareza pela primeira vez.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
-  },
-  {
-    "code": "05178i",
-    "name": "Herege",
-    "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não <b>Espectral</b>, ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
-    "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
-  },
-  {
-    "code": "05178j",
-    "flavor": "COME... JOIN US...",
-    "name": "Negócios Inacabados",
-    "text": "<blockquote><i>Venha... Junte-se a nós...</i></blockquote>\nA voz do espectro é tranquilizante e melódica. As palavras dele parecem fazer sentido. Você finalmente pode ficar em paz — tudo o que precisa fazer é pegar a mão dele.\nVire esta carta de volta para o lado de inimigo. Ele ataca imediatamente. Pelo restante do cenário, este inimigo não pode ser derrotado de forma alguma, sua habilidade <b>negociata</b> só pode ser ativada em locais <b>Espectrais</b> e custa +1 [per_investigator] pistas para ativar. Na próxima vez que este lado for resolvido, a fantasma é \"banida\" em vez disso (resolva o texto abaixo).\n<b>Forçado</b> - Se você olhou para este lado resolvendo a habilidade <b>negociata</b> da Herege: Resolva o texto acima como se você tivesse acabado de derrotar esta Herege.\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Você rejeita a oferta da criatura, lembrando-se mais uma vez do porquê de ter vindo aqui. A criatura emite um guincho agonizante e retorna de onde veio.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
-  },
-  {
-    "code": "05178k",
-    "name": "Herege",
-    "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não <i>Espectral</i>, ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
-    "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
-  },
-  {
-    "code": "05178l",
-    "flavor": "NÃO POSSO ESTAR MORTA... KEZIAH PROMETEU... NÃO PODEMOS MORRER...",
-    "name": "Negócios Inacabados",
-    "text": "<blockquote><i>A aparição rancorosa não cede. Você não consegue se fazer ouvir por ela, mas talvez consiga colocá-la para descansar à força.</i></blockquote>\nVire esta carta de volta para o lado de inimigo. Ele ataca imediatamente. Na próxima vez que ela for derrotada, será \"banida\" (resolva o texto abaixo).\n<b>Forçado</b> – Se você olhou para este lado resolvendo a habilidade <b>negociata</b> da Herege: Vire esta carta de volta para o lado de inimigo. Ele ataca imediatamente. <i>(Não resolva nenhum outro texto desta carta.)</i>\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Com um último grito, o espírito infernal começa a se dobrar sobre si mesmo e acaba se dissipando no ar.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
-  },
-  {
-    "code": "05179",
-    "name": "Bruxa Vingativa",
-    "text": "<b>Surgir</b> - A Forca ou Túmulos dos Heréges.\nAlerta. Caçador.\n<b>Forçado</b> - Quando Bruxa Vingativa for derrotada: Cause o dano e o horror dela a cada investigador no local dela, como dano/horror direto.",
-    "traits": "Humanoide. Bruxa."
-  },
-  {
-    "code": "05180",
-    "name": "Espírito Malévolo",
-    "text": "<b>Surgir</b> – Sótão da Capela ou Cripta da Capela.\nEnquanto Espírito Malévolo estiver em um local [[Espectral]], ele ganha caçador e recebe +1 de valor de dano e +1 de valor de horror.\n<b>Forçado</b> – Quando Espírito Malévolo for derrotado por dano (exceto de uma [[Magia]] ou [[Relíquia]]): Em vez de descartá-lo, cure todo o dano deste inimigo, esgote-o e mova-o para qualquer local [[Espectral]], se possível.",
-    "traits": "Monstro. Geist. Espectral."
-  },
-  {
-    "code": "05181",
-    "name": "Punição",
-    "text": "<b>Revelação</b> – Coloque Punição em jogo em sua área de ameaças.\n<b>Forçado</b> – Após um inimigo em qualquer local ser derrotado: Sofra 1 de dano.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Punição. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
-    "traits": "Sortilégio."
-  },
-  {
-    "code": "05182",
-    "name": "Fardos do Passado",
-    "text": "<b>Revelação</b> – Se não houver cópias de Negócios Inacabados em sua área de ameaças, Fardos do Passado ganha ímpeto. Caso contrário, ative a habilidade forçada de cada cópia de Negócios Inacabados em sua área de ameaças, como se fosse o final da rodada.",
-    "traits": "Maldição. Espectral."
-  },
-  {
-    "code": "05183",
-    "name": "Presságios Sinistros",
-    "text": "Perigo.\n<b>Revelação</b> – Você deve (escolha um):\n- Compre a carta do topo do baralho de encontros espectral. A carta comprada ganha perigo, e seus efeitos não podem ser cancelados.\n- Teste [willpower] (3). Se você falhar, sofra 2 de horror.",
-    "traits": "Presságio."
-  },
-  {
-    "code": "05184",
-    "name": "Luz Tumular",
-    "text": "<b>Revelação</b> – Se Luz Tumular for comprada ...\n- ...do baralho de encontros padrão, embaralhe-a no baralho de encontros espectral, e ela ganha ímpeto.\n- ...do baralho de encontros espectral, sofra 2 de dano e coloque-a na pilha de descarte de encontros padrão.",
-    "traits": "Maldição."
-  },
-  {
-    "code": "05185",
-    "name": "Perdição dos Vivos",
-    "text": "Perigo.\n<b>Revelação</b> – Você deve (escolha um):\n- Escolha uma carta Negócios Inacabados em jogo, vire-a para o lado Herege e coloque uma quantidade de dano nela igual à metade da vida dela.\n- Descarte cartas do topo do baralho de encontros espectral até que um inimigo [[Geist]] seja descartado. Faça esse inimigo surgir engajado com você.",
-    "traits": "Maldição. Espectral."
-  }
+    {
+        "code": "05161",
+        "name": "Os Ordenados do Pecado",
+        "text": "Fácil / Médio\n[skull]: -X. X é 1 a mais que o número de cópias de Negócios Inacabados no painel de vitórias.\n[cultist]: -3. Até o final da rodada, cada inimigo Herege em jogo recebe +1 de luta e +1 de evasão.\n[tablet]: -3. Se você falhar, ative a habilidade forçada de uma cópia de Negócios Inacabados em sua área de ameaças como se fosse o final da rodada.\n[elder_thing]: -2. Se você falhar e for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é o número de cópias de Negócios Inacabados no painel de vitórias. Revele outra ficha.\n[cultist]: -4. Até o final da rodada, cada inimigo Herege em jogo recebe +1 de luta e +1 de evasão.\n[tablet]: -4. Se você falhar, ative a habilidade forçada de uma cópia de Negócios Inacabados em sua área de ameaças como se fosse o final da rodada.\n[elder_thing]: -2. Se for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local."
+    },
+    {
+        "code": "05162",
+        "flavor": "RENDA-SE AO CAMINHO DO SACRIFÍCIO.\nCONSIDERE O BEM DE TODOS ANTES DE AGIR.\nDESAPEGUE-SE.",
+        "name": "O ENFORCADO · XII",
+        "back_name": "A Chegada da Morte",
+        "back_flavor": "O lamento dos mortos ecoa pela mata, acompanhado por promessas murmuradas e ameaças sussurradas. Mas quando a bruma espectral apaga o céu, resta apenas silêncio. Seus cabelos se arrepiam e você começa a tremer. Cada fibra do seu ser grita para que fuja.\nO caçador farejou o sangue de sua presa e agora veio para reivindicar o seu destino.",
+        "back_text": "Vire cada local para o lado [[Espectral]].\nColoque em jogo o inimigo O Observador Espectral previamente separado no Riacho do Carrasco.\nEmbaralhe o restante do conjunto de encontros <i>O Observador</i> previamente separado no baralho de encontros espectral, junto com a pilha de descarte espectral."
+    },
+    {
+        "code": "05163",
+        "flavor": "A Colina do Carrasco é tomada pelas trevas conforme as brumas espectrais invadem cada centímetro da mata e da capela. Em algum lugar em meio a elas, o observador espia sua presa com olhos tão vazios quanto covas.",
+        "name": "O Avanço da Morte",
+        "text": "Os locais não podem ser virados para o lado não [[Espectral]].",
+        "back_name": "O Abraço da Morte",
+        "back_flavor": "A luz desvanece conforme a anomalia se aproxima de você. Árvores, túmulos, paredes - tudo é envolvido pela bruma sobrenatural. Nas profundezas do negrume, a mundos de distância, mas se aproximando cada vez mais, a fria luz do olhar do observador irradia diante de você. É hora do acerto de contas.",
+        "back_text": "<b>(→R2)</b>"
+    },
+    {
+        "code": "05164",
+        "flavor": "Você foi até a Colina do Carrasco investigar relatos de avistamentos de fantasmas e atividades estranhas na mata durante as últimas noites, além de tentar descobrir mais sobre as bruxas que se escondiam no passado de Arkham - bruxas que desde então saíram das sombras em busca de algum objetivo macabro.",
+        "name": "Em Busca dos Mortos",
+        "text": "Os locais não podem ser virados para o lado [[Espectral]].",
+        "back_name": "A Barreira Intermediária",
+        "back_flavor": "Cânticos suaves guiam você até uma clareira sombria perto da capela abandonada. Um círculo de erva-de-bruxa envolve o lugar, balançando gentilmente com a brisa. No centro da clareira, uma mulher encapuzada se ajoelha diante de uma cova anônima, longe do restante do cemitério. Você observa em silêncio por alguns minutos, enquanto a mulher canta uma melodia antiga e triste. O canto lembra um pouco uma canção de ninar - tranquilizante, mas com um peso sombrio que trai o seu propósito. Assim que a canção termina, a capa da mulher se dissolve em brumas e ela desaparece em um redemoinho de sombras.",
+        "back_text": "Faça surgir 1 inimigo Herege previamente separado em cada um dos seguintes locais: A Forca, Túmulos dos Hereges, Sótão da Capela e Cripta da Capela. Adicione 2 [per_investigator] pistas em cada um desses locais. Adicione 1 [per_investigator] pistas em cada outro local.\nVerifique o Registro da Campanha. Se houver 3 ou mais lembranças listadas em \"Lembranças Descobertas\": Você compreende a letra trágica por trás da canção da bruxa. Cada investigador coloca em jogo 1 ativo Teia Espectral previamente separado, sob o controle dele."
+    },
+    {
+        "code": "05165",
+        "flavor": "Pelas brumas, surgem os retornados do passado: bruxas, executadas centenas de anos atrás, cujos espíritos abomináveis voltaram para se vingar dos vivos. Se você conseguir bani-las, pode descobrir os segredos do coven.",
+        "name": "Em Busca dos Vivos",
+        "text": "[fast]: Vire o seu local para o outro lado. (Limite de grupo de uma vez por rodada em cada local.)\nPistas não podem ser descobertas em locais não [[Espectrais]].\n<b>Objetivo</b> - Banir o máximo de Hereges possível. Se houver 4 cópias de Negócios Inacabados no painel de vitórias, avance.",
+        "back_name": "Valeu a Pena?",
+        "back_flavor": "Quando a última das fantasmas desaparece, ela deixa para trás uma recordação: algo que não desvaneceu com o restante de sua forma efêmera. Curioso, você avança e examina o objeto. É uma boneca feita de palha de milho vestindo uma capa preta, com mechas de cabelo feitas de fios de lã pintados de vermelho. Você não tem certeza do significado da boneca, se houver algum... mesmo assim, você percebe uma verdade pírrica ao olhar o rosto inexpressivo dela.\n<i>\"Valeu a pena?\"</i> A boneca parece perguntar.",
+        "back_text": "No Registro da Campanha, em \"Lembranças Descobertas\", anote <i>Boneca de Palha</i>.\n<b>(→R1)</b>"
+    },
+    {
+        "code": "05166",
+        "flavor": "Originando-se de um manancial próximo ao pico da Colina do Carrasco, este riacho estreito e raso preenche a mata circundante com um murmurar de água agradável e pacífico. O riacho serpenteia pela colina em direção ao sul, formando a fronteira oeste do distrito Uptown de Arkham.",
+        "name": "Riacho do Carrasco",
+        "text": "[action]: <b>Renúncia.</b> \"De quem foi mesmo essa brilhante ideia?\""
+    },
+    {
+        "code": "05166b",
+        "name": "Riacho do Carrasco",
+        "text": "[action]: <b>Renúncia.</b> \"De quem foi mesmo essa brilhante ideia?\"\n<b>Assombrado</b> - Sofra 1 de dano. Até o final da rodada, a habilidade renuncie acima não pode ser ativada.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05167",
+        "flavor": "Poucas criaturas chamam de lar a mata que circunda a Colina do Carrasco. Campos de flores escuras e pontudas de erva-de-bruxa sufocaram toda a flora local, e vestígios de uma névoa fina e cinzenta espalham-se pelo ar, como longos dedos buscando algo para agarrar.",
+        "name": "Campos Assombrados",
+        "text": "Cada inimigo [[Espectral]] nos Campos Assombrados recebe +1 de valor de horror."
+    },
+    {
+        "code": "05167b",
+        "flavor": "Este reino não tolera nada vivo.",
+        "name": "Campos Assombrados",
+        "text": "Cada inimigo [[Espectral]] nos Campos Assombrados recebe +1 de valor de horror.\n<b>Assombrado</b> - Mova o inimigo [[Espectral]] mais próximo uma vez em direção aos Campos Assombrados.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05168",
+        "flavor": "Esta velha e arruinada capela já está abandonada há algumas décadas. Talvez já tenha sido um local sacro. Hoje em dia, apenas uma fonte de profunda melancolia.",
+        "name": "Capela Abandonada",
+        "text": "Durante a fase do mythos, cada investigador na Capela Abandonada recebe -1 em cada perícia."
+    },
+    {
+        "code": "05168b",
+        "flavor": "Na vida, prevaricação. Na morbidez, reconciliação. Na morte, reverência.",
+        "name": "Capela Abandonada",
+        "text": "Durante a fase do mythos, cada investigador na Capela Abandonada recebe -1 em cada perícia.\n<b>Assombrado</b> - Até o final da rodada, você recebe -1 em cada perícia.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05169",
+        "flavor": "A forca foi descomissionada em 1901, após a execução do assassino em série Piper Thomassan. Mesmo assim, sua plataforma de madeira ainda persiste no topo da Colina do Carrasco, um memorial dedicado à brutalidade dos seres humanos.",
+        "name": "A Forca",
+        "text": "A Forca recebe +1 de véu para cada inimigo [[Bruxa]] em jogo."
+    },
+    {
+        "code": "05169b",
+        "flavor": "Um último suspiro.",
+        "name": "A Forca",
+        "text": "A Forca recebe +1 de véu para cada inimigo [[Bruxa]] em jogo.\n<b>Assombrado</b> - Descarte as 3 cartas do topo do baralho de encontros padrão. Se um inimigo [[Bruxa]] for descartado por este efeito, compre-o.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05170",
+        "flavor": "A forca foi descomissionada em 1901, após a execução do assassino em série Piper Thomassan. Mesmo assim, sua plataforma de madeira ainda persiste no topo da Colina do Carrasco, um memorial dedicado à brutalidade dos seres humanos.",
+        "name": "A Forca",
+        "text": "X é o número de inimigos [[Geist]] em jogo."
+    },
+    {
+        "code": "05170b",
+        "flavor": "Um último suspiro.",
+        "name": "A Forca",
+        "text": "X é o número de inimigos [[Geist]] em jogo.\n<b>Assombrado</b> - Descarte as 3 cartas do topo do baralho de encontros espectral. Se um inimigo [[Geist]] for descartado por este efeito, compre-o.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05171",
+        "flavor": "Apenas bruxas e criminosos ocupam esses túmulos. As lápides deles foram deixadas sem nome ou indicação alguma, para que a memória de seus feitos nefastos fosse para sempre apagada.",
+        "name": "Túmulos dos Hereges",
+        "text": "Enquanto estiver investigando os Túmulos dos Hereges, adicione seu valor de [willpower] ao seu valor de perícia nessa investigação."
+    },
+    {
+        "code": "05171b",
+        "flavor": "Será que você vai ser lembrado?",
+        "name": "Túmulos dos Hereges",
+        "text": "Enquanto estiver investigando os Túmulos dos Hereges, adicione seu valor de [willpower] ao seu valor de perícia nessa investigação.\n<b>Assombrado</b> - Reduza sua [willpower] base para 1 até o final do seu próximo turno.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05172",
+        "flavor": "Apenas bruxas e criminosos ocupam esses túmulos. As lápides deles foram deixadas sem nome ou indicação alguma, para que a memória de seus feitos nefastos fosse para sempre apagada.",
+        "name": "Túmulos dos Hereges",
+        "text": "<b>Forçado</b> - Após um inimigo [[Bruxa]] ser derrotado nos Túmulos dos Hereges: Descarte as 2 cartas do topo do baralho de encontros padrão."
+    },
+    {
+        "code": "05172b",
+        "flavor": "Será que você vai ser lembrado?",
+        "name": "Túmulos dos Hereges",
+        "text": "<b>Forçado</b> - Após um inimigo [[Bruxa]] ser derrotado nos Túmulos dos Hereges: Descarte as 2 cartas do topo do baralho de encontros padrão.\n<b>Assombrado</b> - Cure 1 de dano de cada inimigo Herege e cada inimigo [[Bruxa]] em jogo.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05173",
+        "flavor": "Uma escadaria de pedra estreita leva até as entranhas da capela, onde as pessoas de boa reputação recebiam enterros \"adequados\". No canto mais longe da câmara, uma engenhoca estranha e empoeirada está conectada a um dos túmulos, tão morta quanto tudo o mais no lugar.",
+        "name": "Cripta da Capela",
+        "text": "Enquanto não houver inimigos preparados na Cripta da Capela, ela recebe -3 de véu."
+    },
+    {
+        "code": "05173b",
+        "name": "Cripta da Capela",
+        "text": "Enquanto não houver inimigos preparados na Cripta da Capela, ela recebe -3 de véu.\n<b>Assombrado</b> - Faça surgir a carta do topo do seu baralho, virada para baixo e engajada com você. Trate essa carta como um inimigo Morto Reanimado com 1 de luta, 1 de vida, 1 de evasão, 1 de dano e a propriedade [[Monstro]].",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05174",
+        "flavor": "Uma escadaria de pedra estreita leva até as entranhas da capela, onde as pessoas de boa reputação recebiam enterros \"adequados\". No canto mais longe da câmara, uma engenhoca estranha e empoeirada está conectada a um dos túmulos, tão morta quanto tudo o mais no lugar.",
+        "name": "Cripta da Capela",
+        "text": "Enquanto não houver traições de [[Sortilégio]] nas áreas de ameaças dos investigadores que estão na Cripta da Capela, este local recebe -3 de véu."
+    },
+    {
+        "code": "05174b",
+        "name": "Cripta da Capela",
+        "text": "Enquanto não houver traições de [[Sortilégio]] nas áreas de ameaças dos investigadores que estão na Cripta da Capela, este local recebe -3 de véu.\n<b>Assombrado</b> - Encontre a traição de [[Sortilégio]] mais acima na pilha de descarte de encontros padrão e coloque-a em jogo em sua área de ameaças.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05175",
+        "name": "Sótão da Capela",
+        "text": "<b>Forçado</b> - Após você comprar uma carta não fraqueza do seu baralho enquanto estiver no Sótão da Capela: Coloque essa carta, voltada para baixo, embaixo de Sótão da Capela, fora de jogo.\n[reaction] Após você investigar com sucesso o Sótão da Capela: Adicione cada carta embaixo deste local à mão do seu dono."
+    },
+    {
+        "code": "05175b",
+        "name": "Sótão da Capela",
+        "text": "<b>Forçado</b> - Após você comprar uma carta não fraqueza do seu baralho enquanto estiver no Sótão da Capela: Coloque essa carta, voltada para baixo, embaixo de Sótão da Capela, fora de jogo.\n[reaction] Após você investigar com sucesso o Sótão da Capela: Adicione cada carta embaixo deste local à mão do seu dono.\n<b>Assombrado</b> - Descarte uma carta aleatória que esteja embaixo do Sótão da Capela.",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05176",
+        "name": "Sótão da Capela",
+        "text": "Enquanto estiver investigando o Sótão da Capela, adicione o número de cartas na sua mão ao seu valor de perícia nessa investigação."
+    },
+    {
+        "code": "05176b",
+        "name": "Sótão da Capela",
+        "text": "Enquanto estiver investigando o Sótão da Capela, adicione o número de cartas na sua mão ao seu valor de perícia nessa investigação.\n<b>Assombrado</b> - Descarte uma carta aleatória da sua mão (2 cartas, em vez disso, se você tiver 5 ou mais cartas na mão).",
+        "traits": "Espectral."
+    },
+    {
+        "code": "05177",
+        "name": "Teia Espectral",
+        "text": "[action] Os investigadores em seu local gastam 1-3 pistas, em grupo: <b>Lute.</b> Use esta habilidade apenas para atacar um inimigo [[Geist]]. Você pode escolher usar [willpower] em vez de [combat] neste ataque. Você recebe +X de valor de perícia e causa +X de dano neste ataque, onde X é a quantidade de pistas gastas para ativar esta habilidade.",
+        "traits": "Magia."
+    },
+    {
+        "code": "05178a",
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
+    },
+    {
+        "code": "05178b",
+        "flavor": "Leve-me até ele... Quero ver meu amor mais uma vez...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>A coisa geme e lamenta com tristeza, entre prantos vazios que ecoam pelo lugar. Deve haver alguma forma de trazer paz ao seu espírito.</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No final da rodada: Você deve sofrer 1 de horror ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver na Cripta da Capela e não houver pistas nela: Teste [intellect] ou [combat] (4). Se você tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Você encontra um caixão não marcado e remove a tampa. O espírito entra em prantos enquanto estende a mão para tocar o cadáver descoberto, recordando-se do amor que certa vez habitou o seu coração.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
+    },
+    {
+        "code": "05178c",
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
+    },
+    {
+        "code": "05178d",
+        "flavor": "Que queime... Deixe queimar... Que tudo queime...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>Esta fantasma carbonizada se debate e uiva em agonia, como se estivesse em um constante estado de tormento. Você não tem como aplacar seu sofrimento, mas talvez consiga trazer-lhe justiça.</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No final da rodada: Você deve sofrer 1 de dano ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver em A Forca e não houver pistas nela: Teste [willpower] ou [agility] (4). Se você tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>O fogo se espalha bem rápido, consumindo com avidez a velha plataforma de madeira. A forma do espírito se retorce com uma estranha satisfação.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
+    },
+    {
+        "code": "05178e",
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
+    },
+    {
+        "code": "05178f",
+        "flavor": "Eles roubaram de mim... Devolvam o que roubaram...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>O espírito vasculha os arredores em desespero e olha para você com olhos desesperados. Ele deve ter perdido algo importante - mas o quê?</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No final da rodada: Você deve perder 2 recursos ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver no Sótão da Capela e não houver pistas nele: Teste [intellect] ou [agility] (4). Se você tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Em um velho baú cheio de teias, você encontra uma série de objetos que pertenciam aos mortos. O vislumbre de um amuleto com um crânio de corvo coberto de metal faz a fantasma arfar. \"Me desculpe, minha irmã, me desculpe...\" chora a fantasma.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
+    },
+    {
+        "code": "05178g",
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
+    },
+    {
+        "code": "05178h",
+        "flavor": "Meus ossos... O que eles fizeram com os meus ossos...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>O espectro está lacerado e destroçado, quase irreconhecível. Algo rasgou as suas vísceras e dilacerou a sua alma.</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No final da rodada: Você deve escolher e descartar 2 cartas da sua mão ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver nos Túmulos dos Hereges e não houver pistas neles: Teste [willpower] ou [combat] (4). Se você tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Desenterrar os ossos foi um trabalho pesado, mas conforme o espírito fita sua cova aberta, você consegue ver a forma humanoide dele com clareza pela primeira vez.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
+    },
+    {
+        "code": "05178i",
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
+    },
+    {
+        "code": "05178j",
+        "flavor": "Venha... Junte-se a nós...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>A voz do espectro é tranquilizante e melódica. As palavras dele parecem fazer sentido. Você finalmente pode ficar em paz - tudo o que precisa fazer é pegar a mão dele.</i></blockquote>\nVire esta carta de volta para o lado de inimigo. Ele ataca imediatamente. Pelo restante do cenário, este inimigo não pode ser derrotado de forma alguma, sua habilidade <b>negociata</b> só pode ser ativada em locais [[Espectrais]] e custa +1 [per_investigator] pistas para ativar. Na próxima vez que este lado for resolvido, a fantasma é \"banida\" em vez disso (resolva o texto abaixo).\n<b>Forçado</b> - Se você olhou para este lado resolvendo a habilidade <b>negociata</b> da Herege: Resolva o texto acima como se você tivesse acabado de derrotar esta Herege.\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Você rejeita a oferta da criatura, lembrando-se mais uma vez do porquê de ter vindo aqui. A criatura emite um guincho agonizante e retorna de onde veio.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
+    },
+    {
+        "code": "05178k",
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
+    },
+    {
+        "code": "05178l",
+        "flavor": "Não posso estar morta... Keziah prometeu... Não podemos morrer...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>A aparição rancorosa não cede. Você não consegue se fazer ouvir por ela, mas talvez consiga colocá-la para descansar à força.</i></blockquote>\nVire esta carta de volta para o lado de inimigo. Ele ataca imediatamente. Na próxima vez que ela for derrotada, será \"banida\" (resolva o texto abaixo).\n<b>Forçado</b> - Se você olhou para este lado resolvendo a habilidade <b>negociata</b> da Herege: Vire esta carta de volta para o lado de inimigo. Ele ataca imediatamente. <i>(Não resolva nenhum outro texto desta carta.)</i>\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Com um último grito, o espírito infernal começa a se dobrar sobre si mesmo e acaba se dissipando no ar.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
+    },
+    {
+        "code": "05179",
+        "name": "Bruxa Vingativa",
+        "text": "<b>Surgir</b> - A Forca ou Túmulos dos Hereges.\nAlerta. Caçador.\n<b>Forçado</b> - Quando Bruxa Vingativa for derrotada: Cause o dano e o horror dela a cada investigador no local dela, como dano/horror direto.",
+        "traits": "Humanoide. Bruxa."
+    },
+    {
+        "code": "05180",
+        "name": "Espírito Malévolo",
+        "text": "<b>Surgir</b> - Sótão da Capela ou Cripta da Capela.\nEnquanto Espírito Malévolo estiver em um local [[Espectral]], ele ganha caçador e recebe +1 de valor de dano e +1 de valor de horror.\n<b>Forçado</b> - Quando Espírito Malévolo for derrotado por dano (exceto de uma [[Magia]] ou [[Relíquia]]): Em vez de descartá-lo, cure todo o dano deste inimigo, esgote-o e mova-o para qualquer local [[Espectral]], se possível.",
+        "traits": "Monstro. Geist. Espectral."
+    },
+    {
+        "code": "05181",
+        "name": "Punição",
+        "text": "<b>Revelação</b> - Coloque Punição em jogo em sua área de ameaças.\n<b>Forçado</b> - Após um inimigo em qualquer local ser derrotado: Sofra 1 de dano.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Punição. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
+        "traits": "Sortilégio."
+    },
+    {
+        "code": "05182",
+        "name": "Fardos do Passado",
+        "text": "<b>Revelação</b> - Se não houver cópias de Negócios Inacabados em sua área de ameaças, Fardos do Passado ganha ímpeto. Caso contrário, ative a habilidade forçada de cada cópia de Negócios Inacabados em sua área de ameaças, como se fosse o final da rodada.",
+        "traits": "Maldição. Espectral."
+    },
+    {
+        "code": "05183",
+        "name": "Presságios Sinistros",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Compre a carta do topo do baralho de encontros espectral. A carta comprada ganha perigo, e seus efeitos não podem ser cancelados.\n- Teste [willpower] (3). Se você falhar, sofra 2 de horror.",
+        "traits": "Presságio."
+    },
+    {
+        "code": "05184",
+        "name": "Luz Tumular",
+        "text": "<b>Revelação</b> - Se Luz Tumular for comprada ...\n- ...do baralho de encontros padrão, embaralhe-a no baralho de encontros espectral, e ela ganha ímpeto.\n- ...do baralho de encontros espectral, sofra 2 de dano e coloque-a na pilha de descarte de encontros padrão.",
+        "traits": "Maldição."
+    },
+    {
+        "code": "05185",
+        "name": "Perdição dos Vivos",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Escolha uma carta Negócios Inacabados em jogo, vire-a para o lado Herege e coloque uma quantidade de dano nela igual à metade da vida dela.\n- Descarte cartas do topo do baralho de encontros espectral até que um inimigo [[Geist]] seja descartado. Faça esse inimigo surgir engajado com você.",
+        "traits": "Maldição. Espectral."
+    }
 ]

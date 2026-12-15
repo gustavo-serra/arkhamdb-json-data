@@ -2,14 +2,14 @@
     {
         "code": "02118",
         "name": "O Museu Miskatonic",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3 em vez disso, se Horror Caçador estiver em seu local.)\n[cultist]: -1. Se você falhar, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em seu local, se possível.\n[tablet]: -2. Devolva 1 de suas pistas ao seu local atual.\n[elder_thing]: -3. Se você falhar, descarte um ativo que você controla.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (-4 em vez disso, se Horror Caçador estiver em seu local.)\n[cultist]: -3. Se você falhar, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em seu local, se possível.\n[tablet]: -4. Se Horror Caçador estiver em seu local, ele ataca você imediatamente.\n[elder_thing]: -5. Se você falhar, descarte um ativo que você controla."
+        "text": "Fácil / Médio\n[skull]: -1 (-3 em vez disso, se Horror Caçador estiver em seu local.)\n[cultist]: -1. Se você falhar, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em seu local, se possível.\n[tablet]: -2. Devolva 1 de suas pistas ao seu local atual.\n[elder_thing]: -3. Se você falhar, descarte um ativo que você controla.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4 em vez disso, se Horror Caçador estiver em seu local.)\n[cultist]: -3. Se você falhar, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em seu local, se possível.\n[tablet]: -4. Se Horror Caçador estiver em seu local, ele ataca você imediatamente.\n[elder_thing]: -5. Se você falhar, descarte um ativo que você controla."
     },
     {
         "code": "02119",
         "flavor": "O Dr. Armitage entregou a tradução em latim do Necronomicon que a universidade tinha ao seu associado, Harold Walsted, o curador do Museu da Universidade Miskatonic. Preocupados que alguém ainda possa estar atrás do livro, vocês foram ao museu para recuperá-lo.",
         "name": "Acesso Restrito",
-        "text": "<b>Forçado</b> - Quando Horror Caçador entrar em jogo: Anexe a ele a cópia de Surgido das Sombras previamente separada, ou então adicione 1 recurso a Surgido das Sombras, se já estiver anexada.",
+        "text": "<b>Forçado</b> - Quando Horror Caçador entrar em jogo: Anexe a ele a cópia de Surgido das Sombras previamente separada, ou então adicione 1 recurso a Surgido das Sombras se já estiver anexada.",
         "back_name": "Uma Criatura do Vazio",
         "back_flavor": "Saindo das sombras dos salões do museu, rasteja uma terrível criatura, longa e serpentina, impulsionada por asas escuras e coriáceas.",
         "back_text": "Se Horror Caçador estiver em jogo, adicione 1 perdição a ele.\nSe Horror Caçador não estiver em jogo, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em Salões do Museu, se possível. Embaralhe a pilha de descarte de encontros no baralho de encontros."
@@ -21,7 +21,7 @@
         "text": "<b>Forçado</b> - Quando Horror Caçador entrar em jogo: Anexe a ele a cópia de Surgido das Sombras que foi previamente separada, ou então adicione 1 recurso a Surgido das Sombras, se já estiver anexada.",
         "back_name": "Caçados",
         "back_flavor": "A criatura não dá trégua, perseguindo vocês pelo museu.",
-        "back_text": "|| A criatura não dá trégua, perseguindo vocês pelo museu.\nSe Horror Caçador estiver em jogo, adicione 1 perdição a ele.\nSe Horror Caçador não estiver em jogo, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em Salões do Museu, se possível. Embaralhe a pilha de descarte de encontros no baralho de encontros."
+        "back_text": "Se Horror Caçador estiver em jogo, adicione 1 perdição a ele.\nSe Horror Caçador não estiver em jogo, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em Salões do Museu, se possível. Embaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "02121",
@@ -34,28 +34,28 @@
     },
     {
         "code": "02122",
-        "flavor": "Unfortunately, the entrance to the Museum is kept locked at this late hour. A security guard is visible through the building’s front windows, oblivious to his surroundings. Perhaps you can find a way to get his attention and convince him to let you in.",
-        "name": "Finding A Way Inside",
-        "back_name": "Gaining Entrance",
-        "back_text": "<b>If you spent clues to advance:\n</b><blockquote><i>You find the window nearest to the guard and tap it loud enough to get his attention. He gives a startled jump, then shifts open the window. “What do you want?” he asks timidly. You explain the situation to him and tell him he is in grave danger. He warily opens the front door to the Museum, shaking his head. “I wasn’t even supposed to be here today...”</i></blockquote>Choose an investigator to take control of the set-aside Adam Lynch asset. Reveal the Museum Halls. Advance to Act 2a - \"Night at the Museum.\"\n<hr><b>If you successfully performed the [action] ability on the Museum Halls to advance:\n</b><blockquote><i>With great strength, you break down the door to the Museum, making considerable noise as you do. The security guard sees you enter, cries out in fear, and rushes toward the back of the museum.</i></blockquote>The door leading into the Museum Halls is broken. Reveal the Museum Halls. Advance to Act 2a - \"Breaking and Entering.\""
+        "flavor": "Infelizmente, a entrada do Museu fica trancada a essa hora da noite. É possível ver um segurança através das janelas frontais do edifício, prestando pouca atenção aos arredores. Talvez vocês consigam achar uma forma de chamar a atenção dele e convencê-lo a deixá-los entrar.",
+        "name": "Encontrando uma Forma de Entrar",
+        "back_name": "Conseguindo Entrar",
+        "back_text": "<b>Se os investigadores gastaram pistas para avançar:</b>\n<blockquote><i>Vocês encontram a janela mais próxima do guarda e batem nela alto o bastante para atrair a atenção dele. Ele se assusta, então abre a janela. \"O que vocês querem?\" pergunta ele timidamente. Vocês explicam a situação a ele e dizem que ele está em grave perigo. Ele cautelosamente abre a porta dianteira do Museu, balançando a cabeça. \"Não era nem para eu estar aqui hoje...\"</i></blockquote>\nEscolha um investigador para assumir o controle do ativo Adam Lynch previamente separado. Revele os Salões do Museu. Avance para o Ato 2a - \"Uma Noite no Museu.\"\n<hr><b>Se os investigadores realizarem com sucesso a habilidade [action] em Salões do Museu para avançar:</b>\n<blockquote><i>Empreendendo grande força, vocês arrombam a porta do Museu, fazendo bastante barulho no processo. O segurança vê vocês entrando, grita de medo e foge para os fundos do museu.</i></blockquote>\nA porta que leva para os Salões do Museu está quebrada. Revele os Salões do Museu. Avance para o Ato 2a - \"Invadindo e Entrando.\""
     },
     {
         "code": "02123",
-        "flavor": "O Necronomicon é guardado no Salão Restrito, em algum lugar do museu. Adam mal sabe como se guiar pelo lugar e dá um pulo de susto a cada rangido do velho edifício. \"Eu comecei a trabalhar aqui na semana passada\", ele explica. \"Qual foi mesmo o problema que vocês disseram que estava acontecendo?\" Vocês ficam com pena de contar a história inteira para ele.",
+        "flavor": "O Necronomicon é guardado no Salão Restrito, em algum lugar do museu. Adam mal sabe como se guiar pelo lugar e dá um pulo de susto a cada rangido do velho edifício. \"Eu comecei a trabalhar aqui na semana passada,\" ele explica. \"Qual foi mesmo o problema que vocês disseram que estava acontecendo?\" Vocês ficam com pena de contar a história inteira para ele.",
         "name": "Uma Noite no Museu",
-        "text": "<b>Objetivo</b> - Se um investigador entrar em Salão de Exposição (Salão Restrito), avance.",
+        "text": "<b>Objetivo</b> - Se um investigador entrar em Salão de Exposição (<i>Salão Restrito</i>), avance.",
         "back_name": "O Destino do Curador",
         "back_flavor": "Quando vocês entram no salão restrito, encontram o curador do museu caído em uma poça de sangue; os intestinos dele estão para fora, formando uma cena grotesca. O estômago de vocês revira e vocês resistem à ânsia de vômito. A coisa que fez isso ainda está por perto...",
-        "back_text": "Procure no baralho de encontros, na pilha de descarte, no vazio e em todas áreas de jogo por Horror Caçador, e coloque-o no Salão de Exposição (Salão Restrito), preparado.\nAvance para o Ato 3a."
+        "back_text": "Procure no baralho de encontros, na pilha de descarte, no vazio e em todas áreas de jogo por Horror Caçador, e coloque-o no Salão de Exposição (<i>Salão Restrito</i>), preparado.\nAvance para o Ato 3a."
     },
     {
         "code": "02124",
         "flavor": "O Necronomicon está guardado no Salão Restrito, em algum lugar do museu.",
         "name": "Invadindo e Entrando",
-        "text": "<b>Objetivo</b> - Se um investigador entrar no Salão de Exposição (Salão Restrito), avance.",
+        "text": "<b>Objetivo</b> - Se um investigador entrar no Salão de Exposição (<i>Salão Restrito</i>), avance.",
         "back_name": "O Destino do Guarda",
-        "back_flavor": "Quando vocês entram no Salão Restrito, encontram o curador do museu segurando uma estátua ornamentada como se fosse um porrete, seu paletó está manchado de sangue e seu rosto está tomado por pânico. O guarda que viram mais cedo jaz em uma poça de sangue nas proximidades, os intestinos dele estão para fora, formando uma cena grotesca. O estômago de vocês revira e vocês resistem a ânsia de vômito. \"Eu tentei impedir, mas...\" diz o curador calmamente, com sua voz estremecendo.\nA coisa que fez isso ainda está por perto...",
-        "back_text": "Escolha um investigador para assumir o controle do ativo Harold Walsted previamente separado.\nProcure no baralho de encontros, na pilha de descarte, no vazio e em todas áreas de jogo por Horror Caçador, e coloque-o no Salão de Exposição (Salão Restrito), preparado.\nAvance para o Ato 3a."
+        "back_flavor": "Quando vocês entram no Salão Restrito, encontram o curador do museu segurando uma estátua ornamentada como se fosse um porrete, seu paletó está manchado de sangue e seu rosto está tomado por pânico. O guarda que viram mais cedo jaz em uma poça de sangue nas proximidades, os intestinos dele estão para fora, formando uma cena grotesca. O estômago de vocês revira e vocês resistem à ânsia de vômito. \"Eu tentei impedir, mas...\" diz o curador calmamente, com sua voz estremecendo. A coisa que fez isso ainda está por perto...",
+        "back_text": "Escolha um investigador para assumir o controle do ativo Harold Walsted previamente separado.\nProcure no baralho de encontros, na pilha de descarte, no vazio e em todas áreas de jogo por Horror Caçador, e coloque-o no Salão de Exposição (<i>Salão Restrito</i>), preparado.\nAvance para o Ato 3a."
     },
     {
         "code": "02125",
@@ -63,17 +63,16 @@
         "name": "Em Busca do Tomo",
         "text": "<b>Objetivo</b> - Se não houver mais pistas restantes em Salão de Exposição <i>(Salão Restrito)</i>, avance.",
         "back_name": "O Necronomicon",
-        "back_flavor": "ATO 3b",
-        "back_text": "Enfim, vocês encontram a caixa fechada que contém o Necronomicon.\nO tomo, com mais de oitocentas páginas, está cheio de imagens macabras, fórmulas, feitiços, profecias e descrições de criaturas de além dos limites do espaço.\nSem dúvidas, é um livro perigoso... Mas seus segredos podem ser muito úteis.\nOs investigadores devem decidir (escolha uma opção):\n[action] “É perigoso demais para existir. Precisamos destruí-lo” (→R1)\n[action] “É valioso demais para destruirmos. Precisamos mantê-lo em segurança” (→R2)",
-        "subname": "Ato 3a"
+        "back_flavor": "Enfim, vocês encontram a caixa fechada que contém o Necronomicon.\nO tomo, com mais de oitocentas páginas, está cheio de imagens macabras, fórmulas, feitiços, profecias e descrições de criaturas de além dos limites do espaço.\nSem dúvidas, é um livro perigoso... Mas seus segredos podem ser muito úteis.",
+        "back_text": "Os investigadores devem decidir (escolha uma opção):\n- \"É perigoso demais para existir. Precisamos destruí-lo.\" <b>(→R1)</b>\n- \"É valioso demais para destruirmos. Precisamos mantê-lo em segurança.\" <b>(→R2)</b>"
     },
     {
         "code": "02126",
-        "flavor": "As you approach the museum, you draw your coat tighter around your body to keep the wintry air away. The full moon drapes the building in ominous bright moonlight.",
-        "name": "Museum Entrance",
-        "text": "Investigators at the Museum Entrance cannot gain resources.\n[action] <b>Resign</b>. \"Eh. How important can a book really be, anyway?\"",
+        "flavor": "Conforme vocês se aproximam do museu, vocês apertam os casacos mais perto do corpo para manter o ar invernal afastado. A lua cheia banha o prédio com uma luz sinistra.",
+        "name": "Entrada do Museu",
+        "text": "Investigadores na Entrada do Museu não podem ganhar recursos.\n[action] <b>Renúncia.</b> \"Bah. O quão importante um livro realmente pode ser?\"",
         "traits": "Miskatonic.",
-        "back_flavor": "The Miskatonic Museum is an opulent and stately building, supported by expeditions funded by the university. Its sizable collection of exotic artifacts, curios, and art has drawn visitors from all over the country."
+        "back_flavor": "O Museu Miskatonic é um prédio opulento e imponente, apoiado por expedições financiadas pela universidade. Sua considerável coleção de artefatos exóticos, curiosidades e arte atrai visitantes de todo o país."
     },
     {
         "code": "02127",
@@ -88,8 +87,7 @@
         "name": "Escritório de Segurança",
         "text": "[action][action]: Procure uma carta nas 6 cartas do topo de seu baralho e coloque-a na mão. Embaralhe o restante em seu baralho. (Limite de uma vez por turno.)",
         "traits": "Miskatonic.",
-        "back_flavor": "Uma placa próxima à porta diz: \"Segurança.\" A porta está aberta, e dela emana o cheiro de sangue.",
-        "back_traits": "Miskatonic."
+        "back_flavor": "Uma placa próxima à porta diz: \"Segurança.\" A porta está aberta, e dela emana o cheiro de sangue."
     },
     {
         "code": "02129",
@@ -97,36 +95,32 @@
         "name": "Escritório de Segurança",
         "text": "[action][action]: Olhe o lado revelado de um Salão de Exposição que está em jogo, ou então a carta do topo do baralho de Exposição. (Limite de uma vez por turno.)",
         "traits": "Miskatonic.",
-        "back_flavor": "Uma placa próxima à porta diz: \"Segurança.\" A porta está aberta, e dela emana o cheiro de sangue.",
-        "back_traits": "Miskatonic."
+        "back_flavor": "Uma placa próxima à porta diz: \"Segurança.\" A porta está aberta, e dela emana o cheiro de sangue."
     },
     {
         "code": "02130",
-        "flavor": "Esse escritório está meticulosamente organizado, dos livros em ordem alfabética nas estantes até as pilhas de formulários organizados por categoria em cada escrivaninha. Um casaco está pendurado numa cadeira próxima; talvez ainda tenha alguém no museu, além da segurança, nessas horas tardias.",
+        "flavor": "Esse escritório está meticulosamente organizado, dos livros em ordem alfabética nas estantes até as pilhas de formulários organizados por categoria em cada escrivaninha. Um casaco está pendurado numa cadeira próxima; talvez ainda tenha alguém no museu, além do segurança, nessas horas tardias.",
         "name": "Escritório de Administração",
         "text": "Você não pode investigar Escritório de Administração enquanto tiver 4 ou menos recursos.",
         "traits": "Miskatonic.",
-        "back_flavor": "Uma robusta porta de madeira com uma placa que indica: \"Administração.\" No corredor do lado de fora da porta, vocês veem uma série de pinturas representando os muitos curadores do museu através dos anos, cada um adornado com seus nomes e tempo no cargo. Talvez seja apenas sua imaginação, mas eles parecem mais preocupados nos anos recentes.",
-        "back_traits": "Miskatonic."
+        "back_flavor": "Uma robusta porta de madeira com uma placa que indica: \"Administração.\" No corredor do lado de fora da porta, vocês veem uma série de pinturas representando os muitos curadores do museu através dos anos, cada um adornado com seus nomes e tempo no cargo. Talvez seja apenas sua imaginação, mas eles parecem mais preocupados nos anos recentes."
     },
     {
         "code": "02131",
-        "flavor": "Esse escritório está meticulosamente organizado, dos livros em ordem alfabética nas estantes até as pilhas de formulários organizados por categoria em cada escrivaninha. Um casaco está pendurado numa cadeira próxima; talvez ainda tenha alguém no museu, além da segurança, nessas horas tardias.",
+        "flavor": "Esse escritório está meticulosamente organizado, dos livros em ordem alfabética nas estantes até as pilhas de formulários organizados por categoria em cada escrivaninha. Um casaco está pendurado numa cadeira próxima; talvez ainda tenha alguém no museu, além do segurança, nessas horas tardias.",
         "name": "Escritório de Administração",
         "text": "Você não pode investigar Escritório de Administração enquanto tiver 4 ou menos cartas na mão.",
         "traits": "Miskatonic.",
-        "back_flavor": "A sturdy wooden door with a plaque next to it reads: \"Administration.\" In the hall outside the doorway, you see a row of paintings depicting the museum’s many curators through the years, each adorned with their name and years of employment. Perhaps it’s just your imagination, but they look more distressed in recent years.",
-        "back_text": "Uma robusta porta de madeira com uma placa que indica: \"Administração.\" No corredor do lado de fora da porta, vocês veem uma série de pinturas representando os muitos curadores do museu através dos anos, cada um adornado com seus nomes e tempo no cargo. Talvez seja apenas sua imaginação, mas eles parecem mais preocupados nos anos recentes."
+        "back_flavor": "Uma robusta porta de madeira com uma placa que indica: \"Administração.\" No corredor do lado de fora da porta, vocês veem uma série de pinturas representando os muitos curadores do museu através dos anos, cada um adornado com seus nomes e tempo no cargo. Talvez seja apenas sua imaginação, mas eles parecem mais preocupados nos anos recentes."
     },
     {
         "code": "02132",
         "flavor": "Um frio estranho preenche este salão, como se o clima do Alasca selvagem tivesse viajado para cá junto aos artefatos em exposição.",
         "name": "Salão de Exposição",
         "subname": "Exposição Atabascana",
-        "text": "<b>Forçado</b> - Após você entrar neste local:\nPerca todas as suas ações restantes e finalize seu turno imediatamente.\nEnquanto estiver neste local, você ganha +2 [agility].",
+        "text": "<b>Forçado</b> - Após você entrar neste local: Perca todas as suas ações restantes e finalize seu turno imediatamente.\nEnquanto estiver neste local, você ganha +2 [agility].",
         "traits": "Miskatonic. Exposição.",
-        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?",
-        "back_traits": "Miskatonic. Exposição."
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "02133",
@@ -135,8 +129,7 @@
         "subname": "Exposição da Medusa",
         "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando este local: Descarte um ativo que você controla.",
         "traits": "Miskatonic. Exposição.",
-        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro? Será que eles também escondem um segredo sinistro?",
-        "back_traits": "Miskatonic. Exposição."
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "02134",
@@ -145,8 +138,7 @@
         "subname": "Exposição Natural",
         "text": "<b>Forçado</b> - Após você entrar neste local: Descarte 2 cartas de sua mão aleatoriamente.",
         "traits": "Miskatonic. Exposição.",
-        "back_flavor": "What alluring artifacts are displayed inside?\nDo they, too, hold a sinister secret?",
-        "back_text": "Que artefatos interessantes estariam expostos lá dentro? Será que eles também escondem um segredo sinistro?"
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "02135",
@@ -155,34 +147,31 @@
         "subname": "Exposição Egípcia",
         "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando este local: Perca 1 ação.",
         "traits": "Miskatonic. Exposição.",
-        "back_flavor": "What alluring artifacts are displayed inside?\nDo they, too, hold a sinister secret?",
-        "back_text": "Que artefatos interessantes estariam expostos lá dentro? Será que eles também escondem um segredo sinistro?"
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "02136",
-        "flavor": "Não preciso de nenhum lembrete quanto à minha mortalidade. Eu sei que minha morte é iminente.",
+        "flavor": "Não preciso de nenhum lembrete quanto à minha mortalidade.\nEu sei que minha morte é iminente.",
         "name": "Salão de Exposição",
         "subname": "Salão dos Mortos",
         "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando este local: Sofra 1 de horror.",
         "traits": "Miskatonic. Exposição.",
-        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro? Será que eles também escondem um segredo sinistro?",
-        "back_traits": "Miskatonic. Exposição."
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "02137",
         "flavor": "Exposição Ainda Não Aberta Para o Público.",
         "name": "Salão de Exposição",
         "subname": "Salão Restrito",
-        "text": "Enquanto <b>Horror Caçador</b> estiver neste local, este local não pode ser investigado.",
+        "text": "Enquanto Horror Caçador estiver neste local, este local não pode ser investigado.",
         "traits": "Miskatonic. Exposição.",
-        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?",
-        "back_traits": "Miskatonic. Exposição."
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "02138",
         "name": "Harold Walsted",
         "subname": "Curador do Museu",
-        "text": "Você recebe +2 [intellect] enquanto estiver investigando locais <i>Miskatonic</i>.\n<b>Forçado</b> - Quando Harold Walsted sair de jogo: Remova-o do jogo e adicione 1 [tablet] ficha à bolsa de caos pelo restante da campanha.",
+        "text": "Você recebe +2 [intellect] enquanto estiver investigando locais [[Miskatonic]].\n<b>Forçado</b> - Quando Harold Walsted sair de jogo: Remova-o do jogo e adicione 1 [tablet] ficha à bolsa de caos pelo restante da campanha.",
         "traits": "Aliado. Miskatonic."
     },
     {
@@ -199,32 +188,32 @@
         "subname": "Tradução de Olaus Wormius",
         "text": "Você recebe +1 [intellect].\n[action]: Ganhe 2 recursos.",
         "traits": "Item. Tomo.",
-        "slot": "Hand"
+        "slot": "Mão"
     },
     {
         "code": "02141",
         "name": "Horror Caçador",
         "subname": "Gerado pelo Vazio",
-        "text": "<b>Caçador. Retaliação.</b>\n<b>Forçado</b> – No início da fase dos inimigos: Revele uma ficha aleatória da bolsa de caos. Se a ficha revelada tiver um símbolo [skull], [cultist], [tablet], [elder_thing], ou [auto_fail], prepare Horror Caçador.\n<b>Forçado</b> – Quando Horror Caçador sair de jogo, coloque-o no vazio.",
+        "text": "Caçador. Retaliação.\n<b>Forçado</b> - No início da fase dos inimigos: Revele uma ficha aleatória da bolsa de caos. Se a ficha revelada tiver um símbolo [skull], [cultist], [tablet], [elder_thing], ou [auto_fail], prepare Horror Caçador.\n<b>Forçado</b> - Quando Horror Caçador sair de jogo, coloque-o no vazio.",
         "traits": "Monstro. Elite."
     },
     {
         "code": "02142",
         "name": "Surgido das Sombras",
-        "text": "Surgido das Sombras permanece anexado a Horror Caçador se ele entrar no vazio.\nHorror Caçador Recebe +1 de luta, +1 de vida e +1 de evasão para cada recurso em Surgido das Sombras. Se houver pelo menos 3 recursos em Surgido das Sombras, Horro Caçador também ganha Massivo.",
+        "text": "Surgido das Sombras permanece anexado a Horror Caçador se ele entrar no vazio.\nHorror Caçador recebe +1 de luta, +1 de vida e +1 de evasão para cada recurso em Surgido das Sombras. Se houver pelo menos 3 recursos em Surgido das Sombras, Horror Caçador também ganha Massivo.",
         "traits": "Poder."
     },
     {
         "code": "02143",
-        "flavor": "... criaturas viperinas, com cabeças curiosamente distorcidas, com apêndices de garras grotescamente enlargecidos...\n–H.P. Lovecraft e August Derleth, The Lurker at the Threshold",
+        "flavor": "... criaturas viperinas, com cabeças curiosamente distorcidas, com apêndices de garras grotescamente enlargecidos...\n-H.P. Lovecraft e August Derleth, The Lurker at the Threshold",
         "name": "Espreitado na Escuridão",
-        "text": "<b>Revelação</b> – Se Horror Caçador estiver em jogo, ele prepara, engaja com você e ataca cada investigador em seu local. Caso contrário, Espreitado na Escuridão ganha ímpeto.",
+        "text": "<b>Revelação</b> - Se Horror Caçador estiver em jogo, ele prepara, engaja com você e ataca cada investigador em seu local. Caso contrário, Espreitado na Escuridão ganha ímpeto.",
         "traits": "Tática."
     },
     {
         "code": "02144",
         "name": "Passagem Rumo ao Véu",
-        "text": "<b>Revelação</b> – Teste [willpower] (3). Este teste tem +2 de dificuldade se <b>Horror Caçador</b> estiver em seu local. Se você falhar, você deve escolher uma dessas opções: descarte as 5 cartas do topo do seu baralho, ou sofra 1 de dano direto e cause 1 de dano direto a cada um de seus ativos <b>Aliado</b>.",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Este teste tem +2 de dificuldade se Horror Caçador estiver em seu local. Se você falhar, você deve escolher uma dessas opções: descarte as 5 cartas do topo do seu baralho, ou sofra 1 de dano direto e cause 1 de dano a cada um de seus ativos [[Aliado]].",
         "traits": "Poder."
     },
     {
@@ -237,6 +226,6 @@
     {
         "code": "02146",
         "name": "Deslizando Atrás de Você",
-        "text": "<b>Revelação</b> – Se Horror Caçador estiver em jogo, adicione 1 perdição a ele. Se Horror Caçador não estiver em jogo, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em seu local, engajado com você. Embaralhe o baralho de encontros."
+        "text": "<b>Revelação</b> - Se Horror Caçador estiver em jogo, adicione 1 perdição a ele. Se Horror Caçador não estiver em jogo, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador. Ele surge em seu local, engajado com você. Embaralhe o baralho de encontros."
     }
 ]

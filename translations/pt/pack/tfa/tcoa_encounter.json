@@ -2,17 +2,17 @@
     {
         "code": "04237",
         "name": "A Cidade dos Arquivos",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3 em vez disso se você tiver 5 ou mais cartas na mão).\n[cultist] ou [elder_thing]: -2. Se você falhar, coloque 1 de suas pistas no seu local.\n[tablet]: -3. Se você falhar, descarte 1 carta aleatoriamente da sua mão.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (se você tiver 5 ou mais cartas na mão, você falha automaticamente em vez disso).\n[cultist] ou [elder_thing]: -2. Coloque 1 de suas pistas no seu local.\n[tablet]: -3. Para cada ponto que você falhar, descarte 1 carta aleatoriamente da sua mão."
+        "text": "Fácil / Médio\n[skull]: -1 (-3 em vez disso se você tiver 5 ou mais cartas na mão).\n[cultist] ou [elder_thing]: -2. Se você falhar, coloque 1 de suas pistas no seu local.\n[tablet]: -3. Se você falhar, descarte 1 carta aleatoriamente da sua mão.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (se você tiver 5 ou mais cartas na mão, você falha automaticamente em vez disso).\n[cultist] ou [elder_thing]: -2. Coloque 1 de suas pistas no seu local.\n[tablet]: -3. Para cada ponto que você falhar, descarte 1 carta aleatoriamente da sua mão."
     },
     {
         "code": "04238",
         "flavor": "De alguma forma, você acordou em uma cidade futurista, habitada por estranhas criaturas alienígenas além da sua imaginação. Você deve explorar este lugar esquisito se quiser encontrar uma saída, mas seu novo corpo é difícil de se acostumar.",
         "name": "Cidade da Grande Raça",
-        "text": "Os investigadores não podem colocar ativos de <b>Item</b> em jogo (incluindo fraquezas de <b>Item</b>).",
+        "text": "Os investigadores não podem colocar ativos de [[Item]] em jogo (incluindo fraquezas de [[Item]]).",
         "back_name": "O Replicador",
-        "back_flavor": "Ao atravessar esses estranhos corredores, você chega a uma câmara que ainda não havia notado. Ela está cheia de bugigangas e itens de todos os tipos de várias civilizações. Muitos deles correspondem às descrições que você deu aos habitantes da cidade — descrições do equipamento que você tinha consigo quando encontrou as criaturas pela primeira vez. Eles teriam de alguma forma replicado os objetos que você levava? Você pega o que consegue e continua a explorar.",
-        "back_text": "Cada investigador procura até 2 ativos de <b>Item</b> nas 9 cartas do topo do próprio baralho e os compra. Embaralhe cada baralho. (Observação: Os investigadores agora podem colocar ativos de <b>Item</b> em jogo.)\nEmbaralhe a pilha de descarte de encontros no baralho de encontros.\nSe O Custódio estiver em jogo e não estiver sob o controle de um investigador, mova-o para o local com mais pistas."
+        "back_flavor": "Ao atravessar esses estranhos corredores, você chega a uma câmara que ainda não havia notado. Ela está cheia de bugigangas e itens de todos os tipos de várias civilizações. Muitos deles correspondem às descrições que você deu aos habitantes da cidade - descrições do equipamento que você tinha consigo quando encontrou as criaturas pela primeira vez. Eles teriam de alguma forma replicado os objetos que você levava? Você pega o que consegue e continua a explorar.",
+        "back_text": "Cada investigador procura até 2 ativos de [[Item]] nas 9 cartas do topo do próprio baralho e os compra. Embaralhe cada baralho procurado. <i>(Observação: Os investigadores agora podem colocar ativos de [[Item]] em jogo.)</i>\nEmbaralhe a pilha de descarte de encontros no baralho de encontros.\nSe O Custódio estiver em jogo e não estiver sob o controle de um investigador, mova-o para o local com mais pistas."
     },
     {
         "code": "04239",
@@ -20,11 +20,11 @@
         "name": "Memórias Perdidas",
         "text": "O tamanho máximo da mão de cada investigador é reduzido em 2.",
         "back_name": "Lembrança Final",
-        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\nSe O Custódio estiver em jogo e não estiver sob o controle de um investigador, mova-o para o local com mais pistas.\n<hr><b>Verifique seus suprimentos. Se um investigador tiver um pingente, esse investigador lê o seguinte:</b>\n<blockquote>Quanto mais tempo você passa na cidade alienígena, mais as suas memórias do passado desaparecem. Então, uma fagulha de esperança retorna a você, e você se lembra de um objeto que carregava consigo, um que lhe trouxe conforto nos momentos difíceis. Você procura entre os objetos que os Yithianos replicaram das suas descrições, e lá você o encontra: um pingente em uma corrente de prata. Ao segurá-lo, sua verdadeira identidade volta à tona.</blockquote>\nCada investigador com um pingente compra 2 cartas. Pelo resto do cenário, cada investigador com um pingente ignora qualquer efeito que reduziria o tamanho máximo da própria mão."
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\nSe O Custódio estiver em jogo e não estiver sob o controle de um investigador, mova-o para o local com mais pistas.\n<hr><b>Verifique seus suprimentos. Se um investigador tiver um pingente, esse investigador lê o seguinte:</b>\n<blockquote><i>Quanto mais tempo você passa na cidade alienígena, mais as suas memórias do passado desaparecem. Então, uma fagulha de esperança retorna a você, e você se lembra de um objeto que carregava consigo, um que lhe trouxe conforto nos momentos difíceis. Você procura entre os objetos que os Yithianos replicaram das suas descrições, e lá você o encontra: um pingente em uma corrente de prata. Ao segurá-lo, sua verdadeira identidade volta à tona.</i></blockquote>\nCada investigador com um pingente compra 2 cartas. Pelo resto do cenário, cada investigador com um pingente ignora qualquer efeito que reduziria o tamanho máximo da própria mão."
     },
     {
         "code": "04240",
-        "flavor": "Quanto tempo faz? Dias? Semanas?\n\n…Anos?",
+        "flavor": "Quanto tempo faz? Dias? Semanas?\n\n... Anos?",
         "name": "A Humanidade se Esvai",
         "text": "O tamanho máximo da mão de cada investigador é reduzido em 4.",
         "back_name": "Existência Alienígena",
@@ -38,8 +38,7 @@
         "text": "Cada cópia de Observador Yithiano ganha arredio.",
         "back_name": "Encontrando Seu Caminho",
         "back_flavor": "Você explora a área perto de sua câmara de entrevistas por algum tempo, aprendendo mais sobre esta cidade e seus habitantes. É um lugar de conhecimento e pesquisa, habitado por seres que se denominam a Grande Raça de Yith. De modo geral, os Yithianos permitem que você explore a cidade sem incomodá-lo, embora alguns deles sigam você e o observem com grande interesse. Passando por um dos corredores sinuosos da cidade, você encontra um painel preso à parede. É um dispositivo tecnológico que você não tem chances de compreender. Você para à frente dele, confuso, até que um de seus observadores se aproxima cuidadosamente. Ele estende um de seus apêndices com garra e manipula o painel de uma forma complicada. Para sua surpresa, a parede à sua frente desliza, se abrindo para revelar outra série de corredores. A criatura se move para o lado para que você passe.",
-        "back_text": "Coloque em jogo cada local separado (Grande Biblioteca, Laboratório da Grande Raça, Planetário Yithiano, Sala de Desconstrução e Torres de Pnakotus).\nEscolha aleatoriamente um desses lugares. Coloque o ativo separado O Custódio em jogo no local escolhido aleatoriamente.\n(Observação: Cada cópia de Observador Yithiano não tem mais arredio.)",
-        "subname": "Ato 1a"
+        "back_text": "Coloque em jogo cada local separado (Grande Biblioteca, Laboratório da Grande Raça, Planetário Yithiano, Sala de Desconstrução e Torres de Pnakotus).\nEscolha aleatoriamente um desses lugares. Coloque o ativo separado O Custódio em jogo no local escolhido aleatoriamente.\n<i>(Observação: Cada cópia de Observador Yithiano não tem mais arredio.)</i>"
     },
     {
         "code": "04242",
@@ -47,35 +46,35 @@
         "name": "Acesso Restrito",
         "text": "<b>Objetivo</b> - Se três das condições abaixo forem verdadeiras, você deve avançar:\n- Um investigador \"encontrou o processo\".\n- Um investigador \"dissecou um órgão\".\n- Um investigador \"entrevistou um sujeito\".\n- Um investigador \"descobriu em que ano estamos\".\n- Um investigador \"ativou o dispositivo\".\n- Um investigador controla O Custódio.",
         "back_name": "O Processo",
-        "back_flavor": "Você acredita ter descoberto o processo usado pelos Yithianos para transportá-lo para cá. Mas é difícil aceitar a verdade. Seu corpo nunca foi trazido para este lugar. Sua mente foi transferida para o corpo de uma dessas criaturas. Em algum outro lugar — em algum outro tempo — uma das odiosas criaturas está habitando o seu corpo.",
+        "back_flavor": "Você acredita ter descoberto o processo usado pelos Yithianos para transportá-lo para cá. Mas é difícil aceitar a verdade. Seu corpo nunca foi trazido para este lugar. Sua mente foi transferida para o corpo de uma dessas criaturas. Em algum outro lugar - em algum outro tempo - uma das odiosas criaturas está habitando o seu corpo.",
         "back_text": "Você não precisa mais realizar nenhuma das seguintes tarefas. No entanto, quanto mais você tiver realizado no momento em que o cenário acabar, mais fácil será a transição para seu corpo humano, e menor a chance de o processo falhar ou ter efeitos adversos. <b>Tome cuidado...</b>\nColoque este ato no painel de vitórias com este lado para cima, como lembrete.\n- Um investigador \"encontrou o processo\".\n- Um investigador \"dissecou um órgão\".\n- Um investigador \"entrevistou um sujeito\".\n- Um investigador \"descobriu em que ano estamos\".\n- Um investigador \"ativou o dispositivo\".\n- Um investigador controla O Custódio."
     },
     {
         "code": "04243",
         "flavor": "Você reuniu o conhecimento necessário para recuperar seu corpo, mas antes de iniciar o processo, você deve expandir sua mente.",
         "name": "Repossessão",
-        "text": "Cada Observador Yithiano ganha <b>caçador</b>.\n[action] Gaste 1 pista: <b>Compre.</b> Compre 2 cartas em vez de 1. Se sua mão exceder seu tamanho máximo de mão, compre 1 carta adicional.\n<b>Objetivo</b> - Se cada investigador sobrevivente tiver 10 ou mais cartas na mão, avance imediatamente. <i>(Cuidado — lembre-se de completar o máximo que puder das tarefas listadas no ato 2b.)</i>",
+        "text": "Cada Observador Yithiano ganha caçador.\n[action] Gaste 1 pista: <b>Compre.</b> Compre 2 cartas em vez de 1. Se sua mão exceder seu tamanho máximo de mão, compre 1 carta adicional.\n<b>Objetivo</b> - Se cada investigador sobrevivente tiver 10 ou mais cartas na mão, avance imediatamente. <i>(Cuidado - lembre-se de completar o máximo que puder das tarefas listadas no ato 2b.)</i>",
         "back_name": "De Volta para o Futuro",
         "back_flavor": "A máquina zumbe com uma vibração intensa. Levou muitas horas para construí-la, e você teve que fazê-lo em segredo, usando o conhecimento que reuniu de várias áreas da cidade. É um estranho dispositivo de alavancas, rodas e vidro, do tamanho de um pequeno armário. Um espelho circular no centro projeta seu reflexo alienígena olhando para você.\nVocê ativa o dispositivo, e sente um puxão em sua psique, esticando sua consciência através do éter do espaço e do tempo. As memórias retornam como uma enxurrada.",
-        "back_text": "(→R1)"
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "04244",
         "name": "Corpo de um Yithiano",
         "subname": "Prisioneiro em Outra Forma",
-        "text": "Cada um de seus ativos de <b>Aliado</b> ganha a propriedade <b>Yithiano</b>.\n[reaction] Após você comprometer uma carta em um teste de perícia que você está realizando: Dobre os ícones de perícia nessa carta. (Limite de uma vez por teste.)\n[elder_sign] efeito: +2. Compre 1 carta.",
+        "text": "Cada um de seus ativos de [[Aliado]] ganha a propriedade [[Yithiano]].\n[reaction] Após você comprometer uma carta em um teste de perícia que você está realizando: Dobre os ícones de perícia nessa carta. (Limite de uma vez por teste.)\n[elder_sign] efeito: +2. Compre 1 carta.",
         "traits": "Monstro. Yithiano.",
-        "back_flavor": "Então a mórbida tentação de olhar para mim tornou-se cada vez maior, até que uma noite eu não pude resistir. A primeira vista, meu olhar para baixo não revelou absolutamente nada. No momento seguinte percebi que isso era porque minha cabeça estava na ponta de um pescoço flexível de enorme comprimento. Retraindo esse pescoço e olhando atentamente para baixo, eu vi a massa escamosa, rugosa, iridescente de um vasto cone de três metros de altura e três metros de largura na base. Foi aí que acordei metade de Arkham com meus gritos enquanto mergulhava loucamente do abismo do sono.\n- H. P. Lovecraft, A Sombra Vinda do Tempo",
+        "back_flavor": "Então a mórbida tentação de olhar para mim mesmo tornou-se cada vez maior, até que uma noite eu não pude resistir. À primeira vista, meu olhar para baixo não revelou absolutamente nada. No momento seguinte percebi que isso era porque minha cabeça estava na ponta de um pescoço flexível de enorme comprimento. Retraindo esse pescoço e olhando atentamente para baixo, eu vi a massa escamosa, rugosa, iridescente de um vasto cone de três metros de altura e três metros de largura na base. Foi aí que acordei metade de Arkham com meus gritos enquanto mergulhava loucamente do abismo do sono. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
         "back_text": "<b>Tamanho do Baralho:</b> O que costumava ser, quando você era humano.\n<b>Opções de Construção de Baralho:</b> Yithianos não podem construir baralhos.\n<b>Requisitos de Construção de Baralho</b> (não contam para o tamanho do baralho): Você se lembra...?"
     },
     {
         "code": "04245",
-        "flavor": "Havia colossais janelas redondas e imensas portas em arco, e pedestais ou mesas tão altas quanto uma sala comum.\n– H. P. Lovecraft, A Sombra Vinda do Tempo",
+        "flavor": "Havia colossais janelas redondas e imensas portas em arco, e pedestais ou mesas tão altas quanto uma sala comum. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
         "name": "Sala de Entrevistas",
         "subname": "Câmara de Chegada",
-        "text": "[reaction] Após você começar seu turno neste local, se houver um inimigo <b>Yithiano</b> neste local: Compre 1 carta.",
+        "text": "[reaction] Após você começar seu turno neste local, se houver um inimigo [[Yithiano]] neste local: Compre 1 carta.",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Enquanto isso, a mente deslocada, lançada à era e ao corpo do deslocador, seria cuidadosamente guardada. Ela seria impedida de ferir o corpo que ocupava e seria drenada de todo seu conhecimento por interrogadores treinados.\n– H. P. Lovecraft, A Sombra Vinda do Tempo"
+        "back_flavor": "Enquanto isso, a mente deslocada, lançada à era e ao corpo do deslocador, seria cuidadosamente guardada. Ela seria impedida de ferir o corpo que ocupava e seria drenada de todo seu conhecimento por interrogadores treinados. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04246",
@@ -83,8 +82,7 @@
         "subname": "Câmara de Imobilização",
         "text": "[action]: <b>Negociata.</b> Teste [intellect] (4) ou [combat] (4) para interrogar a mente prisioneira imobilizada aqui. Se você tiver sucesso, lembre-se de que você \"entrevistou um sujeito\". Se você falhar, sofra 2 de horror.",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Enquanto isso, a mente deslocada, lançada à era e ao corpo do deslocador, seria cuidadosamente guardada. Ela seria impedida de ferir o corpo que ocupava e seria drenada de todo seu conhecimento por interrogadores treinados.\n- H. P. Lovecraft, A Sombra Vinda do Tempo",
-        "back_traits": "Remoto. Pnakotus."
+        "back_flavor": "Enquanto isso, a mente deslocada, lançada à era e ao corpo do deslocador, seria cuidadosamente guardada. Ela seria impedida de ferir o corpo que ocupava e seria drenada de todo seu conhecimento por interrogadores treinados. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04247",
@@ -93,65 +91,62 @@
         "subname": "Câmara Cheia de Icor",
         "text": "<b>Forçado</b> - Após você entrar neste local: Teste [willpower] (3). Sofra 1 de horror para cada ponto que você falhar.",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Enquanto isso, a mente deslocada, lançada à era e ao corpo do deslocador, seria cuidadosamente guardada. Ela seria impedida de ferir o corpo que ocupava e seria drenada de todo seu conhecimento por interrogadores treinados.\n- H. P. Lovecraft, A Sombra Vinda do Tempo",
-        "back_traits": "Remoto. Pnakotus."
+        "back_flavor": "Enquanto isso, a mente deslocada, lançada à era e ao corpo do deslocador, seria cuidadosamente guardada. Ela seria impedida de ferir o corpo que ocupava e seria drenada de todo seu conhecimento por interrogadores treinados. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04248",
-        "flavor": "Later I had visions of sweeping through Cyclopean corridors of stone, and up and down gigantic inclined planes of the same monstrous masonry. - H. P. Lovecraft, <u>The Shadow out of Time</u>",
-        "name": "Halls of Pnakotus",
-        "subname": "Northern Corridors",
-        "text": "[free] During your turn, choose and discard a card from your hand: Move to another copy of Halls of Pnakotus. (Limit once per turn.)",
-        "traits": "Ancient. Pnakotus.",
-        "back_flavor": "At this point, it appeared, the desert’s sands lay directly upon a floor of some titan structure of earth’s youth - how preserved through aeons of geologic convulsion I could not then and cannot now even attempt to guess. - H. P. Lovecraft, <u>The Shadow out of Time</u>"
+        "flavor": "Mais tarde eu tive visões de passar por corredores ciclópicos de pedra e de subir e descer por gigantescos planos inclinados da mesma monstruosa alvenaria. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
+        "name": "Salões de Pnakotus",
+        "subname": "Corredores ao Norte",
+        "text": "[fast] Durante seu turno, escolha e descarte uma carta da sua mão: Mova-se para outra cópia de Salões de Pnakotus. (Limite de uma vez por turno.)",
+        "traits": "Remoto. Pnakotus.",
+        "back_flavor": "Nesse ponto, aparentemente, as areias do deserto jaziam diretamente acima de um piso de alguma estrutura titânica de quando a Terra era jovem - como ela ficou preservada ao longo de éons de convulsões geológicas, eu não soube e mesmo agora nem tento adivinhar. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04249",
-        "flavor": "Later I had visions of sweeping through Cyclopean corridors of stone, and up and down gigantic inclined planes of the same monstrous masonry. - H. P. Lovecraft, <u>The Shadow out of Time</u>",
-        "name": "Halls of Pnakotus",
-        "subname": "Eastern Corridors",
-        "text": "[free] During your turn, choose and discard a card from your hand: Move to another copy of Halls of Pnakotus. (Limit once per turn.)",
-        "traits": "Ancient. Pnakotus.",
-        "back_flavor": "At this point, it appeared, the desert’s sands lay directly upon a floor of some titan structure of earth’s youth - how preserved through aeons of geologic convulsion I could not then and cannot now even attempt to guess. - H. P. Lovecraft, <u>The Shadow out of Time</u>"
+        "flavor": "Mais tarde eu tive visões de passar por corredores ciclópicos de pedra e de subir e descer por gigantescos planos inclinados da mesma monstruosa alvenaria. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
+        "name": "Salões de Pnakotus",
+        "subname": "Corredores ao Leste",
+        "text": "[fast] Durante seu turno, escolha e descarte uma carta da sua mão: Mova-se para outra cópia de Salões de Pnakotus. (Limite de uma vez por turno.)",
+        "traits": "Remoto. Pnakotus.",
+        "back_flavor": "Nesse ponto, aparentemente, as areias do deserto jaziam diretamente acima de um piso de alguma estrutura titânica de quando a Terra era jovem - como ela ficou preservada ao longo de éons de convulsões geológicas, eu não soube e mesmo agora nem tento adivinhar. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04250",
-        "flavor": "Later I had visions of sweeping through Cyclopean corridors of stone, and up and down gigantic inclined planes of the same monstrous masonry. - H. P. Lovecraft, <u>The Shadow out of Time</u>",
-        "name": "Halls of Pnakotus",
-        "subname": "Western Corridors",
-        "text": "[free] During your turn, choose and discard a card from your hand: Move to another copy of Halls of Pnakotus. (Limit once per turn.)",
-        "traits": "Ancient. Pnakotus.",
-        "back_flavor": "At this point, it appeared, the desert’s sands lay directly upon a floor of some titan structure of earth’s youth - how preserved through aeons of geologic convulsion I could not then and cannot now even attempt to guess. - H. P. Lovecraft, <u>The Shadow out of Time</u>"
+        "flavor": "Mais tarde eu tive visões de passar por corredores ciclópicos de pedra e de subir e descer por gigantescos planos inclinados da mesma monstruosa alvenaria. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
+        "name": "Salões de Pnakotus",
+        "subname": "Corredores ao Oeste",
+        "text": "[fast] Durante seu turno, escolha e descarte uma carta da sua mão: Mova-se para outra cópia de Salões de Pnakotus. (Limite de uma vez por turno.)",
+        "traits": "Remoto. Pnakotus.",
+        "back_flavor": "Nesse ponto, aparentemente, as areias do deserto jaziam diretamente acima de um piso de alguma estrutura titânica de quando a Terra era jovem - como ela ficou preservada ao longo de éons de convulsões geológicas, eu não soube e mesmo agora nem tento adivinhar. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04251",
         "name": "Grande Biblioteca",
-        "text": "[action] Gaste 1 [per_investigator] pistas: Teste [intellect] (3) para decifrar a informação que você encontrou. Se você tiver sucesso, lembre-se de que você “encontrou o processo”.\n<b>Forçado</b> - Ao final da rodada, se houver menos de 4 pistas na Grande Biblioteca: Adicione pistas à Grande Biblioteca até que haja 4 pistas nela.",
+        "text": "[action] Gaste 1 [per_investigator] pistas: Teste [intellect] (3) para decifrar a informação que você encontrou. Se você tiver sucesso, lembre-se de que você \"encontrou o processo\".\n<b>Forçado</b> - Ao final da rodada, se houver menos de 4 pistas na Grande Biblioteca: Adicione pistas à Grande Biblioteca até que haja 4 pistas nela.",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Em suas vastas bibliotecas havia volumes de textos e imagens contendo todas as memórias da Terra — histórias e descrições de cada espécie que já havia existido ou viria a existir, com registros completos de suas artes, suas realizações, suas línguas e psicologias.\n- H. P. Lovecraft, A Sombra Vinda do Tempo"
+        "back_flavor": "Em suas vastas bibliotecas havia volumes de textos e imagens contendo todas as memórias da Terra - histórias e descrições de cada espécie que já havia existido ou viria a existir, com registros completos de suas artes, suas realizações, suas línguas e psicologias. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04252",
         "name": "Planetário Yithiano",
         "text": "[action][action] Se não houver pistas no Planetário Yithiano: Lembre-se de que você \"descobriu em que ano estamos\".\nEnquanto você estiver no Planetário Yithiano, aumente em 2 o tamanho máximo da sua mão.",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Eu parecia falar, em um estranho idioma de estalos de garra, com intelectos exilados de todas as partes do sistema solar. Havia uma mente do planeta que conhecemos como Vênus, que viveria épocas incalculáveis por vir, e outra de uma lua externa de Júpiter, seis milhões de anos no passado.\n– H. P. Lovecraft, A Sombra Vinda do Tempo",
-        "back_traits": "Remoto. Pnakotus."
+        "back_flavor": "Eu parecia falar, em um estranho idioma de estalos de garra, com intelectos exilados de todas as partes do sistema solar. Havia uma mente do planeta que conhecemos como Vênus, que viveria épocas incalculáveis por vir, e outra de uma lua externa de Júpiter, seis milhões de anos no passado. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04253",
         "name": "Laboratório da Grande Raça",
-        "text": "[action] Se não houver pistas no Laboratório da Grande Raça: Teste [agility] (3) para manipular os controles do dispositivo tecnológico próximo. Se você tiver sucesso, lembre-se de que você “ativou o dispositivo”. Se você falhar, coloque 1 pista no Laboratório da Grande Raça (da reserva de fichas).",
+        "text": "[action] Se não houver pistas no Laboratório da Grande Raça: Teste [agility] (3) para manipular os controles do dispositivo tecnológico próximo. Se você tiver sucesso, lembre-se de que você \"ativou o dispositivo\". Se você falhar, coloque 1 pista no Laboratório da Grande Raça <i>(da reserva de fichas)</i>.",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Ela havia aprendido tudo que era sabido ou viria a ser sabido na Terra, por meio do poder de suas mentes mais aguçadas de se projetar no passado e no futuro, mesmo através de golfos de milhões de anos, e estudar o conhecimento de cada era.\n– H. P. Lovecraft, A Sombra Vinda do Tempo",
-        "back_traits": "Remoto. Pnakotus."
+        "back_flavor": "Ela havia aprendido tudo que era sabido ou viria a ser sabido na Terra, por meio do poder de suas mentes mais aguçadas de se projetar no passado e no futuro, mesmo através de golfos de milhões de anos, e estudar o conhecimento de cada era. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04254",
         "name": "Sala de Desconstrução",
-        "text": "[action]: Teste [combat] (4) para tentar recuperar um órgão valioso de um dos cadáveres alienígenas. Esse teste recebe +1 de dificuldade para cada pista na Sala de Desconstrução. Se você tiver sucesso, lembre-se de que você “dissecou um órgão”.",
+        "text": "[action]: Teste [combat] (4) para tentar recuperar um órgão valioso de um dos cadáveres alienígenas. Esse teste recebe +1 de dificuldade para cada pista na Sala de Desconstrução. Se você tiver sucesso, lembre-se de que você \"dissecou um órgão\".",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Eles eram apenas parcialmente materiais — da maneira como compreendemos a matéria — e seus tipos de consciência e meios de percepção eram inteiramente diferentes daqueles dos organismos terrestres.\n– H. P. Lovecraft, A Sombra Vinda do Tempo"
+        "back_flavor": "Eles eram apenas parcialmente materiais - da maneira como compreendemos a matéria - e seus tipos de consciência e meios de percepção eram inteiramente diferentes daqueles dos organismos terrestres. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04255",
@@ -159,7 +154,7 @@
         "name": "Torres de Pnakotus",
         "text": "[action]: Descarte qualquer quantidade de cartas da sua mão. Embaralhe sua pilha de descarte no seu baralho e compre uma quantidade de cartas igual a 1 mais a quantidade de cartas que você descartou. (Limite de uma vez por turno.)",
         "traits": "Remoto. Pnakotus.",
-        "back_flavor": "Em certos lugares, contemplei enormes torres cilíndricas escuras, que se erguiam muito acima de todas as outras estruturas.\n– H. P. Lovecraft, A Sombra Vinda do Tempo"
+        "back_flavor": "Em certos lugares, contemplei enormes torres cilíndricas escuras, que se erguiam muito acima de todas as outras estruturas. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>"
     },
     {
         "code": "04256",
@@ -171,7 +166,7 @@
     {
         "code": "04257",
         "name": "Guardião da Grande Biblioteca",
-        "text": "<b>Surgir</b> – Grande Biblioteca.\nAlerta. Arredio.\nSe um investigador \"encontrou o processo\" ou \"descobriu em que ano estamos\", Guardião da Grande Biblioteca perde arredio e ganha caçador.",
+        "text": "<b>Surgir</b> - Grande Biblioteca.\nAlerta. Arredio.\nSe um investigador \"encontrou o processo\" ou \"descobriu em que ano estamos\", Guardião da Grande Biblioteca perde arredio e ganha caçador.",
         "traits": "Monstro. Yithiano."
     },
     {
@@ -189,18 +184,18 @@
     {
         "code": "04260",
         "name": "Presença Yithiana",
-        "text": "<b>Revelação</b> – Coloque Presença Yithiana em jogo na sua área de ameaças.\nSe houver um inimigo <i>Yithiano</i> no seu local, você não pode investigar esse local ou ativar habilidades [action] em cartas de encontro <i>(incluindo esta carta)</i>.\n[action] Escolha e descarte 2 cartas da sua mão: Descarte Presença Yithiana.",
+        "text": "<b>Revelação</b> - Coloque Presença Yithiana em jogo na sua área de ameaças.\nSe houver um inimigo [[Yithiano]] no seu local, você não pode investigar esse local ou ativar habilidades [action] em cartas de encontro <i>(incluindo esta carta).</i>\n[action] Escolha e descarte 2 cartas da sua mão: Descarte Presença Yithiana.",
         "traits": "Poder. Terror."
     },
     {
         "code": "04261",
         "name": "Interrogatórios Cruéis",
-        "text": "<b>Revelação</b> – Coloque Interrogatórios Cruéis em jogo na sua área de ameaças. Se um investigador “entrevistou um sujeito”, sofra 1 de horror e Interrogatórios Cruéis ganha ímpeto.\nVocê não pode realizar ações de compra.\n[action]: Teste [willpower] (2). Se você tiver sucesso, descarte Interrogatórios Cruéis.",
+        "text": "<b>Revelação</b> - Coloque Interrogatórios Cruéis em jogo na sua área de ameaças. Se um investigador \"entrevistou um sujeito\", sofra 1 de horror e Interrogatórios Cruéis ganha ímpeto.\nVocê não pode realizar ações de compra.\n[action]: Teste [willpower] (2). Se você tiver sucesso, descarte Interrogatórios Cruéis.",
         "traits": "Ferimento. Terror."
     },
     {
         "code": "04262",
-        "flavor": "Todas as memórias que podiam ser erradicadas foram erradicadas, de modo que, na maioria dos casos, apenas um vazio encoberto por sonhos se estendia até o momento da primeira troca.\n- H. P. Lovecraft, A Sombra Vinda do Tempo",
+        "flavor": "Todas as memórias que podiam ser erradicadas foram erradicadas, de modo que, na maioria dos casos, apenas um vazio encoberto por sonhos se estendia até o momento da primeira troca. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
         "name": "Humanidade Perdida",
         "text": "<b>Revelação</b> - Teste [willpower] (5). Para cada ponto que você falhar, remova do jogo a carta do topo do seu baralho. Se houver menos de 10 cartas no total na sua mão, baralho e pilha de descarte, você enlouquece.",
         "traits": "Terror."
@@ -214,7 +209,7 @@
     },
     {
         "code": "04264",
-        "flavor": "Minha cabeça doía, e eu tinha uma curiosa sensação — inteiramente nova para mim — de que alguém estava tentando se apossar de meus pensamentos.\n- H. P. Lovecraft, A Sombra Vinda do Tempo",
+        "flavor": "Minha cabeça doía, e eu tinha uma curiosa sensação - inteiramente nova para mim - de que alguém estava tentando se apossar de meus pensamentos. - H. P. Lovecraft, <i>A Sombra Vinda do Tempo</i>",
         "name": "Experiência Extracorpórea",
         "text": "<b>Revelação</b> - Embaralhe cada carta da sua mão no seu baralho e compre a mesma quantidade de cartas. Embaralhe Experiência Extracorpórea no seu baralho.",
         "traits": "Loucura. Paradoxo."

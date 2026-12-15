@@ -2,62 +2,60 @@
     {
         "code": "03043",
         "name": "Fecham-se as Cortinas",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3, em vez disso, se você tiver 3 ou mais de horror sobre você).\n[cultist] [tablet] [elder_thing]: -4. Se o seu local tiver pelo menos 1 de horror sobre ele, sofra 1 de horror (da reserva de fichas). Se não houver horror sobre o seu local, em vez disso, coloque 1 de horror sobre ele.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X, onde X é a quantidade de horror sobre você. (Se você não tiver horror sobre você, X é 1.)\n[cultist] [tablet] [elder_thing]: -5. Se o seu local tiver pelo menos 1 de horror sobre ele, sofra 1 de horror (da reserva de fichas). Se não houver horror sobre o seu local, em vez disso, coloque 1 de horror sobre ele."
+        "text": "Fácil / Médio\n[skull]: -1 (-3, em vez disso, se você tiver 3 ou mais de horror sobre você).\n[cultist] [tablet] [elder_thing]: -4. Se o seu local tiver pelo menos 1 de horror sobre ele, sofra 1 de horror <i>(da reserva de fichas)</i>. Se não houver horror sobre o seu local, em vez disso, coloque 1 de horror sobre ele.",
+        "back_text": "Difícil / Experiente\n[skull]: -X, onde X é a quantidade de horror sobre você. (Se você não tiver horror sobre você, X é 1.)\n[cultist] [tablet] [elder_thing]: -5. Se o seu local tiver pelo menos 1 de horror sobre ele, sofra 1 de horror <i>(da reserva de fichas)</i>. Se não houver horror sobre o seu local, em vez disso, coloque 1 de horror sobre ele."
     },
     {
         "code": "03044",
-        "flavor": "The theatre is eerily silent. The old wooden floor creaks beneath your feet, and a light rain gently patters on the roof as you explore the auditorium. There are more rotting corpses among the seats, and the rest of the crowd has vanished…",
-        "name": "The Third Act",
-        "back_name": "The Emissary's Message",
-        "back_flavor": "Abruptly, the malformed body of an unnatural nightmare slams onto the stage, its slithering tendrils reaching into the aisles. It opens its maw and lets out a shrill, piercing song. The melody is uncanny; the notes sear into your mind. Pain pounds in your forehead, and blood runs from your ears.",
-        "back_text": "Search all set-aside cards and the victory display for the Royal Emissary enemy, and spawn it in the Theatre."
+        "flavor": "O teatro é de um silêncio assustador. O velho piso de madeira estala abaixo de seus pés e uma chuva leve gentilmente tamborila sobre o teto enquanto vocês exploram o auditório. Há mais cadáveres entre os assentos, e o resto da plateia desapareceu...",
+        "name": "O Terceiro Ato",
+        "back_name": "A Mensagem do Emissário",
+        "back_flavor": "Abruptamente, o corpo deformado de um pesadelo sobrenatural se choca contra o palco, seus tentáculos espasmódicos avançam entre as fileiras de cadeiras. A coisa abre a bocarra e emite uma canção estridente e penetrante. A melodia é sem igual; as notas atravessam a mente de vocês. Uma dor martela a testa de vocês, e sangue escorre de suas orelhas.",
+        "back_text": "Procure o inimigo Emissário Real em todas as cartas previamente separadas e no painel de vitórias, faça-o surgir no Teatro."
     },
     {
         "code": "03045",
-        "flavor": "The creature’s song echoes relentlessly throughout the halls of the theatre. The melody repeats again and again, yet somehow, never the same note twice.",
+        "flavor": "A canção da criatura ecoa impiedosamente através dos salões do teatro. A melodia repete várias vezes seguidas e, ainda assim, nunca toca a mesma nota duas vezes.",
         "name": "Pedindo Bis",
-        "text": "<i>A canção da criatura ecoa impiedosamente através dos salões do teatro. A melodia repele várias vezes seguidas e, ainda assim, nunca toca a mesma nota duas vezes.</i>\n\n<b>Forçado</b> - Após Emissário Real ser adicionado ao painel de vitórias: Remova todas as perdições de jogo e reinicie o baralho de agendas para a agenda 1a. Então coloque 3 perdições nessa agenda.",
+        "text": "<b>Forçado</b> - Após Emissário Real ser adicionado ao painel de vitórias: Remova todas as perdições de jogo e reinicie o baralho de agendas para a agenda 1a. Então coloque 3 perdições nessa agenda.",
         "back_name": "\"Saiam Agora\"",
-        "back_flavor": "The song grows louder and louder, until it drowns out all of your thoughts. You collapse to the floor and cover your ears, but try as you might, you cannot muffle the intensity of the creature's awful voice. The whole world threatens to close around you, until at last you hear a discordant phrase throughout the melody: \"EXIT NOW.\"",
-        "back_text": "A canção vai ficando cada vez mais alta, até que afoga todos os seus pensamentos. Vocês caem no chão e cobrem as orelhas, mas, não importa o que façam, não conseguem abafar a intensidade da voz terrível da criatura. O mundo inteiro ameaça se fechar à sua volta, até que, por fim, vocês escutam uma voz discordante através da melodia: \"SALAM AGORA.\"\n\nCada investigador sofre 100 de horror <i>(não pode ser impedido)</i>."
+        "back_flavor": "A canção vai ficando cada vez mais alta, até que afoga todos os seus pensamentos. Vocês caem no chão e cobrem as orelhas, mas, não importa o que façam, não conseguem abafar a intensidade da voz terrível da criatura. O mundo inteiro ameaça se fechar à sua volta, até que, por fim, vocês escutam uma voz discordante através da melodia: \"SAIAM AGORA.\"",
+        "back_text": "Cada investigador sofre 100 de horror <i>(não pode ser impedido)</i>."
     },
     {
         "code": "03046",
-        "flavor": "You pinch yourself to see if you are dreaming, and sure enough, your skin stings and reddens. You take a few deep breaths and try to think rationally. Whatever is going on, you must explore the theatre to learn the truth of the matter.",
-        "name": "Awakening",
-        "back_name": "His Final Bow",
-        "back_flavor": "A shadow creeps along the wall beside you, and your heart leaps into your throat. You turn, and a figure flits away just out of sight. Either your mind is playing tricks on you, or someone else is in the theatre.\nYou follow the direction of the shadow, rounding a nearby corner. At the far end of the hall, he stands awaiting you: a man in an elegant black suit, his face covered by a pale mask. Though his attire has changed, you instantly recognize him as the actor who played the role of the Stranger - one of the characters from <u>The King in Yellow</u>. He turns and disappears through an open doorway, as if taunting you to follow.",
-        "back_text": "Choose one of the set-aside locations, at random. Put that location into play, and spawn the set-aside The Man in the Pallid Mask enemy at that location <i>(instead of his normal spawn location)</i>.\nAdvance to one of the 3 copies of act 2a, at random. Remove the other 2 copies of act 2a from the game without looking at them."
+        "flavor": "Você se belisca para ver se está sonhando e, dito e feito, sua pele arde e fica vermelha. Você respira fundo algumas vezes e tenta raciocinar direito. O que quer que esteja acontecendo, será necessário explorar o teatro para descobrir a verdade.",
+        "name": "Despertar",
+        "back_name": "A Saudação Final",
+        "back_flavor": "Uma sombra rasteja ao longo da parede ao lado de vocês, que sentem o coração bater na garganta. Vocês se viram, e a figura desaparece do campo de visão. Ou são suas mentes pregando peças em vocês, ou há mais alguém no teatro.\nVocês seguem a direção da sombra, dobrando um canto próximo. No fim do salão, ele aguarda por vocês: um homem vestindo um terno elegante, com o rosto coberto por uma máscara pálida. Embora as vestes tenham mudado, vocês imediatamente o reconhecem como o ator que fez o papel do Estranho - um dos personagens de <i>O Rei de Amarelo</i>. Ele se vira e desaparece através de uma porta aberta, como se os provocasse a segui-lo.",
+        "back_text": "Escolha aleatoriamente um dos locais previamente separados. Coloque esse local em jogo e faça surgir o inimigo O Homem da Máscara Pálida previamente separado nesse local <i>(em vez do local em que ele normalmente surgiria)</i>.\nAvance para uma das 3 cópias do ato 2a, aleatoriamente. Remova as outras 2 cópias do ato 2a do jogo, sem olhar para elas."
     },
     {
         "code": "03047a",
-        "flavor": "O misterioso Estranho de O Rei de Amarelo pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
+        "flavor": "O misterioso Estranho de <i>O Rei de Amarelo</i> pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
         "name": "O Estranho",
         "text": "<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
         "back_name": "Uma Cidade em Chamas",
-        "back_flavor": "As you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is everyone?\" you ask, but he does not respond. \"What is going on?\" He remains silent and steps back as you approach, until his back is against the corner of the room. You feel intense heat behind you, and you turn to see flames roaring throughout the auditorium. You turn back to the Stranger, but he is gone.",
-        "back_text": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. Vocês sentem um calor intenso vindo de trás e se viram para ver chamas rugindo através do auditório. Vocês se viram para o Estranho, mas ele desapareceu.\n\nEm vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 2 fichas [cultist] à bolsa de caos.\nColoque 1 de horror sobre o Teatro. Até o final do cenário, o horror nos locais representa as chamas se espalhando, e cada local com horror ganha: \"<b>Forced</b> - Após você entrar neste local ou terminar seu turno neste local: Teste [agility] (3). Se você falhar, sofra 1 de dano. (Limite de uma vez por rodada.)\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a.",
-        "subname": "Ato 2a"
+        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. Vocês sentem um calor intenso vindo de trás e se viram para ver chamas rugindo através do auditório. Vocês se viram para o Estranho, mas ele desapareceu.",
+        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 2 fichas [cultist] à bolsa de caos.\nColoque 1 de horror sobre o Teatro. Até o final do cenário, o horror nos locais representa as chamas se espalhando, e cada local com horror ganha: \"<b>Forçado</b> - Após você entrar neste local ou terminar seu turno neste local: Teste [agility] (3). Se você falhar, sofra 1 de dano. (Limite de uma vez por rodada.)\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
     },
     {
         "code": "03047b",
-        "flavor": "The mysterious Stranger from <u>The King in Yellow</u> might know something about what happened during the intermission. You must find and confront him if you are to discover the truth.",
+        "flavor": "O misterioso Estranho de <i>O Rei de Amarelo</i> pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
         "name": "O Estranho",
-        "text": "O misterioso Estranho de O Rei de Amarelo pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.\n\n<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
+        "text": "<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
         "back_name": "O Caminho é Meu",
-        "back_flavor": "As you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is everyone?\" you ask, but he does not respond. \"What is going on?\" He remains silent and steps back as you approach, until his back is against the corner of the room. Inexplicably, he continues to back away, and his body melds into the wall behind him. Erupting from where he stood is a growing mass of viscous ooze.",
-        "back_text": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. Inexplicavelmente, ele continua a andar para trás, e seu corpo se funde com a parede. De onde ele estava, começa a irromper uma massa cada vez maior de gosma viscosa.\n\nEm vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\n\nAdicione 2 fichas [tablet] à bolsa de caos.\n\nColoque 1 de horror no local de onde O Homem da Máscara Pálida foi movido. Até o final do cenário, o horror nos locais representa a gosma, que vai avançando, e cada local com horror ganha: \"<b>Forced</b> - Após você sair deste local: Teste [agility] (4). Se você falhar, sofra 1 de horror e 1 de dano.\"\n\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a.",
-        "subname": "Ato 2a"
+        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. Inexplicavelmente, ele continua a andar para trás, e seu corpo se funde com a parede. De onde ele estava, começa a irromper uma massa cada vez maior de gosma viscosa.",
+        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 2 fichas [tablet] à bolsa de caos.\nColoque 1 de horror no local de onde O Homem da Máscara Pálida foi movido. Até o final do cenário, o horror nos locais representa a gosma, que vai avançando, e cada local com horror ganha: \"<b>Forçado</b> - Após você sair deste local: Teste [agility] (4). Se você falhar, sofra 1 de horror e 1 de dano.\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
     },
     {
         "code": "03047c",
-        "flavor": "O misterioso Estranho de <u>O Rei de Amarelo</u> pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
+        "flavor": "O misterioso Estranho de <i>O Rei de Amarelo</i> pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
         "name": "O Estranho",
         "text": "<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
         "back_name": "As Margens do Hali",
-        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto.\nVocês se viram, assustados, quando as janelas se quebram, deixando um dilúvio de frias águas salgadas jorrar na sala. Vocês se viram para o Estranho, mas ele desapareceu.",
-        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 2 [elder_thing] à bolsa de caos.\nColoque 1 de horror em cada local <b>Privado</b>. Até o final do cenário, o horror nos locais representa a água subindo, e cada local com horror ganha: \"<b>Forçado</b> - Quando você for sair deste local: Teste [agility] (2). Se você falhar, sofra 1 de dano e cancele os efeitos do movimento. (Limite de uma vez por rodada.)\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
+        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. Vocês se viram, assustados, quando as janelas se quebram, deixando um dilúvio de frias águas salgadas jorrar na sala. Vocês se viram para o Estranho, mas ele desapareceu.",
+        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 2 fichas [elder_thing] à bolsa de caos.\nColoque 1 de horror em cada local [[Privado]]. Até o final do cenário, o horror nos locais representa a água subindo, e cada local com horror ganha: \"<b>Forçado</b> - Quando você for sair deste local: Teste [agility] (2). Se você falhar, sofra 1 de dano e cancele os efeitos do movimento. (Limite de uma vez por rodada.)\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
     },
     {
         "code": "03048",
@@ -70,22 +68,22 @@
     },
     {
         "code": "03049",
-        "flavor": "To say that the theatre is in disarray would be a profound understatement. The walls and seats, previously polished to a shine, are cracked and caked with dirt. The curtains are tattered, and the set is stained with old blood. You aren't sure what's worse: the smell of rot or the nagging feeling that you've been asleep for a very long time.",
-        "name": "Theatre",
-        "back_flavor": "Must have been one hell of an intermission."
+        "flavor": "Dizer que o teatro está bagunçado seria um enorme eufemismo. As paredes e assentos, antes polidos até brilhar, estão rachados e cheios de sujeira. As cortinas estão esfarrapadas, e o cenário manchado com sangue velho. Vocês não têm certeza do que é pior: o cheiro de podridão ou a sensação inquietante de que dormiram por um longo tempo.",
+        "name": "Teatro",
+        "back_flavor": "Deve ter sido uma intermissão dos diabos."
     },
     {
         "code": "03050",
         "flavor": "As portas amplas que levavam para as ruas de Arkham desapareceram de alguma forma, como se nunca tivessem existido.",
         "name": "Saguão",
-        "text": "<b>Forçado</b> - Quando Saguão for revelado:\nColoque em jogo 2 dos locais Porta do Saguão previamente separados, aleatoriamente.\n[action][action]: Compre 3 cartas.",
-        "back_flavor": "Através das grandes portas de vidro que levam ao saguão, vocês podem ver que esse recinto não está tão avariado quanto o auditório. Por dentro, cartazes promovendo O Rei de Amarelo provocam vocês."
+        "text": "<b>Forçado</b> - Quando Saguão for revelado: Coloque em jogo 2 dos locais Porta do Saguão previamente separados, aleatoriamente.\n[action][action]: Compre 3 cartas.",
+        "back_flavor": "Através das grandes portas de vidro que levam ao saguão, vocês podem ver que esse recinto não está tão avariado quanto o auditório. Por dentro, cartazes promovendo <i>O Rei de Amarelo</i> provocam vocês."
     },
     {
         "code": "03051",
         "flavor": "Para o seu desapontamento, as seções do camarote estão basicamente como a área principal abaixo, embora de vez em quando vocês achem que vislumbraram uma figura se movendo silenciosamente entre as cadeiras.",
         "name": "Camarote",
-        "text": "<b>Forçado</b> – Após você realizar uma ação de movimento durante a qual você se move do Camarrote para o Teatro: Sofra 2 de dano.",
+        "text": "<b>Forçado</b> - Após você realizar uma ação de movimento durante a qual você se move do Camarote para o Teatro: Sofra 2 de dano.",
         "back_flavor": "Uma escada acarpetada leva para o camarote. De alguma forma, uma brisa quente está descendo por essa passagem íngreme."
     },
     {
@@ -101,8 +99,7 @@
         "text": "Enquanto você estiver na Caixa de Iluminação, aumente em 2 o custo de recurso de cada carta da sua mão.",
         "traits": "Privado.",
         "back_name": "Porta do Saguão",
-        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro.",
-        "back_traits": "Privado."
+        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro."
     },
     {
         "code": "03054",
@@ -111,8 +108,7 @@
         "text": "[action]: Ganhe 5 recursos. Lembre-se de que você \"roubou da bilheteria.\" (Limite de grupo de uma vez por jogo.)",
         "traits": "Privado.",
         "back_name": "Porta do Saguão",
-        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro.",
-        "back_traits": "Privado."
+        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro."
     },
     {
         "code": "03055",
@@ -121,8 +117,7 @@
         "text": "[action] <b>Investigue.</b> Você recebe +3 [intellect] nesta investigação. Após esse teste de perícia terminar, descarte cada carta da sua mão.",
         "traits": "Privado.",
         "back_name": "Porta do Saguão",
-        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro.",
-        "back_traits": "Privado."
+        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro."
     },
     {
         "code": "03056",
@@ -131,56 +126,53 @@
         "text": "[action][action][action]: Cure 3 de horror.",
         "traits": "Privado.",
         "back_name": "Porta dos Bastidores",
-        "back_flavor": "Uma porta de madeira simples leva para os fundos de teatro, longe dos olhos curiosos do público.",
-        "back_traits": "Privado."
+        "back_flavor": "Uma porta de madeira simples leva para os fundos do teatro, longe dos olhos curiosos do público."
     },
     {
         "code": "03057",
         "flavor": "Quando você entra nesta sala, confrontando-o silenciosamente há um símbolo gigante rasgado no papel de parede. Você não sabe dizer se a parede foi deliberadamente vandalizada ou se o papel acabou descascando sozinho em um estranho padrão.",
         "name": "Sala de Ensaios",
-        "text": "<b>Forçado</b> – Após você ter sucesso por 2 ou mais enquanto investiga a Sala de Ensaios: Sofra 1 de horror.",
+        "text": "<b>Forçado</b> - Após você ter sucesso por 2 ou mais enquanto investiga a Sala de Ensaios: Sofra 1 de horror.",
         "traits": "Privado.",
         "back_name": "Porta dos Bastidores",
-        "back_flavor": "Uma porta de madeira simples leva para os fundos de teatro, longe dos olhos curiosos do público.",
-        "back_traits": "Privado."
+        "back_flavor": "Uma porta de madeira simples leva para os fundos de teatro, longe dos olhos curiosos do público."
     },
     {
         "code": "03058",
         "flavor": "Claramente faz meses que ninguém limpa a área abaixo do palco.",
         "name": "Sala do Alçapão",
-        "text": "<b>Forçado</b> – Após você revelar a Sala do Alçapão: Procure 1 cópia de Enxame de Ratos no baralho de encontros e na pilha de descarte e coloque-o em jogo engajado com você (2 cópias, em vez disso, se houver 3 ou 4 investigadores em jogo). Embaralhe o baralho de encontros se ele tiver sido procurado.",
+        "text": "<b>Forçado</b> - Após você revelar a Sala do Alçapão: Procure 1 cópia de Enxame de Ratos no baralho de encontros e na pilha de descarte e coloque-o em jogo engajado com você (2 cópias, em vez disso, se houver 3 ou 4 investigadores em jogo). Embaralhe o baralho de encontros se ele tiver sido procurado.",
         "traits": "Privado.",
         "back_name": "Porta dos Bastidores",
-        "back_flavor": "Uma porta de madeira simples leva para os fundos de teatro, longe dos olhos curiosos do público.",
-        "back_traits": "Privado."
+        "back_flavor": "Uma porta de madeira simples leva para os fundos de teatro, longe dos olhos curiosos do público."
     },
     {
         "code": "03059",
-        "flavor": "\"De fato, é chegada a hora. Todos nós colocamos de lado nossos disfarces, exceto por você.\" – Robert W. Chambers,\n\"A Máscara,\" O Rei de Amarelo",
+        "flavor": "\"De fato, é chegada a hora. Todos nós colocamos de lado nossos disfarces, exceto por você.\" - Robert W. Chambers, \"A Máscara,\"\nO Rei de Amarelo",
         "name": "O Homem da Máscara Pálida",
-        "text": "<b>Surgir</b> – Local mais distante de todos os investigadores.\nArredio.\n[action]:<b>Investigue.</b> Seu local ganha +2 de véu nesta investigação. Se você tiver sucesso, em vez de descobrir pistas, derrote O Homem da Máscara Pálida.",
+        "text": "<b>Surgir</b> - Local mais distante de todos os investigadores.\nArredio.\n[action]: <b>Investigue.</b> Seu local ganha +2 de véu nesta investigação. Se você tiver sucesso, em vez de descobrir pistas, derrote O Homem da Máscara Pálida.",
         "traits": "Humanoide. Elite."
     },
     {
         "code": "03060",
         "name": "Emissário Real",
         "subname": "Mensageiro de Aldebaran",
-        "text": "<b>Presa</b> – Menor [willpower].\nMassivo. Caçador. Retaliação.\n<b>Forçado</b> – No final da fase dos inimigos: Cada investigador no local de Emissário Real ou em um local conectado sofre 1 de horror.",
+        "text": "<b>Presa</b> - Menor [willpower].\nMassivo. Caçador. Retaliação.\n<b>Forçado</b> - No final da fase dos inimigos: Cada investigador no local de Emissário Real ou em um local conectado sofre 1 de horror.",
         "traits": "Monstro. Elite."
     },
     {
         "code": "03061",
         "name": "O Último Rei",
-        "text": "FÁCIL / MÉDIO\n[skull]: Revele outra ficha. Se você falhar, coloque 1 perdição sobre um inimigo <b>Possuído</b> em jogo.\n[cultist]: -2. Se você falhar, coloque 1 de suas pistas em seu local.\n[tablet]: -4. Se você falhar, sofra 1 de horror.\n[elder_thing]: -X. X é o valor de véu do seu local.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: Revele outra ficha. Se você falhar, coloque 1 perdição sobre o inimigo <b>Possuído</b> em jogo com mais vida restante.\n[cultist]: -3. Coloque 1 de suas pistas em seu local.\n[tablet]: -4. Sofra 1 de horror.\n[elder_thing]: -X. X é o valor de véu do seu local. Se você falhar, sofra 1 de dano."
+        "text": "Fácil / Médio\n[skull]: Revele outra ficha. Se você falhar, coloque 1 perdição sobre um inimigo [[Possuído]] em jogo.\n[cultist]: -2. Se você falhar, coloque 1 de suas pistas em seu local.\n[tablet]: -4. Se você falhar, sofra 1 de horror.\n[elder_thing]: -X. X é o valor de véu do seu local.",
+        "back_text": "Difícil / Experiente\n[skull]: Revele outra ficha. Se você falhar, coloque 1 perdição sobre o inimigo [[Possuído]] em jogo com mais vida restante.\n[cultist]: -3. Coloque 1 de suas pistas em seu local.\n[tablet]: -4. Sofra 1 de horror.\n[elder_thing]: -X. X é o valor de véu do seu local. Se você falhar, sofra 1 de dano."
     },
     {
         "code": "03062",
-        "flavor": "As you pull up to the manor, you notice that something is wrong. A trail of blood leads up the porch steps, and the front door is smashed. Muted music comes from within the house, its warped and discordant notes painful to your ears. Has the madness of <u>The King in Yellow</u> already made its way here?",
-        "name": "Fashionably Late",
-        "back_name": "The Final Guest",
-        "back_flavor": "\"Ah, if it isn't our final guest,\" the doorman announces. \"Miss Devine, your presence here has been long awaited.\" The woman wears a devilish dress and similar grin. You swear you've seen the symbol on her amulet before. \"Well, now the <u>real</u> party can begin,\" she declares, then heads off to mingle with the other party-goers.",
-        "back_text": "Find the [[Bystander]] asset with the fewest clues on it. Spawn the set-aside Dianne Devine enemy at that asset's location.\nShuffle the encounter discard pile into the encounter deck."
+        "flavor": "Quando vocês chegam à mansão, percebem que algo está errado. Um rastro de sangue leva aos degraus do pórtico e a porta principal foi destruída. Uma música abafada emana de dentro da casa, suas notas distorcidas e discordantes são dolorosas aos seus ouvidos. Teria a loucura de <i>O Rei de Amarelo</i> já chegado até aqui?",
+        "name": "Elegantemente Atrasada",
+        "back_name": "A Última Convidada",
+        "back_flavor": "\"Ah, se não é nossa última convidada,\" anuncia o porteiro. \"Srta. Devine, sua presença é muito aguardada.\" A mulher está com um vestido de matar, e um sorriso no mesmo estilo para acompanhá-lo. Vocês poderiam jurar que já viram o símbolo do amuleto dela antes. \"Bem, agora a <i>verdadeira</i> festa pode começar,\" declara ela, e então avança para se misturar às outras pessoas da festa.",
+        "back_text": "Encontre o ativo de [[Espectador]] com a menor quantidade de pistas sobre ele. Faça surgir a inimiga Dianne Devine previamente separada no local desse ativo.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "03063",
@@ -188,98 +180,98 @@
         "name": "A Terrível Verdade",
         "text": "<b>Forçado</b> - Quando esta agenda for avançar por chegar ao seu limiar de perdição: Em vez disso, remova todas as perdições em jogo e resolva aleatoriamente uma das cartas Realidade Doentia que estão embaixo da carta de referência do cenário. Se não houver cartas embaixo da carta de referência do cenário, em vez disso, avance para a agenda 2b.",
         "back_name": "Se Não Pode Vencê-los...",
-        "back_flavor": "It's all in your head. It must be. How else could you explain what is going on around you? You've had one too many drinks, and your mind is playing tricks on you. Everybody is having so much fun - all they want is for you to join them.",
-        "back_text": "Tudo isso está em sua cabeça. Só pode ser isso. De que outra forma conseguiriam explicar o que está acontecendo ao seu redor? Vocês devem ter bebido demais e suas mentes estão lhes pregando peças. Todo mundo está se divertindo tanto — tudo o que querem é que vocês se juntem a eles.\n(→R3)"
+        "back_flavor": "Tudo isso está em sua cabeça. Só pode ser isso. De que outra forma conseguiriam explicar o que está acontecendo ao seu redor? Vocês devem ter bebido demais e suas mentes estão lhes pregando peças. Todo mundo está se divertindo tanto - tudo o que querem é que vocês se juntem a eles.",
+        "back_text": "<b>(→R3)</b>"
     },
     {
         "code": "03064",
-        "flavor": "Isso não é uma festa: é uma casa de loucos. Mas, por algum motivo, os convidados estão distraídos demais para notar. Poucos deles estão sãos; e muitos são horrores aos seus olhos. Talvez você possa falar com eles para descobrir mais sobre O Rei de Amarelo.",
+        "flavor": "Isso não é uma festa: é uma casa de loucos. Mas, por algum motivo, os convidados estão distraídos demais para notar. Poucos deles estão sãos; e muitos são horrores aos seus olhos. Talvez você possa falar com eles para descobrir mais sobre <i>O Rei de Amarelo</i>.",
         "name": "Descobrindo a Verdade",
         "text": "<b>Forçado</b> - Quando um investigador for eliminado <i>(por derrota ou renúncia)</i>: Coloque todas as pistas desse investigador sobre este ato, em vez de colocar no local em que ele estava.\n<b>Objetivo</b> - Encontre o máximo de pistas que puder e então saia deste lugar horrível!",
         "back_name": "...?",
-        "back_text": "Loucura. <i>substantivo feminino.</i> lou-cu-ra.\nO estado de estar mentalmente adoecido, especialmente de forma severa.\n• Comportamento extremamente irrefletido.\n• Um estado de atividade caótica ou frenética.\n• Por que está olhando para este lado?\n• Não há motivos para virar para o Ato 1b.\n• Retorne ao Ato 1a."
+        "back_text": "<b>Loucura.</b> <i>substantivo feminino.</i> lou-cu-ra.\nO estado de estar mentalmente adoecido, especialmente de forma severa.\n- Comportamento extremamente irrefletido.\n- Um estado de atividade caótica ou frenética.\n- Por que está olhando para este lado?\n- Não há motivos para virar para o Ato 1b.\n- Retorne ao Ato 1a."
     },
     {
         "code": "03065",
         "flavor": "Constance ri conforme a pele começa a se desprender de seu corpo. Sangue começa a escorrer da pele que vai se abrindo, deixando uma trilha escarlate pingar no carpete por onde ela anda. Era de se esperar que ela parasse de se mover quando as costelas e os órgãos ficassem expostos, mas Constance mal parece notar.",
         "name": "Realidade Doentia",
-        "text": "Cada investigador no local de Constance Dumaine sofre 1 de horror.\nMova as pistas sobre Constance Dumaine para o local dela.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de <i>Espectador</i> de Constance Dumaine, removendo aquela versão do jogo."
+        "text": "Cada investigador no local de Constance Dumaine sofre 1 de horror.\nMova as pistas sobre Constance Dumaine para o local dela.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de [[Espectador]] de Constance Dumaine, removendo aquela versão do jogo."
     },
     {
         "code": "03065b",
         "flavor": "\"O que houve? Não está se divertindo?\"",
         "name": "Constance Dumaine",
         "subname": "Um Pouquinho Sociável Demais",
-        "text": "<b>Caçador.</b>\nEnquanto Constance Dumaine estiver esgotada, ela recebe +3 de luta.",
+        "text": "Caçador.\nEnquanto Constance Dumaine estiver esgotada, ela recebe +3 de luta.",
         "traits": "Monstro. Possuído. Elite."
     },
     {
         "code": "03066",
         "flavor": "O Sr. Perry traga seu charuto mais uma vez, e seus olhos queimam com um tom vermelho profundo. Quando ele solta a fumaça, sua pele começa a rachar e endurecer, tornando-se pedra. Fumaça de charuto começa a emanar das fissuras em sua pele, e a temperatura da sala aumenta dramaticamente. Ele aperta o braço da cadeira, que se desfaz em cinzas devido à sua mão terrível.",
         "name": "Realidade Doentia",
-        "text": "Cada investigador no local de Jordan Perry sofre 1 de horror.\nMova as pistas sobre Jordan Perry para o local dele.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de <b>Espectador</b> de Jordan Perry, removendo aquela versão do jogo."
+        "text": "Cada investigador no local de Jordan Perry sofre 1 de horror.\nMova as pistas sobre Jordan Perry para o local dele.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de [[Espectador]] de Jordan Perry, removendo aquela versão do jogo."
     },
     {
         "code": "03066b",
         "flavor": "Fumaça de charuto permeia o recinto, fazendo você tossir e respirar com dificuldade.",
         "name": "Jordan Perry",
         "subname": "Uma Presença Imponente",
-        "text": "Caçador.\n<b>Forçado</b> – No início da fase dos inimigos: Cure 1 de dano de Jordan Perry.",
+        "text": "Caçador.\n<b>Forçado</b> - No início da fase dos inimigos: Cure 1 de dano de Jordan Perry.",
         "traits": "Monstro. Possuído. Elite."
     },
     {
         "code": "03067",
         "flavor": "Um convidado próximo pergunta a Haruko se ela desenhou o vestido que está usando, ela acena e posa para ele. Quando ela ajeita a coluna para parecer mais alta, sua espinha cresce e se expande para cima, separando seu torso da metade inferior do corpo. Em vez de gritar de dor, ela sorri diante da atenção que recebe.",
         "name": "Realidade Doentia",
-        "text": "Cada investigador no local de Ishimaru Haruko sofre 1 de horror.\nMova as pistas sobre Ishimaru Haruko para o local dela.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de <i>Espectador</i> de Ishimaru Haruko, removendo aquela versão do jogo."
+        "text": "Cada investigador no local de Ishimaru Haruko sofre 1 de horror.\nMova as pistas sobre Ishimaru Haruko para o local dela.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de [[Espectador]] de Ishimaru Haruko, removendo aquela versão do jogo."
     },
     {
         "code": "03067b",
         "flavor": "\"Este vestido não fica lindo em mim?\"",
         "name": "Ishimaru Haruko",
         "subname": "Só Pele e Ossos",
-        "text": "Caçador.\n<b>Forçado</b> – Após você causar dano a Ishimaru Haruko por um efeito que não seja um ataque: Compre a carta do topo do baralho de encontros.",
+        "text": "Caçador.\n<b>Forçado</b> - Após você causar dano a Ishimaru Haruko por um efeito que não seja um ataque: Compre a carta do topo do baralho de encontros.",
         "traits": "Monstro. Possuído. Elite."
     },
     {
         "code": "03068",
-        "flavor": "O debate acalorado de Sabastien com outro convidado começa a ficar feio.\nO temperamento dele transforma não só seu comportamento, mas também o seu corpo. Pelos grossos brotam de sua pele, bem como calombos bulbosos que minam sangue e pus. O terno dele vai se rasgando conforme seu corpo se distorce, ossos estalam e músculos incham. Agora ele é tanto fera quanto homem.",
+        "flavor": "O debate acalorado de Sebastien com outro convidado começa a ficar feio. O temperamento dele transforma não só seu comportamento, mas também o seu corpo. Pelos grossos brotam de sua pele, bem como calombos bulbosos que minam sangue e pus. O terno dele vai se rasgando conforme seu corpo se distorce, ossos estalam e músculos incham. Agora ele é tanto fera quanto homem.",
         "name": "Realidade Doentia",
-        "text": "Cada investigador no local de Sebastien Moreau sofre 1 de horror.\nMova as pistas sobre Sebastien Moreau para o local dele.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de <i>Espectador</i> de Sebastien Moreau, removendo aquela versão do jogo."
+        "text": "Cada investigador no local de Sebastien Moreau sofre 1 de horror.\nMova as pistas sobre Sebastien Moreau para o local dele.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de [[Espectador]] de Sebastien Moreau, removendo aquela versão do jogo."
     },
     {
         "code": "03068b",
         "flavor": "\"Quer estar em nossa próxima apresentação?\"",
         "name": "Sebastien Moreau",
         "subname": "Histeria Selvagem",
-        "text": "<b>Caçador.</b> <b>Retaliação.</b>\nOs ataques de Sebastien Moreau não podem ser cancelados.",
+        "text": "Caçador. Retaliação.\nOs ataques de Sebastien Moreau não podem ser cancelados.",
         "traits": "Monstro. Possuído. Elite."
     },
     {
         "code": "03069",
         "flavor": "\"Bis! Bis!\" grita o público quando Ashleigh termina sua última canção da noite. Decidindo cantar mais uma, ela acena ao pianista. A música que se segue é excruciante. Sua voz, antes bela, agora é um guincho fantasmagórico com timbre sobrenatural. A pele dela se apertou de forma horrenda em torno de seus ossos, e insetos começaram a devorar seu caminho para fora dos braços e ombros da mulher, rastejando sobre seu corpo. O público está amando essa última apresentação dela.",
         "name": "Realidade Doentia",
-        "text": "Cada investigador no local de Ashleigh Clarke sofre 1 de horror.\nMova as pistas sobre Ashleigh Clarke para o local dela.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de <b>Espectador</b> de Ashleigh Clarke, removendo aquela versão do jogo."
+        "text": "Cada investigador no local de Ashleigh Clarke sofre 1 de horror.\nMova as pistas sobre Ashleigh Clarke para o local dela.\nVire esta carta para seu lado de inimigo e coloque-a no lugar da versão de ativo de [[Espectador]] de Ashleigh Clarke, removendo aquela versão do jogo."
     },
     {
         "code": "03069b",
         "flavor": "\"Canções que as Híades cantarão,\nOnde drapejam os farrapos do Rei,\nFindam Inauditas na Sombria Carcosa.\"",
         "name": "Ashleigh Clarke",
         "subname": "Canções Findam Inauditas",
-        "text": "<b>Caçador.</b>\nOs investigadores no local de Ashleigh Clarke não compram cartas durante a fase de manutenção.",
+        "text": "Caçador.\nOs investigadores no local de Ashleigh Clarke não compram cartas durante a fase de manutenção.",
         "traits": "Monstro. Possuído. Elite."
     },
     {
         "code": "03070",
         "name": "Vestíbulo",
-        "text": "[action]: <b>Renúncia.</b> Após reunir informações valiosas sobre a produção, vocês partem e planejam o movimento seguinte. <i>(Se todos os investigadores não derrotados tiverem renunciado, vá para \"se nenhuma resolução foi alcançada\" no Guia de Campanha).</i>",
-        "back_flavor": "O salão de entrada suntuosamente decorado, demonstrando a riqueza dos donos da mansão ao mesmo tempo em que cria uma atmosfera convidativa. \"Eu poderia pegar o casaco dos senhores e senhoritas?\" pergunta o porteiro quando vocês entram. Vocês levam alguns instantes para perceber que o porteiro tem apenas tocos sangrentos onde deveriam estar suas mãos."
+        "text": "[action]: <b>Renúncia.</b> Após reunir informações valiosas sobre a produção, vocês partem e planejam o movimento seguinte. <i>(Se todos os investigadores não derrotados tiverem renunciado, vá para \"se nenhuma resolução foi alcançada\" no Guia de Campanha)</i>.",
+        "back_flavor": "O salão de entrada é suntuosamente decorado, demonstrando a riqueza dos donos da mansão ao mesmo tempo em que cria uma atmosfera convidativa. \"Eu poderia pegar o casaco dos senhores e senhoritas?\" pergunta o porteiro quando vocês entram. Vocês levam alguns instantes para perceber que o porteiro tem apenas tocos sangrentos onde deveriam estar suas mãos."
     },
     {
         "code": "03071",
-        "flavor": "Olhos amarelos estreitos observam os dançarinos esfomeadamente das trevas do lado de fora. Quando vocês tentam alertar os outros convidados, eles sorriem politicamente, comentam sobre animais selvagens terem sido avistados por Arkham e voltam a dançar.",
+        "flavor": "Olhos amarelos estreitos observam os dançarinos esfomeadamente das trevas do lado de fora. Quando vocês tentam alertar os outros convidados, eles sorriem polidamente, comentam sobre animais selvagens terem sido avistados por Arkham e voltam a dançar.",
         "name": "Salão de Baile",
-        "text": "[reaction] Após você realizar uma ação de negociata no Salão do Baile: Ganhe 2 recursos.\n(Limite de grupo de uma vez por fase.)",
+        "text": "[reaction] Após você realizar uma ação de negociata no Salão de Baile: Ganhe 2 recursos. (Limite de grupo de uma vez por fase.)",
         "back_flavor": "A música distorcida fica mais alta conforme vocês se aproximam do salão de baile. Dentro, muitos dos convidados estão dançando, comendo e se divertindo."
     },
     {
@@ -294,13 +286,13 @@
         "flavor": "De alguma forma, os convidados da galeria continuam bastante interessados nas obras de arte em exposição, ainda que alguém tenha vandalizado todas as pinturas e estátuas.",
         "name": "Galeria",
         "text": "<b>Forçado</b> - Após você terminar o seu turno na Galeria: Teste [willpower] (2). Se você falhar, coloque 1 de suas pistas sobre a Galeria.",
-        "back_flavor": "Os ruídos de conversas e da música distorcida ficam abafados conforme você se aproxima de uma seção solitária da mansão. Levando até a porta da galeria há um longo salão adornado com muitas pinturas caras, incluindo uma da própria Srta. Dumaine."
+        "back_flavor": "Os ruídos de conversas e da música distorcida ficam abafados conforme você se aproxima de uma seção solitária da mansão. Levando até a porta da galeria há um longo salão adornado com muitas pinturas caras, incluindo uma da própria Sra. Dumaine."
     },
     {
         "code": "03074",
-        "flavor": "O que primeiro fora uma onda de alívio ao sair da mansão transformou-se em pavor.\nDezenas de olhos amarelos lhe encaram do telhado da casa, e silhuetas pairam nas nuvens acima.",
+        "flavor": "O que primeiro fora uma onda de alívio ao sair da mansão transformou-se em pavor. Dezenas de olhos amarelos lhe encaram do telhado da casa, e silhuetas pairam nas nuvens acima.",
         "name": "Pátio",
-        "text": "<b>Forçado</b> – Após você entrar no Pátio:\nDescarte a carta do topo do baralho de encontros. Se a carta for um inimigo, compre-a.",
+        "text": "<b>Forçado</b> - Após você entrar no Pátio: Descarte a carta do topo do baralho de encontros. Se a carta for um inimigo, compre-a.",
         "back_flavor": "Olhando pela janela, você espia o pátio a partir do centro da mansão. Você sente que precisa de um pouco de ar fresco."
     },
     {
@@ -308,7 +300,7 @@
         "flavor": "Ver os convidados chafurdando no horrível banquete, um após o outro, faz o seu estômago revirar.",
         "name": "Sala de Jantar",
         "text": "[action]: Cure 1 de horror. Então revele uma ficha aleatória da bolsa de caos. Se um símbolo [skull] ou [auto_fail] for revelado, sofra 1 de horror e coloque 1 perdição sobre a Sala de Jantar.",
-        "back_flavor": "O cheiro rançoso de comida apodrecida emana por baixo da porta da sala de jantar, e você mal consegue manter o almoço em seu estômago"
+        "back_flavor": "O cheiro rançoso de comida apodrecida emana por baixo da porta da sala de jantar, e você mal consegue manter o almoço em seu estômago."
     },
     {
         "code": "03076a",
@@ -320,9 +312,9 @@
     },
     {
         "code": "03076b",
-        "flavor": "Não demora muito para a amigável anfitriã se abrir para você sobre a peça. \"Ah sim, meu marido e eu ajudamos Sebastien a produzir o espetáculo,\" explica ela. \"De início, eu estava um pouco receosa, mas aquele diretor, o Sr. Nigel Engram, nossa, ele é um homem talentoso!\" Ela ri. \"Ele é tão excêntrico! Sabia que antes mesmo dos ensaios começarem ele fez a gente recitar uma espécie de... Bem, acho que era algum tipo de juramento. Uma formalidade, suponho. Sabe como são esses artistas, cheios de rituais bobos. Mas depois disso, ficamos tão empolgados!\" Ela sorri, com zelo em seus olhos. \"Daquele momento em diante, não hesitamos sequer uma vez. O Rei de Amarelo seria a performance mais bem-sucedida na história de Arkham, tínhamos certeza disso!\"",
+        "flavor": "Não demora muito para a amigável anfitriã se abrir para você sobre a peça. \"Ah sim, meu marido e eu ajudamos Sebastien a produzir o espetáculo,\" explica ela. \"De início, eu estava um pouco receosa, mas aquele diretor, o Sr. Nigel Engram, nossa, ele é um homem talentoso!\" Ela ri. \"Ele é tão excêntrico! Sabia que antes mesmo dos ensaios começarem ele fez a gente recitar uma espécie de... Bem, acho que era algum tipo de juramento. Uma formalidade, suponho. Sabe como são esses artistas, cheios de rituais bobos. Mas depois disso, ficamos tão empolgados!\" Ela sorri, com zelo em seus olhos. \"Daquele momento em diante, não hesitamos sequer uma vez. <i>O Rei de Amarelo</i> seria a performance mais bem-sucedida na história de Arkham, tínhamos certeza disso!\"",
         "name": "O Juramento de Engram",
-        "text": "Lembre-se de que vocês \"entrevistaram Constance.\"\n\nVire esta carta de volta para seu lado de ativo de <b>Espectador</b>."
+        "text": "Lembre-se de que vocês \"entrevistaram Constance.\"\nVire esta carta de volta para seu lado de ativo de [[Espectador]]."
     },
     {
         "code": "03077",
@@ -334,23 +326,23 @@
     },
     {
         "code": "03077b",
-        "flavor": "De início, o Sr. Perry é indiferente às suas perguntas, mas ele vai ficando mais falante conforme você expressa interesse em seus muitos investimentos. Você fica sabendo que ele financiou diversas produções de O Rei de Amarelo no passado — não só a performance de hoje. \"Foi o diretor, o Sr. Engram, que me convenceu a fazer esses investimentos,\" explica ele. \"Eu o conheci em Paris, em um café de Montparnasse. Qual era mesmo o nome?\" Ele pensa por algum tempo, tentando se recordar. \"De qualquer forma, ele me convenceu que nem todo investimento é sobre ganho de capital. Vai ter gente que pensará que fui tolo ao acreditar nele, mas não me arrependo da decisão. Venho financiando as produções dele desde então.\" Ele sorri e para por algum tempo, perdido em memórias. \"L'agneau Perdu, era esse o nome do lugar. Sim, sim. Que bela noite foi aquela.\"",
+        "flavor": "De início, o Sr. Perry é indiferente às suas perguntas, mas ele vai ficando mais falante conforme você expressa interesse em seus muitos investimentos. Você fica sabendo que ele financiou diversas produções de <i>O Rei de Amarelo</i> no passado - não só a performance de hoje. \"Foi o diretor, o Sr. Engram, que me convenceu a fazer esses investimentos,\" explica ele. \"Eu o conheci em Paris, em um café de Montparnasse. Qual era mesmo o nome?\" Ele pensa por algum tempo, tentando se recordar. \"De qualquer forma, ele me convenceu que nem todo investimento é sobre ganho de capital. Vai ter gente que pensará que fui tolo ao acreditar nele, mas não me arrependo da decisão. Venho financiando as produções dele desde então.\" Ele sorri e para por algum tempo, perdido em memórias. \"L'agneau Perdu, era esse o nome do lugar. Sim, sim. Que bela noite foi aquela.\"",
         "name": "L'agneau Perdu",
-        "text": "Lembre-se de que vocês \"entrevistaram Jordan.\"\n\nVire esta carta de volta para seu lado de ativo de <b>Espectador</b>."
+        "text": "Lembre-se de que vocês \"entrevistaram Jordan.\"\nVire esta carta de volta para seu lado de ativo de [[Espectador]]."
     },
     {
         "code": "03078",
-        "flavor": "\"Nossa, que escolha ousada de vestido.\"",
+        "flavor": "\"Nossa, que escolha <b>ousada</b> de vestido.\"",
         "name": "Ishimaru Haruko",
         "subname": "Designer de Figurinos",
-        "text": "[action] Se você tiver 6 ou mais cartas na sua mão: <b>Negociata.</b> Teste [willpower] (2) para perguntar a Haruko sobre a peça. Se você tiver sucesso, assuma o controle de 1 das pistas sobre Ishimaru Haruko.\n<b>Forçado</b> – Quando a última pista de Ishimaru Haruko for removida: Vire esta carta para o verso e resolva seu texto.",
+        "text": "[action] Se você tiver 6 ou mais cartas na sua mão: <b>Negociata.</b> Teste [willpower] (2) para perguntar a Haruko sobre a peça. Se você tiver sucesso, assuma o controle de 1 das pistas sobre Ishimaru Haruko.\n<b>Forçado</b> - Quando a última pista de Ishimaru Haruko for removida: Vire esta carta para o verso e resolva seu texto.",
         "traits": "Espectador."
     },
     {
         "code": "03078b",
-        "flavor": "Ao conversar com a Srta. Ishimaru, você descobre que ela projetou todo o figurino usado na noite da performance, exceto um. \"Aquele personagem... O 'Estranho'... papel peculiar, não acha? Por algum motivo, o Sr. Engram não me deixou alterar o figurino dele, nem uma peça sequer. E que máscara estranha!\" Zomba ela. \"Sabia que certa vez eu encontrei o ator — eu nem sei o nome dele! — Eu o encontrei desenhando um padrão estranho atrás de um cenário do segundo ato. Sabe, aquele com os dois sóis. Ele me encarou de um jeito horrível, ouso dizer que eu pulei do palco e saí correndo!\" Você pergunta como era o padrão, ela pega um guardanapo próximo e começa a desenhar. A recriação dela é muito mais detalhada do que você esperaría: anéis de semicírculos concêntricos alinhados com runas estranhas, e no centro há um par de linhas onduladas. Você pergunta a ela o significado do símbolo, mas ela apenas dá de ombros. \"Não faço a mínima ideia.\"",
+        "flavor": "Ao conversar com a Srta. Ishimaru, você descobre que ela projetou todo o figurino usado na noite da performance, exceto um. \"Aquele personagem... O 'Estranho'... papel peculiar, não acha? Por algum motivo, o Sr. Engram não me deixou alterar o figurino dele, nem uma peça sequer. E que máscara estranha!\" Zomba ela. \"Sabia que certa vez eu encontrei o ator - eu nem sei o nome dele! - Eu o encontrei desenhando um padrão estranho atrás de um cenário do segundo ato. Sabe, aquele com os dois sóis. Ele me encarou de um jeito horrível, ouso dizer que eu pulei do palco e saí correndo!\" Você pergunta como era o padrão, ela pega um guardanapo próximo e começa a desenhar. A recriação dela é muito mais detalhada do que você esperaria: anéis de semicírculos concêntricos alinhados com runas estranhas, e no centro há um par de linhas onduladas. Você pergunta a ela o significado do símbolo, mas ela apenas dá de ombros. \"Não faço a mínima ideia.\"",
         "name": "O Padrão",
-        "text": "Lembre-se de que vocês \"entrevistaram Haruko.\"\n\nVire esta carta de volta para seu lado de ativo de <i>Espectador</i>."
+        "text": "Lembre-se de que vocês \"entrevistaram Haruko.\"\nVire esta carta de volta para seu lado de ativo de [[Espectador]]."
     },
     {
         "code": "03079",
@@ -364,61 +356,61 @@
         "code": "03079b",
         "flavor": "Só de ver como ele fala sobre a produção desta noite, você percebe que Sebastien é um homem dramático. \"Melhor que a do ano passado! De fato! A melhor que eu já vi!\" Você pergunta para ele se essa foi a primeira performance de <i>O Rei de Amarelo</i> que ele ajudou a produzir, e ele balança a cabeça, discordando vigorosamente. \"Não, não, é claro que não! Fizemos várias apresentações antes. Paris, Florença, Nova York... esta não foi sequer a primeira vez que foi apresentada em Arkham!\" Surpreso, você pergunta mais sobre o assunto. \"Tudo bem, se quer mesmo saber, eu não tive nada a ver com a última apresentação em Arkham. Foi há algumas décadas, antes mesmo do Teatro Ward ter sido construído. Na verdade, parte do objetivo do Sr. Engram esta noite foi levar <i>O Rei de Amarelo</i> a um público maior!\"",
         "name": "A Primeira Apresentação",
-        "text": "Lembre-se de que vocês \"entrevistaram Sebastien.\"\nVire esta carta de volta para seu lado de ativo de <b>Espectador</b>."
+        "text": "Lembre-se de que vocês \"entrevistaram Sebastien.\"\nVire esta carta de volta para seu lado de ativo de [[Espectador]]."
     },
     {
         "code": "03080",
         "flavor": "A voz dela é bela e cheia de paixão.\nSe pelo menos você soubesse o que a letra quer dizer...",
         "name": "Ashleigh Clarke",
         "subname": "Cantora Talentosa",
-        "text": "[action][action]: <b>Negociata.</b> Você ouve Ashleigh se apresentar. Assuma o controle de 1 das pistas sobre Ashleigh Clarke.\n<b>Forçado</b> – Quando a última pista de Ashleigh Clarke for removida: Vire esta carta para o verso e resolva seu texto.",
+        "text": "[action][action]: <b>Negociata.</b> Você ouve Ashleigh se apresentar. Assuma o controle de 1 das pistas sobre Ashleigh Clarke.\n<b>Forçado</b> - Quando a última pista de Ashleigh Clarke for removida: Vire esta carta para o verso e resolva seu texto.",
         "traits": "Espectador."
     },
     {
         "code": "03080b",
-        "flavor": "A canção de Ashleigh é bela e assombrosa, e você se descobre mesmerizado pela melodia. Você não sabe dizer por que a letra o atrai tanto, mas, por algum motivo, não consegue tirá-la da cabeça:\n<i>\"Acima da cidade ruge a tempestade,\nE ondas se quebram em jaulas de majestade\nOs céus abrem o Caminho acima para a\nPerdida Carcosa.\nAbaixo da terra, água salgada a fervilhar,\nO sol vermelho fenece, pondo sombras a deitar\nO oceano abre o Caminho abaixo para a\nSombria Carcosa.\"",
+        "flavor": "A canção de Ashleigh é bela e assombrosa, e você se descobre mesmerizado pela melodia. Você não sabe dizer por que a letra o atrai tanto, mas, por algum motivo, não consegue tirá-la da cabeça:\n\"Acima da cidade ruge a tempestade,\nE ondas se quebram em jaulas de majestade\nOs céus abrem o Caminho acima para a\nPerdida Carcosa.\nAbaixo da terra, água salgada a fervilhar,\nO sol vermelho fenece, pondo sombras a deitar\nO oceano abre o Caminho abaixo para a\nSombria Carcosa.\"",
         "name": "Acima e Abaixo",
-        "text": "Lembre-se de que vocês \"entrevistaram Ashleigh.\"\nVire esta carta de volta para seu lado de ativo de <b>Espectador</b>."
+        "text": "Lembre-se de que vocês \"entrevistaram Ashleigh.\"\nVire esta carta de volta para seu lado de ativo de [[Espectador]]."
     },
     {
         "code": "03081",
         "name": "Dianne Devine",
         "subname": "Caprichosa e Diabólica",
-        "text": "Arredio.\nOs investigadores no local de Dianne Devine não podem descobrir ou assumir o controle de pistas.\n<b>Forçado</b> – No início da fase dos inimigos: Encontre o ativo de <i>Espectador</i> com menos pistas sobre ele. Mova Dianne Devine para o local desse ativo, se possível.",
+        "text": "Arredio.\nOs investigadores no local de Dianne Devine não podem descobrir ou assumir o controle de pistas.\n<b>Forçado</b> - No início da fase dos inimigos: Encontre o ativo de [[Espectador]] com menos pistas sobre ele. Mova Dianne Devine para o local desse ativo, se possível.",
         "traits": "Humanoide. Cultista. Elite."
     },
     {
         "code": "03082",
         "flavor": "Você não quer levantar suspeitas, mas realmente não quer comer isso.",
         "name": "Belo Jantar",
-        "text": "Perigo.\n<b>Revelação</b> – Você deve colocar 1 de suas pistas sobre um ativo de <i>Espectador</i> em jogo ou sofrer 1 de horror e 1 de dano.",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve colocar 1 de suas pistas sobre um ativo de [[Espectador]] em jogo ou sofrer 1 de horror e 1 de dano.",
         "traits": "Terror."
     },
     {
         "code": "03083",
         "name": "Plateia Difícil",
-        "text": "<b>Revelação</b> – Coloque Plateia Difícil em jogo perto do baralho de agendas.\nCada investigador deve gastar 1 ação adicional para a negociata.\n<b>Forçado</b> – No final da rodada: Descarte Plateia Difícil.",
+        "text": "<b>Revelação</b> - Coloque Plateia Difícil em jogo perto do baralho de agendas.\nCada investigador deve gastar 1 ação adicional para a negociata.\n<b>Forçado</b> - No final da rodada: Descarte Plateia Difícil.",
         "traits": "Risco."
     },
     {
         "code": "03084a",
         "name": "Sussurros em Sua Cabeça",
-        "subname": "Ansiedade",
-        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Sussurros em Sua Cabeça (Ansiedade) à sua mão.\nVocê não pode ativar habilidades [free].\n[action][action]: Descarte Sussurros em Sua Cabeça (Ansiedade) da sua mão.",
+        "subname": "Desalento",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Sussurros em Sua Cabeça (Desalento) à sua mão.\nVocê não pode comprometer cartas de perícia em testes de perícia.\n[action][action]: Descarte Sussurros em Sua Cabeça (Desalento) da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "03084b",
         "name": "Sussurros em Sua Cabeça",
         "subname": "Pavor",
-        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Sussurros em Sua Cabeça (Pavor) à sua mão.\nVocê não pode se mover mais do que uma vez por turno.\n[action][action][action]: Descarte Sussurros em Sua Cabeça (Pavor) da sua mão.",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Sussurros em Sua Cabeça (Pavor) à sua mão.\nVocê não pode se mover mais do que uma vez por turno.\n[action][action]: Descarte Sussurros em Sua Cabeça (Pavor) da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "03084c",
         "name": "Sussurros em Sua Cabeça",
-        "subname": "Desalento",
-        "text": "Perigo. Velado.\n<b>Revelação</b> – Secretamente adicione Sussurros em Sua Cabeça (Desalento) à sua mão.\nVocê não pode comprometer cartas de perícia em testes de perícia.\n[action][action]: Descarte Sussurros em Sua Cabeça (Desalento) da sua mão.",
+        "subname": "Ansiedade",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Sussurros em Sua Cabeça (Ansiedade) à sua mão.\nVocê não pode ativar habilidades [fast].\n[action][action]: Descarte Sussurros em Sua Cabeça (Ansiedade) da sua mão.",
         "traits": "Terror."
     },
     {
@@ -432,82 +424,82 @@
         "code": "03085",
         "flavor": "Ela congelou e sentiu a garganta apertar. Os olhos começaram a marejar. A visão ficou borrada e desfocada. Então, enfim, ela finalmente compreendeu.",
         "name": "Descida à Loucura",
-        "text": "Ímpeto.\n<b>Revelação</b> – Se você tiver pelo menos 3 de horror sobre você, perca 1 ação.",
+        "text": "Ímpeto.\n<b>Revelação</b> - Se você tiver pelo menos 3 de horror sobre você, perca 1 ação.",
         "traits": "Terror."
     },
     {
         "code": "03086",
         "name": "Byakhee Veloz",
-        "text": "<b>Presa</b> – Sanidade restante mais baixa.\nCaçador. Retaliação.\n<b>Forçado</b> – Quando Byakhee Veloz for se mover por meio da palavra-chave caçador: em vez disso, mova-o (um local de cada vez) até que ele chegue ao local de sua presa. Se Byakhee Veloz se mover mais de um local devido a este efeito, ele não ataca nesta fase.",
+        "text": "<b>Presa</b> - Sanidade restante mais baixa.\nCaçador. Retaliação.\n<b>Forçado</b> - Quando Byakhee Veloz for se mover por meio da palavra-chave caçador: em vez disso, mova-o (um local de cada vez) até que ele chegue ao local de sua presa. Se Byakhee Veloz se mover mais de um local devido a este efeito, ele não ataca nesta fase.",
         "traits": "Monstro. Byakhee."
     },
     {
         "code": "03087",
         "name": "Caçado por Byakhee",
-        "text": "<b>Revelação</b> – Teste [agility] (6). Se você falhar, revele as X cartas do topo do baralho de encontros, em que X é o número pelo qual você falhou. Se pelo menos 1 inimigo <i>Byakhee</i> for revelado por esse efeito, escolha e compre 1 deles. Se pelo menos 1 traição de <i>Presságio</i> for revelada por esse efeito, sofra 1 de horror. Embaralhe o baralho de encontros.",
+        "text": "<b>Revelação</b> - Teste [agility] (6). Se você falhar, revele as X cartas do topo do baralho de encontros, em que X é o número pelo qual você falhou. Se pelo menos 1 inimigo [[Byakhee]] for revelado por esse efeito, escolha e compre 1 deles. Se pelo menos 1 traição de [[Presságio]] for revelada por esse efeito, sofra 1 de horror. Embaralhe o baralho de encontros.",
         "traits": "Pacto."
     },
     {
         "code": "03088",
         "name": "Fera de Aldebaran",
-        "text": "<b>Massivo.</b>\nAo atribuir dano e horror da Fera de Aldebaran, você deve atribuir o máximo de dano e de horror possível a uma única carta antes de atribuí-lo a outra carta.",
+        "text": "Massivo.\nAo atribuir dano e horror do ataque da Fera de Aldebaran, você deve atribuir o máximo de dano e de horror possível a uma única carta antes de atribuí-lo a outra carta.",
         "traits": "Monstro. Elite."
     },
     {
         "code": "03089",
         "name": "Prole do Hali",
-        "text": "<b>Presa</b> – Mais horror.\nRetaliação.\n<b>Forçado</b> – Após você evadir Prole do Hali com sucesso por 2 ou menos: Sofra 1 de horror.",
+        "text": "<b>Presa</b> - Mais horror.\nRetaliação.\n<b>Forçado</b> - Após você evadir Prole do Hali com sucesso por 2 ou menos: Sofra 1 de horror.",
         "traits": "Monstro."
     },
     {
         "code": "03090",
         "flavor": "Obscureceu galáxias inteiras com sua forma sombria.",
         "name": "Ascensão das Estrelas Sombrias",
-        "text": "<b>Revelação</b> - Teste [willpower] (4). Se você falhar, você deve colocar 1 perdição na agenda atual ou sofrer 1 de horror para cada ponto que você falhar. Este efeito pode fazer com que a agenda atual avance.",
+        "text": "<b>Revelação</b> - Teste [intellect] (4). Se você falhar, você deve colocar 1 perdição na agenda atual ou sofrer 1 de horror para cada ponto que você falhar. Este efeito pode fazer com que a agenda atual avance.",
         "traits": "Presságio."
     },
     {
         "code": "03091",
         "name": "Pináculos de Carcosa",
-        "text": "<b>Revelação</b> – Anexe ao seu local, então coloque 2 perdições nesse local.\nSe não houver perdições no local anexado, descarte Pináculos de Carcosa.\n[action]: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir pistas aqui, remova 1 perdição do local anexado.",
+        "text": "<b>Revelação</b> - Anexe ao seu local, então coloque 2 perdições nesse local.\nSe não houver perdições no local anexado, descarte Pináculos de Carcosa.\n[action]: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir pistas aqui, remova 1 perdição do local anexado.",
         "traits": "Presságio."
     },
     {
         "code": "03092",
         "name": "Distorcido à Vontade Dele",
-        "text": "<b>Revelação</b> – Se não houver perdições em jogo, Distorcido à Vontade Dele ganha ímpeto. Caso contrário, teste [willpower] (X), onde X é a quantidade de perdições em jogo. Se você falhar, descarte 2 cartas aleatórias da sua mão.",
+        "text": "<b>Revelação</b> - Se não houver perdições em jogo, Distorcido à Vontade Dele ganha ímpeto. Caso contrário, teste [willpower] (X), onde X é a quantidade de perdições em jogo. Se você falhar, descarte 2 cartas aleatórias da sua mão.",
         "traits": "Pacto."
     },
     {
         "code": "03093",
         "name": "Poltergeist",
-        "text": "Não pode sofrer dano, exceto por cartas de <i>Magia</i>, <i>Relíquia</i> ou de encontros.\n[action] <b>Negociata.</b> Teste [intellect] (3) para tentar banir este inimigo. Se você tiver sucesso, cause 1 de dano a ele.",
+        "text": "Não pode sofrer dano, exceto por cartas de [[Magia]], [[Relíquia]] ou de encontros.\n[action] <b>Negociata.</b> Teste [intellect] (3) para tentar banir este inimigo. Se você tiver sucesso, cause 1 de dano a ele.",
         "traits": "Monstro. Geist."
     },
     {
         "code": "03094",
         "name": "Tormento Espiritual",
-        "text": "<b>Revelação</b> – Anexe ao seu local.\n<b>Forçado</b> – Após você deixar o local anexado: Você deve sofrer 1 de horror ou perder 1 ação.\n[action] Coloque 1 de suas pistas no local anexado: Descarte Tormento Espiritual.",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\n<b>Forçado</b> - Após você deixar o local anexado: Você deve sofrer 1 de horror ou perder 1 ação.\n[action] Coloque 1 de suas pistas no local anexado: Descarte Tormento Espiritual.",
         "traits": "Maldição. Geist."
     },
     {
         "code": "03095",
-        "flavor": "\"Sai! Sai! Sai da minha cabeça!\"",
+        "flavor": "\"Saia! Saia! Saia da minha cabeça!\"",
         "name": "Vidente do Símbolo",
-        "text": "<b>Forçado</b> – Após Vidente do Símbolo engajar com você: Sofra 1 de dano e cause 1 de dano a Vidente do Símbolo.",
+        "text": "<b>Forçado</b> - Após Vidente do Símbolo engajar com você: Sofra 1 de dano e cause 1 de dano a Vidente do Símbolo.",
         "traits": "Humanoide. Possuído."
     },
     {
         "code": "03096",
-        "flavor": "Os olhos delas se arregalaram, e ela pegou a faca.",
+        "flavor": "Os olhos dela se arregalaram, e ela pegou a faca.",
         "name": "Títere de Hastur",
-        "text": "<b>Forçado</b> – Após Títere de Hastur engajar com você: Você deve sofrer 1 de horror, ou então Títere de Hastur recebe +3 de luta até o fim da fase de investigação.",
+        "text": "<b>Forçado</b> - Após Títere de Hastur engajar com você: Você deve sofrer 1 de horror, ou então Títere de Hastur recebe +3 de luta até o fim da fase de investigação.",
         "traits": "Humanoide. Possuído."
     },
     {
         "code": "03097",
         "name": "Dança do Rei de Amarelo",
-        "text": "<b>Revelação</b> – Se não houver nenhum inimigo <i>Possuído</i> em jogo, Dança do Rei de Amarelo ganha ímpeto. Caso contrário, teste [willpower] (3). Se você falhar, o inimigo <i>Possuído</i> mais próximo é preparado, move-se (um local de cada vez) até chegar ao seu local, engaja com você e faz um ataque imediato.",
+        "text": "<b>Revelação</b> - Se não houver nenhum inimigo [[Possuído]] em jogo, Dança do Rei de Amarelo ganha ímpeto. Caso contrário, teste [willpower] (3). Se você falhar, o inimigo [[Possuído]] mais próximo é preparado, move-se (um local de cada vez) até chegar ao seu local, engaja com você e faz um ataque imediato.",
         "traits": "Pacto."
     },
     {
@@ -525,20 +517,20 @@
     {
         "code": "03100",
         "name": "O Édito do Rei",
-        "text": "<b>Revelação</b> – Para cada inimigo <i>Cultista</i> em jogo, mova 1 pista do local do inimigo para o inimigo. Até o final da rodada, cada inimigo <i>Cultista</i> em jogo ganha +1 de luta para cada pista e/ou perdição sobre ele. Se nenhuma pista for movida por este efeito, O Édito do Rei ganha ímpeto.",
+        "text": "<b>Revelação</b> - Para cada inimigo [[Cultista]] em jogo, mova 1 pista do local do inimigo para o inimigo. Até o final da rodada, cada inimigo [[Cultista]] em jogo ganha +1 de luta para cada pista e/ou perdição sobre ele. Se nenhuma pista for movida por este efeito, O Édito do Rei ganha ímpeto.",
         "traits": "Pacto."
     },
     {
         "code": "03101",
         "name": "Gosma e Imundice",
-        "text": "<b>Revelação</b> – Coloque Gosma e Imundice em jogo perto do baralho de agendas.\nCada local recebe +1 de véu.\n<b>Forçado</b> – No final da rodada: descarte Gosma e Imundice.",
+        "text": "<b>Revelação</b> - Coloque Gosma e Imundice em jogo perto do baralho de agendas.\nCada local recebe +1 de véu.\n<b>Forçado</b> - No final da rodada: descarte Gosma e Imundice.",
         "traits": "Risco."
     },
     {
         "code": "03102",
         "flavor": "Subitamente, você solta o objeto no chão e observa conforme ele é erodido e se transforma em pó diante dos seus olhos.",
         "name": "Corrosão",
-        "text": "<b>Revelação</b> – Descarte ativos de <i>Item</i> da sua área de jogo e/ou da sua mão com um custo total de recursos impresso de pelo menos X, onde X é o valor de véu do seu local. Se nenhuma carta for descartada por este efeito, Corrosão ganha ímpeto.",
+        "text": "<b>Revelação</b> - Descarte ativos de [[Item]] da sua área de jogo e/ou da sua mão com um custo total de recursos impresso de pelo menos X, onde X é o valor de véu do seu local. Se nenhuma carta for descartada por este efeito, Corrosão ganha ímpeto.",
         "traits": "Risco."
     },
     {
@@ -551,13 +543,13 @@
     {
         "code": "03104",
         "name": "Marcado pelo Símbolo",
-        "text": "Perigo.\n<b>Revelação</b> – Teste [willpower] (2). Se você falhar, sofra 2 de horror. Se O Homem da Máscara Pálida estiver em jogo, o horror causado por este efeito é considerado horror direto, e o teste tem +2 de dificuldade.",
+        "text": "Perigo.\n<b>Revelação</b> - Teste [willpower] (2). Se você falhar, sofra 2 de horror. Se O Homem da Máscara Pálida estiver em jogo, o horror causado por este efeito é considerado horror direto, e o teste tem +2 de dificuldade.",
         "traits": "Pacto."
     },
     {
         "code": "03105",
         "name": "A Máscara Pálida se Anuncia",
-        "text": "<b>Revelação</b> – Se O Homem da Máscara Pálida estiver em jogo, ele ataca cada investigador na ordem dos jogadores, independentemente do local em que ele esteja. Se O Homem da Máscara Pálida não estiver em jogo, procure-o no baralho e pilha de descarte de seu portador, compre-o e embaralhe o baralho de seu portador <i>(resolva este efeito mesmo se o portador dele estiver eliminado no momento, procurando todas as áreas fora de jogo)</i>.",
+        "text": "<b>Revelação</b> - Se O Homem da Máscara Pálida estiver em jogo, ele ataca cada investigador na ordem dos jogadores, independentemente do local em que ele esteja. Se O Homem da Máscara Pálida não estiver em jogo, procure-o no baralho e pilha de descarte de seu portador, compre-o e embaralhe o baralho de seu portador <i>(resolva este efeito mesmo se o portador dele estiver eliminado no momento, procurando todas as áreas fora de jogo)</i>.",
         "traits": "Presságio. Pacto."
     }
 ]

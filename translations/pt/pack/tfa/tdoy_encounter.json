@@ -2,48 +2,48 @@
     {
         "code": "04277",
         "name": "As Profundezas de Yoth",
-        "text": "FÁCIL / MÉDIO\n[skull]: -X. X é o nível de profundidade atual.\n[cultist]: Revele outra ficha. Se você falhar, cada inimigo <b>Serpente</b> em seu local ou em um local conectado cura 2 de dano.\n[tablet]: Revele outra ficha. Se você falhar, coloque 1 pista em seu local <i>(da reserva de fichas)</i>.\n[elder_thing]: -2. Se houver 3 ou mais pontos de vingança no painel de vitórias, você falha automaticamente neste teste em vez disso.\n\nProfundidade Atual",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é o nível de profundidade atual. Se você falhar, sofra 1 de horror.\n[cultist]: Revele outra ficha. Se você falhar, cada inimigo <b>Serpente</b> em seu local ou em um local conectado cura 2 de dano.\n[tablet]: Revele outra ficha. Se você falhar, coloque 1 pista em seu local <i>(da reserva de fichas)</i>.\n[elder_thing]: -4. Se houver 3 ou mais pontos de vingança no painel de vitórias, você falha automaticamente neste teste em vez disso.\n\nProfundidade Atual"
+        "text": "Fácil / Médio\n[skull]: -X. X é o nível de profundidade atual.\n[cultist]: Revele outra ficha. Se você falhar, cada inimigo [[Serpente]] em seu local ou em um local conectado cura 2 de dano.\n[tablet]: Revele outra ficha. Se você falhar, coloque 1 pista em seu local <i>(da reserva de fichas)</i>.\n[elder_thing]: -2. Se houver 3 ou mais pontos de vingança no painel de vitórias, você falha automaticamente neste teste em vez disso.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é o nível de profundidade atual. Se você falhar, sofra 1 de horror.\n[cultist]: Revele outra ficha. Se você falhar, cada inimigo [[Serpente]] em seu local ou em um local conectado cura 2 de dano.\n[tablet]: Revele outra ficha. Se você falhar, coloque 1 pista em seu local <i>(da reserva de fichas)</i>.\n[elder_thing]: -4. Se houver 3 ou mais pontos de vingança no painel de vitórias, você falha automaticamente neste teste em vez disso."
     },
     {
         "code": "04278",
-        "flavor": "Slowly and cautiously, you begin your descent into the red-litten caverns of Yoth. It is quiet, and only the crumbling of stone and your echoing footfalls can be heard in the tunnels surrounding you.",
-        "name": "The Descent Begins",
-        "back_name": "City of the Damned",
-        "back_flavor": "The serpents' ruins are ancient, decrepit, and devoid of life. Nearly all of their structures have collapsed, but evidence of their great cities remains, along with statues and idols of their gods. This realm must have been abandoned long ago.",
-        "back_text": "Find the enemy that is in pursuit with the highest evade value, and spawn it in the location where the investigators began at this depth level."
+        "flavor": "Devagar e com cuidado, você começa sua descida pelas cavernas iluminadas de vermelho de Yoth. Tudo está em silêncio, e apenas o desmoronar das pedras e seus passos ecoando podem ser ouvidos nos túneis ao seu redor.",
+        "name": "A Descida Começa",
+        "back_name": "Cidade dos Condenados",
+        "back_flavor": "As ruínas das serpentes são antigas, decrépitas e vazias de vida. Quase todas as estruturas desmoronaram, mas restam evidências de suas grandes cidades, junto a estátuas e ídolos de seus deuses. Este reino deve ter sido abandonado há muito.",
+        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade."
     },
     {
         "code": "04279",
-        "flavor": "Hisses begin to emanate from the tunnels all around you. Snake eyes glare at you from the dark as you attempt to avoid encountering the creatures that remain in this realm. You weave in and out of narrow tunnels and hide behind broken‑down walls and crumbling pillars.",
-        "name": "Horrific Descent",
-        "back_name": "Fountain of Venom",
-        "back_flavor": "You pass through a cracked earthen clearing that once might have been a plaza. Standing half-collapsed in the center of the plaza are the remains of a stone fountain, dry as a bone. At the very bottom of the fountain's basin is a glob of black syrupy ooze.",
-        "back_text": "Find the enemy that is in pursuit with the highest evade value, and spawn it at the location where the investigators began at this depth level.\nCheck your supplies. If an investigator has a canteen, that investigator must decide: \n- <i>This could be useful.</i> Remember that you have \"collected a strange liquid.\"\n- <i>I'm not going anywhere near that.</i>You suffer no ill effects."
+        "flavor": "Silvos começam a ser ouvidos dos túneis à sua volta. Olhos de serpente o encaram da escuridão enquanto você tenta evitar encontrar as criaturas que permanecem neste reino. Você entra e sai de túneis estreitos e se esconde atrás de paredes caídas e pilares em ruínas.",
+        "name": "Descida Horripilante",
+        "back_name": "Fonte de Veneno",
+        "back_flavor": "Você passa por uma clareira de terra rachada que talvez outrora tenha sido uma praça. Meio em ruínas no centro da praça estão os resquícios de uma fonte de pedra, seca como um esqueleto. No fundo da cuba da fonte há uma bolha de uma gosma preta viscosa.",
+        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\nVerifique seus suprimentos. Se um investigador tiver um cantil, ele deve decidir:\n- <i>Isso pode ser útil.</i> Lembre-se de que você \"coletou um líquido estranho\".\n- <i>Eu não vou chegar perto disso.</i> Você não sofre nenhum efeito negativo."
     },
     {
         "code": "04280",
-        "flavor": "You are convinced of it now: these caverns are without end. They must span the entirety of the subterranean layer of the Earth. Will you ever reach the Nexus? Will you ever make it home?",
-        "name": "Endless Caverns",
-        "back_name": "Deep below the Earth",
-        "back_flavor": "The path ahead is blocked by a sheer rock cliff. You start to search for a way around when suddenly, hisses and shrieks emerge from behind you, and the area is bathed in orange fire-light. The serpents are coming - one of you must climb to safety and pull the others up!",
-        "back_text": "Find the enemy that is in pursuit with the highest evade value, and spawn it at the location where the investigators began at this depth level.\nThe lead investigator chooses one investigator to be the group's scout. That investigator checks his or her supplies.\nIf the scout has rope, he or she is able to climb up with ease, and the investigators suffer no ill effects. \nIf the scout does not have rope, he or she must test [combat] or [agility] (5). If the performing investigator fails, he or she makes it to the top but suffers 1 physical trauma from the exhaustion of the climb."
+        "flavor": "Você está convencido de que estas cavernas não terminam. Elas devem se estender por toda a camada subterrânea do planeta. Será que você alcançará o Nexus em algum momento? Será que conseguirá voltar para casa?",
+        "name": "Cavernas Intermináveis",
+        "back_name": "Muito Abaixo da Terra",
+        "back_flavor": "O caminho à frente está bloqueado por um íngreme penhasco rochoso. Você começa a procurar um caminho para contorná-lo quando, de repente, silvos e gritos emergem de trás de você e a área é banhada em luz laranja de chamas. As serpentes estão vindo - um de vocês precisa escalar para a segurança e puxar os outros!",
+        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\nO investigador líder escolhe um investigador para ser o batedor do grupo. Esse investigador verifica os suprimentos dele.\nSe o batedor tiver uma corda, ele pode escalar com facilidade, e os investigadores não sofrem nenhum efeito negativo.\nSe o batedor não tiver uma corda, ele deve testar [combat] ou [agility] (5). Se esse investigador falhar no teste, ele chega ao topo, mas sofre 1 trauma físico pela exaustão da escalada."
     },
     {
         "code": "04281",
-        "flavor": "The caverns are no longer quiet. The angry cries and rattling of serpent creatures is all around you now, urging you onward. The cavern’s unnatural red glow becomes more intense. In this red light, the cities of Yoth take on another guise - no longer a source of hidden knowledge, but a place of animosity that resents your mere presence.",
-        "name": "City of Blood",
-        "back_name": "The Sleeper's Pursuit",
-        "back_flavor": "The shrill noise of hundreds of snake rattles suddenly erupts throughout the cavern. You have crossed into territory that humanity was never meant to enter. The earsplitting alarm pierces your eardrums and causes your ears to bleed. Your senses are overwhelmed, and you cover your ears in vain. You cannot hear your own thoughts. Finally the warning ends, and you are left with the uncontrollable urge to flee. However, you know that if you fled now, your actions would endanger all of humanity. Bravely - or perhaps foolishly - you press onward.",
-        "back_text": "If the Harbinger of Valusia is set aside, move it to the pursuit area.\nFind the enemy that is in pursuit with the highest evade value, and spawn it at the location where the investigators began at this depth level."
+        "flavor": "As cavernas não estão mais em silêncio. Os gritos e chocalhos raivosos das criaturas serpentinas estão em todos os lados agora, incitando-o a continuar. O brilho vermelho não natural da caverna se intensifica. Nesta luz vermelha, as cidades de Yoth tomam outra forma - não mais uma fonte de conhecimento oculto, mas um lugar de animosidade que se ressente até mesmo da sua presença.",
+        "name": "Cidade de Sangue",
+        "back_name": "A Perseguição do Adormecido",
+        "back_flavor": "O barulho estridente de centenas de chocalhos de cobra irrompe de repente por toda a caverna. Você adentrou um território que não deveria ser conhecido pela humanidade. O alarme estridente perfura seus tímpanos, fazendo seus ouvidos sangrarem. O som sobrepuja seus sentidos, e você cobre as orelhas em vão. Nem seus pensamentos podem ser ouvidos. Finalmente o aviso termina, deixando você com o impulso incontrolável de fugir. No entanto, você sabe que, se fugir agora, seus atos colocariam em risco toda a humanidade. Corajosamente - ou talvez por tolice - você segue em frente.",
+        "back_text": "Se o Arauto de Valusia estiver separado, mova-o para a área de perseguição.\nEncontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade."
     },
     {
         "code": "04282",
-        "flavor": "As serpentes acordaram algo muito maior e mais mortal que qualquer coisa que você já enfrentou nesta jornada. Pálido, suando e apavorado, você corre buscando uma saída — qualquer saída.",
+        "flavor": "As serpentes acordaram algo muito maior e mais mortal que qualquer coisa que você já enfrentou nesta jornada. Pálido, suando e apavorado, você corre buscando uma saída - qualquer saída.",
         "name": "Fúria que Estremece a Terra",
         "text": "<b>Forçado</b> - Após a terceira perdição ser colocada nesta agenda: Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.",
         "back_name": "Yig Emerge",
-        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\n<hr><b>Se Yig estiver separado:</b>\n<blockquote>O chão treme com cada um dos enormes passos da criatura. Ele esmaga a pedra abaixo de si com seus poderosos pés, rasgando paredes com suas mãos escamosas com garras. A criatura o encara, os olhos repletos de ódio, deslocando a mandíbula em uma cruel demonstração de fome.</blockquote>\nFaça surgir Yig no local em que os investigadores começaram neste nível de profundidade."
+        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\n<hr><b>Se Yig estiver separado:</b>\n<blockquote><i>O chão treme com cada um dos enormes passos da criatura. Ele esmaga a pedra abaixo de si com seus poderosos pés, rasgando paredes com suas mãos escamosas com garras. A criatura o encara, os olhos repletos de ódio, deslocando a mandíbula em uma cruel demonstração de fome.</i></blockquote>\nFaça surgir Yig no local em que os investigadores começaram neste nível de profundidade."
     },
     {
         "code": "04283",
@@ -52,7 +52,7 @@
         "text": "<b>Forçado</b> - Após qualquer quantidade de perdição ser colocada nesta agenda: Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.",
         "back_name": "A Mordida Final da Serpente",
         "back_flavor": "Nada pode impedir os habitantes de Yoth. Eles emergem de lugares ocultos por todos os lados à sua volta, praguejando em silvos. As cavernas são imersas no caos conforme as serpentes se aproximam.",
-        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\nAté o fim deste cenário, a agenda atual ganha:\n\"<b>Forçado</b> - Após qualquer quantidade de perdição ser colocada nesta agenda: Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\"\nColoque esta carta na área de perseguição, com este lado para cima, como lembrete."
+        "back_text": "Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\nAté o fim deste cenário, a agenda atual ganha: \"<b>Forçado</b> - Após qualquer quantidade de perdição ser colocada nesta agenda: Encontre o inimigo em perseguição com o valor de evasão mais alto e faça-o surgir no local onde os investigadores começaram neste nível de profundidade.\"\nColoque esta carta na área de perseguição, com este lado para cima, como lembrete."
     },
     {
         "code": "04284",
@@ -60,34 +60,34 @@
         "name": "VINGANÇA",
         "text": "<b>Forçado</b> - Ao final da etapa \"Verificar limiar de perdição\" da fase do Mythos: Os investigadores devem comprar uma carta de encontro adicional para cada perdição em jogo, na ordem dos jogadores.\n<b>Objetivo</b> - Se todos os investigadores forem derrotados, avance esta agenda.",
         "back_name": "O Abismo",
-        "back_flavor": "As serpentes perseguem você incansavelmente pelos túneis e as cidades arruinadas de Yoth, sem trégua, nem descanso, nem chance de escapar. Você não tem como se esconder dos afiadíssimos sentidos das criaturas, nem consegue correr por mais tempo. Desesperado por uma forma de despistá-los — qualquer uma — você corre para um abismo próximo. Uma ponte estreita solitária passa por sobre o fosso. Abaixo há um abismo escuro sem fundo que devora a luz vermelha de Yoth.",
-        "back_text": "(→R1)"
+        "back_flavor": "As serpentes perseguem você incansavelmente pelos túneis e as cidades arruinadas de Yoth, sem trégua, nem descanso, nem chance de escapar. Você não tem como se esconder dos afiadíssimos sentidos das criaturas, nem consegue correr por mais tempo. Desesperado por uma forma de despistá-los - qualquer uma - você corre para um abismo próximo. Uma ponte estreita solitária passa por sobre o fosso. Abaixo há um abismo escuro sem fundo que devora a luz vermelha de Yoth.",
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "04285",
-        "flavor": "A dúvida e o horror cresciam em mim enquanto eu descia ainda mais a escadaria que parecia interminável. Não teria ela um fim?\n- H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "A dúvida e o horror cresciam em mim enquanto eu descia ainda mais a escadaria que parecia interminável. Não teria ela um fim?- H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Jornada Rumo ao Nexus",
-        "text": "[action] Se não houver pistas em seu local: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local conectado, coloque-o em jogo e mova-se para ele.\n<b>Objetivo</b> - Ao final da rodada, se os investigadores em Degraus de Yoth tiverem o número necessário de pistas, eles podem avançar. (Cuidado — qualquer investigador que não estiver em Degraus de Yoth será derrotado.)",
+        "text": "[action] Se não houver pistas em seu local: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local conectado, coloque-o em jogo e mova-se para ele.\n<b>Objetivo</b> - Ao final da rodada, se os investigadores em Degraus de Yoth tiverem o número necessário de pistas, eles podem avançar. <i>(Cuidado - qualquer investigador que não estiver em Degraus de Yoth será derrotado.)</i>",
         "back_name": "Um Nível Abaixo",
-        "back_text": "Adicione 1 recurso ao nível de profundidade atual. Se o nível de profundidade atual for 5+ e você estiver jogando no Modo de Campanha, vá para <b>(→R2)</b>.\nCaso contrário, realize o seguinte:\n- Cada investigador que não estiver em Degraus de Yoth é deixado para trás e derrotado. Cada investigador sobrevivente perde todas as pistas que tiver.\n- Mova cada inimigo em jogo para a área de perseguição.\n- Remova todas as perdições dos locais em jogo. Separe cada local em jogo e no baralho de exploração, fora de jogo. Os investigadores não são derrotados nesse processo.\n- Compre aleatoriamente um local separado que não seja Degraus de Yoth, coloque-o em jogo e coloque cada investigador sobrevivente nesse local.\n- Forme um novo baralho de exploração com Degraus de Yoth e 4 outros locais separados aleatoriamente. Embaralhe o baralho de exploração.\n- Vire este ato para o outro lado. Vá o mais fundo possível..."
+        "back_text": "Adicione 1 recurso ao nível de profundidade atual. Se o nível de profundidade atual for 5+ e você estiver jogando no Modo de Campanha, vá para <b>(→R2)</b>.\nCaso contrário, realize o seguinte:\n- Cada investigador que não estiver em Degraus de Yoth é deixado para trás e derrotado. Cada investigador sobrevivente perde todas as pistas que tiver.\n- Mova cada inimigo em jogo para a área de perseguição.\n- Remova todas as perdições dos locais em jogo. Separe cada local em jogo e no baralho de exploração, fora de jogo. Os investigadores não são derrotados nesse processo.\n- Compre aleatoriamente um local separado que não seja Degraus de Yoth, coloque-o em jogo e coloque cada investigador sobrevivente nesse local.\n- Forme um novo baralho de exploração com Degraus de Yoth e 4 outros locais separados aleatórios. Embaralhe o baralho de exploração.\n- Vire este ato para o outro lado. Vá o mais fundo possível..."
     },
     {
         "code": "04286",
         "flavor": "Uma passagem sinuosa sobre o abismo leva a uma escadaria estreita banhada pelo brilho vermelho das profundezas muito abaixo.",
         "name": "Degraus de Yoth",
-        "text": "[reaction] Ao adicionar ao nível de profundidade atual, se os investigadores em Degraus de Yoth tiverem 5 [per_investigator] pistas, em grupo, um investigador em Degraus de Yoth risca corda dos suprimentos dele: Coloque Adicione 1 recurso adicional no nível de profundidade atual. (Máximo de uma vez por jogo.)",
+        "text": "[reaction] Ao adicionar ao nível de profundidade atual, se os investigadores em Degraus de Yoth tiverem 5 [per_investigator] pistas, em grupo, um investigador em Degraus de Yoth risca corda dos suprimentos dele: Adicione 1 recurso adicional no nível de profundidade atual. (Máximo de uma vez por jogo.)",
         "traits": "Remoto. Esquecido. Yoth."
     },
     {
         "code": "04287",
-        "flavor": "Isso é o que sabemos dos raros manuscritos e entalhes encontrados nos cofres de Zin, abaixo da maior cidade em ruínas de Yoth. – H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "Isso é o que sabemos dos raros manuscritos e entalhes encontrados nos cofres de Zin, abaixo da maior cidade em ruínas de Yoth. - H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Cidade das Serpentes",
         "text": "Enquanto não houver pistas na Cidade das Serpentes, considere que esta carta está no painel de vitórias (para fins da contagem de vingança).",
         "traits": "Remoto. Caverna. Yoth."
     },
     {
         "code": "04288",
-        "flavor": "Ele havia sido construído como imitação de certos templos retratados nos cofres de Zin, para abrigar um terrível ídolo de um sapo de pedra escura... - H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "Ele havia sido construído como imitação de certos templos retratados nos cofres de Zin, para abrigar um terrível ídolo de um sapo de pedra escura... - H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Salão da Heresia",
         "text": "Enquanto houver um investigador no Salão da Heresia, considere que esta carta está no painel de vitórias (para fins da contagem de vingança).",
         "traits": "Remoto. Caverna. Yoth."
@@ -101,7 +101,7 @@
     },
     {
         "code": "04290",
-        "flavor": "Eles — ou o principal elemento ancestral deles — haviam sido encontrados em estado errático entre as colossais ruínas do mundo deserto e iluminado de vermelho de Yoth, que jazia abaixo do mundo iluminado de azul de K'n-yan.\n- H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "Eles - ou o principal elemento ancestral deles - haviam sido encontrados em estado errático entre as colossais ruínas do mundo deserto e iluminado de vermelho de Yoth, que jazia abaixo do mundo iluminado de azul de K'n-yan. - H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Cavernas de Yoth",
         "text": "<b>Forçado</b> - Após Cavernas de Yoth entrar em jogo: Coloque uma quantidade de pistas nesta carta igual ao nível de profundidade atual.",
         "traits": "Remoto. Caverna. Yoth."
@@ -109,26 +109,26 @@
     {
         "code": "04291",
         "name": "Caminho Bifurcado",
-        "text": "<b>Forçado</b> – Quando você explorar enquanto estiver no Caminho Bifurcado, verifique seus suprimentos. Se você tiver um mapa: Continue comprando cartas do baralho de exploração até comprar 2 locais conectados, se possível. Coloque ambos os locais em jogo e escolha 1 para se mover.",
+        "text": "<b>Forçado</b> - Quando você explorar enquanto estiver no Caminho Bifurcado, verifique seus suprimentos. Se você tiver um mapa: Continue comprando cartas do baralho de exploração até comprar 2 locais conectados, se possível. Coloque ambos os locais em jogo e escolha 1 para se mover.",
         "traits": "Remoto. Caverna. Yoth."
     },
     {
         "code": "04292",
-        "flavor": "Outra coisa que ameaçava o status de Zamacona em Tsath era sua persistente curiosidade quanto ao abismo final de N'kai, abaixo da vermelha Yoth…\n– H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "Outra coisa que ameaçava o status de Zamacona em Tsath era sua persistente curiosidade quanto ao abismo final de N'kai, abaixo da vermelha Yoth... - H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Ponte sobre N'kai",
         "text": "Ponte sobre N'kai recebe +1 de véu para cada ponto de vingança no painel de vitórias.",
         "traits": "Remoto. Caverna. Yoth."
     },
     {
         "code": "04293",
-        "flavor": "Os acessos subterrâneos a K'n-yan, aqueles dos quais se tinha lembrança, ou estavam bloqueados ou eram vigiados atentamente; e todos os que se aproximavam eram tratados como perigosos espiões e inimigos.\n– H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "Os acessos subterrâneos a K'n-yan, aqueles dos quais se tinha lembrança, ou estavam bloqueados ou eram vigiados atentamente; e todos os que se aproximavam eram tratados como perigosos espiões e inimigos. - H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Passagem Desabada",
         "text": "<b>Forçado</b> - Quando você explorar enquanto estiver na Passagem Desabada, verifique seus suprimentos. Se você não tiver uma picareta: Coloque 1 perdição na Passagem Desabada.",
         "traits": "Remoto. Caverna. Yoth."
     },
     {
         "code": "04294",
-        "flavor": "Outrora, várias raças deles haviam habitado todo o mundo subterrâneo, que se estendia até abismos imensuráveis e incluía, além da região iluminada de azul, a região iluminada de vermelho chamada Yoth, onde relíquias de uma raça não humana e ainda mais antiga foram encontradas por arqueólogos.\n– H. P. Lovecraft e Zealia Bishop, O Monte",
+        "flavor": "Outrora, várias raças deles haviam habitado todo o mundo subterrâneo, que se estendia até abismos imensuráveis e incluía, além da região iluminada de azul, a região iluminada de vermelho chamada Yoth, onde relíquias de uma raça não humana e ainda mais antiga foram encontradas por arqueólogos. - H. P. Lovecraft e Zealia Bishop, <i>O Monte</i>",
         "name": "Lugar Abandonado",
         "text": "X é o nível de profundidade atual.",
         "traits": "Remoto. Caverna. Yoth."
@@ -143,25 +143,25 @@
         "code": "04296",
         "name": "Yig",
         "subname": "O Pai das Serpentes",
-        "text": "<b>Caçador. Massivo.</b>\nYig recebe +6 [per_investigator] de vida.\nYig não pode sofrer dano enquanto houver outro inimigo <b>Serpente</b> preparado no local dele.\nCada outro inimigo <b>Serpente</b> no local de Yig ganha alerta e retaliação.",
+        "text": "Caçador. Massivo.\nYig recebe +6 [per_investigator] de vida.\nYig não pode sofrer dano enquanto houver outro inimigo [[Serpente]] preparado no local dele.\nCada outro inimigo [[Serpente]] no local de Yig ganha alerta e retaliação.",
         "traits": "Ancião. Serpente. Elite."
     },
     {
         "code": "04297",
         "name": "Guardador do Poço",
-        "text": "<b>Surgir</b> - Se Yig estiver em jogo, faça surgir Guardador do Poço no local de Yig. Caso contrário, coloque Guardador do Poço na área de perseguição.\n<b>Caçador</b>.\n<b>Vingança 1</b>.",
+        "text": "<b>Surgir</b> - Se Yig estiver em jogo, faça surgir Guardador do Poço no local de Yig. Caso contrário, coloque Guardador do Poço na área de perseguição.\nCaçador.",
         "traits": "Humanoide. Monstro. Serpente."
     },
     {
         "code": "04298",
         "name": "Devorador das Profundezas",
-        "text": "<b>Surgir</b> – Coloque em jogo um local separado aleatório e faça surgir Devorador das Profundezas nele.\n<b>Caçador</b>. <b>Massivo</b>.\nX é o nível de profundidade atual.",
+        "text": "<b>Surgir</b> - Coloque em jogo um local separado aleatório e faça surgir Devorador das Profundezas nele.\nCaçador. Massivo.\nX é o nível de profundidade atual.",
         "traits": "Monstro."
     },
     {
         "code": "04299",
         "name": "Filhos de Valusia",
-        "text": "<b>Revelação</b> – Coloque Filhos de Valusia em jogo próximo ao baralho de agendas.\nCada inimigo <i>Serpente</i> recebe +1 de luta e +1 de evasão.\n<b>Forçado</b> – Ao final da rodada: Descarte 1 cópia de Filhos de Valusia de jogo. (Máximo de uma vez por rodada.)",
+        "text": "<b>Revelação</b> - Coloque Filhos de Valusia em jogo próximo ao baralho de agendas.\nCada inimigo [[Serpente]] recebe +1 de luta e +1 de evasão.\n<b>Forçado</b> - Ao final da rodada: Descarte 1 cópia de Filhos de Valusia de jogo. (Máximo de uma vez por rodada.)",
         "traits": "Esquema."
     },
     {
@@ -181,7 +181,7 @@
     {
         "code": "04302",
         "name": "Ira da Serpente",
-        "text": "<b>Revelação</b> – Se não houver nenhum inimigo <i>Serpente</i> em perseguição, Ira da Serpente ganha ímpeto. Caso contrário, encontre o inimigo <i>Serpente</i> em perseguição com o valor de luta mais alto e faça-o surgir engajado com você. Se um inimigo surgiu devido a este efeito, teste [agility] (X), onde X é o valor de luta desse inimigo. Se você falhar, esse inimigo ataca você imediatamente.",
+        "text": "<b>Revelação</b> - Se não houver nenhum inimigo [[Serpente]] em perseguição, Ira da Serpente ganha ímpeto. Caso contrário, encontre o inimigo [[Serpente]] em perseguição com o valor de luta mais alto e faça-o surgir engajado com você. Se um inimigo surgiu devido a este efeito, teste [agility] (X), onde X é o valor de luta desse inimigo. Se você falhar, esse inimigo ataca você imediatamente.",
         "traits": "Esquema."
     },
     {

@@ -2,32 +2,32 @@
     {
         "code": "05238",
         "name": "União e Desilusão",
-        "text": "FÁCIL / MÉDIO\n[skull]: -2. Se este for um teste de perícia durante uma ação de <b>círculo</b>, revele outra ficha.\n[cultist]: -3. Se não houver dano sobre você, sofra 1 de dano. Se não houver horror sobre você, sofra 1 de horror.\n[tablet]: -3. Se você falhar, um inimigo <b>Espectral</b> em seu local ataca você (mesmo se ele estiver esgotado).\n[elder_thing]: -3. Se este for um teste de perícia durante uma ação de <b>círculo</b> e você falhar, resolva cada habilidade assombrado em seu local.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -3. Se este for um teste de perícia durante uma ação de <b>círculo</b>, revele outra ficha.\n[cultist]: -4. Se não houver dano sobre você, sofra 1 de dano. Se não houver horror sobre você, sofra 1 de horror.\n[tablet]: -4. Se você falhar, um inimigo <b>Espectral</b> em seu local ataca você (mesmo se ele estiver esgotado).\n[elder_thing]: -4. Se este for um teste de perícia durante uma ação de <b>círculo</b> e você falhar, resolva cada habilidade assombrado em seu local."
+        "text": "Fácil / Médio\n[skull]: -2. Se este for um teste de perícia durante uma ação de <b>círculo</b>, revele outra ficha.\n[cultist]: -3. Se não houver dano sobre você, sofra 1 de dano. Se não houver horror sobre você, sofra 1 de horror.\n[tablet]: -3. Se você falhar, um inimigo [[Espectral]] em seu local ataca você <i>(mesmo se ele estiver esgotado).</i>\n[elder_thing]: -3. Se este for um teste de perícia durante uma ação de <b>círculo</b> e você falhar, resolva cada habilidade assombrado em seu local.",
+        "back_text": "Difícil / Experiente\n[skull]: -3. Se este for um teste de perícia durante uma ação de <b>círculo</b>, revele outra ficha.\n[cultist]: -4. Se não houver dano sobre você, sofra 1 de dano. Se não houver horror sobre você, sofra 1 de horror.\n[tablet]: -4. Se você falhar, um inimigo [[Espectral]] em seu local ataca você <i>(mesmo se ele estiver esgotado).</i>\n[elder_thing]: -4. Se este for um teste de perícia durante uma ação de <b>círculo</b> e você falhar, resolva cada habilidade assombrado em seu local."
     },
     {
         "code": "05239",
-        "flavor": "YOU ARE AT A CROSSROADS.\nREFLECT ON THE CHOICES YOU HAVE MADE.\nYOU SHALL BE CONFRONTED WITH A TERRIBLE DILEMMA.",
-        "name": "THE LOVERS · VI",
-        "back_name": "Stolen Souls",
-        "back_flavor": "The mist obscures the moon, plunging the woods into darkness. A flock of birds suddenly scatter from the treetops.",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck.<hr>\n<b>Check the \"Missing Persons\" section of the Campaign Log. If at least 1 character was <i>\"taken by the watcher,\"</i> read the following:</b>\n<blockquote><i>Beyond the spectral mist, an awful scream resounds through the woods. It is distant, as though heard through a pane of glass, but distinct enough for you to know it is real.</i></blockquote>\nFor each character who was <i>taken by the watcher,</i> place 1 resource on The Spectral Watcher, as a stolen soul (even if The Spectral Watcher is currently out of play).\nUntil the end of the scenario, The Spectral Watcher gains the following text: \"For each stolen soul on The Spectral Watcher, it gets +1 fight and +1 [per_investigator] health.\" Keep this card next to the agenda deck as a reminder, and advance to agenda 2a."
+        "flavor": "VOCÊ ESTÁ EM UMA ENCRUZILHADA.\nREFLITA SOBRE AS ESCOLHAS QUE VOCÊ FEZ.\nVOCÊ SERÁ CONFRONTADO POR UM DILEMA TERRÍVEL.",
+        "name": "OS AMANTES · VI",
+        "back_name": "Almas Roubadas",
+        "back_flavor": "As brumas obscurecem a lua, trazendo as trevas para a mata. Um bando de pássaros esvoaça das copas das árvores.",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\n<hr><b>Verifique a seção \"Desaparecimentos\" do Registro da Campanha. Se pelo menos 1 personagem foi <i>\"levado pelo observador,\"</i> leia o seguinte:</b>\n<blockquote><i>Além das brumas espectrais, um grito horrendo ressoa pela mata. Está distante, como se ouvido através de uma vidraça, mas distinto o suficiente para você saber que é real.</i></blockquote>\nPara cada personagem que foi <i>levado pelo observador,</i> coloque 1 recurso em O Observador Espectral, como uma alma roubada (mesmo que O Observador Espectral esteja fora de jogo).\nAté o final do cenário, O Observador Espectral ganha o seguinte texto: \"Para cada alma roubada sobre O Observador Espectral, ele recebe +1 de luta e +1 [per_investigator] de vida.\" Mantenha esta carta próxima ao baralho de agendas, como um lembrete, então avance para a agenda 2a."
     },
     {
         "code": "05240",
-        "flavor": "As you continue through the woods, you notice the dark mist which has permeated the island is starting to drift away from the shoreline, toward the center of the island where the beacon of spectral energy still rises into the sky.",
-        "name": "Crossroads of Fate",
-        "back_name": "A Victor Emerges",
-        "back_flavor": "A powerful gale sweeps through the island from its center, and the spectral pillar marking the site of the Lodge's ritual suddenly bursts outward. Dozens of specters and phantasmal shapes fly across the treetops and weave through the woods. You will never forget their shrieks, like hundreds of deathcries sounding at once.\nWith a final surge of power, the stone obelisk at the center of the island shatters. Trees bend from the tremendous force that is unleashed, and you are pummeled to the ground. Everything goes black.",
-        "back_text": "Each surviving investigator is defeated and suffers 1 physical trauma.\n<b>(→R5)</b>"
+        "flavor": "Conforme continua a avançar pela mata, você nota que as brumas sombrias que permeiam a ilha estão começando a se afastar das margens, indo em direção ao centro da ilha, onde o pilar de energia espectral ainda se ergue em direção aos céus.",
+        "name": "Encruzilhadas do Destino",
+        "back_name": "Surge Um Vencedor",
+        "back_flavor": "Uma poderosa ventania varre a ilha, partindo de seu centro, e o pilar espectral que marca o local do ritual da Loja subitamente explode. Dezenas de espectros e formas fantasmagóricas voam pelas copas das árvores e através da mata. Você nunca esquecerá seus guinchos, como centenas de gritos de morte soando ao mesmo tempo.\nCom um surto de poder final, o obelisco de pedra no centro da ilha se estilhaça. As árvores se dobram com a tremenda força que é liberada, e você é jogado ao chão. Tudo fica escuro.",
+        "back_text": "Cada investigador sobrevivente é derrotado e sofre 1 trauma físico.\n<b>(→R5)</b>"
     },
     {
         "code": "05241",
-        "flavor": "The foggy shores of the Unvisited Isle are barren and unwelcoming. Not a soul greets you as you draw closer to the island, save for the judging gaze of ghostly birds that observe you from the trees. In the distance, the pillar of spectral energy is rising into the clouds, a vortex of otherworldly mist spiraling about it.",
-        "name": "The Unvisited Isle",
-        "back_name": "The Mist Returns",
-        "back_flavor": "You venture deeper and deeper into the overgrown woods, a timid voice in the back of your mind urging you to flee this place and never return. The dark mist becomes so dense you can hardly see anything. You shout for any of your companions, but there is no response - just the sway of dying tree branches in the wind and the thump of your heart pounding in your chest",
-        "back_text": "Each investigator must randomly choose 1 of the set-aside Unvisited Isle locations, put it into play in front of him or her, and immediately move to that location (cannot be canceled). <i>If the investigators sided with the coven</i>, the brazier at each of those locations is already lit. Place a resource token on each of those locations to signify this.\nShuffle each of the story cards beneath the scenario reference card and deal 1 at random to each investigator until all of them have been dealt. In player order, resolve each of the dealt story cards."
+        "flavor": "As margens enevoadas da Ilha Evitada são estéreis e pouco convidativas. Nenhuma alma lhe cumprimenta conforme você se aproxima do local, a não ser pelo olhar julgador de aves fantasmagóricas que lhe observam das árvores. À distância, o pilar de energia espectral está se erguendo até as nuvens. Um vórtice de brumas sobrenaturais espirala ao seu redor.",
+        "name": "A Ilha Evitada",
+        "back_name": "As Brumas Retornam",
+        "back_flavor": "Você se aventura mata fechada adentro, enquanto uma voz tímida no fundo da sua mente suplica para que você fuja desse lugar e nunca mais retorne. As brumas sombrias ficam tão densas que você mal consegue enxergar. Você grita à procura de seus companheiros, mas não há resposta - apenas o balançar de galhos de árvores moribundas ao vento e o bater de seu próprio coração.",
+        "back_text": "Cada investigador deve escolher aleatoriamente 1 dos locais previamente separados de Ilha Evitada, colocá-lo em jogo à frente dele e imediatamente se mover para esse local (não pode ser cancelado). <i>Se os investigadores se aliaram ao coven</i>, o braseiro de cada um desses locais já está aceso. Coloque uma ficha de recurso em cada um desses locais para indicar isso.\nEmbaralhe cada uma das cartas de história abaixo da carta de referência de cenário e distribua aleatoriamente 1 delas para cada investigador, até que todas tenham sido distribuídas. Na ordem dos jogadores, resolva cada uma das cartas de história distribuídas."
     },
     {
         "code": "05242",
@@ -40,66 +40,65 @@
     },
     {
         "code": "05243",
-        "flavor": "You are close to the site of the binding ritual. You must light the braziers to find the way. Then, all that is left to do is bait the watcher to the trap and bind it there.",
-        "name": "Beyond the Mist (v. I)",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is lit, advance.",
-        "back_name": "Against the Witches",
-        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"Complete the ritual!\" Carl Sanford commands you from across the clearing. \"It is the only way!\"\nAnette turns her attention to you, shocked and angered. \"You again! I warned you we would not show mercy if we met a second time.\" She calls to her coven: \"Sisters! We must not let them interfere this time. Do not let their circle close!\"",
-        "back_text": "Reveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nCheck Campaign Log. <i>If the witches' spell was cast</i>, spawn the set-aside Anette Mason at The Geist-Trap. <i>If the witches' spell was broken</i>, spawn 1 set-aside Coven Initiate at The Geist-Trap (2 instead if there are 3 or 4 investigators in the game).\nShuffle each remaining set-aside [[Witch]] enemy into the encounter deck, along with the encounter discard pile."
+        "flavor": "Você está perto do local do ritual de aprisionamento. Você deve acender os braseiros para encontrar o caminho. Então, tudo o que resta a fazer é atrair o observador para a armadilha e lá aprisioná-lo.",
+        "name": "Além das Brumas (v. I)",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se cada local Ilha Evitada em jogo estiver revelado e o braseiro de cada um deles estiver aceso, avance.",
+        "back_name": "Contra as Bruxas",
+        "back_flavor": "Após quase uma hora procurando através das densas brumas, você finalmente chega ao local do ritual da Loja, apenas para encontrá-lo em meio ao caos. Os membros da Loja do Crepúsculo Prateado, todos trajando túnicas azuis e prateadas, estão combatendo as bruxas. \"Complete o ritual!\", ordena Carl Sanford do outro lado da clareira. \"É o único jeito!\"\nAnette volta a atenção dela para você, chocada e furiosa. \"Você de novo! Avisei que não haveria misericórdia se nos encontrássemos novamente.\" Ela convoca o coven. \"Irmãs. Não devemos deixá-los interferir desta vez. Não deixem o círculo deles fechar!\"",
+        "back_text": "Revele o local A Armadilha para Geists. Mova cada investigador em um local Ilha Evitada para A Armadilha para Geists.\nVerifique o Registro da Campanha. <i>Se o feitiço das bruxas foi conjurado</i>, faça surgir o inimigo Anette Mason previamente separado em A Armadilha para Geists. <i>Se o feitiço das bruxas foi quebrado</i>, faça surgir 1 inimigo Iniciada do Coven previamente separado em A Armadilha para Geists (2, em vez disso, se houver 3 ou 4 investigadores no jogo).\nEmbaralhe no baralho de encontros cada inimigo [[Bruxa]] previamente separado que restou, junto com a pilha de descarte de encontros."
     },
     {
         "code": "05244",
-        "flavor": "You are close to the site of the binding ritual. The braziers have already been lit, enabling the trap. You will have to unlight each of them in order to break the circle.",
-        "name": "Beyond the Mist (v. II)",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
-        "back_name": "Loyalty is Earned",
-        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"The ritual has neared completion!\" Carl Sanford yells to you from across the clearing. \"Bring the revenant here and end this!\"\nIt is now or never. Glaring at the man, you throw the unlit braziers you snuffed along the way onto the ground, breaking the delicate wards placed upon them. Immediately, the dark mist invades, and hungry shapes in the mist descend upon the unfortunate members of the Lodge. \"Traitor!\" one yells. You try to ignore their cries of agony as you proceed towards the center of the clearing.",
-        "back_text": "Reveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nRemove all [cultist] tokens from the chaos bag <i>(even if they are currently sealed on cards in play)</i> for the remainder of the campaign."
+        "flavor": "Você está perto do local do ritual de aprisionamento. Os braseiros já estão acesos, ativando a armadilha. Você precisa apagar todos eles para quebrar o círculo.",
+        "name": "Além das Brumas (v. II)",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se cada local Ilha Evitada em jogo estiver revelado e o braseiro de cada um deles estiver apagado, avance.",
+        "back_name": "A Lealdade é Conquistada",
+        "back_flavor": "Após quase uma hora procurando através das densas brumas, você finalmente chega ao local do ritual da Loja, apenas para encontrá-lo em meio ao caos. Os membros da Loja do Crepúsculo Prateado, todos trajando túnicas azuis e prateadas, estão combatendo as bruxas. \"O ritual está quase completo!\" Carl Sanford grita para você do outro lado da clareira. \"Traga o retornado aqui e ponha um fim nisso!\"\nÉ agora ou nunca. Encarando o homem, você joga no chão os braseiros que você apagou pelo caminho, quebrando as delicadas proteções colocadas sobre eles. Imediatamente, as brumas sombrias invadem o lugar; formas famintas dentro delas descem sobre os infelizes membros da Loja. \"Traidor!\" grita um deles. Você tenta ignorar os gritos de agonia deles e vai em direção ao centro da clareira.",
+        "back_text": "Revele o local A Armadilha para Geists. Mova cada investigador em um local Ilha Evitada para A Armadilha para Geists.\nRemova todas as fichas [cultist] da bolsa de caos <i>(mesmo se elas estiverem atualmente seladas em cartas em jogo)</i> pelo restante da campanha."
     },
     {
         "code": "05245",
-        "flavor": "You are close to the site of the binding ritual. The braziers have already been lit, enabling the trap. You will have to unlight each of them in order to break the circle.",
-        "name": "Beyond the Mist (v. III)",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
-        "back_name": "True Colors",
-        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"The ritual has neared completion!\" Carl Sanford yells to you from across the clearing. \"Bring the revenant here and end this!\" Glaring at the man, you refuse. \"So, at last you show your true colors. I thought that might be the case.\" The Lodge's enforcers turn on you without hesitation.",
-        "back_text": "\nReveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nSpawn 1 set-aside Lodge Neophyte enemy at The Geist-Trap (2 instead if there are 3 or 4 investigators in the game). Shuffle the remainder of the set-aside <i>Silver Twilight Lodge</i> encounter set into the encounter deck, along with the encounter discard pile.\nCheck Campaign Log. <i>If Josef is alive and well</i>, spawn the set-aside Josef Meiger enemy at The Geist-Trap. Investigators cannot <b>parley</b> with Josef Meiger for the remainder of the game."
+        "flavor": "Você está perto do local do ritual de aprisionamento. Os braseiros já estão acesos, ativando a armadilha. Você precisa apagar todos eles para quebrar o círculo.",
+        "name": "Além das Brumas (v. III)",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se cada local Ilha Evitada em jogo estiver revelado e o braseiro de cada um deles estiver apagado, avance.",
+        "back_name": "Verdadeira Face",
+        "back_flavor": "Após quase uma hora procurando através das densas brumas, você finalmente chega ao local do ritual da Loja, apenas para encontrá-lo em meio ao caos. Os membros da Loja do Crepúsculo Prateado, todos trajando túnicas azuis e prateadas, estão combatendo as bruxas. \"O ritual está quase completo!\" Carl Sanford grita para você do outro lado da clareira. \"Traga o retornado aqui e ponha um fim nisso!\" Olhando para o homem, você se recusa. \"Então, finalmente está mostrando sua verdadeira face. Eu imaginei que poderia ser o caso.\" Os capangas da Loja se voltam contra você sem hesitar.",
+        "back_text": "Revele o local A Armadilha para Geists. Mova cada investigador em um local Ilha Evitada para A Armadilha para Geists.\nFaça surgir 1 inimigo Neófito da Loja previamente separado em A Armadilha para Geists (2, em vez disso, se houver 3 ou 4 investigadores no jogo). Embaralhe o restante do conjunto de encontros <i>Loja do Crepúsculo Prateado</i> previamente separado no baralho de encontros, junto com a pilha de descarte de encontros.\nVerifique o Registro da Campanha. <i>Se Josef estiver vivo e bem</i>, faça surgir o inimigo Josef Meiger previamente separado em A Armadilha para Geists. Os investigadores não podem <b>negociar</b> com Josef Meiger pelo restante do jogo."
     },
     {
         "code": "05246",
-        "flavor": "You are close to the site of the binding ritual. The braziers have already been lit, enabling the trap. You will have to unlight each of them in order to break the circle.",
-        "name": "Beyond the Mist (v. IV)",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
-        "back_name": "Against the Lodge",
-        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"The ritual has neared completion!\" Carl Sanford yells to you from across the clearing. \"Bring the revenant here and end this!\" Glaring at the man, you refuse. He looks surprised for a moment, then growls, \"So, you are on <u>their</u> side after all. How disappointing.\" He turns to his inner circle and commands, \"Kill them! Do not let them interfere!\"",
-        "back_text": "Reveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nShuffle the set-aside <i>Silver Twilight Lodge</i> encounter set into the encounter deck, along with the encounter discard pile.\nCheck Campaign Log. <i>If Josef is alive and well</i>, spawn the set-aside Josef Meiger enemy at The Geist-Trap. Investigators cannot <b>parley</b> with Josef Meiger for the remainder of the game."
+        "flavor": "Você está perto do local do ritual de aprisionamento. Os braseiros já estão acesos, ativando a armadilha. Você precisa apagar todos eles para quebrar o círculo.",
+        "name": "Além das Brumas (v. IV)",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se cada local Ilha Evitada em jogo estiver revelado e o braseiro de cada um deles estiver apagado, avance.",
+        "back_name": "Contra a Loja",
+        "back_flavor": "Após quase uma hora procurando através das densas brumas, você finalmente chega ao local do ritual da Loja, apenas para encontrá-lo em meio ao caos. Os membros da Loja do Crepúsculo Prateado, todos trajando túnicas azuis e prateadas, estão combatendo as bruxas. \"O ritual está quase completo!\" Carl Sanford grita para você do outro lado da clareira. \"Traga o retornado aqui e ponha um fim nisso!\" Olhando para o homem, você se recusa. Ele parece surpreso por um instante, então rosna: \"Então, no fim das contas, você está do lado <i>delas</i>. Decepcionante.\" Ele se volta para o círculo interno e ordena, \"Matem-nos! Não podemos deixá-los interferir!\"",
+        "back_text": "Revele o local A Armadilha para Geists. Mova cada investigador em um local Ilha Evitada para A Armadilha para Geists.\nEmbaralhe o conjunto de encontros <i>Loja do Crepúsculo Prateado</i> previamente separado no baralho de encontros, junto com a pilha de descarte de encontros.\nVerifique o Registro da Campanha. <i>Se Josef estiver vivo e bem</i>, faça surgir o inimigo Josef Meiger previamente separado em A Armadilha para Geists. Os investigadores não podem <b>negociar</b> com Josef Meiger pelo restante do jogo."
     },
     {
         "code": "05247",
-        "flavor": "At the center of the clearing lies the spectral trap: a pillar of ghostly energy which swirls about a stone obelisk. Hundreds of phantasmal faces and a conglomeration of rotted limbs and flesh intertwine within, a revolting display of death and despair. An unlit silver brazier stands in front of the pillar, ready for you to act.",
-        "name": "The Binding Rite",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If The Spectral Watcher is defeated at The Geist-Trap while the brazier there is lit, advance.",
-        "back_name": "Disillusion",
-        "back_flavor": "The watcher wails in agony as the shadow-wreath around its form is pulled away, exposing its true form. You and the members of the Lodge surround the shattered soul to prevent it from escaping.",
+        "flavor": "Ao centro da clareira está a armadilha espectral: um pilar de energia fantasmagórica que espirala a partir de um obelisco de pedra. Centenas de rostos fantasmagóricos e um conglomerado de membros e carne apodrecida se entrelaçam dentro dele, uma demonstração repugnante de morte e desespero. Um braseiro de prata apagado está diante do pilar, pronto para você agir.",
+        "name": "O Rito de Aprisionamento",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se O Observador Espectral for derrotado em A Armadilha para Geists enquanto o braseiro estiver aceso lá, avance.",
+        "back_name": "Desilusão",
+        "back_flavor": "O observador uiva de agonia conforme o manto de sombras que o envolve é retirado, expondo sua forma verdadeira. Você e os membros da Loja cercam a alma estilhaçada para impedir que ela escape.",
         "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "05248",
-        "flavor": "At the center of the clearing lies the spectral trap: a pillar of ghostly energy which swirls about a stone obelisk. Hundreds of phantasmal faces and a conglomeration of rotted limbs and flesh intertwine within, a revolting display of death and despair. A silver brazier stands in front of the pillar, its blue flame flickering in the wind.",
-        "name": "The Broken Rite",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If The Spectral Watcher is defeated at The Geist-Trap while the brazier there is unlit, advance.",
-        "back_name": "Union",
-        "back_flavor": "As the blue flame of the brazier is snuffed out, the energy around the circle disperses. The shadow-wreath around the watcher's form is released, and the creature's true form surrounds the central pillar.",
+        "flavor": "Ao centro da clareira está a armadilha espectral: um pilar de energia fantasmagórica que espirala a partir de um obelisco de pedra. Centenas de rostos fantasmagóricos e um conglomerado de membros e carne apodrecida se entrelaçam dentro dele, uma demonstração repugnante de morte e desespero. Um braseiro de prata está diante do pilar, com sua chama azul tremeluzindo ao vento.",
+        "name": "O Rito Arruinado",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se O Observador Espectral for derrotado em A Armadilha para Geists enquanto o braseiro estiver apagado lá, avance.",
+        "back_name": "União",
+        "back_flavor": "Conforme a chama azul do braseiro se extingue, a energia em torno do círculo se dispersa. O manto de sombras que abriga a forma do observador é retirado, e a verdadeira forma da criatura envolve o pilar central.",
         "back_text": "<b>(→R4)</b>"
     },
     {
         "code": "05249",
         "flavor": "Apesar da urgência de sua tarefa, você se vê remando com bastante cuidado, como se estivesse tentando evitar perturbar o rio.",
         "name": "Rio Miskatonic",
-        "text": "[action]: <b>Renuncie.</b> Você leva seu barco a remo de volta à margem do Rio Miskatonic, deixando a ilha misteriosa para trás.",
+        "text": "[action]: <b>Renúncia.</b> Você leva seu barco a remo de volta à margem do Rio Miskatonic, deixando a ilha misteriosa para trás.",
         "traits": "Rio.",
-        "back_flavor": "Seu barco balança gentilmente pela correnteza do rio. O rio é fundo e escuro e, de repente, você se pergunta quantos corpos podem estar esquecidos ao longo de seu leito, para nunca mais serem vistos.",
-        "back_traits": "Rio."
+        "back_flavor": "Seu barco balança gentilmente pela correnteza do rio. O rio é fundo e escuro e, de repente, você se pergunta quantos corpos podem estar esquecidos ao longo de seu leito, para nunca mais serem vistos."
     },
     {
         "code": "05250",
@@ -112,7 +111,7 @@
         "code": "05251",
         "name": "Ilha Evitada",
         "subname": "Menires",
-        "text": "[action]: <b>Círculo.</b> Teste [willpower]+[intellect] (10) para examinar o braseiro que está em frente ao menir. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> – Até o final da rodada, aumente em 2 a dificuldade de cada teste de perícia durante uma ação de <b>círculo</b>.",
+        "text": "[action]: <b>Círculo.</b> Teste [willpower]+[intellect] (10) para examinar o braseiro que está em frente ao menir. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> - Até o final da rodada, aumente em 2 a dificuldade de cada teste de perícia durante uma ação de <b>círculo</b>.",
         "traits": "Floresta.",
         "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado."
     },
@@ -122,35 +121,31 @@
         "subname": "Clareira Nevoenta",
         "text": "[action]: <b>Círculo.</b> Teste [willpower]+[agility] (11) para atravessar as brumas que circundam o braseiro. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> - Você deve colocar 1 perdição neste local ou sofrer 1 de dano e 1 de horror.",
         "traits": "Floresta.",
-        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado.",
-        "back_traits": "Floresta."
+        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado."
     },
     {
         "code": "05253",
         "name": "Ilha Evitada",
         "subname": "Mata Abandonada",
-        "text": "[action]: <b>Círculo.</b> Teste [willpower]+[combat] (11) para abrir um caminho através da mata. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> Você deve procurar no baralho e na pilha de descarte de encontros um Curiango e fazê-lo surgir neste local, ou o Curiango mais próximo ataca você.",
+        "text": "[action]: <b>Círculo.</b> Teste [willpower]+[combat] (11) para abrir um caminho através da mata. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> - Você deve procurar no baralho e na pilha de descarte de encontros um Curiango e fazê-lo surgir neste local, ou o Curiango mais próximo ataca você.",
         "traits": "Floresta.",
-        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- Se os investigadores se aliaram à Loja, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- Se os investigadores se aliaram ao coven, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado.",
-        "back_traits": "Floresta."
+        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado."
     },
     {
         "code": "05254",
         "name": "Ilha Evitada",
         "subname": "Degraus Cobertos de Musgo",
-        "text": "[action]: <b>Círculo.</b> Teste [combat]+[agility] (10) para explorar os degraus musgosos. Se você tiver sucesso, você pode acender ou apagar o braseiro no topo.\n<b>Assombrado</b> – Sua próxima ação de movimento nesta roda custa 1 ação adicional.",
+        "text": "[action]: <b>Círculo.</b> Teste [combat]+[agility] (10) para explorar os degraus musgosos. Se você tiver sucesso, você pode acender ou apagar o braseiro no topo.\n<b>Assombrado</b> - Sua próxima ação de movimento nesta rodada custa 1 ação adicional.",
         "traits": "Floresta.",
-        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado.",
-        "back_traits": "Floresta."
+        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado."
     },
     {
         "code": "05255",
         "name": "Ilha Evitada",
         "subname": "Nascente Assombrada",
-        "text": "[action]: <b>Círculo.</b> Test [intellect] + [agility] (9) para alcançar o braseiro no centro da nascente. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> - Você deve descartar um ativo que você controla ou sofrer 1 de dano.",
+        "text": "[action]: <b>Círculo.</b> Teste [intellect]+[agility] (9) para alcançar o braseiro no centro da nascente. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> - Você deve descartar um ativo que você controla ou sofrer 1 de dano.",
         "traits": "Floresta.",
-        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado.",
-        "back_traits": "Floresta."
+        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado."
     },
     {
         "code": "05256",
@@ -158,8 +153,7 @@
         "subname": "Salgueiro Apodrecido",
         "text": "[action]: <b>Círculo.</b> Teste [intellect]+[combat] (9) para encontrar o braseiro dentro da árvore apodrecida. Se você tiver sucesso, você pode acender ou apagar o braseiro.\n<b>Assombrado</b> - Escolha e descarte 1 carta da sua mão.",
         "traits": "Floresta.",
-        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado.",
-        "back_traits": "Floresta."
+        "back_text": "Brumas espectrais barram o caminho. Verifique o Registro da Campanha.\n- <i>Se os investigadores se aliaram à Loja</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja aceso.\n- <i>Se os investigadores se aliaram ao coven</i>, você não pode entrar neste local, a menos que o braseiro em Margens Traiçoeiras esteja apagado."
     },
     {
         "code": "05257",
@@ -167,8 +161,7 @@
         "text": "Enquanto O Observador Espectral estiver em A Armadilha para Geists, ele ganha retaliação.\n[action]: <b>Círculo.</b> Teste [willpower]+[intellect]+[combat]+[agility] (20) para completar o ritual ou interrompê-lo. Se você tiver sucesso, você pode acender ou apagar o braseiro aqui.\n<b>Assombrado</b> - Sofra 1 de dano e 1 de horror.",
         "traits": "Floresta. Espectral.",
         "back_flavor": "Acima das copas das árvores, pilar de brumas fantasmagóricas se eleva, cobrindo o céu com rostos espectrais e mãos desesperadas tentando se arrastar para fora. Você está chegando perto agora...",
-        "back_text": "O caminho que leva até o local do ritual está escondido pelas brumas espectrais. Você não pode entrar em A Armadilha para Geists.",
-        "back_traits": "Floresta. Espectral."
+        "back_text": "O caminho que leva até o local do ritual está escondido pelas brumas espectrais. Você não pode entrar em A Armadilha para Geists."
     },
     {
         "code": "05258",
@@ -197,15 +190,15 @@
     {
         "code": "05261",
         "name": "Valentino Rivas",
-        "subname": "Took You Long Enough",
-        "text": "You get +1 [agility].\n[free] During a skill test you are performing, spend 2 resources and exhaust Valentino Rivas: Reduce the difficulty of this test by 1.",
-        "traits": "Ally. Socialite.",
+        "subname": "Por Que a Demora?",
+        "text": "Você recebe +1 [agility].\n[fast] Durante um teste de perícia que você está realizando, gaste 2 recursos e esgote Valentino Rivas: Reduza a dificuldade desse teste em 1.",
+        "traits": "Aliado. Socialite.",
         "slot": "Ally"
     },
     {
         "code": "05262",
         "name": "O Destino de Gavriella",
-        "text": "Verifique a seção “Desaparecimentos” do Registro da Campanha. <b>Se Gavriella desapareceu nas brumas e você está no rastro de Gavriella:</b>\n<blockquote>Gavriella cambaleia para fora das brumas, com os olhos vermelhos e a voz tensa. “Onde estou?... Quem é você?”</blockquote>\nAssuma o controle do ativo de história Gavriella Mizrah previamente separado. Pelo restante deste cenário, ela não ocupa nenhum espaço de aliado. Ao lado do perfil de Gavriella Mizrah, anote que <i>Gavriella está viva</i>.\n<hr>\n<b>Se Gavriella foi levada pelos espectros:</b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Gavriella</i>, ela surge esgotada e desengajada. Caso contrário, ela surge engajada com você.\n<hr>\n<b>Caso contrário:</b>\n<blockquote>Você encontra a arma de Gavriella caída na grama, quebrada e apodrecida. Não há nenhum sinal dela.</blockquote>"
+        "text": "<b>Verifique a seção \"Desaparecimentos\" do Registro da Campanha. <i>Se Gavriella desapareceu nas brumas</i> e <i>você está no rastro de Gavriella:</i></b>\n<blockquote><i>Gavriella cambaleia para fora das brumas, com os olhos vermelhos e a voz tensa. \"Onde eu estou?... Quem é você?\"</i></blockquote>\nAssuma o controle do ativo de história Gavriella Mizrah previamente separado. Pelo restante deste cenário, ela não ocupa nenhum espaço de aliado. Ao lado do perfil de Gavriella Mizrah, anote que <i>Gavriella está viva</i>.\n<hr><b><i>Se Gavriella foi levada pelos espectros:</i></b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Gavriella</i>, ela surge esgotada e desengajada. Caso contrário, ela surge engajada com você.\n<hr><b>Caso contrário:</b>\n<blockquote><i>Você encontra a arma de Gavriella caída na grama, quebrada e apodrecida. Não há nenhum sinal dela.</i></blockquote>"
     },
     {
         "code": "05262b",
@@ -217,7 +210,7 @@
     {
         "code": "05263",
         "name": "O Destino de Jerome",
-        "text": "Verifique a seção \"Desaparecimentos\" do Registro da Campanha. <b>Se Jerome desapareceu nas brumas e você está no rastro de Jerome:</b>\n<blockquote><i>Jerome rasteja para fora das brumas, e você o ajuda a se levantar. \"Meu Deus... as brumas...\" sussurra ele. \"Está tudo conectado... está tudo conectado...\"</i></blockquote>\nAssuma o controle do ativo de história Jerome Davids previamente separado. Pelo restante deste cenário, ele não ocupa nenhum espaço de aliado. Ao lado do perfil de Jerome Davids, anote que <i>Jerome está vivo</i>.<hr><b>Se Jerome foi levado pelos espectros:</b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Jerome</i>, ele surge esgotado e desengajado. Caso contrário, ele surge engajado com você.<hr><b>Caso contrário:</b>\n<blockquote><i>Você encontra no chão um pedaço de papel do caderno de bolso de Jerome. Ele simplesmente diz: \"SOCORRO\"</i></blockquote>"
+        "text": "<b>Verifique a seção \"Desaparecimentos\" do Registro da Campanha. <i>Se Jerome desapareceu nas brumas</i> e <i>você está no rastro de Jerome:</i></b>\n<blockquote><i>Jerome rasteja para fora das brumas, e você o ajuda a se levantar. \"Meu Deus... as brumas...\" sussurra ele. \"Está tudo conectado... está tudo conectado...\"</i></blockquote>\nAssuma o controle do ativo de história Jerome Davids previamente separado. Pelo restante deste cenário, ele não ocupa nenhum espaço de aliado. Ao lado do perfil de Jerome Davids, anote que <i>Jerome está vivo</i>.\n<hr><b><i>Se Jerome foi levado pelos espectros:</i></b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Jerome</i>, ele surge esgotado e desengajado. Caso contrário, ele surge engajado com você.\n<hr><b>Caso contrário:</b>\n<blockquote><i>Você encontra no chão um pedaço de papel do caderno de bolso de Jerome. Ele simplesmente diz: \"SOCORRO\"</i></blockquote>"
     },
     {
         "code": "05263b",
@@ -229,19 +222,19 @@
     {
         "code": "05264",
         "name": "O Destino de Penny",
-        "text": "Verifique a seção \"Desaparecimentos\" do Registro da Campanha. <b>Se Penny desapareceu nas brumas e você está no rastro de Penny:</b>\n<blockquote>Correndo, Penny quase se choca com você. O corpo inteiro dela estremece de pânico quando você a segura. \"V-você está vivo?\" ela chora. \"Este pesadelo finalmente acabou?\"</blockquote>\nAssuma o controle do ativo de história Penny White previamente separado. Pelo restante deste cenário, ela não ocupa nenhum espaço de aliado. Ao lado do perfil de Penny White, anote que <i>Penny está viva</i>.<hr><b>Se Penny foi levada pelos espectros:</b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Penny</i>, ela surge esgotada e desengajada. Caso contrário, ela surge engajada com você.<hr><b>Caso contrário:</b>\n<blockquote>Você encontra o avental de Penny caído no chão, coberto de sangue. Não há nenhum sinal dela.</blockquote>"
+        "text": "<b>Verifique a seção \"Desaparecimentos\" do Registro da Campanha. <i>Se Penny desapareceu nas brumas</i> e <i>você está no rastro de Penny:</i></b>\n<blockquote><i>Correndo, Penny quase se choca com você. O corpo inteiro dela estremece de pânico quando você a segura. \"V-você está vivo?\" ela chora. \"Este pesadelo finalmente acabou?\"</i></blockquote>\nAssuma o controle do ativo de história Penny White previamente separado. Pelo restante deste cenário, ela não ocupa nenhum espaço de aliado. Ao lado do perfil de Penny White, anote que <i>Penny está viva</i>.\n<hr><b><i>Se Penny foi levada pelos espectros:</i></b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Penny</i>, ela surge esgotada e desengajada. Caso contrário, ela surge engajada com você.\n<hr><b>Caso contrário:</b>\n<blockquote><i>Você encontra o avental de Penny caído no chão, coberto de sangue. Não há nenhum sinal dela.</i></blockquote>"
     },
     {
         "code": "05264b",
         "name": "Penny White",
         "subname": "Perda Trágica",
-        "text": "Caçador.\n<b>Forçado</b> – Após você evadir Penny White com sucesso. Sofra 1 de dano.",
+        "text": "Caçador.\n<b>Forçado</b> - Após você evadir Penny White com sucesso: Sofra 1 de dano.",
         "traits": "Humanoide. Geist. Espectral. Elite."
     },
     {
         "code": "05265",
         "name": "O Destino de Valentino",
-        "text": "Verifique a seção “Desaparecimentos” do Registro da Campanha. <b>Se Valentino desapareceu nas brumas e você está no rastro de Valentino:</b>\n<blockquote><i>Valentino sai mancando das brumas, apoiando-se em uma árvore próxima. He ri morbidamente quando o vê. “Finalmente a cavalaria chegou, hein?”</i></blockquote>\nAssuma o controle do ativo de história Valentino Rivas previamente separado. Pelo restante deste cenário, ele não ocupa nenhum espaço de aliado. Ao lado do perfil de Valentino Rivas, anote que <i>Valentino está vivo</i>.<hr><b>Se Valentino foi levado pelos espectros:</b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Valentino</i>, ele surge esgotado e desengajado. Caso contrário, ele surge engajado com você.<hr><b>Caso contrário:</b>\n<blockquote><i>A bengala de Valentino está na lama, rachada quase ao meio. O cabo está manchado de sangue velho.</i></blockquote>"
+        "text": "<b>Verifique a seção \"Desaparecimentos\" do Registro da Campanha. <i>Se Valentino desapareceu nas brumas</i> e <i>você está no rastro de Valentino:</i></b>\n<blockquote><i>Valentino sai mancando das brumas, apoiando-se em uma árvore próxima. Ele ri morbidamente quando o vê. \"Finalmente a cavalaria chegou, hein?\"</i></blockquote>\nAssuma o controle do ativo de história Valentino Rivas previamente separado. Pelo restante deste cenário, ele não ocupa nenhum espaço de aliado. Ao lado do perfil de Valentino Rivas, anote que <i>Valentino está vivo</i>.\n<hr><b><i>Se Valentino foi levado pelos espectros:</i></b>\nVire esta carta para o lado de inimigo e faça-o surgir em seu local. <i>Se você estiver no rastro de Valentino</i>, ele surge esgotado e desengajado. Caso contrário, ele surge engajado com você.\n<hr><b>Caso contrário:</b>\n<blockquote><i>A bengala de Valentino está na lama, rachada quase ao meio. O cabo está manchado de sangue velho.</i></blockquote>"
     },
     {
         "code": "05265b",
@@ -254,7 +247,7 @@
         "code": "05266",
         "flavor": "As pessoas juram que esses pássaros são psicopompos aguardando pelas almas dos moribundos...\n- H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Curiango",
-        "text": "<b>Arredio. Caçador.</b>\nCada investigador no local de Curiango recebe -1 [willpower], -1 [intellect], -1 [combat] e -1 [agility].",
+        "text": "Arredio. Caçador.\nCada investigador no local de Curiango recebe -1 [willpower], -1 [intellect], -1 [combat] e -1 [agility].",
         "traits": "Criatura."
     },
     {
@@ -265,15 +258,15 @@
     },
     {
         "code": "05268",
-        "flavor": "Se conseguem capturar uma alma fugidia quando ela deixa o corpo, eles imediatamente se afastam voando, crocitando uma risada demoníaca...\n– H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "Se conseguem capturar uma alma fugidia quando ela deixa o corpo, eles imediatamente se afastam voando, crocitando uma risada demoníaca...\n- H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Ávido por Morte",
-        "text": "<b>Revelação</b> – Teste [willpower] (2). Aumente a dificuldade deste teste de perícia em 1 para cada dano sobre você. Se você falhar, sofra 2 de horror.",
+        "text": "<b>Revelação</b> - Teste [willpower] (2). Aumente a dificuldade deste teste de perícia em 1 para cada dano sobre você. Se você falhar, sofra 2 de horror.",
         "traits": "Presságio."
     },
     {
         "code": "05269",
         "name": "Canção do Psicopompo",
-        "text": "Ímpeto. Perigo.\n<b>Revelação</b> – Adicione Canção do Psicopompo à área de ameaças de qualquer investigador.\n<b>Forçado</b> – Quando você for sofrer 1 ou mais de dano: Sofra 2 de dano adicional e descarte Canção do Psicopompo.",
+        "text": "Ímpeto. Perigo.\n<b>Revelação</b> - Adicione Canção do Psicopompo à área de ameaças de qualquer investigador.\n<b>Forçado</b> - Quando você for sofrer 1 ou mais de dano: Sofra 2 de dano adicional e descarte Canção do Psicopompo.",
         "traits": "Presságio."
     },
     {
@@ -291,7 +284,7 @@
     {
         "code": "05272",
         "name": "O Olhar do Observador",
-        "text": "<b>Revelação</b> – Cada investigador testa [willpower] (5).\nCada investigador que falhar deve resolver a habilidade assombrado do próprio local ou a habilidade assombrado do local de O Observador Espectral.",
+        "text": "<b>Revelação</b> - Cada investigador testa [willpower] (5). Cada investigador que falhar deve resolver a habilidade assombrado do próprio local ou a habilidade assombrado do local de O Observador Espectral.",
         "traits": "Maldição."
     }
 ]

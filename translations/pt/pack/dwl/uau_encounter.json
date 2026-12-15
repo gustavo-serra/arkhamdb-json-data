@@ -2,42 +2,42 @@
     {
         "code": "02236",
         "name": "Imensurável e Invisível",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 para cada Prole de Yog-Sothoth em jogo.\n[cultist]: Revele outra ficha. Se você falhar neste teste, sofra 1 de horror.\n[tablet]: 0. Você deve remover todas as fichas de pista de uma Prole de Yog-Sothoth em jogo ou, em vez disso, considerar o modificador da ficha como -4.\n[elder_thing]: -3. Se esta ficha for revelada durante uma tentativa de ataque ou evasão contra uma Prole de Yog-Sothoth, esse inimigo ataca você imediatamente.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 para cada Prole de Yog-Sothoth em jogo.\n[cultist]: Revele outra ficha. Se você falhar neste teste, sofra 1 de horror e 1 de dano.\n[tablet]: 0. Você deve remover todas as fichas de pista de uma Prole de Yog-Sothoth em jogo ou, em vez disso, o teste falha automaticamente.\n[elder_thing]: -5. Se esta ficha for revelada durante uma tentativa de ataque ou evasão contra uma Prole de Yog-Sothoth, esse inimigo ataca você imediatamente."
+        "text": "Fácil / Médio\n[skull]: -1 para cada Prole de Yog-Sothoth em jogo.\n[cultist]: Revele outra ficha. Se você falhar neste teste, sofra 1 de horror.\n[tablet]: 0. Você deve remover todas as fichas de pista de uma Prole de Yog-Sothoth em jogo ou, em vez disso, considerar o modificador da ficha como -4.\n[elder_thing]: -3. Se esta ficha for revelada durante uma tentativa de ataque ou evasão contra uma Prole de Yog-Sothoth, esse inimigo ataca você imediatamente.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 para cada Prole de Yog-Sothoth em jogo.\n[cultist]: Revele outra ficha. Se você falhar neste teste, sofra 1 de horror e 1 de dano.\n[tablet]: 0. Você deve remover todas as fichas de pista de uma Prole de Yog-Sothoth em jogo ou, em vez disso, o teste falha automaticamente.\n[elder_thing]: -5. Se esta ficha for revelada durante uma tentativa de ataque ou evasão contra uma Prole de Yog-Sothoth, esse inimigo ataca você imediatamente."
     },
     {
         "code": "02237",
         "flavor": "Relatos de entidades terríveis causando destruição pelo campo fizeram com que os cidadãos de Dunwich entrassem em pânico. Pior ainda, as criaturas parecem ser invisíveis ao olho nu.",
         "name": "Criaturas Destruidoras",
-        "text": "<b>Forçado</b> - Ao final da fase dos inimigos: Mova cada inimigo Prole de Yog-Sothoth uma vez para um local aleatório.",
+        "text": "<b>Forçado</b> - Ao final da fase dos inimigos: Mova cada inimigo Prole de Yog-Sothoth uma vez em direção a um local aleatório.",
         "back_name": "Uma Calamidade Ocorre",
-        "back_flavor": "Uma velha picape para ao meio às trilhas desgastadas de Dunwich. O motorista — Joe Osborn — chama vocês pela janela quebrada de seu lado do veículo, sem desligar o motor. \"Tá lá na fazenda do Ericks!\" ele grita. \"Arrasaram o lugar todo. Pobres Henry e Martha...\"\n\nVocês perguntam a Osborn onde fica a propriedade de Ericks e confirmam seus temores. Para o ataque ter ocorrido tão recentemente, deve haver mais monstros à solta.",
+        "back_flavor": "Uma velha picape para em meio às trilhas desgastadas de Dunwich. O motorista - Joe Osborn - chama vocês pela janela quebrada de seu lado do veículo, sem desligar o motor. \"Tá lá na fazenda do Ericks!\" ele grita. \"Arrasaram o lugar todo. Pobres Henry e Martha...\"\nVocês perguntam a Osborn onde fica a propriedade de Ericks e confirmam seus temores. Para o ataque ter ocorrido tão recentemente, deve haver mais monstros à solta.",
         "back_text": "Embaralhe a pilha de descartes de encontro no baralho de encontros.\nUm dos inimigos Prole de Yog-Sothoth previamente separados surge em um local aleatório, se possível."
     },
     {
         "code": "02238",
-        "flavor": "De vez em quando, uma brisa, soprando pela Ravina da Nascente Gelada, trazia um toque de fedor inefável para o pesado ar noturno... No entanto, o terror procurado não apareceu. A coisa que estava na ravina aguardava por uma oportunidade, e Armitage disse aos seus colegas que seria suicídio tentar atacá-la no escuro.\n— H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "De vez em quando, uma brisa, soprando pela Ravina da Nascente Gelada, trazia um toque de fedor inefável para o pesado ar noturno... No entanto, o terror procurado não apareceu. A coisa que estava na ravina aguardava por uma oportunidade, e Armitage disse aos seus colegas que seria suicídio tentar atacá-la no escuro.\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Aguardando Uma Oportunidade",
-        "text": "<b>Forçado</b> - Ao final da fase dos inimigos: Mova cada inimigo Prole de Yog-Sothoth uma vez para um local aleatório.",
+        "text": "<b>Forçado</b> - Ao final da fase dos inimigos: Mova cada inimigo Prole de Yog-Sothoth uma vez em direção a um local aleatório.",
         "back_name": "Não Há Onde Esconder-se",
-        "back_text": "Embaralhe a pilha de descartes de encontro no baralho de encontros.\n\n<b>Se houver alguma Prole de Yog-Sothoth separada, o investigador líder lê o seguinte (em voz alta):</b>\n\n<i>Sombrias nuvens de tempestade de agitam no céu e a chuva começa a cair pela região. Conforme o aguaceiro fica mais forte, vocês se abrigam em um barraco semidestruído nas redondezas. O relâmpago cai e, em seu breve clarão, vocês divisam a silhueta de algo grande na chuva. Sem aviso, as árvores distantes se vergam, embora não pareça haver nada fazendo força contra elas. Momentos depois, alguma coisa se choca com a força de um caminhão se choca contra seu refúgio.</i>\n\nFaça surgir no local do investigador 1 dos inimigos Prole de Yog-Sothoth previamente separados, se possível. Então, cada investigador no local testa [agility] (4). A Prole de Yog-Sothoth recém surgida faz um ataque contra cada investigador que falhar no teste de perícia."
+        "back_text": "Embaralhe a pilha de descartes de encontro no baralho de encontros.\n<hr><b>Se houver alguma Prole de Yog-Sothoth separada, o investigador líder lê o seguinte (em voz alta):</b>\n<blockquote><i>Sombrias nuvens de tempestade se agitam no céu e a chuva começa a cair pela região. Conforme o aguaceiro fica mais forte, vocês se abrigam em um barraco semidestruído nas redondezas. O relâmpago cai e, em seu breve clarão, vocês divisam a silhueta de algo grande na chuva. Sem aviso, as árvores distantes se vergam, embora não pareça haver nada fazendo força contra elas. Momentos depois, alguma coisa com a força de um caminhão se choca contra seu refúgio.</i></blockquote>\nFaça surgir no local do investigador líder 1 dos inimigos Prole de Yog-Sothoth previamente separados, se possível. Então, cada investigador no local testa [agility] (4). A Prole de Yog-Sothoth recém surgida faz um ataque contra cada investigador que falhar no teste de perícia."
     },
     {
         "code": "02239",
-        "flavor": "Não era nada agradável rastrear uma coisa tão grande quanto uma casa e que não podia ser vista, mas aquilo tinha toda a sinistra malevolência de um demônio.\n— H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "Não era nada agradável rastrear uma coisa tão grande quanto uma casa e que não podia ser vista, mas aquilo tinha toda a sinistra malevolência de um demônio.\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Horrores Libertos",
-        "text": "Cada inimigo <b>Abominação</b> recebe +1 de luta e +1 de evasão.\n<b>Forçado</b> - Ao final da fase dos inimigos: Mova cada inimigo Prole de Yog-Sothoth uma vez para um local aleatório.",
+        "text": "Cada inimigo [[Abominação]] recebe +1 de luta e +1 de evasão.\n<b>Forçado</b> - Ao final da fase dos inimigos: Mova cada inimigo Prole de Yog-Sothoth uma vez em direção a um local aleatório.",
         "back_name": "Rumo às Colinas",
-        "back_flavor": "There is a monstrous rumbling throughout the countryside, though it is impossible to tell whether its source is the creatures you hunt or the very mountains themselves. Soon after, you find more of the creatures' tracks leading up toward the hills: a thirty-foot path of crushed underbrush and trees snapped like twigs. Exhausted from battle, and with night fast approaching, you decide to head to safety rather than follow these hellish tracks.",
-        "back_text": "Há um troar monstruoso por toda a região, embora seja impossível dizer se sua fonte são as criaturas que vocês estão caçando ou as próprias montanhas. Logo depois, vocês encontram mais rastros das criaturas que levam colina acima: uma trilha com 9 metros de largura de arbustos pisoteados e árvores partidas como gravetos. Exaustos devido à batalha, e com a noite caindo rápido, vocês decidem rumar para a segurança, em vez de seguir esses rastros infernais.\n(→R1)"
+        "back_flavor": "Há um troar monstruoso por toda a região, embora seja impossível dizer se sua fonte são as criaturas que vocês estão caçando ou as próprias montanhas. Logo depois, vocês encontram mais rastros das criaturas que levam colina acima: uma trilha com 9 metros de largura de arbustos pisoteados e árvores partidas como gravetos. Exaustos devido à batalha, e com a noite caindo rápido, vocês decidem rumar para a segurança, em vez de seguir esses rastros infernais.",
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "02240",
-        "flavor": "The monsters tearing through Dunwich county are immune to traditional weapons. Only by reciting a particular incantation can the creatures be defeated. First you must search the ruins of Wilbur Whateley’s home in order to find the final sections of the otherworldly script.",
+        "flavor": "Os monstros que estão arrasando a região de Dunwich são imunes a armas tradicionais. Apenas recitando um encantamento em particular é que as criaturas podem ser derrotadas. Primeiro vocês precisam vasculhar as ruínas da casa de Wilbur Whateley a fim de encontrar os trechos finais daquele manuscrito extraterreno.",
         "name": "Manuscrito Sarraceno",
-        "text": "Os monstros que estão arrasando a região de Dunwich são imunes a armas tradicionais. Apenas recitando um encantamento em particular é que as criaturas podem ser derrotadas. Primeiro vocês precisam vasculhar as ruínas da casa de Wilbur Whateley a fim de encontrar os trechos finais daquele manuscrito extraterreno.\n\n<b>Objetivo</b> - Apenas investigadores que estiverem nas Ruínas dos Whateley podem gastar a quantidade exigida de pistas, em grupo, para avançar.",
+        "text": "<b>Objetivo</b> - Apenas investigadores que estiverem nas Ruínas dos Whateley podem gastar a quantidade exigida de pistas, em grupo, para avançar.",
         "back_name": "Obtendo a Fórmula",
-        "back_text": "Verifique o Registro da Campanha. Se o Dr. Armitage sobreviveu a O Legado de Dunwich:\n\n\"Pronto!\" Armitage suspira de alívio, anotando as últimas frases da fórmula. \"Traduzi o que faltava.\" Ele estremece enquanto entrega o manuscrito a vocês, lembrando de seu combate contra a criatura enquanto lhes fala. \"Espero que essa seja a última vez que precisarei ler isso,\" admite ele. \"Mas, se não fizermos nada, o resultado final será muito, muito pior.\"\n\nCada investigador coloca em jogo 1 Fórmula Esotérica previamente separada.\n\nSe o Dr. Armitage estiver listado em \"Sacrificado a Yog-Sothoth\":\n\nUsando a informação contida nas ruínas da quinta dos Whateley, vocês conseguem transcrever o restante da fórmula anteriormente usada pelo Dr. Armitage para destruir a besta que assolava Dunwich. No entanto, vocês gastam várias horas no processo.\n\nCada investigador coloca em jogo 1 Fórmula Esotérica previamente separada. Coloque 1 perdição na agenda atual."
+        "back_text": "<b>Verifique o Registro da Campanha. Se o Dr. Armitage sobreviveu a O Legado de Dunwich:</b>\n<blockquote><i>\"Pronto!\" Armitage suspira de alívio, anotando as últimas frases da fórmula. \"Traduzi o que faltava.\" Ele estremece enquanto entrega o manuscrito a vocês, lembrando de seu combate contra a criatura enquanto lhes fala. \"Espero que essa seja a última vez que precisarei ler isso,\" admite ele. \"Mas, se não fizermos nada, o resultado final será muito, muito pior.\"</i></blockquote>\nCada investigador coloca em jogo 1 Fórmula Esotérica previamente separada.\n<b>Se o Dr. Armitage estiver listado em \"Sacrificado para Yog-Sothoth\":</b>\n<blockquote><i>Usando a informação contida nas ruínas da quinta dos Whateley, vocês conseguem transcrever o restante da fórmula anteriormente usada pelo Dr. Armitage para destruir a besta que assolava Dunwich. No entanto, vocês gastam várias horas no processo.</i></blockquote>\nCada investigador coloca em jogo 1 Fórmula Esotérica previamente separada. Coloque 1 perdição na agenda atual."
     },
     {
         "code": "02241",
@@ -46,30 +46,29 @@
         "text": "<b>Objetivo</b> - Derrote quantos inimigos Prole de Yog-Sothoth vocês conseguirem. Se não houver cópias de Prole de Yog-Sothoth em jogo ou separadas, avance.",
         "back_name": "A Prole Chega ao Fim",
         "back_flavor": "Conforme vocês completam o encantamento, a criatura nefasta grita com uma voz inumana e rouqueja. Ela ronca e estala, as sílabas de seu coaxar não são nada que se parece com inglês. Enquanto uiva, a criatura encolhe sobre si mesma, e então, sem aviso, desaparece. Tudo o que resta é um fedor profano e uma marca repulsiva sobre a vegetação onde jazia a monstruosidade.",
-        "back_text": "(→R2)"
+        "back_text": "<b>(→R2)</b>"
     },
     {
         "code": "02242",
         "name": "Vilarejo de Dunwich",
-        "text": "[action]: <b>Renuncia.</b> Você se esconde das criaturas.\n[fast]: Você pega alguns cães de caça emprestados para rastrear as criaturas pelo cheiro. Um investigador em Vilarejo de Dunwich pode colocar 1 de suas pistas em qualquer inimigo <b>Abominação</b> em jogo. (Limite de grupo de uma vez por jogo).",
+        "text": "[action]: <b>Renúncia.</b> Você se esconde das criaturas.\n[fast]: Você pega alguns cães de caça emprestados para rastrear as criaturas pelo cheiro. Um investigador em Vilarejo de Dunwich pode colocar 1 de suas pistas em qualquer inimigo [[Abominação]] em jogo. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "É sempre um alívio se afastar daquele lugar e seguir pela estradinha estreita que margeia a base das colinas e então corre para uma região mais plana, antes de enfim se reencontrar com o pico de Aylesbury. Depois disso, às vezes o viajante fica sabendo que passou por Dunwich.\n—H. P. Lovecraft, \"O Horror de Dunwich\""
+        "back_flavor": "É sempre um alívio se afastar daquele lugar e seguir pela estradinha estreita que margeia a base das colinas e então corre para uma região mais plana, antes de enfim se reencontrar com o pico de Aylesbury. Depois disso, às vezes o viajante fica sabendo que passou por Dunwich.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02243",
         "flavor": "Soar o sino da igreja pode atrair os monstros em direção ao vilarejo, se você for corajoso o bastante para enfrentá-los.",
         "name": "Vilarejo de Dunwich",
-        "text": "[action]: <b>Renuncia.</b> Você se esconde das criaturas.\n[action]: Mova um inimigo Prole de Yog-Sothoth um local em direção a Vilarejo de Dunwich.",
+        "text": "[action]: <b>Renúncia.</b> Você se esconde das criaturas.\n[action]: Mova um inimigo Prole de Yog-Sothoth um local em direção a Vilarejo de Dunwich.",
         "traits": "Dunwich.",
-        "back_flavor": "É sempre um alívio se afastar daquele lugar e seguir pela estradinha estreita que margeia a base das colinas e então corre para uma região mais plana, antes de enfim se reencontrar com o pico de Aylesbury. Depois disso, às vezes o viajante fica sabendo que passou por Dunwich.\n—H. P. Lovecraft, \"O Horror de Dunwich\"",
-        "back_text": "Dunwich."
+        "back_flavor": "É sempre um alívio se afastar daquele lugar e seguir pela estradinha estreita que margeia a base das colinas e então corre para uma região mais plana, antes de enfim se reencontrar com o pico de Aylesbury. Depois disso, às vezes o viajante fica sabendo que passou por Dunwich.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02244",
-        "name": "Cold Spring Glen",
-        "text": "Each enemy in Cold Spring Glen gets -1 evade.\n[free]: You lure the creature into the dense tree cover, and it becomes tangled. Investigators in Cold Spring Glen may, as a group, place up to 2 of their clues on an [[Abomination]] enemy in Cold Spring Glen. (Group limit once per game).",
+        "name": "Ravina da Nascente Gelada",
+        "text": "Cada inimigo em Ravina da Nascente Gelada recebe -1 de evasão.\n[fast]: Você atrai a criatura para o denso matagal, e ela acaba ficando emaranhada. Investigadores que estiverem em Ravina da Nascente Gelada podem, em grupo, colocar até 2 de suas pistas em um inimigo [[Abominação]] que esteja em Ravina da Nascente Gelada. (Limite de grupo de uma vez por jogo.)",
         "traits": "Dunwich.",
-        "back_flavor": "\"Gawd,\" he gasped, \"I telled 'em not ter go daown into the glen, an' I never thought nobody'd dew it with them tracks an' that smell an' the whippoorwills a-screechin' daown thar in the dark o' noonday...”\n-H.P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "\"Vixe, meu Deus,\" arquejou ele, \"eu disse a eles pra num descer lá na ravina, e nunca que eu pensei que alguém ia de descer lá com aquelas pegada e aqueles cheiro e cos pássaro agourento tudo cantano pur lá no iscuro do mei-dia...\"\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02245",
@@ -81,26 +80,25 @@
     },
     {
         "code": "02246",
-        "name": "Ten-Acre Meadow",
-        "text": "[free]: You lure the monster into the rain. Place 1 clue from the token bank on an [[Abomination]] enemy in Ten-Acre Meadow. At the end of the round, remove 1 clue from that enemy. (Group limit once per game).",
+        "name": "Campina dos Dez Acres",
+        "text": "[fast]: Você atrai o monstro para a chuva. Coloque 1 pista da reserva de fichas em um inimigo [[Abominação]] que esteja em Campina dos Dez Acres. Ao final da rodada, remova 1 pista desse inimigo. (Limite de grupo de uma vez por jogo.)",
         "traits": "Dunwich.",
-        "back_flavor": "The trees of the frequent forest belts seem too large, and the wild weeds, brambles, and grasses attain a luxuriance not often found in settled regions. At the same time the planted fields appear singularly few and barren...\n-H.P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "As árvores das frequentes orlas florestais parecem grandes demais, e as ervas daninhas, arbustos e gramas mantêm um vigor verdejante pouco visto em outras regiões povoadas. Ao mesmo tempo, os campos de plantio parecem estranhamente poucos e desolados...\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02247",
         "name": "Campina dos Dez Acres",
-        "text": "[fast]: Você faz uma isca usando um animal vivo. Cada investigador que estiver em Campina dos Dez Acres pode colocar 1 de suas pistas em um inimigo <b>Abominação</b> que esteja em Campina dos Dez Acres. (Limite de grupo de uma vez por jogo.)",
+        "text": "[fast]: Você faz uma isca usando um animal vivo. Cada investigador que estiver em Campina dos Dez Acres pode colocar 1 de suas pistas em um inimigo [[Abominação]] que esteja em Campina dos Dez Acres. (Limite de grupo de uma vez por jogo.)",
         "traits": "Dunwich.",
-        "back_flavor": "As árvores das frequentes orlas florestais parecem grandes demais, e as ervas daninhas, arbustos e gramas mantêm um vigor verdejante pouco visto em outras regiões povoadas. Ao mesmo tempo, os campos de plantio parecem estranhamente poucos e desolados...\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
-        "back_traits": "Dunwich."
+        "back_flavor": "As árvores das frequentes orlas florestais parecem grandes demais, e as ervas daninhas, arbustos e gramas mantêm um vigor verdejante pouco visto em outras regiões povoadas. Ao mesmo tempo, os campos de plantio parecem estranhamente poucos e desolados...\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02248",
-        "flavor": "The ground here is loose and barely supports your weight.",
-        "name": "Blasted Heath",
-        "text": "[free]: You lure the creature into a patch of sand. Investigators in Blasted Heath may, as a group, place up to 2 of their clues on an [[Abomination]] enemy in Blasted Heath. (Group limit once per game).",
+        "flavor": "O chão aqui é sedimentado e mal suporta o seu peso.",
+        "name": "Charneca Maldita",
+        "text": "[fast]: Você atrai a criatura para um trecho de areia. Investigadores que estiverem em Charneca Maldita podem, em grupo, colocar até 2 de suas pistas em um inimigo [[Abominação]] que esteja em Charneca Maldita. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "The summits are too rounded and symmetrical to give a sense of comfort and naturalness, and sometimes the sky silhouettes with especial clearness the queer circles of tall stone pillars with which most of them are crowned.\n-H.P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "Os picos são arredondados e simétricos demais para passar uma sensação de conforto e natureza, e às vezes o céu enquadra com clareza excepcional os bizarros círculos de pedras altas com os quais a maioria deles é coroado.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02249",
@@ -113,10 +111,9 @@
     {
         "code": "02250",
         "name": "Ruínas dos Whateley",
-        "text": "Cada investigador em Ruínas dos Whateley recebe -1 [willpower].\n[fast]: Você arremessa uma lata de tinta no monstro. Um investigador que estiver em Ruínas dos Whateley pode colocar até 3 de suas pistas em um inimigo <b>Abominação</b> que estiver em Ruínas dos Whateley. (Limite de grupo de uma vez por jogo.)",
+        "text": "Cada investigador em Ruínas dos Whateley recebe -1 [willpower].\n[fast]: Você arremessa uma lata de tinta no monstro. Um investigador que estiver em Ruínas dos Whateley pode colocar até 3 de suas pistas em um inimigo [[Abominação]] que estiver em Ruínas dos Whateley. (Limite de grupo de uma vez por jogo.)",
         "traits": "Dunwich.",
-        "back_flavor": "Era como se uma casa, carregada por uma avalanche, tivesse deslizado pelos matagais densos da encosta quase vertical.\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
-        "back_traits": "Dunwich."
+        "back_flavor": "Era como se uma casa, carregada por uma avalanche, tivesse deslizado pelos matagais densos da encosta quase vertical.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02251",
@@ -124,59 +121,58 @@
         "name": "Ruínas dos Whateley",
         "text": "Cada investigador em Ruínas dos Whateley recebe -1 [willpower].\n[action]: Teste [intellect] (4). Se você tiver sucesso, mova um inimigo Prole de Yog-Sothoth 1 local em qualquer direção.",
         "traits": "Dunwich.",
-        "back_flavor": "Era como se uma casa, carregada por uma avalanche, tivesse deslizado pelos matagais densos da encosta quase vertical.\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
-        "back_traits": "Dunwich."
+        "back_flavor": "Era como se uma casa, carregada por uma avalanche, tivesse deslizado pelos matagais densos da encosta quase vertical.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02252",
         "name": "Pátio do Diabo",
-        "text": "[fast]: Você atrai a criatura para a névoa densa. Um investigador que estiver em Pátio do Diabo pode colocar até 2 de suas pistas em um inimigo <b>Abominação</b> que esteja em Pátio do Diabo. (Limite de grupo de uma vez por jogo.)",
+        "text": "[fast]: Você atrai a criatura para a névoa densa. Um investigador que estiver em Pátio do Diabo pode colocar até 2 de suas pistas em um inimigo [[Abominação]] que esteja em Pátio do Diabo. (Limite de grupo de uma vez por jogo.)",
         "traits": "Dunwich.",
-        "back_flavor": "...ainda assim, outros tentam explicar a condição do Pátio do Diabo — uma encosta infértil e desolada onde nenhuma árvore, arbusto ou folha de grama jamais crescerá.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
+        "back_flavor": "...ainda assim, outros tentam explicar a condição do Pátio do Diabo - uma encosta infértil e desolada onde nenhuma árvore, arbusto ou folha de grama jamais crescerá.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02253",
         "flavor": "Um aguaceiro recente deixou o pátio todo lamacento, difícil de se atravessar.",
         "name": "Pátio do Diabo",
-        "text": "[fast]: A criatura segue você até a lama. Cada investigador que estiver em Pátio do Diabo pode colocar uma de suas pistas em um inimigo <b>Abominação</b> que esteja em Pátio do Diabo. (Limite de grupo de uma vez por jogo.)",
+        "text": "[fast]: A criatura segue você até a lama. Cada investigador que estiver em Pátio do Diabo pode colocar uma de suas pistas em um inimigo [[Abominação]] que esteja em Pátio do Diabo. (Limite de grupo de uma vez por jogo.)",
         "traits": "Dunwich.",
-        "back_flavor": "...ainda assim, outros tentam explicar a condição do Pátio do Diabo — uma encosta infértil e desolada onde nenhuma árvore, arbusto ou folha de grama jamais crescerá.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
+        "back_flavor": "...ainda assim, outros tentam explicar a condição do Pátio do Diabo - uma encosta infértil e desolada onde nenhuma árvore, arbusto ou folha de grama jamais crescerá.\n-H. P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "02254",
         "flavor": "Negotium perambulans in tenebris...",
         "name": "Fórmula Esotérica",
-        "text": "[action]: <b>Lute.</b> Este ataque usa [willpower] em vez de [combat]. Você recebe +2 [willpower] neste ataque para cada pista que estiver no inimigo atacado. Use esta habilidade apenas em um inimigo <b>Abominação</b>.",
+        "text": "[action]: <b>Lute.</b> Este ataque usa [willpower] em vez de [combat]. Você recebe +2 [willpower] neste ataque para cada pista que estiver no inimigo atacado. Use esta habilidade apenas em um inimigo [[Abominação]].",
         "traits": "Magia."
     },
     {
         "code": "02255",
-        "flavor": "\"Acredito que há uma chance de derrotar a criatura.\"\n–H.P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "\"Acredito que há uma chance de derrotar a criatura.\"\n-H.P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Prole de Yog-Sothoth",
-        "text": "<b>Massivo.</b>\nProle de Yog-Sothoth recebe +1 [per_investigator] de vida e não pode sofrer dano ou ser atacado, exceto usando a habilidade de Fórmula Esotérica.",
+        "text": "Massivo.\nProle de Yog-Sothoth recebe +1 [per_investigator] de vida e não pode sofrer dano ou ser atacada, exceto usando a habilidade de Fórmula Esotérica.",
         "traits": "Monstro. Abominação."
     },
     {
         "code": "02256",
         "name": "Bestas Descomunais",
-        "text": "<b>Revelação</b> – Anexe a um inimigo Prole de Yog-Sothoth em jogo. Se esse inimigo estiver em seu local, sofra 1 de dano.\nO inimigo anexado recebe +1 de luta e +1 de vida."
+        "text": "Perigo.\n<b>Revelação</b> - Anexe a um inimigo Prole de Yog-Sothoth em jogo. Se esse inimigo estiver em seu local, sofra 1 de dano.\nO inimigo anexado recebe +1 de luta e +1 de vida."
     },
     {
         "code": "02257",
         "name": "Ruína e Destruição",
-        "text": "<b>Revelação</b> – Se não houver nenhum investigador no mesmo local que uma Prole de Yog-Sothoth, Ruína e Destruição ganha ímpeto. Caso contrário, cada investigador que estiver no mesmo local que um Prole de Yog-Sothoth testa [agility] (3). Por cada ponto que o investigador falhar, sofre 1 de dano.",
+        "text": "<b>Revelação</b> - Se não houver nenhum investigador no mesmo local que uma Prole de Yog-Sothoth, Ruína e Destruição ganha ímpeto. Caso contrário, cada investigador que estiver no mesmo local que uma Prole de Yog-Sothoth testa [agility] (3). Por cada ponto que o investigador falhar, sofre 1 de dano.",
         "traits": "Risco."
     },
     {
         "code": "02258",
         "name": "Atraindo Atenção",
-        "text": "Ímpeto.\n<b>Revelação</b> – Cada inimigo Prole de Yog-Sothoth em jogo move-se uma vez em direção a você."
+        "text": "Ímpeto.\n<b>Revelação</b> - Cada inimigo Prole de Yog-Sothoth em jogo move-se uma vez em direção a você."
     },
     {
         "code": "02259",
-        "flavor": "... o acostamento apresentava um indício doloroso da massa blasfemamente estupenda daquele horror...\n– H.P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "... o acostamento apresentava um indício doloroso da massa blasfemamente estupenda daquele horror...\n-H.P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Os Rastros da Criatura",
-        "text": "Perigo.\n<b>Revelação</b> – Você deve escolher uma dessas opções: Sofra 2 de horror ou faça surgir em um local aleatório uma Prole de Yog-Sothoth previamente separada.",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve escolher uma dessas opções: Sofra 2 de horror ou faça surgir em um local aleatório uma Prole de Yog-Sothoth previamente separada.",
         "traits": "Terror."
     }
 ]

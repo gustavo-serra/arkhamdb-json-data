@@ -2,8 +2,8 @@
     {
         "code": "05325",
         "name": "Diante do Trono Negro",
-        "text": "FÁCIL / MÉDIO\n[skull]: -X. X é metade das perdições sobre Azathoth (arredondado para cima), até um mínimo de 2.\n[cultist]: Revele outra ficha. Se você falhar, procure no baralho e na pilha de descarte de encontros um inimigo <b>Cultista</b> e compre-o. Embaralhe o baralho de encontros.\n[tablet]: -2. Se você falhar, Azathoth ataca você.\n[elder_thing]: -4. Se o seu valor de perícia modificado para este teste for 0, coloque 1 perdição sobre Azathoth.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é a quantidade de perdições sobre Azathoth, até um mínimo de 2.\n[cultist]: Revele outra ficha. Se você falhar, procure no baralho e na pilha de descarte de encontros um inimigo <b>Cultista</b> e compre-o. Embaralhe o baralho de encontros.\n[tablet]: -3. Se você falhar, Azathoth ataca você.\n[elder_thing]: -6. Se o seu valor de perícia modificado para este teste for 0, coloque 1 perdição sobre Azathoth."
+        "text": "Fácil / Médio\n[skull]: -X. X é metade das perdições sobre Azathoth (arredondado para cima), até um mínimo de 2.\n[cultist]: Revele outra ficha. Se você falhar, procure no baralho e na pilha de descarte de encontros um inimigo [[Cultista]] e compre-o. Embaralhe o baralho de encontros.\n[tablet]: -2. Se você falhar, Azathoth ataca você.\n[elder_thing]: -4. Se o seu valor de perícia modificado para este teste for 0, coloque 1 perdição sobre Azathoth.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é a quantidade de perdições sobre Azathoth, até um mínimo de 2.\n[cultist]: Revele outra ficha. Se você falhar, procure no baralho e na pilha de descarte de encontros um inimigo [[Cultista]] e compre-o. Embaralhe o baralho de encontros.\n[tablet]: -3. Se você falhar, Azathoth ataca você.\n[elder_thing]: -6. Se o seu valor de perícia modificado para este teste for 0, coloque 1 perdição sobre Azathoth."
     },
     {
         "code": "05326",
@@ -11,85 +11,83 @@
         "name": "A RODA DA FORTUNA · X",
         "text": "Cada local está conectado a cada local adjacente a ele.\nNão remova as perdições dos inimigos quando esta agenda avançar.",
         "back_name": "Alegre-se, pois o Fim está Próximo!",
-        "back_flavor": "De alguma forma, você não é o único humano aqui. Eles são apenas cascas sem mente — quase que inteiramente desprovidos de humanidade, nada além de carne, músculo e ossos preservados pela eternidade em uma única paixão fervorosa, ajoelhar-se e entoar seu louvor nefasto: \"Azathoth! Azathoth! O fim chegou!\"",
-        "back_text": "Cada inimigo <b>Cultista</b> morre em um suicídio ritualístico. Descarte cada inimigo <b>Cultista</b> em jogo e mova todas as perdições deles para Azathoth.\nO investigador líder deve procurar no baralho e na pilha de descarte de encontros uma cópia de Flauteio Demoníaco e comprá-la.\n<hr>Corredores sem fim e degraus de pedra negra são as únicas rotas que guiam você até o seu destino. É um labirinto impossível de navegar.\nVerifique o Registro da Campanha. Se Diário de Gilman estiver listado em \"Lembranças Descobertas\", você consegue encontrar o caminho. Caso contrário, você fica irremediavelmente perdido; cada investigador deve se mover para o local à esquerda dele ou mover a posição do próprio local uma vez para a esquerda (colocando um espaço vazio no ponto em que ele ocupava). Um local não pode se mover mais de uma vez por este efeito."
+        "back_flavor": "De alguma forma, você não é o único humano aqui. Eles são apenas cascas sem mente - quase que inteiramente desprovidos de humanidade, nada além de carne, músculo e ossos preservados pela eternidade em uma única paixão fervorosa, ajoelhar-se e entoar seu louvor nefasto: \"Azathoth! Azathoth! O fim chegou!\"",
+        "back_text": "Cada inimigo [[Cultista]] morre em um suicídio ritualístico. Descarte cada inimigo [[Cultista]] em jogo e mova todas as perdições deles para Azathoth.\nO investigador líder deve procurar no baralho e na pilha de descarte de encontros uma cópia de Flauteio Demoníaco e comprá-la.\n<hr><blockquote><i>Corredores sem fim e degraus de pedra negra são as únicas rotas que guiam você até o seu destino. É um labirinto impossível de navegar.</i></blockquote>\nVerifique o Registro da Campanha. Se <i>Diário de Gilman</i> estiver listado em \"Lembranças Descobertas\", você consegue encontrar o caminho. Caso contrário, você fica irremediavelmente perdido; cada investigador deve se mover para o local à esquerda dele ou mover a posição do próprio local uma vez para a esquerda (colocando um espaço vazio no ponto que ele ocupava). Um local não pode se mover mais de uma vez por este efeito."
     },
     {
         "code": "05327",
-        "flavor": "...o vasto sultão demoníaco Azathoth, cujo nome lábio algum ousa proferir em voz alta, e que rói avidamente em câmaras inconcebíveis e escuras além do tempo, em meio ao abafado e enlouquecedor ressoar de vis tambores e do monótono lamento de flautas amaldiçoadas...\n- H. P. Lovecraft, À Procura de Kadath",
+        "flavor": "...o vasto sultão demoníaco Azathoth, cujo nome lábio algum ousa proferir em voz alta, e que rói avidamente em câmaras inconcebíveis e escuras além do tempo, em meio ao abafado e enlouquecedor ressoar de vis tambores e do monótono lamento de flautas amaldiçoadas...\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "Ele Aguarda",
         "text": "Cada local está conectado a cada local adjacente a ele.\nNão remova as perdições dos inimigos quando esta agenda avançar.",
         "back_name": "Roendo Esfomeado",
-        "back_text": "Cada inimigo Cultista morre em um suicídio ritualístico. Descarte cada inimigo Cultista em jogo e mova todas as perdições deles para Azathoth.\nO investigador líder deve procurar no baralho e na pilha de descarte de encontros uma cópia de Fluteio Demoníaco e comprá-la.\n\nNo oblívio fora do tempo, nada é como deveria ser. A bruma dança e se agita ao seu redor. Gargalhadas zombam de você do além e, saindo da nébula negra, emerge uma aparição familiar, um ser que há muito deveria estar morto.\n\nVerifique o Registro da Campanha. Se Crucifixo Desgastado estiver listado em \"Lembranças Descobertas\", a aparição reconhece o crucifixo que você roubou do quarto de Walter Gilman e recua lentamente, esgueirando-se para além das trevas.\n\nCaso contrário, a aparição ataca você; cada investigador deve testar [willpower] (4). Cada investigador que falhar sofre 1 dano e 1 horror."
+        "back_text": "Cada inimigo [[Cultista]] morre em um suicídio ritualístico. Descarte cada inimigo [[Cultista]] em jogo e mova todas as perdições deles para Azathoth.\nO investigador líder deve procurar no baralho e na pilha de descarte de encontros uma cópia de Flauteio Demoníaco e comprá-la.\n<hr><blockquote><i>No oblívio fora do tempo, nada é como deveria ser. A bruma dança e se agita ao seu redor. Gargalhadas zombam de você do além e, saindo da nébula negra, emerge uma aparição familiar, um ser que há muito deveria estar morto.</i></blockquote>\nVerifique o Registro da Campanha. Se <i>Crucifixo Desgastado</i> estiver listado em \"Lembranças Descobertas\", a aparição reconhece o crucifixo que você roubou do quarto de Walter Gilman e recua lentamente, esgueirando-se para além das trevas.\nCaso contrário, a aparição ataca você; cada investigador deve testar [willpower] (4). Cada investigador que falhar sofre 1 de dano e 1 de horror."
     },
     {
         "code": "05328",
-        "flavor": "...aquele shantak de olhar malicioso seguia impetuoso e implacável, batendo suas grandes asas escorregadias com alegria maligna, rumando para os abismos profanos em que sonho algum consegue chegar...\n- H. P. Lovecraft, A Procura de Kadath",
+        "flavor": "...aquele shantak de olhar malicioso seguia impetuoso e implacável, batendo suas grandes asas escorregadias com alegria maligna, rumando para os abismos profanos em que sonho algum consegue chegar...\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "A Contagem Final",
-        "text": "Cada local está conectado a cada local adjacente a ele.\nNão remova as perdições dos inimigos quando esta agenda avançar. (<b>Atenção</b> — o cenário não terminará quando esta agenda avançar, mas a ruína do mundo estará mais próxima)",
+        "text": "Cada local está conectado a cada local adjacente a ele.\nNão remova as perdições dos inimigos quando esta agenda avançar. (<i>Atenção - o cenário não terminará quando esta agenda avançar, mas a ruína do mundo estará mais próxima</i>)",
         "back_name": "Azathoth Se Agita...",
-        "back_text": "Cada inimigo <b>Cultista</b> morre em um suicídio ritualístico. Descarte cada inimigo <b>Cultista</b> em jogo e mova todas as perdições deles para Azathoth.\nO investigador líder deve procurar no baralho e na pilha de descarte de encontros uma cópia de Flauteio Demoníaco e comprá-la.\nNão há mais um baralho de agendas, mas o cenário não terminou. Até o final do cenário, as perdições que seriam colocadas sobre a agenda atual são, em vez disso, colocadas sobre Azathoth, e considera-se que todas as perdições em jogo estão sobre Azathoth.\n<hr>Você se depara com mais um círculo de adoradores de Azathoth, liderados por uma silhueta amorfa e encapuzada que ergue uma lanterna bastante velha acima da cabeça. A fraca luz cinza da lanterna mal consegue perfurar este reino de escuridão. De alguma forma, o fantasma é familiar para você, e uma vaga sensação de irmandade lhe impele adiante.\nVerifique o Registro da Campanha. Se <i>Boneca de Palha</i> estiver listado em \"Lembranças Descobertas\", a criatura também reconhece você. Ela olha para você com curiosidade, e o círculo de orações é silenciado; remova 1 perdição de Azathoth. Caso contrário, a criatura mal nota sua presença, e o círculo volta a entoar seu canto."
+        "back_text": "Cada inimigo [[Cultista]] morre em um suicídio ritualístico. Descarte cada inimigo [[Cultista]] em jogo e mova todas as perdições deles para Azathoth.\nO investigador líder deve procurar no baralho e na pilha de descarte de encontros uma cópia de Flauteio Demoníaco e comprá-la.\nNão há mais um baralho de agendas, mas o cenário não terminou. Até o final do cenário, as perdições que seriam colocadas sobre a agenda atual são, em vez disso, colocadas sobre Azathoth, e considera-se que todas as perdições em jogo estão sobre Azathoth.\n<hr><blockquote><i>Você se depara com mais um círculo de adoradores de Azathoth, liderados por uma silhueta amorfa e encapuzada que ergue uma lanterna bastante velha acima da cabeça. A fraca luz cinza da lanterna mal consegue perfurar este reino de escuridão. De alguma forma, o fantasma é familiar para você, e uma vaga sensação de irmandade lhe impele adiante.</i></blockquote>\nVerifique o Registro da Campanha. Se <i>Boneca de Palha</i> estiver listado em \"Lembranças Descobertas\", a criatura também reconhece você. Ela olha para você com curiosidade, e o círculo de orações é silenciado; remova 1 perdição de Azathoth. Caso contrário, a criatura mal nota sua presença, e o círculo volta a entoar seu canto."
     },
     {
         "code": "05329",
         "flavor": "Da fenda infinita na bocarra escancarada do céu, você viajou uma distância impossível, e ainda assim está a muitos quilômetros do trono sombrio onde Azathoth se agita.",
         "name": "O Chamado do Cosmos",
-        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções de \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Apenas os investigadores no Palácio Horrendo podem gastar o número necessário de pistas, em grupo, para avançar. (<i>Atenção — qualquer investigador que não estiver lá será morto.</i>)",
+        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções de \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Apenas os investigadores no Palácio Horrendo podem gastar o número necessário de pistas, em grupo, para avançar. (<i>Atenção - qualquer investigador que não estiver lá será morto.</i>)",
         "back_name": "O Palácio dos Antigos",
         "back_flavor": "Sua montaria o carrega através da entrada de um palácio saído de pesadelos, e você se surpreende ao descobrir que os salões dentro dele são tão vastos e cavernosos quanto o espaço vazio que o circunda. É como se a entrada fosse apenas o limiar de um outro universo, tão desolado e infinito quanto o anterior.",
-        "back_text": "Remova Ingressão Cósmica do jogo. Embaralhe cada espaço vazio no baralho de seu dono e cada local em jogo, que não seja Palácio Horrendo, no Cosmos. Cada investigador nesses locais é deixado para trás e morre. Cada inimigo nesses locais é embaralhado nas 5 cartas do topo do baralho de encontros.\nPegue a Corte dos Grandes Antigos previamente separada e as 2 cartas do topo do Cosmos e embaralhe-as para que ninguém saiba qual é qual. Então, coloque-as em jogo junto com os espaços vazios, conforme descrito em \"Posicionamento de Locais para Ato 2\" no Guia de Campanha.\nNa ordem dos jogadores, cada investigador compra a carta do topo do baralho de encontros."
+        "back_text": "Remova Ingressão Cósmica do jogo. Embaralhe cada espaço vazio no baralho de seu dono e cada local em jogo, que não seja Palácio Horrendo, no Cosmos. Cada investigador nesses locais é deixado para trás e morre. Cada inimigo nesses locais é embaralhado nas 5 cartas do topo do baralho de encontros.\nPegue a Corte dos Grandes Antigos previamente separada e as 2 cartas do topo do Cosmos e embaralhe-as para que ninguém saiba qual é qual. Então, coloque-as em jogo junto com os espaços vazios, conforme descrito em \"Posicionamento de Locais para o Ato 2\" no Guia de Campanha.\nNa ordem dos jogadores, cada investigador compra a carta do topo do baralho de encontros."
     },
     {
         "code": "05330",
         "flavor": "Seus ossos tremem violentamente com o frio silencioso e estático deste lugar vazio. Nenhuma luz ilumina estes corredores negros. Nenhum calor o alcança, brisa alguma toca a sua pele. \"A morte deve ser assim\", você pensa morbidamente.",
         "name": "No Domínio de Azathoth",
-        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções de \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Apenas os investigadores na Corte dos Grandes Antigos podem gastar o número necessário de pistas, em grupo, para avançar. (<i>Atenção — qualquer investigador que não estiver lá será morto.</i>)",
+        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções de \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Apenas os investigadores na Corte dos Grandes Antigos podem gastar o número necessário de pistas, em grupo, para avançar. (<i>Atenção - qualquer investigador que não estiver lá será morto.</i>)",
         "back_name": "Núcleo do Universo",
         "back_flavor": "A criatura alada pousa em um passadiço sinuoso de pedra escura, que se estende para um horizonte eterno de vazio e trevas. Você precisa cutucar e encorajar a criatura antes que ela continue em frente. Até mesmo as mais pavorosas feras ficam aterrorizadas com este lugar, ao que parece. E, mesmo assim, você consegue ouvir o cântico irracional daqueles que vivem perto do sultão demoníaco, o lamento enlouquecedor das flautas, o monótono bater dos tambores, que ressoam eternos em sua mente...",
-        "back_text": "Remova Palácio Horrendo do jogo. Embaralhe cada espaço vazio no baralho de seu dono e cada local em jogo, que não seja Corte dos Grandes Antigos, no Cosmos. Cada investigador nesses locais é deixado para trás e morre. Cada inimigo nesses locais é embaralhado nas 5 cartas do topo do baralho de encontros.\nPege O Trono Negro previamente separado e as 3 cartas do topo de Cosmos e embaralhe-os para que ninguém saiba qual é qual. Então, coloque-os em jogo junto com os espaços vazios, conforme descrito em \"Posicionamento de Locais para o Ato 3\" no Guia de Campanha.\nNa ordem dos jogadores, cada investigador compra a carta do topo do baralho de encontros."
+        "back_text": "Remova Palácio Horrendo do jogo. Embaralhe cada espaço vazio no baralho de seu dono e cada local em jogo, que não seja Corte dos Grandes Antigos, no Cosmos. Cada investigador nesses locais é deixado para trás e morre. Cada inimigo nesses locais é embaralhado nas 5 cartas do topo do baralho de encontros.\nPegue O Trono Negro previamente separado e as 3 cartas do topo de Cosmos e embaralhe-os para que ninguém saiba qual é qual. Então, coloque-os em jogo junto com os espaços vazios, conforme descrito em \"Posicionamento de Locais para o Ato 3\" no Guia de Campanha.\nNa ordem dos jogadores, cada investigador compra a carta do topo do baralho de encontros."
     },
     {
         "code": "05331",
-        "flavor": "Você está próximo agora. Você pode sentir a agitação e a distorção dos éons no vazio ao seu redor. Aqui, no núcleo de todas as coisas — o próprio centro do caos —, o seu objetivo e o seu destino final estão a seu alcance.",
+        "flavor": "Você está próximo agora. Você pode sentir a agitação e a distorção dos éons no vazio ao seu redor. Aqui, no núcleo de todas as coisas - o próprio centro do caos -, o seu objetivo e o seu destino final estão a seu alcance.",
         "name": "O Que Deve Ser Feito",
-        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Se o investigador líder estiver em O Trono Negro e não houver pistas nesse local, avance.",
+        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções de \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Se o investigador líder estiver em O Trono Negro e não houver pistas nesse local, avance.",
         "back_name": "O Fim",
-        "back_flavor": "Você está no precipício diante do Trono Negro e encara a monstruosidade cega e sem voz que é Azathoth. O mero vislumbre da entidade faz sua visão borrar e seu corpo tremer incontrolavelmente. O flautelo monótono é tão alto agora que faz seus ossos chacoalharem e você quase vomita devido à força sobre suas entranhas. Sangue escorre de seus olhos e orelhas.\nSe Azathoth algum dia despertar, devorará todos os mundos que já existiram. Você precisa agir agora, antes que seja tarde demais.",
+        "back_flavor": "Você está no precipício diante do Trono Negro e encara a monstruosidade cega e sem voz que é Azathoth. O mero vislumbre da entidade faz sua visão borrar e seu corpo tremer incontrolavelmente. O flauteio monótono é tão alto agora que faz seus ossos chacoalharem e você quase vomita devido à força sobre suas entranhas. Sangue escorre de seus olhos e orelhas.\nSe Azathoth algum dia despertar, devoraria todos os mundos que já existiram. Você precisa agir agora, antes que seja tarde demais.",
         "back_text": "Verifique o Registro da Campanha.\n- Se pelo menos dois dos itens a seguir forem verdadeiros, você pode avançar para <b>(→R2)</b>: <i>Você aceitou o seu destino</i>, <i>Flauta Hipnótica</i> está listado em \"Lembranças Descobertas,\" e <i>Componentes de Ritual</i> está listado em \"Lembranças Descobertas.\"\n- Se pelo menos dois dos itens a seguir forem verdadeiros, você pode avançar para <b>(→R3)</b>: <i>Você rejeitou o seu destino</i>, <i>Retalho de Sombra</i> está listado em \"Lembranças Descobertas,\" e <i>Vestígio de Bruma Espectral</i> está listado em \"Lembranças Descobertas.\"\n- Caso contrário, <b>(→R4)</b>."
     },
     {
         "code": "05332",
         "name": "Ingressão Cósmica",
-        "text": "<b>Forçado</b> - No final da rodada: Adicione pistas à Ingressão Cósmica até que este local tenha 3 pistas.\nCada local <i>Vazio</i> ganha: \"[action]: Embaralhe este local no Cosmos, movendo cada investigador e inimigo que estava neste local para Ingressão Cósmica.\"",
+        "text": "<b>Forçado</b> - No final da rodada: Adicione pistas à Ingressão Cósmica até que este local tenha 3 pistas.\nCada local [[Vazio]] ganha: \"[action]: Embaralhe este local no Cosmos, movendo cada investigador e inimigo que estava neste local para Ingressão Cósmica.\"",
         "traits": "Outro Mundo.",
-        "back_flavor": "...aquele monstro escamoso e quimérico carregava seu ginete desamparado, arremetendo-se e disparando, rasgando os limites exteriores e ultrapassando os abismos mais distantes, deixando para trás as estrelas e os reinos da matéria, dardejando como um meteoro através do vazio sem forma até aquelas inconcebíveis e escuras câmaras além do Tempo...\n- H. P. Lovecraft, À Procura de Kadath"
+        "back_flavor": "...aquele monstro escamoso e quimérico carregava seu ginete desamparado, arremetendo-se e disparando, rasgando os limites exteriores e ultrapassando os abismos mais distantes, deixando para trás as estrelas e os reinos da matéria, dardejando como um meteoro através do vazio sem forma até aquelas inconcebíveis e escuras câmaras além do Tempo...\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05333",
         "name": "Palácio Horrendo",
-        "text": "<b>Forçado</b> - No final da rodada: Adicione pistas ao Palácio Horrendo até que este local tenha 4 pistas.\nCada local <i>Vazio</i> ganha: \"[action]: Embaralhe este local no Cosmos, movendo cada investigador e inimigo que estava neste local para Palácio Horrendo.\"",
+        "text": "<b>Forçado</b> - No final da rodada: Adicione pistas ao Palácio Horrendo até que este local tenha 4 pistas.\nCada local [[Vazio]] ganha: \"[action]: Embaralhe este local no Cosmos, movendo cada investigador e inimigo que estava neste local para Palácio Horrendo.\"",
         "traits": "Outro Mundo.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05334",
         "name": "Corte dos Grandes Antigos",
-        "text": "<b>Forçado</b> - No final da rodada: Adicione pistas à Corte dos Grandes Antigos até que este local tenha 6 pistas.\nCada local <i>Vazio</i> ganha: \"[action]: Embaralhe este local no Cosmos, movendo cada investigador e inimigo que estava neste local para Corte dos Grandes Antigos.\"",
+        "text": "<b>Forçado</b> - No final da rodada: Adicione pistas à Corte dos Grandes Antigos até que este local tenha 6 pistas.\nCada local [[Vazio]] ganha: \"[action]: Embaralhe este local no Cosmos, movendo cada investigador e inimigo que estava neste local para Corte dos Grandes Antigos.\"",
         "traits": "Outro Mundo.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath"
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05335",
-        "flavor": "...o definitivo trono sombrio do demônio\nAzathoth no vazio amorfo central.\n- H. P. Lovecraft, À Procura de Kadath",
+        "flavor": "...o definitivo trono sombrio do demônio Azathoth no vazio amorfo central.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "O Trono Negro",
         "text": "O Trono Negro recebe +X de véu, onde X é metade das perdições sobre Azathoth (arredondado para cima).\n<b>Assombrado</b> - Você deve colocar 1 perdição sobre Azathoth ou Azathoth ataca você.",
         "traits": "Outro Mundo.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05336",
@@ -97,49 +95,44 @@
         "text": "<b>Cosmos</b> - Você deve conectar à direita ou perder 2 recursos e conectar a um local adjacente em uma direção à sua escolha.\n[reaction] Após você se mover para As Brumas do Dançarino, remova 1 recurso da carta de referência de cenário: Mova-se para um local conectado.",
         "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05337",
         "name": "Escadaria para o Oblívio",
-        "text": "<b>Cosmos</b> – Você deve conectar acima ou sofrer 2 de horror e conectar ao local revelado mais acima em uma direção à sua escolha.\n[action] Remova 1 recurso da carta de referência de cenário: Mova o posicionamento de Escadaria para o Oblívio uma vez para cima, colocando um espaço vazio no ponto em que Escadaria para o Oblívio ocupava. (Limite de grupo de uma vez por jogo).",
+        "text": "<b>Cosmos</b> - Você deve conectar acima ou sofrer 2 de horror e conectar ao local revelado mais acima em uma direção à sua escolha.\n[action] Remova 1 recurso da carta de referência de cenário: Mova o posicionamento de Escadaria para o Oblívio uma vez para cima, colocando um espaço vazio no ponto em que Escadaria para o Oblívio ocupava. (Limite de grupo de uma vez por jogo).",
         "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n– H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05338",
         "name": "Infinidade de Trevas",
-        "text": "<b>Cosmos</b> - Você deve conectar abaixo ou sofrer 2 de dano e conectar ao local revelado mais abaixo em uma direção à sua escolha.\n[action] Remova 1 recurso da carta de referência de cenário: Mova o posicionamento de Infinidade de Trevas uma vez para baixo, colocando um espaço vazio no ponto em que Infinidade de Trevas ocupava. (Limite de grupo de uma vez por jogo.)",
+        "text": "<b>Cosmos</b> - Você deve conectar abaixo ou sofrer 2 de dano e conectar ao local revelado mais abaixo em uma direção à sua escolha.\n[action] Remova 1 recurso da carta de referência de cenário: Mova o posicionamento de Infinidade de Trevas uma vez para baixo, colocando um espaço vazio no ponto em que Infinidade de Trevas ocupava. (Limite de grupo de uma vez por jogo).",
         "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05339",
         "name": "Portal Cósmico",
-        "text": "<b>Cosmos</b> - Conecte a qualquer local revelado, em uma direção à sua escolha.\n<b>Forçado</b> - Após você entrar no Portal Cósmico: Você deve gastar 1 pista ou sofrer 1 de horror.\n[action] Remova 1 recurso da carta de referência de cenário: Mova qualquer número de investigadores no Portal Cósmico para qualquer outro local <b>Vazio</b>.",
+        "text": "<b>Cosmos</b> - Conecte a qualquer local revelado, em uma direção à sua escolha.\n<b>Forçado</b> - Após você entrar no Portal Cósmico: Você deve gastar 1 pista ou sofrer 1 de horror.\n[action] Remova 1 recurso da carta de referência de cenário: Mova qualquer número de investigadores no Portal Cósmico para qualquer outro local [[Vazio]].",
         "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05340",
         "name": "Caminho para o Vazio",
-        "text": "<b>Cosmos</b> - Conecte em uma direção à sua escolha.\n<b>Forced</b> - Após você entrar no Caminho para o Vazio: Você deve descartar 1 carta da sua mão ou sofrer 1 de dano.\n[action] Remova 1 recurso da carta de referência de cenário: Mova Caminho para o Vazio para qualquer ponto adjacente, colocando um espaço vazio no ponto em que Caminho para o Vazio ocupava. (Limite de grupo de uma vez por rodada.)",
+        "text": "<b>Cosmos</b> - Conecte em uma direção à sua escolha.\n<b>Forçado</b> - Após você entrar no Caminho para o Vazio: Você deve descartar 1 carta da sua mão ou sofrer 1 de dano.\n[action] Remova 1 recurso da carta de referência de cenário: Mova Caminho para o Vazio para qualquer ponto adjacente, colocando um espaço vazio no ponto em que Caminho para o Vazio ocupava. (Limite de grupo de uma vez por rodada.)",
         "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, À Procura de Kadath",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "05341",
         "name": "Dançarino Sem Mente",
-        "text": "<b>Surgir</b> – Espaço vazio mais distante.\nCaçador.\nDançarino Sem Mente pode entrar em espaços vazios como se fossem locais.\n<b>Forçado</b> – Após Dançarino Sem Mente se mover para um espaço vazio através da palavra-chave caçador: Resolva a palavra-chave caçador dele novamente. (Limite de uma vez por rodada.)",
+        "text": "<b>Surgir</b> - Espaço vazio mais distante.\nCaçador.\nDançarino Sem Mente pode entrar em espaços vazios como se fossem locais.\n<b>Forçado</b> - Após Dançarino Sem Mente se mover para um espaço vazio através da palavra-chave caçador: Resolva a palavra-chave caçador dele novamente. (Limite de uma vez por rodada.)",
         "traits": "Monstro."
     },
     {
@@ -150,28 +143,28 @@
     },
     {
         "code": "05343",
-        "flavor": "Ali estava a figura imemorial do representante ou mensageiro de terríveis poderes ocultos...\n– H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "Ali estava a figura imemorial do representante ou mensageiro de terríveis poderes ocultos...\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "Barganha Sussurrada",
-        "text": "Perigo.\n<b>Revelação</b> – Você deve escolher um: Coloque 1 perdição sobre Azathoth, ou Azathoth ataca você.",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve escolher um: Coloque 1 perdição sobre Azathoth, ou Azathoth ataca você.",
         "traits": "Pacto."
     },
     {
         "code": "05344",
         "name": "O Fim Está Próximo",
-        "text": "<b>Revelação</b> - Teste [willpower] (1). Este teste recebe +X de dificuldade, onde X é o número da agenda atual. Se não houver agenda em jogo, X é 4.\nSe você falhar, mova cada perdição sobre cada inimigo <i>Cultista</i> em jogo para Azathoth (ou coloque 1 perdição sobre Azathoth, se não houver inimigos <i>Cultistas</i> em jogo).",
+        "text": "<b>Revelação</b> - Teste [willpower] (1). Este teste recebe +X de dificuldade, onde X é o número da agenda atual. Se não houver agenda em jogo, X é 4. Se você falhar, mova cada perdição sobre cada inimigo [[Cultista]] em jogo para Azathoth (ou coloque 1 perdição sobre Azathoth, se não houver inimigos [[Cultistas]] em jogo).",
         "traits": "Fim dos Tempos."
     },
     {
         "code": "05345",
         "name": "Um Mundo em Escuridão",
-        "text": "<b>Revelação</b> – Se não houver perdições sobre Azathoth, Um Mundo em Escuridão ganha ímpeto. Caso contrário, para cada perdição sobre Azathoth, você deve escolher um:\n[action] Perca 1 recurso.\n[action] Escolha e descarte 1 carta da sua mão.\n[action] Sofra 1 de horror.\n[action] Sofra 1 de dano.",
+        "text": "<b>Revelação</b> - Se não houver perdições sobre Azathoth, Um Mundo em Escuridão ganha ímpeto. Caso contrário, para cada perdição sobre Azathoth, você deve escolher um:\n- Perca 1 recurso.\n- Escolha e descarte 1 carta da sua mão.\n- Sofra 1 de horror.\n- Sofra 1 de dano.",
         "traits": "Fim dos Tempos."
     },
     {
         "code": "05346",
         "name": "Azathoth",
         "subname": "O Caos Primordial",
-        "text": "Azathoth é onipotente e absorto. Ele é imune a todos os efeitos das cartas dos jogadores e às ações dos investigadores; ele não pode ser derrotado por nenhum meio.\n<b>Forçado</b> - Se houver 10 ou mais perdições sobre Azathoth: O Deus Cego e Apático se ergue de seu trono no vazio definitivo do caos e devora o universo. (→R1)",
+        "text": "Azathoth é onipotente e absorto. Ele é imune a todos os efeitos das cartas dos jogadores e às ações dos investigadores; ele não pode ser derrotado por nenhum meio.\n<b>Forçado</b> - Se houver 10 ou mais perdições sobre Azathoth: O Deus Cego e Apático se ergue de seu trono no vazio definitivo do caos e devora o universo. <b>(→R1)</b>",
         "traits": "Ancião. Elite."
     }
 ]

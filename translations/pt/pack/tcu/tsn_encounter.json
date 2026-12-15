@@ -2,21 +2,21 @@
     {
         "code": "05120",
         "name": "O Nome Secreto",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3, em vez disso, se você estiver em um local <i>Extradimensional</i>).\n[cultist]: Revele outra ficha de caos. Se você falhar, descarte as 3 cartas do topo do baralho de encontros.\n[tablet]: -2. Se você falhar e Nahab estiver em seu local, ela ataca você.\n[elder_thing]: -3. Se você falhar, resolva a palavra-chave caçador de cada inimigo em jogo.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (-4, em vez disso, se você estiver em um local <i>Extradimensional</i>).\n[cultist]: Revele outra ficha de caos. Se você falhar, descarte as 5 cartas do topo do baralho de encontros.\n[tablet]: -3. Se você falhar e Nahab estiver em jogo, ela ataca você <i>(independentemente do local em que ela esteja)</i>.\n[elder_thing]: -4. Resolva a palavra-chave caçador de cada inimigo em jogo."
+        "text": "Fácil / Médio\n[skull]: -1 (-3, em vez disso, se você estiver em um local [[Extradimensional]]).\n[cultist]: Revele outra ficha de caos. Se você falhar, descarte as 3 cartas do topo do baralho de encontros.\n[tablet]: -2. Se você falhar e Nahab estiver em seu local, ela ataca você.\n[elder_thing]: -3. Se você falhar, resolva a palavra-chave caçador de cada inimigo em jogo.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4, em vez disso, se você estiver em um local [[Extradimensional]]).\n[cultist]: Revele outra ficha de caos. Se você falhar, descarte as 5 cartas do topo do baralho de encontros.\n[tablet]: -3. Se você falhar e Nahab estiver em jogo, ela ataca você <i>(independentemente do local em que ela esteja)</i>.\n[elder_thing]: -4. Resolva a palavra-chave caçador de cada inimigo em jogo."
     },
     {
         "code": "05121",
-        "flavor": "PROCURE RESPOSTAS DENTRO, E NÃO FORA. MUITOS CAMINHOS LEVAM ATÉ A MESMA RESPOSTA. CONTEMPLE A GRANDE VERDADE.",
+        "flavor": "PROCURE RESPOSTAS DENTRO, E NÃO FORA.\nMUITOS CAMINHOS LEVAM ATÉ A MESMA RESPOSTA.\nCONTEMPLE A GRANDE VERDADE.",
         "name": "O EREMITA • IX",
         "text": "Cada inimigo não fraqueza recebe +1 de vida.\n[reaction] Após você derrotar Brown Jenkin ou Nahab: Ganhe 1 pista da reserva de fichas (2 pistas, em vez disso, se houver 3 ou mais investigadores no jogo).",
         "back_name": "Ratos nas Paredes",
         "back_flavor": "Conforme você explora a velha casa decadente, o ruído de animais pequenos correndo e arranhando dentro das paredes se torna mais alto e mais frequente. De vez em quando, uma criatura peluda com presas dispara pelo chão de madeira, saindo e entrando de buracos nas paredes. Você se pergunta se nesta casa não haveria mais ratos do que madeira.",
-        "back_text": "Se Brown Jenkin estiver em jogo, procure no baralho e na pilha de descarte de encontros um Enxame de Ratos e faça-o surgir no local de Brown Jenkin. Se Brown Jenkin não estiver em jogo, procure-o no baralho e na pilha de descarte de encontros e faça-o surgir no local do investigador líder.\nAdicionalmente, se houve 3 ou 4 investigadores no jogo, procure no baralho e na pilha de descarte de encontros um Enxame de Ratos e faça-o surgir em qualquer local Casa da Bruxa."
+        "back_text": "Se Brown Jenkin estiver em jogo, procure no baralho e na pilha de descarte de encontros um Enxame de Ratos e faça-o surgir no local de Brown Jenkin. Se Brown Jenkin não estiver em jogo, procure-o no baralho e na pilha de descarte de encontros e faça-o surgir no local do investigador líder.\nAdicionalmente, se houver 3 ou 4 investigadores no jogo, procure no baralho e na pilha de descarte de encontros um Enxame de Ratos e faça-o surgir em qualquer local [[Casa da Bruxa]]."
     },
     {
         "code": "05122",
-        "flavor": "… as descrições da pequena criatura peluda que lhe servia de familiar eram tão dolorosamente realistas, apesar de seus detalhes impossíveis. – H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
+        "flavor": "... as descrições da pequena criatura peluda que lhe servia de familiar eram tão dolorosamente realistas, apesar de seus detalhes impossíveis. - H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "O Familiar",
         "text": "Cada inimigo não fraqueza recebe +2 de vida.\n[reaction] Após você derrotar Brown Jenkin ou Nahab: Ganhe 1 pista da reserva de fichas (2 pistas, em vez disso, se houver 3 ou mais investigadores no jogo).",
         "back_name": "A Velha",
@@ -25,21 +25,21 @@
     },
     {
         "code": "05123",
-        "flavor": "Na atordoante luz violeta do sonho, a velha e a coisa peluda com presas surgiram novamente, e de uma forma bem diferente de qualquer outra ocasião. Desta vez, eles conseguiram alcançá-lo, e ele sentiu as garras ressequidas da bruxa o agarrarem.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "Na atordoante luz violeta do sonho, a velha e a coisa peluda com presas surgiram novamente, e de uma forma bem diferente de qualquer outra ocasião. Desta vez, eles conseguiram alcançá-lo, e ele sentiu as garras ressequidas da bruxa o agarrarem. -H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "A Luz de Bruxa",
-        "text": "Cada inimigo não fraqueza recebe +3 de vida.\n[reaction] Após você derrotar Brown Jenkin ou Nahab: Gain 1 pista da reserva de fichas (2 pistas, em vez disso, se houver 3 ou mais investigadores no jogo).",
+        "text": "Cada inimigo não fraqueza recebe +3 de vida.\n[reaction] Após você derrotar Brown Jenkin ou Nahab: Ganhe 1 pista da reserva de fichas (2 pistas, em vez disso, se houver 3 ou mais investigadores no jogo).",
         "back_name": "Um Despertar",
-        "back_flavor": "Um súbito clarão de luz violeta faz você cambalear para trás. A forma espectral da velha está quebrada e estilhaçada, mas, enquanto cai, você consegue ver um sorriso sinistro se formar no rosto deformado dela. Uma onda de dor corre por seu corpo quando você bate a cabeça na parede, e o terrível sorriso da bruxa é a última coisa que você vê antes de tudo escurecer.\nQuando você acorda, a luz de bruxa se foi, mas uma visão foi marcada a ferro em sua mente — a velha bruxa, curvada sobre o chão, olhando maliciosamente para um livro apodrecido, segurando uma faca deformada com seus dedos tortos. Atrás dela, o abismo crepuscular se estende até o oblívio, e uma bocarra começa a se fechar.",
+        "back_flavor": "Um súbito clarão de luz violeta faz você cambalear para trás. A forma espectral da velha está quebrada e estilhaçada, mas, enquanto cai, você consegue ver um sorriso sinistro se formar no rosto deformado dela. Uma onda de dor corre por seu corpo quando você bate a cabeça na parede, e o terrível sorriso da bruxa é a última coisa que você vê antes de tudo escurecer.\nQuando você acorda, a luz de bruxa se foi, mas uma visão foi marcada a ferro em sua mente - a velha bruxa, curvada sobre o chão, olhando maliciosamente para um livro apodrecido, segurando uma faca deformada com seus dedos tortos. Atrás dela, o abismo crepuscular se estende até o oblívio, e uma bocarra começa a se fechar.",
         "back_text": "- Se for o ato 1 ou 2, separe Nahab, fora de jogo, e coloque 4 perdições sobre a agenda 4a, conforme ela entrar em jogo.\n- Se for o ato 3, coloque 1 perdição sobre Nahab."
     },
     {
         "code": "05124",
         "flavor": "Ou esta casa é realmente assombrada, ou seus ângulos estranhos e luz sinistra estão pregando peças em sua mente amaldiçoada. Seriam essas visões fantasmagóricas reais? Ou são apenas ecos do passado terrível da casa?",
         "name": "Marcado para o Sacrifício",
-        "text": "Cada inimigo não fraqueza recebe +4 de vida.\n[reaction] Após você derrotar Brown Jenkin ou Nahab: Gain 1 pista (da reserva de fichas) (2 pistas, em vez disso, se houver 3 ou mais investigadores no jogo).",
+        "text": "Cada inimigo não fraqueza recebe +4 de vida.\n[reaction] Após você derrotar Brown Jenkin ou Nahab: Ganhe 1 pista <i>(da reserva de fichas)</i> (2 pistas, em vez disso, se houver 3 ou mais investigadores no jogo).",
         "back_name": "Um Sonho na Casa da Bruxa",
-        "back_flavor": "Flashes of vision spark your memory as you are dragged along the dirty wooden floor. A foul ceremony - the house - Nahab - a rhythmic chant - the spiraling black vortex - a dark revelry - the Primal Chaos - a child's cries - a writhing tunnel inside your chest.",
-        "back_text": "Visões lampejam na sua memória conforme você é arrastado pelo chão sujo de madeira. Uma cerimônia nefasta — a casa — Nahab — um cântico rítmico — um vórtice negro espiralando — uma folia das trevas — o Caos Primordial — o choro de uma criança — um túnel espasmódico dentro do seu peito.\n<b>(→R1)</b>"
+        "back_flavor": "Visões lampejam na sua memória conforme você é arrastado pelo chão sujo de madeira. Uma cerimônia nefasta - a casa - Nahab - um cântico rítmico - um vórtice negro espiralando - uma folia das trevas - o Caos Primordial - o choro de uma criança - um túnel espasmódico dentro do seu peito.",
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "05125",
@@ -48,15 +48,15 @@
         "text": "<b>Objetivo</b> - Se cada investigador não derrotado estiver no Quarto de Walter Gilman, os investigadores podem gastar o número necessário de pistas, em grupo, para avançar.",
         "back_name": "Espectro do Passado",
         "back_flavor": "Estar no quarto de um morto já é desconcertante demais, mas o que você encontra dentro dele é o bastante para fazer você querer sair e nunca mais voltar. O diário de Walter Gilman está repleto de descrições de seus sonhos e visões, cada um mais terrível e escabroso que o anterior. Ele menciona ter visto a figura de Keziah Mason em mais de uma ocasião, e em certo ponto a chamou por outro nome: \"Nahab.\" Assim que você lê o nome em voz alta, uma janela próxima se estilhaça, e aquelas tão familiares brumas espectrais começam a invadir o espaço apertado. Quando elas recuam, tudo no quarto foi alterado. Uma escrivaninha e uma velha estante de livros ocupam o lado oposto do quarto de Gilman, onde a cama dele deveria estar. A porta por onde você entrou desapareceu. Estranhas marcações geométricas, desenhadas com uma substância vermelha grudenta, cobrem as paredes.",
-        "back_text": "Troque o Quarto de Walter Gilman pelo local Quarto de Keziah previamente separado (todas as fichas e cartas do local anterior estão agora no novo local). Remove do jogo cada outro local em jogo.\nEscolha um investigador para assumir o controle do ativo O Livro Negro previamente separado. Embaralhe ambas as cópias previamente separadas de Geometria Estranha no baralho de encontros."
+        "back_text": "Troque o Quarto de Walter Gilman pelo local Quarto de Keziah previamente separado <i>(todas as fichas e cartas do local anterior estão agora no novo local)</i>. Remova do jogo cada outro local em jogo.\nEscolha um investigador para assumir o controle do ativo O Livro Negro previamente separado. Embaralhe ambas as cópias previamente separadas de Geometria Estranha no baralho de encontros."
     },
     {
         "code": "05126",
-        "flavor": "Entre os livros deste estranho quarto há um tomo negro e sem nome, inscrito com sangue seco. Ele corresponde ao que Walter Gilman descreveu em seu diário como \"O Livro Negro\". Este quarto deve ser o refúgio de Keziah Mason, de mais de 200 anos atrás. Há rumores de que Keziah descobriu profundas verdades matemáticas que lhe permitiram atravessar o espaço-tempo. Talvez você consiga achar uma saída usando esse conhecimento.",
+        "flavor": "Entre os livros deste estranho quarto há um tomo negro e sem nome, inscrito com sangue seco. Ele corresponde ao que Walter Gilman descreveu em seu diário como \"O Livro Negro.\" Este quarto deve ser o refúgio de Keziah Mason, de mais de 200 anos atrás. Há rumores de que Keziah descobriu profundas verdades matemáticas que lhe permitiram atravessar o espaço-tempo. Talvez você consiga achar uma saída usando esse conhecimento.",
         "name": "Além da Casa da Bruxa",
         "text": "<b>Objetivo</b> - Apenas os investigadores nas Ruínas da Casa da Bruxa podem gastar o número necessário de pistas, em grupo, para avançar.",
         "back_name": "Um Ritual Profano",
-        "back_flavor": "Vasculhando pelas ruínas, você encontra um buraco apodrecido no teto, que leva para um sótão fechado. Em meio aos escombros há ossos quebrados e esmagados, alguns humanos e outros... não. Mais dos terríveis tomos de Keziah estão espalhados, com inúmeras páginas de rituais e feitiçaria sombria. No chão, um círculo foi entalhado — ou talvez roído — na madeira. No centro dele há uma mancha de sangue seco e uma faca dentada. Que terríveis rituais teriam sido realizados neste profane espaço? Talvez haja uma maneira de saber com certeza. Você pega a faca e fura sua mão fundo o bastante para o sangue fluir por sua palma. Usando a fórmula de Keziah, você desenha um padrão no círculo, entalhando um caminho através do tempo...",
+        "back_flavor": "Vasculhando pelas ruínas, você encontra um buraco apodrecido no teto, que leva para um sótão antes fechado. Em meio aos escombros há ossos quebrados e esmagados, alguns humanos e outros... não. Mais dos terríveis tomos de Keziah estão espalhados, com inúmeras páginas de rituais e feitiçaria sombria. No chão, um círculo foi entalhado - ou talvez roído - na madeira. No centro dele há uma mancha de sangue seco e uma faca dentada. Que terríveis rituais teriam sido realizados neste lugar profano? Talvez haja uma maneira de saber com certeza. Você pega a faca e fura sua mão fundo o bastante para o sangue fluir por sua palma. Usando a fórmula de Keziah, você desenha um padrão no círculo, entalhando um caminho através do tempo...",
         "back_text": "Coloque em jogo a carta Local do Sacrifício previamente separada.\n- Se for a agenda 1, 2 ou 3, encontre Nahab (mesmo que ela esteja fora de jogo), coloque 2 perdições sobre ela e coloque-a no Local do Sacrifício.\n- Se for a agenda 4, encontre Nahab (mesmo que ela esteja fora de jogo) e coloque-a no Local do Sacrifício. Mova cada perdição da agenda 4a para Nahab.\nEncontre Brown Jenkin (mesmo que ele esteja fora de jogo) e coloque-o no local de Nahab."
     },
     {
@@ -65,7 +65,7 @@
         "name": "Impedindo o Ritual",
         "text": "Nahab não pode deixar o Local do Sacrifício.\n<b>Forçado</b> - Quando Nahab for derrotada: Em vez de descartá-la, cure todo o dano dela, desengaje-a de todos os investigadores e esgote-a. Ela não é preparada durante a fase de manutenção nesta rodada.\n<b>Objetivo</b> - Se não houver perdições sobre Nahab, avance.",
         "back_name": "Ritual Evitado",
-        "back_flavor": "A velha bruxa grita como uma banshee enquanto você desfaz o ritual profano dela. O quarto se desdobra pelo espaço-tempo, as paredes estreitas e inclinadas se abrem para revelar o oblívio além. A criatura que antes fora Keziah Mason crocita uma maldição macabra conforme a silhueta amorfa dela é puxada para o vazio. Pedaço a pedaço, o piso de tábuas de madeira abaixo de seus pés começa a se quebrar. Então você é arrastado — a atração das estrelas — um beco lamacento — a flauta na mata — um abismo enorme — o olhar do observador — A Torre — uma encosta verdejante — o vórtice negro — os gritos dos acusados — o flautista — três flechas — um sacrifício — o ressoar de um sino — uma ascensão — e você emerge da anomalia, desabando dolorosamente no chão.",
+        "back_flavor": "A velha bruxa grita como uma banshee enquanto você desfaz o ritual profano dela. O quarto se desdobra pelo espaço-tempo, as paredes estreitas e inclinadas se abrem para revelar o oblívio além. A criatura que antes fora Keziah Mason crocita uma maldição macabra conforme a silhueta amorfa dela é puxada para o vazio. Pedaço a pedaço, o piso de tábuas de madeira abaixo de seus pés começa a se quebrar. Então você é arrastado - a atração das estrelas - um beco lamacento - uma flauta na mata - um abismo enorme - o olhar do observador - A Torre - uma encosta verdejante - o vórtice negro - os gritos dos acusados - o flautista - três flechas - um sacrifício - o ressoar de um sino - uma ascensão - e você emerge da anomalia, desabando dolorosamente no chão.",
         "back_text": "<b>(→R2)</b>"
     },
     {
@@ -74,8 +74,7 @@
         "name": "Corredores Mofados",
         "text": "<b>Assombrado</b> - Perca 3 recursos.",
         "traits": "Casa da Bruxa.",
-        "back_flavor": "Ao entrar na Casa da Bruxa, você é imediatamente assolado pelo ar estagnado e bolorento. A madeira fede a mofo e decomposição. O papel de parede está descascando. Não é de se admirar que a casa tenha sido condenada.",
-        "back_traits": "Casa da Bruxa."
+        "back_flavor": "Ao entrar na Casa da Bruxa, você é imediatamente assolado pelo ar estagnado e bolorento. A madeira fede a mofo e decomposição. O papel de parede está descascando. Não é de se admirar que a casa tenha sido condenada."
     },
     {
         "code": "05129",
@@ -83,18 +82,16 @@
         "text": "<b>Forçado</b> - Após você revelar Aposentos do Senhorio: Procure no baralho e na pilha de descarte de encontros um Enxame de Ratos e faça-o surgir em Corredores Mofados. Embaralhe o baralho de encontros.\n<b>Assombrado</b> - Procure no baralho e na pilha de descarte de encontros um Enxame de Ratos e faça-o surgir em Corredores Mofados. Embaralhe o baralho de encontros.",
         "traits": "Casa da Bruxa.",
         "back_name": "Porta Decrépita",
-        "back_flavor": "Não há marcas ou pistas que informem a quem esse quarto possa ter pertencido — apenas o fedor do mofo e o som dos ratos correndo do outro lado.",
-        "back_traits": "Casa da Bruxa."
+        "back_flavor": "Não há marcas ou pistas que informem a quem esse quarto possa ter pertencido - apenas o fedor do mofo e o som dos ratos correndo do outro lado."
     },
     {
         "code": "05130",
         "flavor": "Neste quarto não há muito para ver. Vários crucifixos estão pendurados na parede, e um tear quebrado está sobre uma mesa no canto.",
         "name": "Quarto de Joe Mazurewicz",
-        "text": "[action]: Procure em seu baralho um ativo <i>Abençoado</i> ou de <i>Item</i> e adicione-o à sua mão. (Limite de grupo de uma vez por jogo).\n<b>Assombrado</b> - Você deve sofrer 1 de horror ou escolher e descartar um ativo que você controla.",
+        "text": "[action]: Procure em seu baralho um ativo [[Abençoado]] ou de [[Item]] e adicione-o à sua mão. (Limite de grupo de uma vez por jogo.)\n<b>Assombrado</b> - Você deve sofrer 1 de horror ou escolher e descartar um ativo que você controla.",
         "traits": "Casa da Bruxa.",
         "back_name": "Porta Decrépita",
-        "back_flavor": "Não há marcas ou pistas que informem a quem esse quarto possa ter pertencido — apenas o fedor do mofo e o som dos ratos correndo do outro lado.",
-        "back_traits": "Casa da Bruxa."
+        "back_flavor": "Não há marcas ou pistas que informem a quem esse quarto possa ter pertencido - apenas o fedor do mofo e o som dos ratos correndo do outro lado."
     },
     {
         "code": "05131",
@@ -103,12 +100,11 @@
         "text": "<b>Assombrado</b> - Você deve colocar 1 das suas pistas no Quarto de Frank Elwood ou colocar 1 perdição na agenda atual.",
         "traits": "Casa da Bruxa.",
         "back_name": "Porta Decrépita",
-        "back_flavor": "Não há marcas ou pistas que informem a quem esse quarto possa ter pertencido — apenas o fedor do mofo e o som dos ratos correndo do outro lado.",
-        "back_traits": "Casa da Bruxa."
+        "back_flavor": "Não há marcas ou pistas que informem a quem esse quarto possa ter pertencido - apenas o fedor do mofo e o som dos ratos correndo do outro lado."
     },
     {
         "code": "05132",
-        "flavor": "O quarto de Gilman tinha um bom tamanho, mas um formato estranhamente irregular; a parede norte se inclinava perceptivelmente para dentro, de uma extremidade para a outra, enquanto o teto baixo descia gentilmente na mesma direção.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "O quarto de Gilman tinha um bom tamanho, mas um formato estranhamente irregular; a parede norte se inclinava perceptivelmente para dentro, de uma extremidade para a outra, enquanto o teto baixo descia gentilmente na mesma direção. - H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "Quarto de Walter Gilman",
         "text": "[action]: Compre 3 cartas e sofra 1 de horror. (Limite de uma vez por jogo.)\n<b>Assombrado</b> - Descarte as 2 cartas do topo do baralho de encontros.",
         "traits": "Casa da Bruxa.",
@@ -118,10 +114,9 @@
     {
         "code": "05133",
         "name": "Quarto de Keziah",
-        "text": "[reaction] Após você investigar com sucesso o Quarto de Keziah: Em vez de descobrir pistas, coloque em jogo a carta do topo do baralho de Lugares Desconhecidos, não revelada. Então, você pode se mover para esse local.\n<b>Assombrado</b> – Descarte cartas do topo do baralho de encontros até que uma carta de <i>Sortilégio</i> seja descartada. Compre essa carta.",
+        "text": "[reaction] Após você investigar com sucesso o Quarto de Keziah: Em vez de descobrir pistas, coloque em jogo a carta do topo do baralho de Lugares Desconhecidos, não revelada. Então, você pode se mover para esse local.\n<b>Assombrado</b> - Descarte cartas do topo do baralho de encontros até que uma carta de [[Sortilégio]] seja descartada. Compre essa carta.",
         "traits": "Espectral. Casa da Bruxa.",
-        "back_flavor": "Gilman não conseguiria dizer o que esperava encontrar lá, mas ele sabia que queria estar dentro da casa onde alguma circunstância desconhecida havia mais ou menos trazido subitamente a uma mulher medíocre do século dezessete um lampejo sobre as profundezas matemáticas, talvez até mesmo além das explorações mais modernas de Planck, Heisenberg, Einstein e de Sitter.\n– H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
-        "back_traits": "Espectral. Casa da Bruxa."
+        "back_flavor": "Gilman não conseguiria dizer o que esperava encontrar lá, mas ele sabia que queria estar dentro da casa onde alguma circunstância desconhecida havia mais ou menos trazido subitamente a uma mulher medíocre do século dezessete um lampejo sobre as profundezas matemáticas, talvez até mesmo além das explorações mais modernas de Planck, Heisenberg, Einstein e de Sitter.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05134",
@@ -130,47 +125,42 @@
         "text": "[action]: Você pede ajuda ao seu eu passado. Cada investigador neste local pode devolver 1 carta da própria pilha de descarte para a própria mão. Cada investigador que fizer isso se lembra que ele \"se intrometeu com o passado.\" (Limite de grupo de uma vez por jogo).",
         "traits": "Extradimensional. Casa da Bruxa.",
         "back_name": "Lugares Desconhecidos",
-        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente — estejam elas dentro ou fora do contínuo espaço-tempo —, e que o oposto seria igualmente verdadeiro.\n— H. P. Lovecraft, <u>Os Sonhos na Casa da Bruxa</u>",
-        "back_traits": "Extradimensional."
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05135",
-        "flavor": "Aquelas entidades orgânicas cujos movimentos pareciam menos flagrantemente irrelevantes e desmotivados eram provavelmente projeções de formas de vida do nosso próprio planeta, incluindo seres humanos.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "Aquelas entidades orgânicas cujos movimentos pareciam menos flagrantemente irrelevantes e desmotivados eram provavelmente projeções de formas de vida do nosso próprio planeta, incluindo seres humanos.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "Abismo Crepuscular",
         "text": "<b>Forçado</b> - Após você entrar no Abismo Crepuscular, teste [combat] ou [agility] (3). Para cada ponto que você falhar, sofra 1 de dano.",
         "traits": "Extradimensional. Outro Mundo.",
         "back_name": "Lugares Desconhecidos",
-        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente — estejam elas dentro ou fora do contínuo espaço-tempo —, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
-        "back_traits": "Extradimensional."
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05136",
         "name": "Cidade dos Seres Ancestrais",
         "text": "[reaction] Após você revelar Cidade dos Seres Ancestrais, sofra 2 de horror: Coloque em jogo a carta do topo do baralho de Lugares Desconhecidos, não revelada. Pelo restante do cenário, considera-se que Cidade dos Seres Ancestrais está conectada a esse local, e vice-versa.",
         "traits": "Extradimensional. Outro Mundo.",
-        "back_name": "Unknown Places",
-        "back_flavor": "It was also possible that the inhabitants of a given dimensional realm could survive entry to many unknown and incomprehensible realms of additional or indefinitely multiplied dimensions - be they within or outside the given space-time continuum - and that the converse would be likewise true.\n- H. P. Lovecraft, <u>The Dreams in the Witch House</u>",
-        "back_traits": "Extradimensional."
+        "back_name": "Lugares Desconhecidos",
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05137",
-        "flavor": "Parecem ser as ruins da Casa da Bruxa, talvez uma visão da residência no futuro. É um turbilhão de tijolos desmoronados, com telhas escurecidas e cheias de limo, misturadas com tábuas e madeira apodrecida.",
+        "flavor": "Parecem ser as ruínas da Casa da Bruxa, talvez uma visão da residência no futuro. É um turbilhão de tijolos desmoronados, com telhas escurecidas e cheias de limo, misturadas com tábuas e madeira apodrecida.",
         "name": "Ruínas da Casa da Bruxa",
         "text": "[action]: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir pistas, cure 2 de horror. (Limite de uma vez por jogo.)\n<b>Assombrado</b> - Perca 1 ação.",
         "traits": "Extradimensional. Casa da Bruxa.",
-        "back_name": "Unknown Places",
-        "back_flavor": "It was also possible that the inhabitants of a given dimensional realm could survive entry to many unknown and incomprehensible realms of additional or indefinitely multiplied dimensions - be they within or outside the given space-time continuum - and that the converse would be likewise true.\n- H. P. Lovecraft, <u>The Dreams in the Witch House</u>",
-        "back_traits": "Extradimensional."
+        "back_name": "Lugares Desconhecidos",
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05138",
-        "flavor": "...nem mesmo Cotton Mather poderia explicar as curvas e ângulos espalhados por aquelas paredes de pedra cinza manchadas com um fluido vermelho e grudento. - H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "...nem mesmo Cotton Mather poderia explicar as curvas e ângulos espalhados por aquelas paredes de pedra cinza manchadas com um fluido vermelho e grudento.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "Calabouço de Salém, 1692",
         "text": "[action]: Teste [intellect] (3). Se você tiver sucesso, mova-se para qualquer local revelado. (Limite de uma vez por jogo.)\n<b>Assombrado</b> - Mova-se para o Quarto de Keziah.",
-        "traits": "Extradimensional. Salem.",
+        "traits": "Extradimensional. Salém.",
         "back_name": "Lugares Desconhecidos",
-        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente — estejam elas dentro ou fora do contínuo espaço-tempo —, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
-        "back_traits": "Extradimensional."
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05139",
@@ -179,8 +169,7 @@
         "text": "[reaction] Após você investigar com sucesso a Classe de Física por 2 ou mais: Descubra uma pista em outro local revelado. (Limite de uma vez por rodada.)",
         "traits": "Extradimensional. Miskatonic.",
         "back_name": "Lugares Desconhecidos",
-        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente — estejam elas dentro ou fora do contínuo espaço-tempo —, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
-        "back_traits": "Extradimensional."
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05140",
@@ -189,38 +178,36 @@
         "text": "<b>Forçado</b> - Após você entrar na Corte dos Grandes Antigos, teste [willpower] (3). Para cada ponto que você falhar, sofra 1 de horror.\n<b>Assombrado</b> - A próxima ação que você realizar nesta rodada deve ser uma ação de investigar.",
         "traits": "Extradimensional. Outro Mundo.",
         "back_name": "Lugares Desconhecidos",
-        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente — estejam elas dentro ou fora do contínuo espaço-tempo —, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
-        "back_traits": "Extradimensional."
+        "back_flavor": "Também era possível que os habitantes de determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05141",
         "name": "Local do Sacrifício",
         "text": "[action] Os investigadores neste local gastam 1 [per_investigator] pistas, em grupo: Remova 1 perdição de Nahab. Esta ação não provoca ataques de oportunidade de Nahab.\n<b>Forçado</b> - No final da rodada: Adicione pistas a este local até que ele tenha 3 [per_investigator] pistas sobre ele.\n<b>Assombrado</b> - Você deve colocar 1 perdição sobre Nahab, ou Nahab ataca você.",
         "traits": "Extradimensional. Casa da Bruxa.",
-        "back_flavor": "...ele estava em um espaço rudimentar, apertado e sem janelas, com vigas e tábuas formando um pico logo acima de sua cabeça, e um curioso chão inclinado abaixo de seus pés. Equilibradas nesse chão havia estantes baixas cheias de livros de diferentes níveis de antiguidade e desintegração, e no centro havia uma mesa e um banco, ambos aparentemente presos no lugar.\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
-        "back_traits": "Extradimensional. Casa da Bruxa."
+        "back_flavor": "...ele estava em um espaço rudimentar, apertado e sem janelas, com vigas e tábuas formando um pico logo acima de sua cabeça, e um curioso chão inclinado abaixo de seus pés. Equilibradas nesse chão havia estantes baixas cheias de livros de diferentes níveis de antiguidade e desintegração, e no centro havia uma mesa e um banco, ambos aparentemente presos no lugar.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "05142",
         "name": "Geometria Estranha",
-        "text": "<b>Revelação</b> – Coloque Geometria Estranha em jogo e mova-se para ela.\n<b>Forced</b> – Após a fase de investigação terminar: Descarte Geometria Estranha e mova cada investigador e inimigo deste local para o local com mais pistas. Cada investigador que foi movido por este efeito sofre 1 de dano e 1 de horror.\n[fast] Se Geometria Estranha não tiver pistas sobre ela: Mova-se para qualquer local revelado.",
+        "text": "<b>Revelação</b> - Coloque Geometria Estranha em jogo e mova-se para ela.\n<b>Forçado</b> - Após a fase de investigação terminar: Descarte Geometria Estranha e mova cada investigador e inimigo deste local para o local com mais pistas. Cada investigador que foi movido por este efeito sofre 1 de dano e 1 de horror.\n[fast] Se Geometria Estranha não tiver pistas sobre ela: Mova-se para qualquer local revelado.",
         "traits": "Extradimensional."
     },
     {
         "code": "05143",
         "name": "Familiar Intrometido",
-        "text": "<b>Revelação</b> – Se Brown Jenkin não estiver em jogo, procure-o no baralho e na pilha de descarte de encontros, faça-o surgir em seu local e sofra 1 de dano. Caso contrário, procure no baralho e na pilha de descarte de encontros um Enxame de Ratos, faça-o surgir engajado com você, então sofra 1 de dano.",
+        "text": "<b>Revelação</b> - Se Brown Jenkin não estiver em jogo, procure-o no baralho e na pilha de descarte de encontros, faça-o surgir em seu local e sofra 1 de dano. Caso contrário, procure no baralho e na pilha de descarte de encontros um Enxame de Ratos, faça-o surgir engajado com você, então sofra 1 de dano.",
         "traits": "Maldição."
     },
     {
         "code": "05144",
         "name": "Presença Fantasmagórica",
-        "text": "<b>Revelação</b> – Se Nahab estiver em jogo, prepare-a, resolva a palavra-chave caçador dela, e ela ataca cada investigador no local dela. Além disso, se Nahab estiver no Local do Sacrifício, coloque 1 perdição sobre ela. Caso contrário, procure Nahab no baralho e na pilha de descarte de encontros e faça-a surgir em seu local.",
+        "text": "<b>Revelação</b> - Se Nahab estiver em jogo, prepare-a, resolva a palavra-chave caçador dela, e ela ataca cada investigador no local dela. Além disso, se Nahab estiver no Local do Sacrifício, coloque 1 perdição sobre ela. Caso contrário, procure Nahab no baralho e na pilha de descarte de encontros e faça-a surgir em seu local.",
         "traits": "Presságio."
     },
     {
         "code": "05145",
-        "flavor": "Na manhã do dia 29, Gilman acordou em um turbilhão de horror. - H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "Na manhã do dia 29, Gilman acordou em um turbilhão de horror. - H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "Visões Extradimensionais",
         "text": "<b>Revelação</b> - Teste [willpower] (2). Este teste recebe +1 de dificuldade para cada 10 cartas na pilha de descarte de encontros. Se você falhar, descarte um ativo que você controla.",
         "traits": "Sortilégio."
@@ -228,35 +215,35 @@
     {
         "code": "05146",
         "name": "Atraído pelas Estrelas",
-        "text": "<b>Revelação</b> - Coloque Atraído pelas Estrelas em jogo em sua área de ameaças.\n<b>Forçado</b> - No final do seu turno, se você não se moveu pelo menos uma vez durante seu turno: Sofra 2 de horror.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Atraído pelas Estrelas de jogo. Se houver um inimigo <i>Bruxa</i> esgotado em seu local, este teste é automaticamente bem-sucedido.",
+        "text": "<b>Revelação</b> - Coloque Atraído pelas Estrelas em jogo em sua área de ameaças.\n<b>Forçado</b> - No final do seu turno, se você não se moveu pelo menos uma vez durante seu turno: Sofra 2 de horror.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Atraído pelas Estrelas de jogo. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
         "traits": "Sortilégio."
     },
     {
         "code": "05147",
         "name": "Sonhos Inquietantes",
-        "text": "<b>Revelação</b> – Teste [willpower] (5). Se você falhar, coloque Sonhos Inquietantes em jogo em sua área de ameaças.\n<b>Forçado</b> – No final do seu turno: Descarte a carta do topo do baralho de encontros.\n<b>Forçado</b> – Quando o baralho de encontros ficar sem cartas: Descarte Sonhos Inquietantes e revele as 10 cartas do topo do seu baralho. Compre cada fraqueza revelada e descarte cada outra carta revelada.",
+        "text": "<b>Revelação</b> - Teste [willpower] (5). Se você falhar, coloque Sonhos Inquietantes em jogo em sua área de ameaças.\n<b>Forçado</b> - No final do seu turno: Descarte a carta do topo do baralho de encontros.\n<b>Forçado</b> - Quando o baralho de encontros ficar sem cartas: Descarte Sonhos Inquietantes e revele as 10 cartas do topo do seu baralho. Compre cada fraqueza revelada e descarte cada outra carta revelada.",
         "traits": "Terror."
     },
     {
         "code": "05148",
         "name": "Brown Jenkin",
         "subname": "O Familiar da Bruxa",
-        "text": "Arredio. Caçador.\nCada inimigo <b>Criatura</b> preparado recebe +2 de luta.\n<b>Forçado</b> - Quando a fase dos inimigos terminar, se Brown Jenkin estiver preparado: Cada investigador no local dele descarta a própria mão, então compra essa mesma quantidade de cartas.",
+        "text": "Arredio. Caçador.\nCada inimigo [[Criatura]] preparado recebe +2 de luta.\n<b>Forçado</b> - Quando a fase dos inimigos terminar, se Brown Jenkin estiver preparado: Cada investigador no local dele descarta a própria mão, então compra essa mesma quantidade de cartas.",
         "traits": "Criatura. Familiar. Elite."
     },
     {
         "code": "05149",
         "name": "Nahab",
         "subname": "Aquela Que Assinou o Livro Negro",
-        "text": "Caçador. Retaliação.\nNão remova perdições de Nahab quando a agenda avançar.\nNahab recebe +X de luta, onde X é o número da agenda atual.\n<b>Forced</b> - Após a fase dos inimigos começar, se Nahab estiver preparada: Coloque 1 perdição nela.",
+        "text": "Caçador. Retaliação.\nNão remova perdições de Nahab quando a agenda avançar.\nNahab recebe +X de luta, onde X é o número da agenda atual.\n<b>Forçado</b> - Após a fase dos inimigos começar, se Nahab estiver preparada: Coloque 1 perdição nela.",
         "traits": "Monstro. Geist. Bruxa. Elite."
     },
     {
         "code": "05150",
-        "flavor": "Ele precisa assinar o livro de Azathoth com seu próprio sangue e assumir um novo nome secreto...\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "Ele precisa assinar o livro de Azathoth com seu próprio sangue e assumir um novo nome secreto...\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "O Livro Negro",
         "subname": "Assinado com Sangue",
-        "text": "Você recebe +1 [willpower] e +1 [intellect].\n[reaction] Quando você jogar uma carta, esgote O Livro Negro e sofra X de horror. Reduza o custo dessa carta em X.",
+        "text": "Você recebe +1 [willpower] e +1 [intellect].\n[reaction] Quando você jogar uma carta, esgote O Livro Negro e sofra X de horror: Reduza o custo dessa carta em X.",
         "traits": "Item. Tomo. Relíquia.",
         "slot": "Hand"
     }

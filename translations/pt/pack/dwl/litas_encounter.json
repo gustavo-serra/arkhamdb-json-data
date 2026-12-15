@@ -2,8 +2,8 @@
     {
         "code": "02311",
         "name": "Perdidos no Tempo e no Espaço",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 para cada local <b>Extradimensional</b> em jogo (máximo de -5).\n[cultist]: Revele outra ficha. Se você falhar, após este teste de perícia, descarte cartas do topo do baralho de encontros até que um local seja descartado. Coloque em jogo o local descartado e mova-se para ele.\n[tablet]: -3. Se Yog-Sothoth estiver em jogo, ele ataca você após este teste de perícia.\n[elder_thing]: -X. X é o valor de véu do seu local. Se você falhar e o seu local for <b>Extradimensional</b>, descarte-o.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -1 para cada local <b>Extradimensional</b> em jogo.\n[cultist]: Revele outra ficha. Após este teste de perícia, descarte cartas do topo do baralho de encontros até que um local seja descartado. Coloque em jogo o local descartado e mova-se para ele.\n[tablet]: -5. Se Yog-Sothoth estiver em jogo, ele ataca você após este teste de perícia.\n[elder_thing]: -X. X é o dobro do valor de véu do seu local. Se você falhar e o seu local for <b>Extradimensional</b>, descarte-o."
+        "text": "Fácil / Médio\n[skull]: -1 para cada local [[Extradimensional]] em jogo (máximo de -5).\n[cultist]: Revele outra ficha. Se você falhar, após este teste de perícia, descarte cartas do topo do baralho de encontros até que um local seja descartado. Coloque em jogo o local descartado e mova-se para ele.\n[tablet]: -3. Se Yog-Sothoth estiver em jogo, ele ataca você após este teste de perícia.\n[elder_thing]: -X. X é o valor de véu do seu local. Se você falhar e o seu local for [[Extradimensional]], descarte-o.",
+        "back_text": "Difícil / Experiente\n[skull]: -1 para cada local [[Extradimensional]] em jogo.\n[cultist]: Revele outra ficha. Após este teste de perícia, descarte cartas do topo do baralho de encontros até que um local seja descartado. Coloque em jogo o local descartado e mova-se para ele.\n[tablet]: -5. Se Yog-Sothoth estiver em jogo, ele ataca você após este teste de perícia.\n[elder_thing]: -X. X é o dobro do valor de véu do seu local. Se você falhar e o seu local for [[Extradimensional]], descarte-o."
     },
     {
         "code": "02312",
@@ -11,7 +11,7 @@
         "name": "Tudo é Um",
         "text": "<b>Forçado</b> - Após você se mover para um local devido a um efeito de carta de encontros: Sofra 1 de horror.",
         "back_name": "Ecos Familiares",
-        "back_text": "Embaralhe a pilha de descartes de encontros no baralho de encontros. Então, descarte todas as cartas do topo até que um local seja descartado. O investigador líder resolve o efeito de 'revelação' desse local.\n\n<b>Verifique o Registro da Campanha. Se os investigadores falharam em salvar os estudantes, leia o seguinte:</b>\n\n\"Uma imensa criatura canina, alienígena aos seus olhos e, ainda assim, familiar, surge diante de vocês. A criatura avança correndo e vocês preparam-se para se defender, mas para sua surpresa, a coisa passa por vocês em direção a um prédio que não estava lá instantes antes: o Derby Hall da Universidade Miskatonic. A criatura atravessa a porta dianteira do lugar e vocês ouvem gritos de pânico vindo de dentro, seguidos pelo mastigar de ossos sendo quebrados e gritos de dor.\"\n\nCada investigador sofre 1 de horror, independente do local onde estejam."
+        "back_text": "Embaralhe a pilha de descartes de encontros no baralho de encontros. Então, descarte cartas do topo até que um local seja descartado. O investigador líder resolve o efeito de 'revelação' desse local.\n<b>Verifique o Registro da Campanha. Se os investigadores falharam em salvar os estudantes, leia o seguinte:</b>\n\"Uma imensa criatura canina, alienígena aos seus olhos e, ainda assim, familiar, surge diante de vocês. A criatura avança correndo e vocês preparam-se para se defender, mas para sua surpresa, a coisa passa por vocês em direção a um prédio que não estava lá instantes antes: o Derby Hall da Universidade Miskatonic. A criatura atravessa a porta dianteira do lugar e vocês ouvem gritos de pânico vindo de dentro, seguidos pelo mastigar de ossos sendo quebrados e gritos de dor.\"\nCada investigador sofre 1 de horror, independente do local onde estejam."
     },
     {
         "code": "02313",
@@ -19,7 +19,7 @@
         "name": "Passado, Presente e Futuro",
         "text": "<b>Forçado</b> - Após você se mover para um local devido a um efeito de carta de encontros: Sofra 1 de horror.",
         "back_name": "O Preço do Fracasso",
-        "back_text": "Embaralhe a pilha de descartes de encontros no baralho de encontros. Então, descarte todas as cartas do topo até que um local seja descartado. O investigador líder resolve o efeito de 'revelação' desse local.\n\nVerifique o Registro da Campanha. Se pelo menos um nome estiver registrado em \"Sacrificado para Yog-Sothoth\", leia o seguinte:\n\n\"Vocês ouvem uma voz familiar chamando vocês, e então entram em um prédio de arquitetura impossível construído com pedras rachadas. \"Não... não faça isso!\" a voz grita. Vocês correm em direção à voz, descendo um conjunto de degraus estreitos e íngremes. Ao chegar ao fundo, vocês se encontram na câmara secreta de Dunwich. Presos por grilhões, vocês veem aqueles que falharam em salvar, ensanguentados e mutilados. Uma criatura com o rosto de homem se alimenta de um cadáver no chão. A cabeça do cadáver se vira para encará-los, e uma dor aguda os apunhala no coração.\"\n\nCada investigador testa [willpower] (X), com X sendo a quantidade de nomes registrados em \"Sacrificado para Yog-Sothoth\". Para cada ponto que um investigador falhar, esse investigador sofre 1 de dano."
+        "back_text": "Embaralhe a pilha de descartes de encontros no baralho de encontros. Então, descarte todas as cartas do topo até que um local seja descartado. O investigador líder resolve o efeito de 'revelação' desse local.\n<b>Verifique o Registro da Campanha. Se pelo menos um nome estiver registrado em \"Sacrificado para Yog-Sothoth,\" leia o seguinte:</b>\n\"Vocês ouvem uma voz familiar chamando vocês, e então entram em um prédio de arquitetura impossível construído com pedras rachadas. \"Não... não faça isso!\" a voz grita. Vocês correm em direção à voz, descendo um conjunto de degraus estreitos e íngremes. Ao chegar ao fundo, vocês se encontram na câmara secreta de Dunwich. Presos por grilhões, vocês veem aqueles que falharam em salvar, ensanguentados e mutilados. Uma criatura com rosto de homem se alimenta de um cadáver no chão. A cabeça do cadáver se vira para encará-los, e uma dor aguda os apunhala no coração.\"\nCada investigador testa [willpower] (X), com X sendo a quantidade de nomes registrados em \"Sacrificado para Yog-Sothoth.\" Para cada ponto que um investigador falhar, esse investigador sofre 1 de dano."
     },
     {
         "code": "02314",
@@ -33,7 +33,7 @@
         "code": "02315",
         "flavor": "A forma no horizonte destroça as barreiras dessa dimensão, os muitos braços da coisa se estendem para envolver tudo o que vocês conseguem ver. Seu corpo é como gosma, coberto de olhos e bocas. Vocês se sentem insignificantes, como um inseto, diante de uma criatura de aterrorizante grandeza.",
         "name": "O Fim de Todas as Coisas",
-        "text": "<b>Forçado</b> - Após você se mover para um local devido a um efeito de carta de encontros: Sofra 1 de horror.\n<b>Forçado</b> - Se Yog-Sothoth for derrotado, (→R3).",
+        "text": "<b>Forçado</b> - Após você se mover para um local devido a um efeito de carta de encontros: Sofra 1 de horror.\n<b>Forçado</b> - Se Yog-Sothoth for derrotado, <b>(→R3)</b>.",
         "back_name": "Yog-Sothoth Ataca!",
         "back_flavor": "Procurando a fenda pela qual vocês entraram nessa dimensão, o horror extradimensional se debate, esmagando reinos inteiros ao seu alcance.",
         "back_text": "Na ordem dos jogadores, Yog-Sothoth ataca cada investigador em jogo, a despeito do local atual de Yog-Sothoth. Então, vire esta agenda de volta para seu lado \"a\"."
@@ -53,7 +53,7 @@
         "name": "Rumo ao Além",
         "text": "[action]: Descarte as 3 cartas do topo do baralho de encontros. Escolha um local descartado por este efeito e resolva sua habilidade de 'revelação'.\n<b>Objetivo</b> - Se um investigador entrar em A Fronteira do Universo, avance.",
         "back_name": "A Fronteira do Mundo",
-        "back_flavor": "Vocês alcançam um vazio impossivelmente denso e escuro, percebendo que esse é o lugar onde toda a realidade — tudo o que foi e o que será — termina. Em seu centro, veem uma fenda minúscula, suspensa logo além do seu alcance. Quando perscrutam através dela, ficam surpresos ao ver o pico da Colina Sentinela. De alguma forma, vocês chegaram ao outro lado da fenda. Agora, precisam encontrar uma forma de fechá-la de uma vez por todas."
+        "back_flavor": "Vocês alcançam um vazio impossivelmente denso e escuro, percebendo que esse é o lugar onde toda a realidade - tudo o que foi e o que será - termina. Em seu centro, veem uma fenda minúscula, suspensa logo além do seu alcance. Quando perscrutam através dela, ficam surpresos ao ver o pico da Colina Sentinela. De alguma forma, vocês chegaram ao outro lado da fenda. Agora, precisam encontrar uma forma de fechá-la de uma vez por todas."
     },
     {
         "code": "02318",
@@ -61,7 +61,7 @@
         "name": "Fechem a Fenda",
         "text": "[action]: Descarte as 3 cartas do topo do baralho de encontros. Escolha um local descartado por este efeito e resolva sua habilidade de 'revelação'.\n<b>Objetivo</b> - Apenas investigadores em A Fronteira do Universo podem gastar a quantidade de pistas necessárias, em grupo, para avançar.",
         "back_name": "Remendando a Fenda",
-        "back_flavor": "Vocês estão completamente exaustos, sem ideias do que poderia ser feito para fechar a fenda. Está distante demais para ser tocada, e tudo o que fazem não tem efeito algum. Não há nada para guiá-los além das palavras extraterrenas que singram por suas mentes. Nesse instante, vocês ouvem uma voz familiar dentro do coro ecoante e se sentem compelidos a repeti-la. \"Claude ostium...\" Primeiro vocês sussurram, com as palavras na ponta da língua. Vocês fecham os olhos e se concentram, e o eco vai ficando mais alto. Quando termina e vocês abrem os olhos, deparam nada além de um abismo de trevas, e a fenda desapareceu.",
+        "back_flavor": "Vocês estão completamente exaustos, sem ideias do que poderia ser feito para fechar a fenda. Está distante demais para ser tocada, e tudo o que fazem não tem efeito algum. Não há nada para guiá-los além das palavras extraterrenas que singram por suas mentes. Nesse instante, vocês ouvem uma voz familiar dentro do coro ecoante e se sentem compelidos a repeti-la. \"Claude ostium...\" Primeiro vocês sussurram, com as palavras na ponta da língua. Vocês fecham os olhos e se concentram, o eco vai ficando mais alto. Quando termina e vocês abrem os olhos, deparam nada além de um abismo de trevas, e a fenda desapareceu.",
         "back_text": "Remova A Fronteira do Universo do jogo.\nColoque em jogo o local Fenda Através do Tempo previamente separado."
     },
     {
@@ -71,7 +71,7 @@
         "text": "[action]: Descarte as 3 cartas do topo do baralho de encontros. Escolha um local descartado por este efeito e resolva sua habilidade de 'revelação'.\n<b>Objetivo</b> - Se cada investigador não derrotado tiver renunciado, avance.",
         "back_name": "A Realidade os Alcança",
         "back_flavor": "Vocês descobrem um caminho familiar e o seguem. Ainda que sua tarefa esteja completa, agora vocês percebem que, ao fechar a fenda, podem nunca retornar para casa. O receio de ficarem perdidos para sempre os impele adiante, através de um arco que leva a um corredor assolado por mato. Uma úmida porta de madeira os leva para um bolsão de chuva fraca e céu escuro. O cimento se torna cascalho, então mármore, depois aço e por fim grama. Vocês cruzam prados impossivelmente longos e abrem caminho através de densas matas antes da fadiga finalmente se instalar em seus corpos. Sem energias, vocês não conseguem mais seguir adiante. O corpo de vocês cede ao cansaço.",
-        "back_text": "(→R1)"
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "02320",
@@ -79,8 +79,7 @@
         "subname": "Distante da Realidade",
         "text": "<b>Forçado</b> - Quando um local sair do jogo: Mova cada investigador e inimigo não engajado que estiverem nesse local para Outra Dimensão. Não pode ser cancelado.",
         "traits": "Outro Mundo.",
-        "back_flavor": "Vocês abrem a boca em descrença diante das cores espiralantes e ângulos alienígenas que os circundam. É uma verdadeira loucura.",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "Vocês abrem a boca em descrença diante das cores espiralantes e ângulos alienígenas que os circundam. É uma verdadeira loucura."
     },
     {
         "code": "02321",
@@ -88,34 +87,32 @@
         "text": "Você precisa ter pelo menos 2 pistas para entrar em A Fronteira do Universo.\nInvestigadores em A Fronteira do Universo não podem comprar cartas durante a fase de manutenção.",
         "traits": "Outro Mundo.",
         "back_flavor": "Nada poderia tê-los preparado para isso.\nÉ algo belo e terrível de se contemplar.",
-        "back_text": "Você precisa ter pelo menos 2 pistas para entrar em A Fronteira do Universo.",
-        "back_traits": "Outro Mundo."
+        "back_text": "Você precisa ter pelo menos 2 pistas para entrar em A Fronteira do Universo."
     },
     {
         "code": "02322",
         "name": "Fenda Através do Tempo",
-        "text": "[action] Gaste 2 pistas: <b>Renuncie.</b> Vocês encontram um novo caminho e torcem para que ele os leve de volta à segurança.",
+        "text": "[action] Gaste 2 pistas: <b>Renúncia.</b> Vocês encontram um novo caminho e torcem para que ele os leve de volta à segurança.",
         "traits": "Outro Mundo.",
-        "back_flavor": "O que é, o que foi, o que será...\nvocês veem tudo e tudo os vê.",
-        "back_traits": "Outro Mundo."
+        "back_flavor": "O que é, o que foi, o que será...\nvocês veem tudo e tudo os vê."
     },
     {
         "code": "02323",
         "name": "Yog-Sothoth",
         "subname": "Aquilo que Espreita Além do Limiar",
-        "text": "<b>Massivo. Caçador. Retaliação.</b>\nYog-Sothoth recebe +6 [per_investigator] de vida.\nYog-Sothoth não pode ser evadido e não pode fazer ataques de oportunidade.\n[reaction] Quando Yog-Sothoth atacá-lo: Em vez de sofrer até X de horror, você pode descartar as X cartas do topo do seu baralho. Então, se você não tiver mais cartas no seu baralho, você enlouquece.",
+        "text": "Massivo. Caçador. Retaliação.\nYog-Sothoth recebe +6 [per_investigator] de vida.\nYog-Sothoth não pode ser evadido e não pode fazer ataques de oportunidade.\n[reaction] Quando Yog-Sothoth atacá-lo: Em vez de sofrer até X de horror, você pode descartar as X cartas do topo do seu baralho. Então, se você não tiver mais cartas no seu baralho, você enlouquece.",
         "traits": "Ancião. Elite."
     },
     {
         "code": "02324",
         "name": "Fenda Através do Espaço",
-        "text": "Ímpeto.\n<b>Revelação</b> – Coloque Fenda Através do Espaço em jogo.\n<b>Forçado</b> – No final da rodada: Coloque 1 perdição em Fenda Através do Espaço ou descarte-a.",
+        "text": "Ímpeto.\n<b>Revelação</b> - Coloque Fenda Através do Espaço em jogo.\n<b>Forçado</b> - No final da rodada: Coloque 1 perdição em Fenda Através do Espaço ou descarte-a.",
         "traits": "Outro Mundo. Extradimensional."
     },
     {
         "code": "02325",
         "name": "Cascata Prismática",
-        "text": "<b>Revelação</b> – Coloque Cascata Prismática em jogo e descarte uma carta aleatória da sua mão.\n<b>Forçado</b> – Após a última pista em Cascata Prismática ser removida: Descarte Cascata Prismática.",
+        "text": "<b>Revelação</b> - Coloque Cascata Prismática em jogo e descarte uma carta aleatória da sua mão.\n<b>Forçado</b> - Após a última pista em Cascata Prismática ser removida: Descarte Cascata Prismática.",
         "traits": "Outro Mundo. Extradimensional."
     },
     {
@@ -127,44 +124,44 @@
     {
         "code": "02327",
         "name": "Escadarias de Y'hagharl",
-        "text": "<b>Revelação</b> – Coloque Escadarias de Y'hagharl em jogo. Então, compre a carta de <i>Loucura</i> mais acima de sua pilha de descarte.\n<b>Forçado</b> – Quando você for deixar Escadarias de Y'hagharl: Teste [willpower] (2). Se você falhar, embaralhe Escadarias de Y'hagharl no baralho de encontros em vez de se mover para seu destino original.",
+        "text": "<b>Revelação</b> - Coloque Escadarias de Y'hagharl em jogo. Então, compre a carta de [[Loucura]] mais acima de sua pilha de descarte.\n<b>Forçado</b> - Quando você for deixar Escadarias de Y'hagharl: Teste [willpower] (2). Se você falhar, embaralhe Escadarias de Y'hagharl no baralho de encontros em vez de se mover para seu destino original.",
         "traits": "Outro Mundo. Extradimensional."
     },
     {
         "code": "02328",
         "name": "Porta Dimensional",
-        "text": "<b>Revelação</b> – Coloque Porta Dimensional em jogo. Então, compre a carta de <i>Sortilégio</i> mais acima da pilha de descarte de encontros.\n<b>Forçado</b> – No final do seu turno, se você estiver em Porta Dimensional: Você precisa ou gastar 2 recursos ou embaralhar Porta Dimensional no baralho de encontros.",
+        "text": "<b>Revelação</b> - Coloque Porta Dimensional em jogo. Então, compre a carta de [[Sortilégio]] mais acima da pilha de descarte de encontros.\n<b>Forçado</b> - No final do seu turno, se você estiver em Porta Dimensional: Você precisa ou gastar 2 recursos ou embaralhar Porta Dimensional no baralho de encontros.",
         "traits": "Outro Mundo. Extradimensional."
     },
     {
         "code": "02329",
         "name": "Viajante Interestelar",
-        "text": "<b>Surgir</b> – Qualquer local <i>Extradimensional</i>.\n<b>Caçador</b>.\n<b>Forçado</b> – Quando Viajante Interestelar entrar em um local: Vire 1 pista desse local para seu lado perdição e coloque-a em Viajante Interestelar, ou coloque 1 perdição sobre Viajante Interestelar se não houver pistas nesse local.",
+        "text": "<b>Surgir</b> - Qualquer local [[Extradimensional]].\nCaçador.\n<b>Forçado</b> - Quando Viajante Interestelar entrar em um local: Vire 1 pista desse local para seu lado perdição e coloque-a em Viajante Interestelar, ou coloque 1 perdição sobre Viajante Interestelar se não houver pistas nesse local.",
         "traits": "Monstro. Yithiano."
     },
     {
         "code": "02330",
         "name": "Yithiano Buscador de Estrelas",
-        "text": "<b>Surgir</b> – Outra Dimensão.\nRetaliação.\n<b>Forçado</b> – Quando Yithiano Buscador de Estrelas atacar um investigador que tiver mais de 10 cartas em sua pilha de descarte: Coloque 1 perdição sobre Yithiano Buscador de Estrelas.",
+        "text": "<b>Surgir</b> - Outra Dimensão.\nRetaliação.\n<b>Forçado</b> - Quando Yithiano Buscador de Estrelas atacar um investigador que tiver mais de 10 cartas em sua pilha de descarte: Coloque 1 perdição sobre Yithiano Buscador de Estrelas.",
         "traits": "Monstro. Yithiano."
     },
     {
         "code": "02331",
         "flavor": "O mundo à sua volta parece estar dobrando-se sobre si mesmo, distorcendo, retorcendo, curvando.",
         "name": "Realidade em Colapso",
-        "text": "<b>Revelação</b> – Se você estiver em um local <b>Extradimensional</b>, descarte-o e sofra 1 de dano. Caso contrário, sofra 2 de dano.",
+        "text": "<b>Revelação</b> - Se você estiver em um local [[Extradimensional]], descarte-o e sofra 1 de dano. Caso contrário, sofra 2 de dano.",
         "traits": "Risco."
     },
     {
         "code": "02332",
         "name": "Buraco de Minhoca",
-        "text": "<b>Revelação</b> – Descarte cartas do topo do baralho de encontros até um local ser descartado. Resolva a habilidade de 'revelação' do local, então mova-se para esse local.",
+        "text": "<b>Revelação</b> - Descarte cartas do topo do baralho de encontros até um local ser descartado. Resolva a habilidade de 'revelação' do local, então mova-se para esse local.",
         "traits": "Risco."
     },
     {
         "code": "02333",
         "name": "Vastidão Imensurável",
-        "text": "<b>Revelação</b> – Se não houver locais <i>Extradimensional</i> em jogo, Vastidão Imensurável ganha Ímpeto. Caso contrário, teste [willpower] (X), onde X é a quantidade de locais <i>Extradimensional</i> em jogo (máximo de 5). Para cada ponto que você falhar, sofra 1 de horror.",
+        "text": "<b>Revelação</b> - Se não houver locais [[Extradimensional]] em jogo, Vastidão Imensurável ganha ímpeto. Caso contrário, teste [willpower] (X), onde X é a quantidade de locais [[Extradimensional]] em jogo (máximo de 5). Para cada ponto que você falhar, sofra 1 de horror.",
         "traits": "Terror."
     }
 ]

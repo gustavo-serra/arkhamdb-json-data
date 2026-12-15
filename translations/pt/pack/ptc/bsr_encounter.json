@@ -2,8 +2,8 @@
     {
         "code": "03274",
         "name": "Ascensão das Estrelas Sombrias",
-        "text": "FÁCIL / MÉDIO\n[skull]: -X. X é a maior quantidade de perdições sobre uma agenda em jogo.\n[cultist]: Revele outra ficha. Se esta ficha for revelada durante um ataque ou tentativa de evasão contra um inimigo com perdição sobre ele, esse teste de perícia falha automaticamente em vez disso.\n[tablet]: Revele outra ficha. Se você falhar, coloque 1 perdição sobre cada agenda.\n[elder_thing]: -2. Se você falhar, procure um inimigo <b>Byakhee</b> no baralho de encontros e na pilha de descarte e compre-o.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é a quantidade total de perdições sobre as agendas em jogo.\n[cultist]: Revele outra ficha. Se houver um inimigo com 1 ou mais perdições sobre ele em seu local, esse teste falha automaticamente em vez disso.\n[tablet]: Revele outra ficha. Se você não tiver sucesso por pelo menos 1, coloque 1 perdição sobre cada agenda.\n[elder_thing]: -3. Se você falhar, procure um inimigo <b>Byakhee</b> no baralho de encontros e na pilha de descarte e compre-o."
+        "text": "Fácil / Médio\n[skull]: -X. X é a maior quantidade de perdições sobre uma agenda em jogo.\n[cultist]: Revele outra ficha. Se esta ficha for revelada durante um ataque ou tentativa de evasão contra um inimigo com perdição sobre ele, esse teste de perícia falha automaticamente em vez disso.\n[tablet]: Revele outra ficha. Se você falhar, coloque 1 perdição sobre cada agenda.\n[elder_thing]: -2. Se você falhar, procure um inimigo [[Byakhee]] no baralho de encontros e na pilha de descarte e compre-o.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é a quantidade total de perdições sobre as agendas em jogo.\n[cultist]: Revele outra ficha. Se houver um inimigo com 1 ou mais perdições sobre ele em seu local, esse teste falha automaticamente em vez disso.\n[tablet]: Revele outra ficha. Se você não tiver sucesso por pelo menos 1, coloque 1 perdição sobre cada agenda.\n[elder_thing]: -3. Se você falhar, procure um inimigo [[Byakhee]] no baralho de encontros e na pilha de descarte e compre-o."
     },
     {
         "code": "03275",
@@ -12,7 +12,7 @@
         "text": "[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador ganha 2 recursos. (Limite de grupo de uma vez por rodada.)",
         "back_name": "Conjectura do Alvorecer Vermelho",
         "back_flavor": "A maré continua a subir bem rápido, as muralhas exteriores do vilarejo são assoladas por ventos com a força de furacões e chuva congelante. A tempestade vai ficando cada vez mais intensa conforme a tarde se torna noite. Logo a maré vai inundar a cidade por completo.",
-        "back_text": "Embaralhe a pilha de descarte de encontros e ambas as cópias de Terror Marítimo, que foram previamente separadas, no baralho de encontros.\nVerifique a agenda \"c\" atual.\n◇ Se a agenda 1c tiver 2 ou menos perdições, marque uma <b>Convicção</b> no Registro da Campanha.\n◇ Se a agenda 1c tiver 3 ou mais perdições, marque uma <b>Dúvida</b> no Registro da Campanha.\n◇ Se a agenda 1c não for a agenda \"c\" atual, não marque nenhuma <b>Dúvida</b> ou <b>Convicção</b>."
+        "back_text": "Embaralhe a pilha de descarte de encontros e ambas as cópias de Terror Marítimo, que foram previamente separadas, no baralho de encontros.\nVerifique a agenda \"c\" atual.\n- Se a agenda 1c tiver 2 ou menos perdições, marque uma <b>Convicção</b> no Registro da Campanha.\n- Se a agenda 1c tiver 3 ou mais perdições, marque uma <b>Dúvida</b> no Registro da Campanha.\n- Se a agenda 1c não for a agenda \"c\" atual, não marque nenhuma <b>Dúvida</b> ou <b>Convicção</b>."
     },
     {
         "code": "03276a",
@@ -20,7 +20,7 @@
         "name": "Que Ruja a Tempestade",
         "text": "Cada cópia de Males Anciães ganha ímpeto.\n[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador ganha 2 recursos. (Limite de grupo de uma vez por rodada.)",
         "back_name": "Mundos se Entrelaçam",
-        "back_flavor": "Algo está errado. A inundação já deveria ter aberto o portal a essa hora. Vocês pesquisaram esse ritual com toda atenção que tinham, mas, por algum motivo, não está funcionando.\nDesesperados, vocês olham para os céus em busca de um sinal. Raios cruzam através do vórtice de nuvens escuras acima. Figuras vestidas com túnicas amarelas vasculham o céu montadas no dorso de monstruosas criaturas aladas. De súbito, vocês entendem o erro — a maré não é a chave, é o céu!",
+        "back_flavor": "Algo está errado. A inundação já deveria ter aberto o portal a essa hora. Vocês pesquisaram esse ritual com toda atenção que tinham, mas, por algum motivo, não está funcionando.\nDesesperados, vocês olham para os céus em busca de um sinal. Raios cruzam através do vórtice de nuvens escuras acima. Figuras vestidas com túnicas amarelas vasculham o céu montadas no dorso de monstruosas criaturas aladas. De súbito, vocês entendem o erro - a maré não é a chave, é o céu!",
         "back_text": "Faça surgir o inimigo Fera de Aldebaran, que foi previamente separado, na Torre da Abadia.\nVerifique o Registro da Campanha. Se Ashleigh Clarke não estiver listada na seção \"VIPs Mortos,\" procure Ashleigh Clarke <i>(Canções Findam Inauditas)</i> na coleção e faça-a surgir em Porte de l'Avancée.\nRemova do jogo a carta de ato 3a, que foi previamente separada. Avance para a agenda 3a.\n<i>Seu objetivo está no outro baralho de agendas.</i>"
     },
     {
@@ -29,8 +29,8 @@
         "name": "Que Ruja a Tempestade",
         "text": "Cada cópia de Males Anciães ganha ímpeto.\n[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador ganha 2 recursos. (Limite de grupo de uma vez por rodada.)",
         "back_name": "O Caminho para Carcosa",
-        "back_flavor": "The ritual is almost complete. All that is left is to find the gate and step through.",
-        "back_text": "O ritual está quase completo. Tudo o que falta é encontrar o portal e passar por ele. Remova do jogo o restante deste baralho de agendas e substitua-o pela carta de ato 3a que foi previamente separada. Avance para essa carta de ato."
+        "back_flavor": "O ritual está quase completo. Tudo o que falta é encontrar o portal e passar por ele.",
+        "back_text": "Remova do jogo o restante deste baralho de agendas e substitua-o pela carta de ato 3a que foi previamente separada. Avance para essa carta de ato."
     },
     {
         "code": "03277",
@@ -38,62 +38,62 @@
         "name": "A Cidade Inunda",
         "text": "Cada cópia de Males Anciães ganha ímpeto.",
         "back_name": "Findam Inauditas",
-        "back_flavor": "O mar engole Mont Saint-Michel completamente. Água salgada jorra pelas muralhas e atinge a metade inferior da cidade. A abadia é o único refúgio contra a inundação, mas mesmo ela será consumida com tempo. O vórtice acima — sua única esperança de fugir desse fim horrível — subitamente desvanece em fiapos de fumaça cinza.\n\nVocês se sentam em uma laje de pedra úmida do lado de fora da abadia e contemplam a loucura à sua volta. Como as coisas chegaram a isso? Isso está realmente acontecendo? Ou será que vocês acordarão em um asiló como Daniel Chesterfield, vítimas de alguma cruel piada cósmica?",
+        "back_flavor": "O mar engole Mont Saint-Michel completamente. Água salgada jorra pelas muralhas e atinge a metade inferior da cidade. A abadia é o único refúgio contra a inundação, mas mesmo ela será consumida com o tempo. O vórtice acima - sua única esperança de fugir desse fim horrível - subitamente desvanece em fiapos de fumaça cinza.\nVocês se sentam em uma laje de pedra úmida do lado de fora da abadia e contemplam a loucura à sua volta. Como as coisas chegaram a isso? Isso está realmente acontecendo? Ou será que vocês acordarão em um asilo como Daniel Chesterfield, vítimas de alguma cruel piada cósmica?",
         "back_text": "<b>(→R3)</b>"
     },
     {
         "code": "03278",
-        "flavor": "Nuvens escuras e tempestuosas rodopeiam acima. Um vórtice de energia arcana explode no centro da tempestade. O ritual começou. O portal deve aparecer acima da abadia, ou abaixo dela. Vocês precisam escolher qual rota prosseguir e alcançar o portal antes que os agentes de Hastur o façam.",
+        "flavor": "Nuvens escuras e tempestuosas rodopiam acima. Um vórtice de energia arcana explode no centro da tempestade. O ritual começou. O portal deve aparecer acima da abadia, ou abaixo dela. Vocês precisam escolher qual rota prosseguir e alcançar o portal antes que os agentes de Hastur o façam.",
         "name": "O Ritual Começa",
         "text": "[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador compra 1 carta. (Limite de grupo de uma vez por rodada.)",
         "back_name": "Perdição da Estrela Azul",
         "back_flavor": "Conforme o vórtice vai ficando maior e mais poderoso, também aumenta sua força de sucção sobre a realidade. Detritos e destroços começam a flutuar, atraídos pelo terrível vazio. Um grande estrondo abala a ilha até as suas bases. Logo a cidade inteira será destruída por esse turbilhão.",
-        "back_text": "Embaralhe a pilha de descarte de encontros e ambas as cópias de Buscador da Fenda, que foram previamente separadas, no baralho de encontros\nVerifique a agenda \"a\" atual.\n- Se a agenda 1a a tiver 2 ou menos perdições, marque uma <b>Convicção</b> no Registro da Campanha.\n- Se a agenda 1a tiver 3 ou mais perdições, marque uma <b>Dúvida</b> no Registro da Campanha.\n- Se a agenda 1a não for a agenda \"a\" atual, não marque nenhuma <b>Dúvida</b> ou <b>Convicção</b>."
+        "back_text": "Embaralhe a pilha de descarte de encontros e ambas as cópias de Buscador da Fenda, que foram previamente separadas, no baralho de encontros.\nVerifique a agenda \"a\" atual.\n- Se a agenda 1a tiver 2 ou menos perdições, marque uma <b>Convicção</b> no Registro da Campanha.\n- Se a agenda 1a tiver 3 ou mais perdições, marque uma <b>Dúvida</b> no Registro da Campanha.\n- Se a agenda 1a não for a agenda \"a\" atual, não marque nenhuma <b>Dúvida</b> ou <b>Convicção</b>."
     },
     {
         "code": "03279a",
         "flavor": "O redemoinho acima da ilha continua a girar. Clarões cegantes de relâmpagos e trovões ensurdecedores assolam os seus sentidos. O vórtice acima é a chave para abrir o caminho? Se for, vocês não têm outra escolha além de investigá-lo de perto.",
         "name": "A Entidade Acima",
-        "text": "Cada inimigo <b>Monstro</b> recebe +1 de Luta.\n[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador compra 1 carta. (Limite de grupo de uma vez por rodada.)",
+        "text": "Cada inimigo [[Monstro]] recebe +1 de Luta.\n[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador compra 1 carta. (Limite de grupo de uma vez por rodada.)",
         "back_name": "Mundos se Entrelaçam",
-        "back_flavor": "Algo está errado. O vórtice já deveria ter aberto o portal a essa hora. Vocês pesquisaram esse ritual com toda atenção que tinham, mas, por algum motivo, não está funcionando.\nDesesperados, vocês examinam os arredores. Ondas quebram nas muralhas exteriores do vilarejo, inundando as ruas. Figuras de túnica amarela vasculham pelas ruas, com suas lâmpadas cobertas iluminando as águas da enchente. De súbito, vocês entendem o erro — o vórtice não é a chave, é o mar!",
-        "back_text": "Faça surgir o inimigo Fera de Aldebaran, que foi previamente separado, na Capela de St. Aubert.\nVerifique o Registro da Campanha. Se Ashleigh Clarke não estiver listada na seção \"VIPs Mortos\", procure Ashleigh Clarke (Canções Findam Inauditas) na coleção e faça-a surgir em Porte de l'Avancée.\nRemova do jogo a carta de ato 3c, que foi previamente separada. Avance para a agenda 3c.\n<i>Seu objetivo está no outro baralho de agendas.</i>"
+        "back_flavor": "Algo está errado. O vórtice já deveria ter aberto o portal a essa hora. Vocês pesquisaram esse ritual com toda atenção que tinham, mas, por algum motivo, não está funcionando.\nDesesperados, vocês examinam os arredores. Ondas quebram nas muralhas exteriores do vilarejo, inundando as ruas. Figuras de túnica amarela vasculham pelas ruas, com suas lâmpadas cobertas iluminando as águas da enchente. De súbito, vocês entendem o erro - o vórtice não é a chave, é o mar!",
+        "back_text": "Faça surgir o inimigo Fera de Aldebaran, que foi previamente separado, na Capela de St. Aubert.\nVerifique o Registro da Campanha. Se Ashleigh Clarke não estiver listada na seção \"VIPs Mortos,\" procure Ashleigh Clarke <i>(Canções Findam Inauditas)</i> na coleção e faça-a surgir em Porte de l'Avancée.\nRemova do jogo a carta de ato 3c, que foi previamente separada. Avance para a agenda 3c.\n<i>Seu objetivo está no outro baralho de agendas.</i>"
     },
     {
         "code": "03279b",
         "flavor": "O redemoinho acima da ilha continua a girar. Clarões cegantes de relâmpagos e trovões ensurdecedores assolam os seus sentidos. O vórtice acima é a chave para abrir o caminho? Se for, vocês não têm outra escolha além de investigá-lo de perto.",
         "name": "A Entidade Acima",
-        "text": "Cada inimigo <b>Monstro</b> recebe +1 de Luta.\n[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador compra 1 carta. (Limite de grupo de uma vez por rodada.)",
+        "text": "Cada inimigo [[Monstro]] recebe +1 de Luta.\n[fast] Os investigadores gastam 1 [per_investigator] pistas, em grupo: Coloque 1 perdição nesta agenda (este efeito pode fazer esta agenda avançar). Cada investigador compra 1 carta. (Limite de grupo de uma vez por rodada.)",
         "back_name": "O Caminho para Carcosa",
-        "back_flavor": "The ritual is almost complete. All that is left is to find the gate and step through.",
-        "back_text": "O ritual está quase completo. Tudo o que falta é encontrar o portal e passar por ele.\nRemova do jogo o restante deste baralho de agendas e substitua-o pela carta de ato 3c que foi previamente separada. Avance para essa carta de ato."
+        "back_flavor": "O ritual está quase completo. Tudo o que falta é encontrar o portal e passar por ele.",
+        "back_text": "Remova do jogo o restante deste baralho de agendas e substitua-o pela carta de ato 3c que foi previamente separada. Avance para essa carta de ato."
     },
     {
         "code": "03280",
         "flavor": "O turbilhão no céu envolve o horizonte. A ilha começa a se partir em pedaços. Os guinchos das criaturas aterradoras preenchem o céu, um coro profano começa a rezar para uma força além de sua compreensão. Se vocês não agirem logo, o caminho estará perdido para sempre e ninguém poderá impedir os agentes de Hastur de libertá-lo de suas amarras.",
         "name": "Céu Engolido",
-        "text": "Cada inimigo <b>Monstro</b> recebe +1 de Luta.",
+        "text": "Cada inimigo [[Monstro]] recebe +1 de Luta.",
         "back_name": "Findam Inauditas",
-        "back_flavor": "O vórtice consome a abadia de Mont Saint-Michel, despedaçando-a em milhares de estilhaços de realidade. A gravidade perde sua força sobre a ilha, e os destroços começam a flutuar no ar. As ruas inferiores da ilha são o único refúgio contra a fúria do céu, mas até mesmo elas serão consumidas com o tempo. A água da maré — sua única esperança de fugir desse fim horrível — subitamente retrocede, e a água da enchente se entranha na terra abaixo.\n\nVocê se sentam na borda da torre norte abaixo da abadia e contemplam a loucura ao seu redor. Como as coisas chegaram a isso? Isso está realmente acontecendo? Ou será que vocês acordarão em um asilo como Daniel Chesterfield, vítimas de alguma cruel piada cósmica?",
+        "back_flavor": "O vórtice consome a abadia de Mont Saint-Michel, despedaçando-a em milhares de estilhaços de realidade. A gravidade perde sua força sobre a ilha, e os destroços começam a flutuar no ar. As ruas inferiores da ilha são o único refúgio contra a fúria do céu, mas até mesmo elas serão consumidas com o tempo. A água da maré - sua única esperança de fugir desse fim horrível - subitamente retrocede, e a água da enchente se entranha na terra abaixo.\nVocês se sentam na borda da torre norte abaixo da abadia e contemplam a loucura ao seu redor. Como as coisas chegaram a isso? Isso está realmente acontecendo? Ou será que vocês acordarão em um asilo como Daniel Chesterfield, vítimas de alguma cruel piada cósmica?",
         "back_text": "<b>(→R3)</b>"
     },
     {
         "code": "03281",
-        "flavor": "Tidewater churns around the walls of the city. Layers of reality unfold. Reflected in the depths below, you can see the twisted spires of Carcosa. You have no choice but to dive in.",
+        "flavor": "A água da maré se agita em torno das muralhas da cidade. Camadas de realidade se desdobram. Refletidos nas profundezas abaixo, vocês enxergam os pináculos retorcidos de Carcosa. Não há escolha além de mergulhar.",
         "name": "Abrir o Caminho Abaixo",
-        "text": "<i>A água da maré se agita em torno das muralhas da cidade. Camadas de realidade se desdobram. Refletidos nas profundezas abaixo, vocês enxergam os pináculos retorcidos de Carcosa. Não há escolha além de mergulhar.</i>\n\n<b>Objetivo</b> - Se cada investigador não derrotado estiver na Capela de St. Aubert e não houver pistas sobre esse local, avance.",
+        "text": "<b>Objetivo</b> - Se cada investigador não derrotado estiver na Capela de St. Aubert e não houver pistas sobre esse local, avance.",
         "back_name": "Para Carcosa",
-        "back_flavor": "Only you can stop Hastur from escaping his prison.\nYou dive into the churning waters and open the path to Carcosa, the realm of madness.",
-        "back_text": "Somente vocês podem impedir Hastur de escapar de sua prisão.\n\nVocês mergulham nas águas indomadas e abrem o caminho para Carcosa, o reino da loucura.\n<b>(→R1)</b>"
+        "back_flavor": "Somente vocês podem impedir Hastur de escapar de sua prisão.\nVocês mergulham nas águas indomadas e abrem o caminho para Carcosa, o reino da loucura.",
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "03282",
-        "flavor": "Clouds churn over the abbey tower. Layers of reality unfold. Through the dark storm clouds, you can see the twisted spires of Carcosa. You have no choice but to make the leap.",
+        "flavor": "Nuvens se agitam sobre a torre da abadia. Camadas de realidade se desdobram. Através das nuvens escuras, vocês enxergam os pináculos retorcidos de Carcosa. Não há escolha além de saltar.",
         "name": "Abrir o Caminho Acima",
-        "text": "Nuvens se agitam sobre a torre da abadia. Camadas de realidade se desdobram. Através das nuvens escuras, vocês enxergam os pináculos retorcidos de Carcosa. Não há escolha além de saltar.\n\n<b>Objetivo</b> - Se cada investigador não derrotado estiver na Torre da Abadia e não houver pistas sobre esse local, avance.",
+        "text": "<b>Objetivo</b> - Se cada investigador não derrotado estiver na Torre da Abadia e não houver pistas sobre esse local, avance.",
         "back_name": "Para Carcosa",
-        "back_flavor": "Only you can stop Hastur from escaping his prison.\nYou leap into the churning maelstrom and open the path to Carcosa, the realm of madness.",
-        "back_text": "Somente vocês podem impedir Hastur de escapar de sua prisão.\n\nVocês mergulham no turbilhão agitado e abrem o caminho para Carcosa, o reino da loucura.\n<b>(→R2)</b>"
+        "back_flavor": "Somente vocês podem impedir Hastur de escapar de sua prisão.\nVocês mergulham no turbilhão agitado e abrem o caminho para Carcosa, o reino da loucura.",
+        "back_text": "<b>(→R2)</b>"
     },
     {
         "code": "03283",
@@ -104,7 +104,7 @@
     {
         "code": "03284",
         "name": "Grand Rue",
-        "text": "<b>Forçado</b> – Após você ter sucesso em um teste por 1 ou menos enquanto está investigando a Grand Rue: Coloque 1 perdição sobre a agenda com mais perdições <i>(se estiverem empatadas, escolha uma para colocar 1 perdição)</i>.",
+        "text": "<b>Forçado</b> - Após você ter sucesso em um teste por 1 ou menos enquanto está investigando a Grand Rue: Coloque 1 perdição sobre a agenda com mais perdições <i>(se estiverem empatadas, escolha uma para colocar 1 perdição)</i>.",
         "back_flavor": "A estrada principal de Mont Saint-Michel passa pela abadia, pontilhada por lojas e casas de pescadores e fazendeiros."
     },
     {
@@ -133,24 +133,24 @@
         "flavor": "Degraus de pedra úmidos vão subindo o caminho, em direção à abadia. Acima, nuvens escuras ameaçam dominar a ilha.",
         "name": "Torre Norte",
         "text": "Enquanto a agenda \"a\" atual tiver mais perdições do que a agenda \"c\" atual, reduza em 1 a dificuldade de cada teste de perícia realizado na Torre Norte.",
-        "back_flavor": "A torre norte ao longo da muralha externa vigia a cidade de um lado e as águas turbulentas do outro.\nA chuva congelante deixou o caminho escorregadio e perigoso de seguir."
+        "back_flavor": "A torre norte ao longo da muralha externa vigia a cidade de um lado e as águas turbulentas do outro. A chuva congelante deixou o caminho escorregadio e perigoso de seguir."
     },
     {
         "code": "03289",
         "name": "Degraus Quebrados",
-        "text": "<b>Forçado</b> - Após você entrar em Degraus Quebrados: Você deve perder 1 ação ou comprar a traição de <i>Presságio</i> mais acima na pilha de descarte de encontros.",
+        "text": "<b>Forçado</b> - Após você entrar em Degraus Quebrados: Você deve perder 1 ação ou comprar a traição de [[Presságio]] mais acima na pilha de descarte de encontros.",
         "back_flavor": "Raios iluminam a abadia acima. Um longo caminho, com degraus sinuosos, sobe a colina, se dividindo em múltiplas rotas conforme se aproxima da abadia."
     },
     {
         "code": "03290",
         "name": "Degraus Quebrados",
-        "text": "<b>Forçado</b> – Após você entrar em Degraus Quebrados: Você deve descartar um ativo que você controla ou comprar o inimigo <i>Cultista</i> mais acima na pilha de descarte de encontros.",
+        "text": "<b>Forçado</b> - Após você entrar em Degraus Quebrados: Você deve descartar um ativo que você controla ou comprar o inimigo [[Cultista]] mais acima na pilha de descarte de encontros.",
         "back_flavor": "Raios iluminam a abadia acima. Um longo caminho, com degraus sinuosos, sobe a colina, se dividindo em múltiplas rotas conforme se aproxima da abadia."
     },
     {
         "code": "03291",
         "name": "Igreja da Abadia",
-        "text": "Se houver duas agendas em jogo com números de agenda diferentes, Igreja da Abadia recebe +2 de véu.\n<b>Forced</b> - Quando Igreja da Abadia for revelada: coloque em jogo os locais Choeur Gothique, Salão do Cavaleiro, Claustro, Capela de St. Aubert e Torre da Abadia.",
+        "text": "Se houver duas agendas em jogo com números de agenda diferentes, Igreja da Abadia recebe +2 de véu.\n<b>Forçado</b> - Quando Igreja da Abadia for revelada: coloque em jogo os locais Choeur Gothique, Salão do Cavaleiro, Claustro, Capela de St. Aubert e Torre da Abadia.",
         "back_flavor": "Vocês precisarão encontrar um caminho que não esteja bloqueado por detritos e destroços para conseguir chegar à abadia.",
         "back_text": "O caminho que leva até a Igreja da Abadia está bloqueado. Como custo adicional para entrar em Igreja da Abadia, os investigadores em Degraus Quebrados devem gastar 3 [per_investigator] pistas, em grupo."
     },
@@ -172,35 +172,35 @@
         "code": "03294",
         "flavor": "Um monge solitário patrulha o passadiço coberto, cercando-se com orações sussurradas. Ele parece não notar a tempestade ameaçando arrasar a abadia.",
         "name": "Claustro",
-        "text": "[action] Se não houver pistas no Claustro:\n<b>Negociata.</b> Teste [willpower] (3). Se você tiver sucesso, lembre-se de que vocês \"encontraram um guia.\"",
+        "text": "[action] Se não houver pistas no Claustro: <b>Negociata.</b> Teste [willpower] (3). Se você tiver sucesso, lembre-se de que vocês \"encontraram um guia.\"",
         "back_flavor": "A arcada aberta do claustro normalmente é restrita aos monges do monastério e líderes religiosos, mas com a abadia aparentemente abandonada, não é preciso muito esforço para entrar sorrateiramente."
     },
     {
         "code": "03295",
         "name": "Salão do Cavaleiro",
-        "text": "[action] Se não houver pistas em Salão do Cavaleiro: <b>Investigue.</b> Investigate usando [agility] em vez de [intellect]. Se você tiver sucesso, em vez de descobrir pistas, lembre-se de que vocês \"encontraram a chave da torre.\"",
+        "text": "[action] Se não houver pistas em Salão do Cavaleiro: <b>Investigue.</b> Investigue usando [agility] em vez de [intellect]. Se você tiver sucesso, em vez de descobrir pistas, lembre-se de que vocês \"encontraram a chave da torre.\"",
         "back_flavor": "As fileiras de pilares de pedra deste salão transmitem calma e serenidade, contrastando com a torrente que cai lá fora."
     },
     {
         "code": "03296",
-        "flavor": "Nas profundezas abaixo, vocês enxergam os pináculos de Carcosa. Vocês estão quase lá — precisam apenas abrir o portão.",
+        "flavor": "Nas profundezas abaixo, vocês enxergam os pináculos de Carcosa. Vocês estão quase lá - precisam apenas abrir o portão.",
         "name": "Capela de St. Aubert",
         "subname": "O Caminho é Aberto",
         "text": "Você só pode descobrir pistas na Capela de St. Aubert se você tiver 3 ou menos de sanidade restante.\n[action]: Sofra até 3 de horror.",
-        "back_flavor": "Ondas quebram violentamente contra as pedras.\nA capela resiste solitária contra a chuva, mal consegue sobreviver à investida da tempestade.",
+        "back_flavor": "Ondas quebram violentamente contra as pedras. A capela resiste solitária contra a chuva, mal consegue sobreviver à investida da tempestade.",
         "back_text": "O caminho para a Capela de St. Aubert está oculto. Você não pode entrar na Capela de St. Aubert a menos que tenha \"encontrado um guia.\""
     },
     {
         "code": "03297",
-        "flavor": "As you peer into the water below, you can see the hooded shape of Hastur looming beyond, hand outstretched. His laughter echoes throughout your mind.",
-        "name": "Chapel of St. Aubert",
-        "subname": "Waters Forbidden",
-        "back_flavor": "Waves crash violently upon the rocks. The chapel stands lonely against the rain, barely able to survive the storm’s onslaught.",
-        "back_text": "The way to the Chapel of St. Aubert is hidden. You cannot enter the Chapel of St. Aubert unless you have \"found a guide.\""
+        "flavor": "Ao perscrutar as águas abaixo, você consegue ver a silhueta encapuzada de Hastur pairando no além, com a mão estendida. A risada dele ecoa por sua mente.",
+        "name": "Capela de St. Aubert",
+        "subname": "Águas Proibidas",
+        "back_flavor": "Ondas quebram violentamente contra as pedras. A capela resiste solitária contra a chuva, mal consegue sobreviver à investida da tempestade.",
+        "back_text": "O caminho para a Capela de St. Aubert está oculto. Você não pode entrar na Capela de St. Aubert a menos que tenha \"encontrado um guia.\""
     },
     {
         "code": "03298",
-        "flavor": "No vórtice acima, vocês enxergam os pináculos de Carcosa. Vocês estão quase lá — precisam apenas abrir o portão.",
+        "flavor": "No vórtice acima, vocês enxergam os pináculos de Carcosa. Vocês estão quase lá - precisam apenas abrir o portão.",
         "name": "Torre da Abadia",
         "subname": "O Caminho é Aberto",
         "text": "Você só pode descobrir pistas na Torre da Abadia se você não tiver cartas na sua mão.\n[action]: Descarte até 3 cartas da sua mão.",
@@ -209,11 +209,11 @@
     },
     {
         "code": "03299",
-        "flavor": "As you peer into the vortex above, you can see the hooded shape of Hastur looming beyond, hand outstretched. His laughter echoes throughout your mind.",
-        "name": "Abbey Tower",
-        "subname": "Spires Forbidden",
-        "back_flavor": "Dark lightning crashes throughout the air. Surrounding the top of the tower is a whirlwind of black clouds and bellowing wind.",
-        "back_text": "The door leading up to the Abbey Tower is locked. You cannot enter the Abbey Tower unless you have \"found the tower key.\""
+        "flavor": "Ao perscrutar o vórtice acima, você consegue ver a silhueta encapuzada de Hastur pairando no além, com a mão estendida. A risada dele ecoa por sua mente.",
+        "name": "Torre da Abadia",
+        "subname": "Pináculos Proibidos",
+        "back_flavor": "Relâmpagos sombrios estalam pelo ar. Envolvendo o topo da torre há um redemoinho de nuvens escuras e vento uivante.",
+        "back_text": "A porta que leva para a Torre da Abadia está trancada. Você não pode entrar na Torre da Abadia a menos que tenha \"encontrado a chave da torre.\""
     },
     {
         "code": "03300",
@@ -225,13 +225,13 @@
     {
         "code": "03301",
         "name": "Buscador da Fenda",
-        "text": "<b>Forçado</b> – Após Buscador da Fenda atacar você: Você deve sofrer 1 de dano adicional e 1 de horror adicional, ou colocar 1 perdição em cada agenda em jogo.\n[action] Coloque 1 perdição em cada agenda em jogo e sofra 2 de horror: <b>Negociata.</b> Descarte Buscador da Fenda.",
+        "text": "<b>Forçado</b> - Após Buscador da Fenda atacar você: Você deve sofrer 1 de dano adicional e 1 de horror adicional, ou colocar 1 perdição em cada agenda em jogo.\n[action] Coloque 1 perdição em cada agenda em jogo e sofra 2 de horror: <b>Negociata.</b> Descarte Buscador da Fenda.",
         "traits": "Monstro. Byakhee. Cultista."
     },
     {
         "code": "03302",
         "name": "Inundação Devastadora",
-        "text": "<b>Revelação</b> – Teste [agility] (3). Se você falhar:\n- Se a agenda 1a estiver em jogo, sofra 1 de dano e perca 1 ação.\n- Se a agenda 2a estiver em jogo, sofra 2 de dano e perca 2 ações.\n- Se a agenda 3a ou o ato 3a estiver em jogo, sofra 3 de dano e perca 3 ações.",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Se você falhar:\n- Se a agenda 1a estiver em jogo, sofra 1 de dano e perca 1 ação.\n- Se a agenda 2a estiver em jogo, sofra 2 de dano e perca 2 ações.\n- Se a agenda 3a ou o ato 3a estiver em jogo, sofra 3 de dano e perca 3 ações.",
         "traits": "Presságio."
     },
     {

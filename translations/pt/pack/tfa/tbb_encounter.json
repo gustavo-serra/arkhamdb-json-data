@@ -2,49 +2,49 @@
     {
         "code": "04161",
         "name": "A Barreira Além",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3 em vez disso se você estiver em um local <b>Remoto</b>).\n[cultist]: Revele outra ficha. Se você falhar, coloque 1 perdição em um inimigo <b>Cultista</b>.\n[tablet]: Revele outra ficha. Se você falhar e houver um inimigo <b>Serpente</b> no seu local, ele ataca você.\n[elder_thing]: -4. Se você falhar, coloque 1 pista (da reserva de fichas) no local <b>Remoto</b> mais próximo.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (-4 em vez disso se você estiver em um local <b>Remoto</b>).\n[cultist]: Revele outra ficha. Se você falhar, coloque 1 perdição em cada inimigo <b>Cultista</b>.\n[tablet]: Revele outra ficha. Se você falhar, cada inimigo <b>Serpente</b> no seu local ataca você.\n[elder_thing]: -4. Coloque 1 pista (da reserva de fichas) no local <b>Remoto</b> mais próximo."
+        "text": "Fácil / Médio\n[skull]: -1 (-3 em vez disso se você estiver em um local [[Remoto]]).\n[cultist]: Revele outra ficha. Se você falhar, coloque 1 perdição em um inimigo [[Cultista]].\n[tablet]: Revele outra ficha. Se você falhar e houver um inimigo [[Serpente]] no seu local, ele ataca você.\n[elder_thing]: -4. Se você falhar, coloque 1 pista <i>(da reserva de fichas)</i> no local [[Remoto]] mais próximo.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4 em vez disso se você estiver em um local [[Remoto]]).\n[cultist]: Revele outra ficha. Se você falhar, coloque 1 perdição em cada inimigo [[Cultista]].\n[tablet]: Revele outra ficha. Se você falhar, cada inimigo [[Serpente]] no seu local ataca você.\n[elder_thing]: -4. Coloque 1 pista <i>(da reserva de fichas)</i> no local [[Remoto]] mais próximo."
     },
     {
         "code": "04162",
-        "flavor": "Ichtaca is already up and about when you awaken, donning her traditional armor, her bow on her back and a long blade at her side. \"Something is wrong,\" she states cryptically. \"I only meant to peer through the boundary…\"\nHer eyes are bloodshot, her face pale as a ghost. You suspect she hasn’t slept all night. \"It matters not. It is time you witnessed the fate that will befall humanity if we fail.\"",
-        "name": "The Boundary, Broken",
-        "back_name": "The Harbinger's Pursuit",
-        "back_text": "<b>Check Campaign Log. <i>If the Harbinger is still alive:</i></b>\n<blockquote><i>Following no telltale flash of light, a sudden explosion of thunder blasts across the sky, causing you to jump in shock. As though drawn from the sound, a streak of silver lightning crashes down from the clouds, ripping a tear in the world before you. Through this tear, a familiar creature emerges. It hisses in anger and raises its gilded spear to attack.</i></blockquote>\nSearch the collection for the Harbinger of Valusia and spawn it at the location farthest from all investigators (if there are 6 or more tally marks under \"Yig's Fury\" in your Campaign Log, it enters play at the lead investigator's location, instead). It enters play with damage on it equal to the amount of damage recorded in parentheses in your Campaign Log."
+        "flavor": "Ichtaca já está pronta quando você acorda, com sua armadura tradicional, seu arco nas costas e uma longa lâmina na cintura. \"Tem algo errado\", ela afirma, enigmática. \"Eu só pretendia olhar através da barreira...\"\nOs olhos dela estão vermelhos, o rosto pálido como um fantasma. Você suspeita que ela tenha passado a noite acordada. \"Não importa. Já é hora de você testemunhar o destino que recairá sobre a humanidade se falharmos.\"",
+        "name": "A Barreira, Rompida",
+        "back_name": "A Perseguição do Arauto",
+        "back_text": "<b>Consulte o Registro da Campanha. <i>Se o Arauto ainda estiver vivo:</i></b>\n<blockquote><i>Sem o lampejo de um raio, um súbito trovão explode pelos céus, fazendo você pular de susto. Como se trazido pelo som, um facho de luz prateada é lançado das nuvens, abrindo uma fenda no mundo diante de você. Através dessa fenda, uma criatura familiar emerge. Ela silva com raiva e ergue sua lança dourada para atacar.</i></blockquote>\nProcure na coleção o Arauto de Valusia e faça-o surgir no local mais distante de todos os investigadores (se houver 6 ou mais marcas em \"Fúria de Yig\" no Registro da Campanha, ele entra em jogo no local do investigador líder em vez disso). Ele entra em jogo com dano sobre ele igual à quantidade de dano registrada entre parênteses no Registro da Campanha."
     },
     {
         "code": "04163",
-        "flavor": "Ichtaca’s strength continues to wane as you journey through the strange vision. You’ve never seen her this troubled. She is often distracted, peering about as though any moment the answer will appear before her. From time to time, she mutters strange phrases to herself: \"…How could this have happened?…The answer will be with the ancients…Someone else is here, I know it…\"",
-        "name": "The Barrier Is Thin",
-        "back_name": "Vision of the Future",
-        "back_flavor": "The silver flashes of lightning become more frequent, and the sky starts to split open. Thunder rumbles in the distance, and you watch as the skylines of both cities - the Present-Day city and its ancient predecessor - are consumed in a giant stone maw. Six pillars surround the cavernous opening, each glowing vibrantly. A red hue erupts from the center of the opening, and the ground shakes with the force of an earthquake. \"We've seen enough. We must get out of here while we still can!\" Ichtaca shouts. For the first time since meeting her, you hear a telltale trembling in her voice.",
-        "back_text": "Find each [[Tenochtitlán]] location in play with no clues on it. Add those locations to the victory display. Then, for each [[Present-Day]] location in play, search the exploration deck for a location with a matching location symbol in the upper-left corner and place it on top of that location, taking its place.\nEach investigator loses each of his or her clues.\nSpawn the set-aside Padma Amrita enemy in Templo Mayor.\nRemove the current act deck from the game. Put the set-aside act 3a and agenda 3a into play as the current act and agenda."
+        "flavor": "Ichtaca continua a enfraquecer enquanto vocês viajam pela estranha visão. Você nunca a viu tão aflita. Ela está muito distraída, olhando em volta como se, a qualquer momento, a resposta fosse aparecer diante dela. De vez em quando, ela murmura frases estranhas para si mesma: \"... Como isso pôde acontecer?... A resposta estará com os antigos... Há mais alguém aqui, eu sei...\"",
+        "name": "A Barreira Está Tênue",
+        "back_name": "Visão do Futuro",
+        "back_flavor": "Os lampejos prateados se tornam mais frequentes, e o céu começa a se abrir. Trovões ecoam ao longe, e você observa os horizontes de ambas as cidades - a cidade do presente e sua antecessora remota - serem consumidos por uma gigantesca boca de pedra. Seis pilares circundam a entrada cavernosa, cada um com um brilho vibrante. Uma luz vermelha irrompe do centro da abertura, e o chão treme com a força de um terremoto. \"Já vimos o suficiente. Precisamos sair daqui enquanto podemos!\", Ichtaca grita. Pela primeira vez desde que a conheceu, você ouve insegurança na voz dela.",
+        "back_text": "Encontre cada local [[Tenochtitlán]] em jogo sem pistas sobre ele. Adicione esses locais ao painel de vitórias. Então, para cada local dos [[Dias Atuais]] em jogo, procure no baralho de exploração um local com um símbolo correspondente no canto superior esquerdo e coloque-o em cima desse local, tomando o lugar dele.\nCada investigador perde todas as pistas.\nFaça surgir o inimigo separado Padma Amrita no Templo Mayor.\nRemova do jogo o baralho de atos atual. Coloque em jogo o ato separado 3a e a agenda separada 3a como ato e agenda atuais."
     },
     {
         "code": "04164",
-        "flavor": "Alejandro’s former critic stands atop the steps of the main temple, her true self revealed to you. Silver streaks of lightning wind through her open arms. Coiled about her feet is an army of hissing cobras. \"Only the chosen can find the Nexus! Only I am worthy!\"",
-        "name": "Time Collapsing",
-        "back_name": "Trapped in Time",
-        "back_flavor": "\"Perhaps an eternity or two will quell your foolish desire to find the truth.\" Padma's laugh echoes across the sky as she steps through the rift atop the temple. \"Not that it matters much. Your kind will not be on this Earth much longer…\" She vanishes without a trace. You ask Ichtaca what your next course of action should be, but she too is gone. The storm suddenly quiets, and you are left in deafening silence.",
+        "flavor": "A antiga crítica de Alejandro está de pé no topo das escadas do templo principal, a verdadeira identidade dela revelada para você. Fachos de luz prateada atravessam seus braços abertos. Em seus pés há um exército de cobras sibilantes. \"Somente a escolhida pode encontrar o Nexus! Somente eu sou digna!\"",
+        "name": "Tempo em Colapso",
+        "back_name": "Preso no Tempo",
+        "back_flavor": "\"Talvez uma eternidade ou duas aplaquem seu desejo tolo de descobrir a verdade.\" O riso de Padma ecoa pelos céus enquanto ela passa pela fenda em cima do templo. \"Não que isso importe muito. Sua espécie não existirá nesta Terra por muito mais tempo...\" Ela desaparece sem deixar vestígios. Você pergunta a Ichtaca qual deve ser o plano de ação agora, mas ela também se foi. A tempestade de repente se acalma, e tudo que resta é um silêncio ensurdecedor.",
         "back_text": "<b>(→R2)</b>"
     },
     {
         "code": "04165",
         "flavor": "Ao sair do hotel, você percebe que a paisagem da cidade se alterou. Relâmpagos prateados estalam no céu, e a terra ronca bem abaixo de seus pés. Entidades poliposas monstruosas flutuam logo abaixo das nuvens. \"O que está acontecendo?\", você grita para Ichtaca, tentando falar mais alto que o uivo do vento. \"Que lugar é esse?\"\n\"É um futuro\", ela responde enigmática.",
         "name": "Cruzando o Limiar",
-        "text": "<b>Objetivo</b> - Após o primeiro local de <b>Tenochtitlán</b> entrar em jogo ao explorar com sucesso, avance.",
+        "text": "<b>Objetivo</b> - Após o primeiro local de [[Tenochtitlán]] entrar em jogo ao explorar com sucesso, avance.",
         "back_name": "Rumo ao Passado",
-        "back_flavor": "Ao longe, a luz entra por uma grande fenda no chão. Ao se aproximar, você percebe que o abismo não é natural. Abaixo, você vê o céu, como se estivesse olhando um reflexo das nuvens acima. Fios de fumaça cinza emergem do abismo, exalando um aroma agridoce familiar. Você entra e resiste à vontade de vomitar enquanto o mundo vira de cabeça para baixo. Quando você volta a abrir os olhos, está em outro lugar. Não em outro espaço, mas no tempo.",
-        "back_text": "O investigador que acabou de colocar um local de <b>Tenochtitlán</b> em jogo ao explorar com sucesso deve testar [willpower] (4). Se falhar, ele deve procurar na coleção uma fraqueza básica aleatória de <b>Loucura</b> ou de <b>Ferimento</b> e embaralhá-la no baralho dele.\n(Observação: Note que as conexões entre locais são diferentes nos locais de <b>Tenochtitlán</b>.)"
+        "back_flavor": "Ao longe, a luz entra por uma grande fenda no chão. Ao se aproximar, você percebe que o abismo não é natural. Abaixo, você vê o céu, como se estivesse olhando um reflexo das nuvens acima. Fios de fumaça cinza emergem do abismo, exalando um aroma agridoce familiar. Você entra e resiste à vontade de vomitar enquanto o mundo vira de cabeça para baixo. Quando você volta a abrir os olhos, está em outro lugar. Não em outro lugar no espaço, mas no <i>tempo</i>.",
+        "back_text": "O investigador que acabou de colocar um local de [[Tenochtitlán]] em jogo ao explorar com sucesso deve testar [willpower] (4). Se falhar, ele deve procurar na coleção uma fraqueza básica aleatória de [[Loucura]] ou de [[Ferimento]] e embaralhá-la no baralho dele.\n<i>(Observação: Note que as conexões entre locais são diferentes nos locais de [[Tenochtitlán]].)</i>"
     },
     {
         "code": "04166",
         "flavor": "Isso é real ou uma visão? De qualquer forma, os segredos dos antigos podem ser a chave para encontrar o Nexus de N'kai...",
         "name": "Passado e Presente",
-        "text": "<b>Objetivo</b> - Encontre caminhos para o Nexus descobrindo todas as pistas do maior número possível de locais de <i>Tenochtitlán</i> antes que o tempo acabe. Se houver 6 locais de <i>Tenochtitlán</i> em jogo sem pistas sobre eles, avance.",
+        "text": "<b>Objetivo</b> - Encontre caminhos para o Nexus descobrindo todas as pistas do maior número possível de locais de [[Tenochtitlán]] antes que o tempo acabe. Se houver 6 locais de [[Tenochtitlán]] em jogo sem pistas sobre eles, avance.",
         "back_name": "Visão do Futuro",
-        "back_flavor": "Os lampejos prateados se tornam mais frequentes, e o céu começa a se abrir. Trovões ecoam ao longe, e você observa os horizontes de ambas as cidades — a cidade do presente e sua antecessora remota — serem consumidos por uma gigantesca boca de pedra. Seis pilares circundam a entrada cavernosa, cada um com um brilho vibrante. Uma luz vermelha irrompe do centro da abertura, e o chão treme com a força de um terremoto. \"Já vimos o suficiente. Precisamos sair daqui enquanto podemos!\", Ichtaca grita. Pela primeira vez desde que a conheceu, você ouve insegurança na voz dela.",
-        "back_text": "Adicione cada local <i>Tenochtitlán</i> em jogo ao painel de vitórias. Então, para cada local dos <i>Dias Atuais</i> em jogo, procure no baralho de exploração um local com um símbolo correspondente no canto superior esquerdo e coloque-o em cima desse local, tomando o lugar dele.\nCada investigador perde todas as pistas.\nFaça surgir o inimigo separado Padma Amrita no Templo Mayor.\nRemova do jogo o baralho de agendas atual. Coloque em jogo o ato separado 3a e agenda separada 3a como ato e agenda atuais."
+        "back_flavor": "Os lampejos prateados se tornam mais frequentes, e o céu começa a se abrir. Trovões ecoam ao longe, e você observa os horizontes de ambas as cidades - a cidade do presente e sua antecessora remota - serem consumidos por uma gigantesca boca de pedra. Seis pilares circundam a entrada cavernosa, cada um com um brilho vibrante. Uma luz vermelha irrompe do centro da abertura, e o chão treme com a força de um terremoto. \"Já vimos o suficiente. Precisamos sair daqui enquanto podemos!\", Ichtaca grita. Pela primeira vez desde que a conheceu, você ouve insegurança na voz dela.",
+        "back_text": "Adicione cada local [[Tenochtitlán]] em jogo ao painel de vitórias. Então, para cada local dos [[Dias Atuais]] em jogo, procure no baralho de exploração um local com um símbolo correspondente no canto superior esquerdo e coloque-o em cima desse local, tomando o lugar dele.\nCada investigador perde todas as pistas.\nFaça surgir o inimigo separado Padma Amrita no Templo Mayor.\nRemova do jogo o baralho de agendas atual. Coloque em jogo o ato separado 3a e a agenda separada 3a como ato e agenda atuais."
     },
     {
         "code": "04167",
@@ -52,15 +52,14 @@
         "name": "A Viagem de Volta",
         "text": "<b>Objetivo</b> - Se Padma Amrita for derrotada, avance.\n<b>Objetivo</b> - Se os investigadores no Templo Mayor gastarem o número necessário de pistas, avance.",
         "back_name": "O Portal para Casa",
-        "back_text": "<b>Se Padma Amrita foi derrotada:</b>\n<blockquote>\"Não! Seus tolos!\" Padma cai de joelhos, seus ferimentos sangrando. Ela olha nos olhos de Ichtaca, implorando. \"Como você pôde—?\" Ela está prestes a dizer algo quando Ichtaca a silencia com uma flecha no pulmão. \"Vá\", diz Ichtaca. \"Estarei logo atrás de você.\" Você enfrenta seu medo e passa pela fenda.\n(→R1)</blockquote>\n<hr><b>Se os investigadores gastaram pistas para avançar:</b>\n<blockquote>\"Não! Voltem aqui!\", Padma grita assim que percebe seu plano. \"Vocês não podem me deixar aqui! Eu fui escolhida!\" Ichtaca olha para ela com pena. As duas se comunicam pelo olhar por um momento, e você ouve Padma gritar, \"Como você pôde?\". Ichtaca não presta atenção, virando-se para você. \"Vá. Estarei logo atrás de você.\" Você enfrenta seu medo e passa pela fenda.\n(→R1)</blockquote>"
+        "back_text": "<b>Se Padma Amrita foi derrotada:</b>\n<blockquote><i>\"Não! Seus tolos!\" Padma cai de joelhos, seus ferimentos sangrando. Ela olha nos olhos de Ichtaca, implorando. \"Como você pôde-?\" Ela está prestes a dizer algo quando Ichtaca a silencia com uma flecha no pulmão. \"Vá\", diz Ichtaca. \"Estarei logo atrás de você.\" Você enfrenta seu medo e passa pela fenda.</i></blockquote>\n<b>(→R1)</b>\n<hr><b>Se os investigadores gastaram pistas para avançar:</b>\n<blockquote><i>\"Não! Voltem aqui!\", Padma grita assim que percebe seu plano. \"Vocês não podem me deixar aqui! Eu fui escolhida!\" Ichtaca se vira, olhando para ela com pena. As duas se comunicam pelo olhar por um momento, e você ouve Padma gritar, \"Como você pôde?\". Ichtaca não presta atenção, virando-se para você. \"Vá. Estarei logo atrás de você.\" Você enfrenta seu medo e passa pela fenda.</i></blockquote>\n<b>(→R1)</b>"
     },
     {
         "code": "04168",
         "name": "Ruínas do Templo",
         "text": "[action][action]: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local com um símbolo de local correspondente no canto superior esquerdo, coloque-o em cima deste local, tomando o lugar dele.",
         "traits": "Cidade do México. Dias Atuais.",
-        "back_flavor": "Embora a localização exata do templo principal de Tenochtitlán ainda não seja conhecida, a escavação já começou em busca das ruínas dos muitos templos que outrora cobriram esta área.",
-        "back_traits": "Cidade do México. Dias Atuais."
+        "back_flavor": "Embora a localização exata do templo principal de Tenochtitlán ainda não seja conhecida, a escavação já começou em busca das ruínas dos muitos templos que outrora cobriram esta área."
     },
     {
         "code": "04169",
@@ -81,8 +80,7 @@
         "name": "Zócalo",
         "text": "[action] Descarte cartas da sua mão com um custo combinado total de pelo menos 5: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local com um símbolo de local correspondente no canto superior esquerdo, coloque-o em cima deste local, tomando o lugar dele.",
         "traits": "Cidade do México. Dias Atuais.",
-        "back_flavor": "A praça principal no centro da Cidade do México, outrora o centro cerimonial de Tenochtitlán, se estende diante de você. Relâmpagos prateados lampejam pelas nuvens tempestuosas acima, e você fica chocado ao encontrar uma maré de sangue subindo sobre a praça. A cidade inteira está bizarramente desprovida de vida.",
-        "back_traits": "Cidade do México. Dias Atuais."
+        "back_flavor": "A praça principal no centro da Cidade do México, outrora o centro cerimonial de Tenochtitlán, se estende diante de você. Relâmpagos prateados lampejam pelas nuvens tempestuosas acima, e você fica chocado ao encontrar uma maré de sangue subindo sobre a praça. A cidade inteira está bizarramente desprovida de vida."
     },
     {
         "code": "04172",
@@ -94,15 +92,14 @@
     {
         "code": "04173",
         "name": "Coyoacán",
-        "text": "[action] Sofra 1 de dano ou 1 de horror:\n<b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local com um símbolo de local correspondente no canto superior esquerdo, coloque-o em cima deste local, tomando o lugar dele.",
+        "text": "[action] Sofra 1 de dano ou 1 de horror: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local com um símbolo de local correspondente no canto superior esquerdo, coloque-o em cima deste local, tomando o lugar dele.",
         "traits": "Cidade do México. Dias Atuais.",
-        "back_flavor": "Embora nem sempre tenha sido parte da Cidade do México, Coyoacán sempre foi uma área histórica, marcada por praças e ruas estreitas de paralelepípedos. O chão treme enquanto você anda por um dos muitos caminhos confinados da vila, e você suspeita que há algo mais vivendo abaixo da superfície...",
-        "back_traits": "Cidade do México. Dias Atuais."
+        "back_flavor": "Embora nem sempre tenha sido parte da Cidade do México, Coyoacán sempre foi uma área histórica, marcada por praças e ruas estreitas de paralelepípedos. O chão treme enquanto você anda por um dos muitos caminhos confinados da vila, e você suspeita que há algo mais vivendo abaixo da superfície..."
     },
     {
         "code": "04174",
         "name": "Templo Mayor",
-        "text": "<b>Forçado</b> - Após Templo Mayor entrar em jogo: Embaralhe a pilha de descarte de encontros no baralho de encontros. Descarte cartas do topo do baralho de encontros até que um inimigo <i>Serpente</i> seja descartado. Faça surgir esse inimigo aqui.\n[reaction] Após você derrotar ou evadir um inimigo <i>Serpente</i> neste local: Descubra 1 pista neste local. (Limite de grupo de uma vez por fase.)",
+        "text": "<b>Forçado</b> - Após Templo Mayor entrar em jogo: Embaralhe a pilha de descarte de encontros no baralho de encontros. Descarte cartas do topo do baralho de encontros até que um inimigo [[Serpente]] seja descartado. Faça surgir esse inimigo aqui.\n[reaction] Após você derrotar ou evadir um inimigo [[Serpente]] neste local: Descubra 1 pista neste local. (Limite de grupo de uma vez por fase.)",
         "traits": "Remoto. Tenochtitlán."
     },
     {
@@ -132,7 +129,7 @@
     {
         "code": "04179",
         "name": "Colina de Chapultepec",
-        "text": "Cada investigador em Colina de Chapultepec recebe -2 [willpower].\n[reaction] Após comprar uma carta de <b>Sortilégio</b>: Descubra 1 pista neste local. (Limite de grupo de uma vez por fase.)",
+        "text": "Cada investigador em Colina de Chapultepec recebe -2 [willpower].\n[reaction] Após comprar uma carta de [[Sortilégio]]: Descubra 1 pista neste local. (Limite de grupo de uma vez por fase.)",
         "traits": "Remoto. Tenochtitlán."
     },
     {
@@ -175,32 +172,32 @@
         "code": "04186",
         "name": "Padma Amrita",
         "subname": "Sedutora de Sangue Frio",
-        "text": "Alerta. Retaliação. Caçador.\nEnquanto Padma Amrita estiver preparada, as pistas não podem ser descobertas em nenhum local <i>Remoto</i>.\n<b>Forçado</b> - Após Padma Amrita atacar você: Se você tiver pelo menos 1 pista, vire 1 de suas pistas para o lado de perdição. Caso contrário, sofra 3 de horror.",
+        "text": "Alerta. Retaliação. Caçador.\nEnquanto Padma Amrita estiver preparada, as pistas não podem ser descobertas em nenhum local [[Remoto]].\n<b>Forçado</b> - Após Padma Amrita atacar você: Se você tiver pelo menos 1 pista, vire 1 de suas pistas para o lado de perdição. Caso contrário, sofra 3 de horror.",
         "traits": "Humanoide. Serpente. Serviçal. Elite."
     },
     {
         "code": "04187",
         "name": "Serpente de Tenochtitlán",
-        "text": "Enquanto Serpente de Tenochtitlán estiver em um local <b>Remoto</b> com pistas sobre ele, esta carta ganha retaliação e alerta. Caso contrário, ela ganha <b>caçador</b>.\n<b>Forçado</b> - Após Serpente de Tenochtitlán causar dano a você com um ataque: Se você não estiver envenenado, coloque uma fraqueza separada Envenenado em jogo em sua área de ameaças.",
+        "text": "Enquanto Serpente de Tenochtitlán estiver em um local [[Remoto]] com pistas sobre ele, esta carta ganha retaliação e alerta. Caso contrário, ela ganha caçador.\n<b>Forçado</b> - Após Serpente de Tenochtitlán causar dano a você com um ataque: Se você não estiver envenenado, coloque uma fraqueza separada Envenenado em jogo em sua área de ameaças.",
         "traits": "Humanoide. Monstro. Serpente."
     },
     {
         "code": "04188",
         "name": "Mão da Irmandade",
-        "text": "<b>Surgir</b> – Qualquer local vazio.\n<b>Forçado</b> – Após a última pista ser descoberta de um local <i>Remoto</i>, se Mão da Irmandade estiver preparado: Coloque 1 perdição em Mão da Irmandade.\nEnquanto Mão da Irmandade estiver preparado, as habilidades [action] e [reaction] no local dele e em locais conectados não podem ser ativadas.",
+        "text": "<b>Surgir</b> - Qualquer local vazio.\n<b>Forçado</b> - Após a última pista ser descoberta de um local [[Remoto]], se Mão da Irmandade estiver preparado: Coloque 1 perdição em Mão da Irmandade.\nEnquanto Mão da Irmandade estiver preparado, as habilidades [action] e [reaction] no local dele e em locais conectados não podem ser ativadas.",
         "traits": "Humanoide. Cultista."
     },
     {
         "code": "04189",
         "name": "Janela para Outro Tempo",
-        "text": "Perigo.\n<b>Revelação</b> – Você deve (escolha um):\n[action] Escolher um local <i>Remoto</i> e embaralhá-lo de volta no baralho de exploração (o local dos <i>Dias Atuais</i> embaixo dele toma seu lugar).\n[action] Colocar 1 perdição na agenda atual (este efeito pode fazer com que a agenda atual avance).",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Escolher um local [[Remoto]] e embaralhá-lo de volta no baralho de exploração (o local dos [[Dias Atuais]] embaixo dele toma seu lugar).\n- Colocar 1 perdição na agenda atual (este efeito pode fazer com que a agenda atual avance).",
         "traits": "Sortilégio."
     },
     {
         "code": "04190",
-        "flavor": "À medida os fios são puxados, a trama se desenrola.",
+        "flavor": "À medida que os fios são puxados, a trama se desenrola.",
         "name": "Desestabilização da Linha do Tempo",
-        "text": "<b>Revelação</b> - Teste [willpower] (1). Esse teste recebe +1 de dificuldade para cada local <b>Remoto</b> em jogo. Se você falhar, sofra 1 de dano e 1 de horror, e embaralhe Desestabilização da Linha do Tempo no baralho de exploração.",
+        "text": "<b>Revelação</b> - Teste [willpower] (1). Esse teste recebe +1 de dificuldade para cada local [[Remoto]] em jogo. Se você falhar, sofra 1 de dano e 1 de horror, e embaralhe Desestabilização da Linha do Tempo no baralho de exploração.",
         "traits": "Sortilégio."
     },
     {

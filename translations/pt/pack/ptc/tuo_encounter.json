@@ -2,24 +2,24 @@
     {
         "code": "03159",
         "name": "O Juramento Indizível",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1. Se você falhar, escolha aleatoriamente um inimigo entre os inimigos <b>Monstros</b> previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele.\n[cultist]: -X. X é a quantidade de horror sobre você.\n[tablet]: -X. X é o valor base de véu do seu local.\n[elder_thing]: 0. Escolha aleatoriamente um inimigo entre os inimigos <b>Monstros</b> previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele ou, em vez disso, este teste falha automaticamente.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: Revele outra ficha. Se você falhar, escolha aleatoriamente um inimigo entre os inimigos <b>Monstros</b> previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele. (Limite de uma vez por teste.)\n[cultist]: -X. X é a quantidade de horror sobre você. Se você falhar, sofra 1 de horror.\n[tablet]: -X. X é o valor base de véu do seu local. Se você falhar, sofra 1 de horror.\n[elder_thing]: 0. Escolha aleatoriamente um inimigo entre os inimigos <b>Monstros</b> previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele ou, em vez disso, este teste falha automaticamente."
+        "text": "Fácil / Médio\n[skull]: -1. Se você falhar, escolha aleatoriamente um inimigo entre os inimigos [[Monstros]] previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele.\n[cultist]: -X. X é a quantidade de horror sobre você.\n[tablet]: -X. X é o valor base de véu do seu local.\n[elder_thing]: 0. Escolha aleatoriamente um inimigo entre os inimigos [[Monstros]] previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele ou, em vez disso, este teste falha automaticamente.",
+        "back_text": "Difícil / Experiente\n[skull]: Revele outra ficha. Se você falhar, escolha aleatoriamente um inimigo entre os inimigos [[Monstros]] previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele. (Limite de uma vez por teste.)\n[cultist]: -X. X é a quantidade de horror sobre você. Se você falhar, sofra 1 de horror.\n[tablet]: -X. X é o valor base de véu do seu local. Se você falhar, sofra 1 de horror.\n[elder_thing]: 0. Escolha aleatoriamente um inimigo entre os inimigos [[Monstros]] previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele ou, em vez disso, este teste falha automaticamente."
     },
     {
         "code": "03160",
-        "flavor": "The patient wing of the asylum is far quieter and lonelier than you had expected. The hall reeks of chemicals and body odor. As soon as you are escorted inside, the doors behind you are closed and locked tight.",
-        "name": "Locked Inside",
-        "back_name": "The Patients",
-        "back_flavor": "Speaking with the patients is proving more difficult than you had assumed. They eye you cautiously and refuse to answer any of your questions, backing away or fleeing if confronted. Either they're not used to guests, or something about you is causing them a considerable amount of distress. Some act like animals back into a corner, and you think at any moment they might strike.",
-        "back_text": "Shuffle the encounter discard pile and each of the set-aside [[Possessed]] enemies into the encounter deck.\nThe lead investigator must randomly choose an enemy from among the set-aside [[Monster]] enemies and place it beneath the act deck without looking at it."
+        "flavor": "A ala de pacientes do asilo está muito mais silenciosa e solitária do que vocês esperavam. O corredor fede a material químico e odores corporais. Assim que vocês são escoltados para dentro, as portas se fecham e vocês ficam trancados no lugar.",
+        "name": "Trancados no Sanatório",
+        "back_name": "Os Pacientes",
+        "back_flavor": "Conversar com os pacientes se mostra mais difícil do que vocês imaginaram. Eles olham para vocês com cautela e se recusam a responder suas perguntas, se afastando ou fugindo quando confrontados. Ou eles não estão acostumados com convidados, ou algo em vocês está causando bastante estresse neles. Quanto mais vocês permanecem nesse lugar, mais percebem mudanças no comportamento deles. Um lampejo amarelo nos olhos de um deles chama sua atenção. Estariam os pacientes sendo controlados...?",
+        "back_text": "Embaralhe no baralho de encontros a pilha de descarte de encontros e cada inimigo [[Possuído]] que foi previamente separado.\nO investigador líder deve escolher aleatoriamente um inimigo entre os inimigos [[Monstros]] que foram previamente separados e colocá-lo embaixo do baralho de atos, sem olhar para ele."
     },
     {
         "code": "03161",
-        "flavor": "The longer you spend in this hellish place, the more you want to leave. Already it has felt like days. You fear that if you are stuck here much longer, you will become like the patients: a husk of your former self, unruly, and dangerous.",
-        "name": "Torturous Descent",
-        "back_name": "The Yellow Sign",
-        "back_flavor": "In the back of your mind, a force beckons. \"Have you seen it?\" It calls to you. Glimpsing something in your peripheral vision, you turn, and find a familiar symbol peering back at you wherever you look. It is etched upon the doors. Drawn on the walls. Painted on the patients' canvases. You cannot escape it.",
-        "back_text": "The lead investigator must randomly choose an enemy from among the set-aside [[Monster]] enemies and shuffle it into the encounter deck without looking at it.\nCheck Campaign Log. If Constance Dumaine is not listed under \"VIPs Slain,\" search the collection for Constance Dumaine <i>(A Little Too Sociable)</i> and spawn her in the Garden."
+        "flavor": "Quanto mais tempo vocês ficam nesse lugar infernal, mais querem ir embora. Parece até que já estão aí há dias. Vocês temem que se ficarem mais tempo no asilo, ficarão como os pacientes: cascas de seus antigos eus, perigosos e desregrados.",
+        "name": "Descida Tortuosa",
+        "back_name": "O Símbolo Amarelo",
+        "back_flavor": "No fundo da mente de vocês, uma força se faz presente. \"Vocês viram aquilo?\" Ela clama por vocês. Notando algo com a visão periférica, vocês se viram e encontram um símbolo familiar os encarando de volta para onde quer que vocês olhem. Está entalhado nas portas. Desenhado nas paredes. Pintado nos lençóis dos pacientes. Vocês não conseguem escapar.",
+        "back_text": "O investigador líder deve escolher aleatoriamente um inimigo entre os inimigos [[Monstros]] que foram previamente separados e embaralhá-lo no baralho de encontros, sem olhar para ele.\nVerifique o Registro da Campanha. Se Constance Dumaine não estiver listada na seção \"VIPs Mortos,\" procure Constance Dumaine <i>(Um Pouquinho Sociável Demais)</i> na coleção e faça-a surgir no Jardim."
     },
     {
         "code": "03162",
@@ -27,112 +27,104 @@
         "name": "Os Domínios Dele",
         "text": "<b>Forçado</b> - Quando você for colocar um inimigo embaixo do baralho de atos: Em vez disso, embaralhe esse inimigo no baralho de encontros.",
         "back_name": "Máscaras, Máscaras, Máscaras",
-        "back_flavor": "As paredes se fecham sobre vocês. A visão fica borrada. Há gritos em seus ouvidos. Vocês são agarrados e não conseguem revidar. Vocês clamam por ajuda, mas ninguém vem ajudá-los.\nProcuram uma forma de escapar, mas, em vez de uma saída, descobrem a máscara pálida do Estranho os encarando de volta. Dobrando cada esquina, atrás de cada porta, encarando através de toda janela. Aquela máscara... Aquela máscara maldita...\nOu... talvez sejam vocês que estão usando a máscara...?",
+        "back_flavor": "As paredes se fecham sobre vocês. A visão fica borrada. Há gritos em seus ouvidos. Vocês são agarrados e não conseguem revidar. Vocês clamam por ajuda, mas ninguém vem ajudá-los.\nProcuram uma forma de escapar, mas, em vez de uma saída, descobrem a máscara pálida do Estranho os encarando de volta. Dobrando cada esquina, atrás de cada porta, encarando através de toda janela. Aquela máscara... Aquela máscara maldita...\n\n\nOu... talvez sejam vocês que estão usando a máscara...?",
         "back_text": "Cada investigador que não renunciou é derrotado. <i>(Se algum investigador renunciou, os investigadores que renunciaram podem avançar imediatamente para o ato 4b.)</i>"
     },
     {
         "code": "03163",
-        "flavor": "Aside from the few patients giving you a wide berth, there aren’t any orderlies or doctors around to speak with. Looks like you’ll have to find Mr. Chesterfield on your own.",
-        "name": "Arkham Asylum",
-        "back_name": "Key to the Basement",
-        "back_flavor": "Turning a corner, you nearly bump into a nurse with light brown hair and sharp features. You tell her about the violent patients and the strange things you've seen, but she doesn't listen. When you inquire about Daniel, she informs you that he is a patient of Dr. Mintz and that he resides in the secured basement level. Unfortunately, she refuses to let you into that area of the asylum.",
-        "back_text": "The investigators must decide (choose one):\n- Any investigator tests [combat] (4) to intimidate her into giving you the keys. If successful, advance to act 2a. If failed, you must choose an option you have yet to choose.\n- Any investigator tests [agility] (4) to steal the keys from her. If successful, advance to act 2a. If failed, you must choose an option you have yet to choose.\n- Any investigator tests [intellect] (4) to persuade her to give you the keys. If successful, advance to act 2a. If failed, you must choose an option you have yet to choose.\n- You knock her over and grab the keys. Remember that \"you took the keys by force.\" Advance to act 2a."
+        "flavor": "Além dos pacientes, que ficam longe de vocês, não há nenhum enfermeiro ou médico por perto com quem possam falar. Parece que vocês precisarão encontrar o Sr. Chesterfield sozinhos.",
+        "name": "Asilo Arkham",
+        "back_name": "Chave do Porão",
+        "back_flavor": "Dobrando um corredor, vocês quase esbarram em uma enfermeira com cabelos castanhos e feições marcantes. Vocês contam a ela sobre os pacientes violentos e as coisas estranhas que viram, mas ela não parece ouvir. Quando vocês perguntam sobre Daniel, ela informa que ele é um paciente do Dr. Mintz e que ele reside no nível de segurança, no subsolo. Infelizmente, ela se recusa a permitir que vocês visitem essa área do asilo.",
+        "back_text": "Os investigadores decidem (escolha um):\n- Um investigador testa [combat] (4) para intimidá-la e fazer com que ela entregue a chave. Se ele tiver sucesso, avance para o ato 2a. Se ele falhar, vocês devem escolher uma opção que ainda não foi escolhida.\n- Um investigador testa [agility] (4) para roubar as chaves dela. Se ele tiver sucesso, avance para o ato 2a. Se ele falhar, vocês devem escolher uma opção que ainda não foi escolhida.\n- Um investigador testa [intellect] (4) para persuadi-la a entregar as chaves. Se ele tiver sucesso, avance para o ato 2a. Se ele falhar, vocês devem escolher uma opção que ainda não foi escolhida.\n- Vocês a derrubam e pegam a chave. Lembrem-se de que \"vocês roubaram a chave à força.\" Avance para o ato 2a."
     },
     {
         "code": "03164",
         "flavor": "Daniel está em algum lugar do porão de segurança, onde os pacientes mais perigosos são mantidos. Agora que vocês têm a chave, podem explorar essa área do asilo.",
-        "name": "“Os Verdadeiros Vilões”",
-        "text": "Ignore o texto do lado não revelado de locais <b>Asilo Arkham</b>.\n<b>Objetivo</b> - Encontre o local Cela de Paciente com Daniel Chesterfield. <i>(Você será instruído sobre quando avançar.)</i>",
+        "name": "\"Os Verdadeiros Vilões\" (v. I)",
+        "text": "Ignore o texto do lado não revelado de locais [[Asilo Arkham]].\n<b>Objetivo</b> - Encontre o local Cela de Paciente com Daniel Chesterfield. <i>(Você será instruído sobre quando avançar.)</i>",
         "back_name": "Três Patinhos Foram Passear",
-        "back_flavor": "Quando vocês entram na cela, encontram Daniel agachado em um canto do recinto, chorando e se mexendo para frente e para trás no chão. “Máscara não, máscara não...”, ele repete diversas vezes. Vocês o ajudam a se levantar e tentam consolá-lo, dizendo que ele não é louco — que eventos estranhos têm ocorrido na cidade desde que o Rei de Amarelo retornou para Arkham. “É o Nigel!” exclama ele, segurando um de vocês com força. “Nigel nos obrigou a falar o nome dele... Ele nos fez proferir o Juramento e agora Ele vive dentro de nós, controlando, vocês não entendem?” balbucia ele. “Proferimos o nome Ele e o preço foi pago! Hastur! Hastur! Ó, Rei!”\n\n Vocês acreditam que podem entender mais sobre a situação se conseguirem acalmá-lo, mas vão ter que tirá-lo do asilo para fazer isso.",
-        "back_text": "Escolha um investigador na Cela de Paciente <i>(Cela de Daniel)</i>. Coloque sobre o controle desse investigador a carta Daniel Chesterfield que foi previamente separada (com lado de ativo para cima).\nEmbaralhe a pilha de descarte de encontros e cada inimigo que está embaixo do baralho de atos no baralho de encontros.",
-        "subname": "(v. I)"
+        "back_flavor": "Quando vocês entram na cela, encontram Daniel agachado em um canto do recinto, chorando e se mexendo para frente e para trás no chão. \"Máscara não, máscara não...\", ele repete diversas vezes. Vocês o ajudam a se levantar e tentam consolá-lo, dizendo que ele não é louco - que eventos estranhos têm ocorrido na cidade desde que <i>O Rei de Amarelo</i> retornou para Arkham. \"É o Nigel!\" exclama ele, segurando um de vocês com força. \"Nigel nos obrigou a falar o nome dele... Ele nos fez proferir o Juramento e agora Ele vive dentro de nós, nos controlando, vocês não entendem?\" balbucia ele. \"Proferimos o nome Dele e o preço foi pago! Hastur! Hastur! Ó, Rei!\"\nVocês acreditam que podem entender mais sobre a situação se conseguirem acalmá-lo, mas vão ter que tirá-lo do asilo para fazer isso.",
+        "back_text": "Escolha um investigador na Cela de Paciente <i>(Cela de Daniel)</i>. Coloque sob o controle desse investigador a carta Daniel Chesterfield que foi previamente separada (com lado de ativo para cima).\nEmbaralhe a pilha de descarte de encontros e cada inimigo que está embaixo do baralho de atos no baralho de encontros."
     },
     {
         "code": "03165",
         "flavor": "Daniel está em algum lugar do porão de segurança, onde os pacientes mais perigosos são mantidos. Agora que vocês têm a chave, podem explorar essa área do asilo.",
-        "name": "“Os Verdadeiros Vilões”",
-        "text": "Ignore o texto do lado não revelado de locais <b>Asilo Arkham</b>.\n<b>Objetivo</b> - Encontre o local Cela de Paciente com Daniel Chesterfield. <i>(Você será instruído sobre quando avançar.)</i>",
+        "name": "\"Os Verdadeiros Vilões\" (v. II)",
+        "text": "Ignore o texto do lado não revelado de locais [[Asilo Arkham]].\n<b>Objetivo</b> - Encontre o local Cela de Paciente com Daniel Chesterfield. <i>(Você será instruído sobre quando avançar.)</i>",
         "back_name": "O Alerta de Daniel",
-        "back_flavor": "Quando vocês entram na cela, encontram Daniel agachado em um canto do recinto, chorando e se mexendo para frente e para trás no chão. \"Máscara não, máscara não...\", ele repete diversas vezes. Vocês o ajudam a se levantar e perguntam o que ele lembra sobre O Rei de Amarelo, mas Daniel os interrompe. \"Não falem o nome dele!\", exclama Daniel freneticamente, seus olhos arregalados com um brilho amarelo. \"Nigel nos obrigou a falar o nome dele... Ele nos fez proferir o juramento e agora Ele vive dentro de nós, nos controlando, vocês não entendem?\" balbucia ele.\nO homem se aproxima com uma expressão enlouquecida, e vocês dão um passo cauteloso para trás. \"Proferimos o nome Dele e o preço foi pago! Hastur! Hastur! Ó, Rei! —\" Então, ele subitamente se transforma bem diante de seus olhos. Os ossos dele se distorcem e quebram. O corpo inteiro se modifica de forma grotesca. O símbolo entalhado na testa de Daniel queima, incandescente, e um brilho amarelado emana de seu corpo. Ele se lança para atacá-los.",
-        "back_text": "Faça surgir na Cela de Paciente (Cela de Daniel) a carta Daniel Chesterfield (com lado inimigo para cima) que foi previamente separada.",
-        "subname": "(v. II)"
+        "back_flavor": "Quando vocês entram na cela, encontram Daniel agachado em um canto do recinto, chorando e se mexendo para frente e para trás no chão. \"Máscara não, máscara não...\", ele repete diversas vezes. Vocês o ajudam a se levantar e perguntam o que ele se lembra sobre <i>O Rei de Amarelo</i>, mas Daniel os interrompe. \"Não falem o nome dele!\", exclama Daniel freneticamente, seus olhos arregalados com um brilho amarelo. \"Nigel nos obrigou a falar o nome dele... Ele nos fez proferir o Juramento e agora Ele vive dentro de nós, nos controlando, vocês não entendem?\" balbucia ele.\nO homem se aproxima com uma expressão enlouquecida, e vocês dão um passo cauteloso para trás. \"Proferimos o nome Dele e o preço foi pago! Hastur! Hastur! Ó, Rei! -\" Então, ele subitamente se transforma bem diante de seus olhos. Os ossos dele se distorcem e quebram. O corpo inteiro se modifica de forma grotesca. O símbolo entalhado na testa de Daniel queima, incandescente, e um brilho amarelado emana de seu corpo. Ele se lança para atacá-los.",
+        "back_text": "Faça surgir na Cela de Paciente <i>(Cela de Daniel)</i> a carta Daniel Chesterfield (com lado inimigo para cima) que foi previamente separada."
     },
     {
         "code": "03166",
-        "flavor": "With or without Daniel, you have to get out of this place as soon as you can.",
+        "flavor": "Com ou sem Daniel, vocês precisam sair desse lugar o mais rápido possível.",
         "name": "Planejando a Fuga",
-        "text": "Com ou sem Daniel, vocês precisam sair desse lugar o mais rápido possível.\nIgnore o texto do lado não revelado de locais <b>Asilo Arkham</b>.\n<b>Objective</b> - Se os investigadores tiverem realizado 4 dos seguintes itens, avance.\n- \"Conheceram a rota de patrulha dos guardas.\"\n- \"Iniciaram um incêndio na cozinha.\"\n- \"Incitaram uma briga entre os pacientes.\"\n- \"Libertaram um paciente perigoso.\"\n- \"Se lembraram do caminho para a saída.\"\n- \"Distraíram os guardas.\"",
+        "text": "Ignore o texto do lado não revelado de locais [[Asilo Arkham]].\n<b>Objetivo</b> - Se os investigadores tiverem realizado 4 dos seguintes itens, avance.\n- \"Conheceram a rota de patrulha dos guardas.\"\n- \"Iniciaram um incêndio na cozinha.\"\n- \"Incitaram uma briga entre os pacientes.\"\n- \"Libertaram um paciente perigoso.\"\n- \"Se lembraram do caminho para a saída.\"\n- \"Distraíram os guardas.\"",
         "back_name": "Uma Saída",
-        "back_flavor": "O grito de um enfermeiro ecoa pelo corredor. Alguns instantes depois, um alarme começa a ressoar pela instituição. Enfermeiros e guardas começam a correr pelo asilho, em uma tentativa desesperada de controlar a situação. Vocês se sentem atordoados, com a visão cheia de manchas, como se tivessem sido golpeados na cabeça. As paredes ficam borradas, se mexendo de forma estranha. Criaturas começam a emergir de cantos e rachaduras que não existiam momentos antes.",
-        "back_text": "Embaralhe a pilha de descarte de encontros e cada inimigo que está embaixo do baralho de atos no baralho de encontros.\nSe pelos menos 3 inimigos <b>Monstros</b> foram embaralhados no baralho de encontros por este efeito, o investigador com a menor [willpower] descarta cartas do topo do baralho de encontros até descartar um inimigo <b>Monstro</b> e então compra esse inimigo."
+        "back_flavor": "O grito de um enfermeiro ecoa pelo corredor. Alguns instantes depois, um alarme começa a ressoar pela instituição. Enfermeiros e guardas começam a correr pelo asilo, em uma tentativa desesperada de controlar a situação. Vocês se sentem atordoados, com a visão cheia de manchas, como se tivessem sido golpeados na cabeça. As paredes ficam borradas, se mexendo de forma estranha. Criaturas começam a emergir de cantos e rachaduras que não existiam momentos antes.",
+        "back_text": "Embaralhe a pilha de descarte de encontros e cada inimigo que está embaixo do baralho de atos no baralho de encontros.\nSe pelo menos 3 inimigos [[Monstros]] foram embaralhados no baralho de encontros por este efeito, o investigador com a menor [willpower] descarta cartas do topo do baralho de encontros até descartar um inimigo [[Monstro]] e então compra esse inimigo."
     },
     {
         "code": "03167",
-        "flavor": "All hell has broken loose.",
+        "flavor": "Começou um pandemônio.",
         "name": "Sem Asilo",
-        "text": "Começou um pandemônio.\nIgnore o texto do lado não revelado de locais <b>Asilo Arkham</b>.\nO jardim ganha: \"[action] Se não houver inimigos preparados no Jardim: <b>Resign.</b> Finalmente, uma saída!\"\n<b>Objetivo</b> - Se cada investigador não derrotado tiver renunciado, avance.",
+        "text": "Ignore o texto do lado não revelado de locais [[Asilo Arkham]].\nO Jardim ganha: \"[action] Se não houver inimigos preparados no Jardim: <b>Renúncia.</b> Finalmente, uma saída!\"\n<b>Objetivo</b> - Se cada investigador não derrotado tiver renunciado, avance.",
         "back_name": "Fuga",
-        "back_text": "Se \"vocês roubaram a chave à força\", leia o seguinte:\n<i>Conforme vocês tentam fugir, são avistados pela enfermeira que atacaram mais cedo, à frente de um grupo de guardas. \"Ali estão eles! Rápido, atrás deles!\"</i>\n<b>(→R2)</b>\n<hr>\n<b>Caso contrário, leia o seguinte:</b>\n<i>Os guardas estão ocupados demais controlando a situação e contendo os pacientes do asilo para notar a fuga de vocês.</i>\n<b>(→R3)</b>"
+        "back_text": "<b>Se \"vocês roubaram a chave à força\", leia o seguinte:</b>\n<i>Conforme vocês tentam fugir, são avistados pela enfermeira que atacaram mais cedo, à frente de um grupo de guardas. \"Ali estão eles! Rápido, atrás deles!\"</i>\n<b>(→R2)</b>\n<hr><b>Caso contrário, leia o seguinte:</b>\n<i>Os guardas estão ocupados demais controlando a situação e contendo os pacientes do asilo para notar a fuga de vocês.</i>\n<b>(→R3)</b>"
     },
     {
         "code": "03168",
         "flavor": "Enquanto eles andavam pelos sinuosos corredores de pedra do sanatório, Carolyn começou a ficar preocupada. Parecia muito fácil se perder por lá.\n- Mallory O'Meara, Os Investigadores de Arkham Horror",
         "name": "Corredores do Asilo",
         "subname": "Ala de Pacientes Oeste",
-        "text": "[reaction] Após você derrotar um inimigo <b>Possuído</b> neste local: Compre 1 carta.",
+        "text": "[reaction] Após você derrotar um inimigo [[Possuído]] neste local: Compre 1 carta.",
         "traits": "Asilo Arkham.",
-        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O’Meara, Os Investigadores de Arkham Horror",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O'Meara, Os Investigadores de Arkham Horror"
     },
     {
         "code": "03169",
         "flavor": "Enquanto eles andavam pelos sinuosos corredores de pedra do sanatório, Carolyn começou a ficar preocupada. Parecia muito fácil se perder por lá.\n- Mallory O'Meara, Os Investigadores de Arkham Horror",
         "name": "Corredores do Asilo",
         "subname": "Ala de Pacientes Oeste",
-        "text": "Cada inimigo <b>Possuído</b> neste local recebe +1 de valor de horror.",
+        "text": "Cada inimigo [[Possuído]] neste local recebe +1 de valor de horror.",
         "traits": "Asilo Arkham.",
-        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O’Meara, Os Investigadores de Arkham Horror",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O'Meara, Os Investigadores de Arkham Horror"
     },
     {
         "code": "03170",
         "flavor": "Enquanto eles andavam pelos sinuosos corredores de pedra do sanatório, Carolyn começou a ficar preocupada. Parecia muito fácil se perder por lá.\n- Mallory O'Meara, Os Investigadores de Arkham Horror",
         "name": "Corredores do Asilo",
         "subname": "Ala de Pacientes Leste",
-        "text": "[action] Sofra 1 de horror: <b>Evada.</b> Evada automaticamente um inimigo <i>Possuído</i> neste local.",
+        "text": "[action] Sofra 1 de horror: <b>Evada.</b> Evada automaticamente um inimigo [[Possuído]] neste local.",
         "traits": "Asilo Arkham.",
-        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O’Meara, Os Investigadores de Arkham Horror",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O'Meara, Os Investigadores de Arkham Horror"
     },
     {
         "code": "03171",
-        "flavor": "Enquanto eles andavam pelos sinuosos corredores de pedra do sanatório, Carolyn começou a ficar preocupada. Parecia muito fácil se perder por lá.\n– Mallory O'Meara, Os Investigadores de Arkham Horror",
+        "flavor": "Enquanto eles andavam pelos sinuosos corredores de pedra do sanatório, Carolyn começou a ficar preocupada. Parecia muito fácil se perder por lá.\n- Mallory O'Meara, Os Investigadores de Arkham Horror",
         "name": "Corredores do Asilo",
         "subname": "Ala de Pacientes Leste",
-        "text": "<b>Forçado</b> – Após você terminar o seu turno neste local: Sofra 1 de horror e ganhe 2 recursos.",
+        "text": "<b>Forçado</b> - Após você terminar o seu turno neste local: Sofra 1 de horror e ganhe 2 recursos.",
         "traits": "Asilo Arkham.",
-        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n– Mallory O’Meara, Os Investigadores de Arkham Horror",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "A agradável atmosfera da área de recepção desapareceu assim que o Dr. Mintz fechou a grossa porta de ferro atrás deles. A temperatura caiu para um frio úmido, e um fedor horrível pairava no ar.\n- Mallory O'Meara, Os Investigadores de Arkham Horror"
     },
     {
         "code": "03172",
         "flavor": "Pratos sujos lotam a pia e cobrem a bancada. Uma gororoba não identificável ferve no fogão.",
         "name": "Cozinha",
-        "text": "[action] Se não houver pistas na Cozinha: Teste [willpower] (2). Se você tiver sucesso, lembre-se de que vocês “Iniciaram um incêndio na cozinha.”",
+        "text": "[action] Se não houver pistas na Cozinha: Teste [willpower] (2). Se você tiver sucesso, lembre-se de que vocês \"Iniciaram um incêndio na cozinha.\"",
         "traits": "Asilo Arkham.",
-        "back_flavor": "A porta estreia nos fundos do refeitório está trancada. O cheiro que vem de trás dela é horrível e repugnante.",
-        "back_text": "A porta que leva à Cozinha está trancada. Vocês não conseguem entrar na Cozinha.",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "A porta estreita nos fundos do refeitório está trancada. O cheiro que vem de trás dela é horrível e repugnante.",
+        "back_text": "A porta que leva à Cozinha está trancada. Vocês não conseguem entrar na Cozinha."
     },
     {
         "code": "03173",
         "flavor": "Fileiras de mesas estão cobertas por pratos sujos e comida velha. Do jeito que está, o lugar precisaria ser completamente \"refeito\".",
         "name": "Refeitório",
-        "text": "<b>Forçado</b> – Após você investigar com sucesso o Refeitório: Escolha e descarte 1 carta da sua mão.",
+        "text": "<b>Forçado</b> - Após você investigar com sucesso o Refeitório: Escolha e descarte 1 carta da sua mão.",
         "traits": "Asilo Arkham.",
-        "back_flavor": "Uma porta larga e aberta leva ao refeitório do asilo, onde os pacientes fazem suas refeições. Está mais silencioso do que vocês esperavam — vocês não ouvem cadeiras mexendo, pratos estalando ou pacientes conversando.",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "Uma porta larga e aberta leva ao refeitório do asilo, onde os pacientes fazem suas refeições. Está mais silencioso do que vocês esperavam - vocês não ouvem cadeiras mexendo, pratos estalando ou pacientes conversando."
     },
     {
         "code": "03174",
@@ -140,26 +132,23 @@
         "name": "Enfermaria",
         "text": "[action]: Cure 1 de dano e sofra 1 de horror direto, ou cure 1 de horror e sofra 1 de dano direto. (Limite de uma vez por rodada.)",
         "traits": "Asilo Arkham.",
-        "back_flavor": "A placa arranhada na porta de madeira diz: \"Enfermaria.\" Deve ser onde os médicos tratam seus pacientes.",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "A placa arranhada na porta de madeira diz: \"Enfermaria.\" Deve ser onde os médicos tratam seus pacientes."
     },
     {
         "code": "03175",
         "name": "Pátio",
         "text": "Enquanto você estiver investigando o Pátio, este local recebe +1 de véu para cada horror sobre você.\n[action] Se não houver pistas no Pátio, sofra 1 de dano: Lembre-se de que vocês \"Incitaram uma briga entre os pacientes.\"",
         "traits": "Asilo Arkham.",
-        "back_flavor": "O ar fresco e a ilusão de liberdade fazem do pátio do asilo um local de encontro comum para os pacientes. Através das janelas barradas, ramos de árvores mortas balançam ao vento. O céu cinza aprisiona o asilo em um limbo tedioso e perpétuo.",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "O ar fresco e a ilusão de liberdade fazem do pátio do asilo um local de encontro comum para os pacientes. Através das janelas barradas, ramos de árvores mortas balançam ao vento. O céu cinza aprisiona o asilo em um limbo tedioso e perpétuo."
     },
     {
         "code": "03176",
         "flavor": "Dois guardas em uniformes brancos estão ao portão do jardim, vigiando.",
         "name": "Jardim",
-        "text": "[action] Se não houver pistas no Jardim: Teste [agility] (2).\nSe você tiver sucesso, lembre-se de que vocês \"distraíram os guardas.\"",
+        "text": "[action] Se não houver pistas no Jardim: Teste [agility] (2). Se você tiver sucesso, lembre-se de que vocês \"distraíram os guardas.\"",
         "traits": "Asilo Arkham.",
         "back_flavor": "Uma estátua solitária se ergue de guarda sobre o jardim. O vento frio faz com que as folhas mortas rolem gentilmente pela trilha do lugar.",
-        "back_text": "O portão que leva para o Jardim está trancado. Vocês não conseguem entrar no Jardim.",
-        "back_traits": "Asilo Arkham."
+        "back_text": "O portão que leva para o Jardim está trancado. Vocês não conseguem entrar no Jardim."
     },
     {
         "code": "03177",
@@ -167,16 +156,16 @@
         "name": "Corredores do Porão",
         "text": "<b>Forçado</b> - Após Corredores do Porão ser revelado: Coloque em jogo os 4 locais Cela de Paciente que foram previamente separados.",
         "traits": "Asilo Arkham.",
-        "back_flavor": "Ar úmido soprava por alguns dos corredores escuros. Carolyn perguntou, \"Algumas destas passagens levam ao subsolo?\" A enfermeira Heather assentiu. \"É um prédio bem antigo, Doutora.\"\n- Mallory O’Meara, Os Investigadores de Arkham Horror",
-        "back_text": "A porta que leva aos Corredores do Porão está trancada. Vocês não conseguem entrar nos Corredores do Porão.",
-        "back_traits": "Asilo Arkham."
+        "back_flavor": "Ar úmido soprava por alguns dos corredores escuros. Carolyn perguntou, \"Algumas destas passagens levam ao subsolo?\" A enfermeira Heather assentiu. \"É um prédio bem antigo, Doutora.\"\n- Mallory O'Meara, Os Investigadores de Arkham Horror",
+        "back_text": "A porta que leva aos Corredores do Porão está trancada. Vocês não conseguem entrar nos Corredores do Porão."
     },
     {
         "code": "03178",
         "flavor": "A cela sem janelas de Daniel é desesperadamente úmida e sombria. As paredes estão cobertas por rabiscos erráticos, que, após uma inspeção mais aprofundada, parecem ser passagens de <i>O Rei de Amarelo</i>.",
         "name": "Cela de Paciente",
         "subname": "Cela de Daniel",
-        "text": "<b>Forçado</b> – Após a Cela de Paciente ser revelada: Avance para o ato 2b.",
+        "text": "<b>Forçado</b> - Após a Cela de Paciente ser revelada: Avance para o ato 2b.",
+        "traits": "",
         "back_flavor": "A pesada porta de metal está bem fechada e trancada pelo lado de fora. A pequena portinhola que lhes permitiria dar uma olhada dentro da cela está emperrada.",
         "back_text": "Como um custo adicional para entrar na Cela de Paciente, você deve gastar 1 pista."
     },
@@ -185,6 +174,7 @@
         "name": "Cela de Paciente",
         "subname": "Cela Ocupada",
         "text": "[action]: Teste [combat] (2) para livrar o paciente de suas amarras. Se você tiver sucesso, ele uiva como um lobo e sai destruindo tudo pelo porão; lembre-se de que vocês \"Libertaram um paciente perigoso.\"",
+        "traits": "",
         "back_flavor": "A pesada porta de metal está bem fechada e trancada pelo lado de fora. A pequena portinhola que lhes permitiria dar uma olhada dentro da cela está emperrada.",
         "back_text": "Como um custo adicional para entrar na Cela de Paciente, você deve gastar 1 pista."
     },
@@ -194,6 +184,7 @@
         "name": "Cela de Paciente",
         "subname": "Cela Melancólica",
         "text": "[action]: Teste [intellect] (2) para falar com a paciente desta cela. Se você tiver sucesso, você consegue interpretar os delírios dela, lembre-se de que vocês \"Conheceram a rota de patrulha dos guardas.\"",
+        "traits": "",
         "back_flavor": "A pesada porta de metal está bem fechada e trancada pelo lado de fora. A pequena portinhola que lhes permitiria dar uma olhada dentro da cela está emperrada.",
         "back_text": "Como um custo adicional para entrar na Cela de Paciente, você deve gastar 1 pista."
     },
@@ -202,7 +193,8 @@
         "name": "Cela de Paciente",
         "subname": "Cela Familiar",
         "text": "[action]: Teste [willpower] (X), onde X é a quantidade de horror sobre você. Se você tiver sucesso, você reconhece a sala. Lembre-se de que vocês \"Se lembraram do caminho para a saída.\"",
-        "back_flavor": "A pesada porta de metal está bem fechada e trancada pelo lado de fora. A pequena portinha que lhes permitiria dar uma olhada dentro da cela está emperrada.",
+        "traits": "",
+        "back_flavor": "A pesada porta de metal está bem fechada e trancada pelo lado de fora. A pequena portinhola que lhes permitiria dar uma olhada dentro da cela está emperrada.",
         "back_text": "Como um custo adicional para entrar na Cela de Paciente, você deve gastar 1 pista."
     },
     {
@@ -211,13 +203,13 @@
         "subname": "Ele Não Está Muito Bem",
         "text": "[fast] Esgote Daniel Chesterfield: Dê o controle dele a outro investigador em seu local.\n<b>Forçado</b> - Quando você sofrer horror, se pelo menos 1 desse horror não for atribuído a Daniel Chesterfield: Sofra 1 de dano.\n<b>Forçado</b> - Se Daniel Chesterfield sair de jogo: Remova Daniel Chesterfield do jogo.",
         "traits": "Aliado. Possuído.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "03182b",
         "name": "Daniel Chesterfield",
-        "subname": "… Ou Pelo Menos o Que Restou Dele",
-        "text": "<b>Presa</b> – Maior [combat].\n[action] Se você controlar o Broche de Ônix Negra: <b>Negociata.</b> Você mostra o broche a Daniel, e ele cambaleia para trás, caindo ao chão inerte. Adicione-o ao painel de vitórias.",
+        "subname": "... Ou Pelo Menos o Que Restou Dele",
+        "text": "<b>Presa</b> - Maior [combat].\n[action] Se você controlar o Broche de Ônix Negra: <b>Negociata.</b> Você mostra o broche a Daniel, e ele cambaleia para trás, caindo ao chão inerte. Adicione-o ao painel de vitórias.",
         "traits": "Humanoide. Possuído. Elite."
     },
     {
@@ -230,34 +222,34 @@
         "code": "03184",
         "flavor": "Ninguém está a salvo do Rei e de Sua dádiva indizível.",
         "name": "Paciente Assombrado",
-        "text": "<b>Surgir</b> – Corredores do Asilo mais próximo.\n<b>Presa</b> – Maior sanidade restante.\n<b>Forçado</b> – Quando você atacar Paciente Assombrado: Sofra 1 de horror.",
+        "text": "<b>Surgir</b> - Corredores do Asilo mais próximo.\n<b>Presa</b> - Maior sanidade restante.\n<b>Forçado</b> - Quando você atacar Paciente Assombrado: Sofra 1 de horror.",
         "traits": "Humanoide. Possuído."
     },
     {
         "code": "03185",
-        "flavor": "“O que você está fazendo? I não sou louco!”",
+        "flavor": "\"O que você está fazendo? Eu não sou louco!\"",
         "name": "Camisa de Força",
-        "text": "<b>Revelação</b> – Se não houver nenhuma cópia de Camisa de Força em sua área de ameaças, coloque Camisa de Força em sua área de ameaças como um ativo que ocupa o espaço do corpo e 2 espaços de mão. Devolva cada ativo nesses espaços para a sua mão. Esta carta não pode sair de jogo, exceto pela habilidade abaixo.\n[action][action]: Descarte Camisa de Força.",
-        "traits": "Item. Vestuário."
+        "text": "<b>Revelação</b> - Se não houver nenhuma cópia de Camisa de Força em sua área de ameaças, coloque Camisa de Força em sua área de ameaças como um ativo que ocupa o espaço do corpo e 2 espaços de mão. Devolva cada ativo nesses espaços para a sua mão. Esta carta não pode sair de jogo, exceto pela habilidade abaixo.\n[action][action]: Descarte Camisa de Força.",
+        "traits": "Item. Roupa."
     },
     {
         "code": "03186",
         "name": "Dádiva da Loucura",
-        "subname": "(Pena)",
-        "text": "Perigo. Velado.\n<b>Revelação</b> – Secretamente coloque Dádiva da Loucura (Pena) na sua mão.\nVocê não pode atacar inimigos <i>Possuídos</i>.\n[action]: Escolha aleatoriamente 1 inimigo entre os inimigos <i>Monstros</i> que foram previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele. Descarte Dádiva da Loucura (Pena) da sua mão.",
+        "subname": "Pena",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente coloque Dádiva da Loucura (Pena) na sua mão.\nVocê não pode atacar inimigos [[Possuídos]].\n[action]: Escolha aleatoriamente 1 inimigo entre os inimigos [[Monstros]] que foram previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele. Descarte Dádiva da Loucura (Pena) da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "03187",
         "name": "Dádiva da Loucura",
         "subname": "Miséria",
-        "text": "Perigo. Velado.\n<b>Revelação</b> – Secretamente coloque Dádiva da Loucura (Miséria) na sua mão.\nVocê não pode ativar habilidades [action] em locais.\n[action]: Escolha aleatoriamente 1 inimigo entre os inimigos <i>Monstros</i> que foram previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele. Descarte Dádiva da Loucura (Miséria) da sua mão.",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente coloque Dádiva da Loucura (Miséria) na sua mão.\nVocê não pode ativar habilidades [action] em locais.\n[action]: Escolha aleatoriamente 1 inimigo entre os inimigos [[Monstros]] que foram previamente separados e coloque-o embaixo do baralho de atos sem olhar para ele. Descarte Dádiva da Loucura (Miséria) da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "03188",
         "name": "Paredes Sufocantes",
-        "text": "<b>Revelação</b> - Teste [willpower] (X), onde X é o valor de véu de seu local. Se você falhar, você deve sofrer 1 de horror para cada ponto que você falhar, ou escolher aleatoriamente 1 inimigo entre os inimigos <i>Monstros</i> previamente separados e colocá-lo embaixo do baralho de atos sem olhar para ele.",
+        "text": "<b>Revelação</b> - Teste [willpower] (X), onde X é o valor de véu de seu local. Se você falhar, você deve sofrer 1 de horror para cada ponto que você falhar, ou escolher aleatoriamente 1 inimigo entre os inimigos [[Monstros]] previamente separados e colocá-lo embaixo do baralho de atos sem olhar para ele.",
         "traits": "Terror."
     }
 ]

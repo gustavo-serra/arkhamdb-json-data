@@ -2,43 +2,43 @@
     {
         "code": "03200",
         "name": "Um Fantasma da Verdade",
-        "text": "FÁCIL / MÉDIO\n[skull]: -X. X é a quantidade de perdições em jogo (máx. de 5).\n[cultist]: -2. Se você falhar, mova cada <b>Byakhee</b> não engajado em jogo uma vez em direção ao investigador mais próximo.\n[tablet]: -3. Cancele os efeitos e ícones de cada carta de perícia comprometida nesse teste.\n[elder_thing]: -2. Se você falhar, perca 1 recurso para cada ponto que você falhar.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é a quantidade de perdições em jogo.\n[cultist]: -2. Mova cada <b>Byakhee</b> não engajado em jogo uma vez em direção ao investigador mais próximo.\n[tablet]: -4. Cancele os efeitos e ícones de cada carta de perícia comprometida nesse teste.\n[elder_thing]: -3. Se você falhar, perca 1 recurso para cada ponto que você falhar."
+        "text": "Fácil / Médio\n[skull]: -X. X é a quantidade de perdições em jogo (máx. de 5).\n[cultist]: -2. Se você falhar, mova cada [[Byakhee]] não engajado em jogo uma vez em direção ao investigador mais próximo.\n[tablet]: -3. Cancele os efeitos e ícones de cada carta de perícia comprometida nesse teste.\n[elder_thing]: -2. Se você falhar, perca 1 recurso para cada ponto que você falhar.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é a quantidade de perdições em jogo.\n[cultist]: -2. Mova cada [[Byakhee]] não engajado em jogo uma vez em direção ao investigador mais próximo.\n[tablet]: -4. Cancele os efeitos e ícones de cada carta de perícia comprometida nesse teste.\n[elder_thing]: -3. Se você falhar, perca 1 recurso para cada ponto que você falhar."
     },
     {
         "code": "03201",
-        "flavor": "As you step off the train in Gare d’Orsay, the sun sinks below the Paris skyline. You cannot waste any time. If Nigel Engram is somewhere in Paris, you have to find him and wring the answers from him one way or another.",
-        "name": "The First Night",
-        "text": "While you have more <b>Conviction</b> than <b>Doubt</b>, this agenda gains:\n\"When checking the doom threshold, doom on cards other than this agenda subtract from the total doom in play instead of adding to it.\"",
-        "back_name": "Daybreak",
-        "back_flavor": "Birds start to chirp eagerly. An orange tint slowly spreads across the sky as the creatures of the night shrink back into the darkness. You spend most of the day resting, and the daylight passes quickly with very little to show for it. Before you are able to fully recover from the previous night's events, it is evening once more",
-        "back_text": "Each investigator disengages from each enemy engaged with him or her and may move to a connecting location. Move The Organist 1 location away from the nearest investigator (to a location with no investigators, if possible)."
+        "flavor": "Quando vocês saem do trem em Gare d'Orsay, o sol se põe no horizonte parisiense. Vocês não podem perder tempo. Se Nigel Engram estiver em algum lugar de Paris, vocês precisam encontrá-lo e conseguir algumas respostas, de uma forma ou de outra.",
+        "name": "A Primeira Noite",
+        "text": "Enquanto vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, esta agenda ganha:\n\"Ao verificar o limiar de perdição, as perdições sobre cartas que não sejam esta agenda subtraem do total de perdições em jogo em vez de somarem para o total.\"",
+        "back_name": "Raiar do Dia",
+        "back_flavor": "Pássaros começam a piar, afoitos. Uma tonalidade alaranjada lentamente se espalha pelo céu conforme as criaturas da noite retrocedem para as trevas. Vocês passam a maior parte do dia descansando, e a luz diurna esmorece rápido, com muito pouco a revelar. Antes que consigam se recuperar dos eventos da noite anterior, já é noite mais uma vez.",
+        "back_text": "Cada investigador desengaja de cada inimigo engajado com ele e pode se mover para um local conectado. Mova O Organista 1 local para longe do investigador mais próximo (para um local sem investigadores, se possível)."
     },
     {
         "code": "03202",
         "flavor": "A cidade se agita conforme as frias sombras abraçam as ruas. Há perigo ao seu redor. Perigos dos quais vocês não podem escapar. Perigos que os seguirão até os confins da Terra. Quando este pesadelo desperto vai chegar ao fim?",
         "name": "A Segunda Noite",
-        "text": "Enquanto vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, esta agenda ganha:\n<i>\"Ao verificar o limiar de perdição, as perdições sobre cartas que não sejam esta agenda subtraem do total de perdições em jogo em vez de somarem para o total.\"</i>",
+        "text": "Enquanto vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, esta agenda ganha:\n\"Ao verificar o limiar de perdição, as perdições sobre cartas que não sejam esta agenda subtraem do total de perdições em jogo em vez de somarem para o total.\"",
         "back_name": "Nasce um Sol Vermelho",
         "back_flavor": "Para o seu alívio, o sol mais uma vez começa a nascer, espiando logo além do horizonte oriental, lançando sombras longas através das ruas da cidade. Vocês estão completamente esgotados devido aos eventos da noite. Parece até que não dormem há semanas. E talvez não tenham dormido mesmo.",
-        "back_text": "Cada investigador desengaja de cada inimigo engajado com ele e pode se mover para um local conectado.\nMova O Organistá 1 local para longe do investigador mais próximo (para um local sem investigadores, se possível).\nVerifique o Registro da Campanha. Se Jordan Perry não estiver listado na seção \"VIPs Mortos,\" procure Jordan Perry (Uma Presença Imponente) na coleção e faça-o surgir em Montparnasse."
+        "back_text": "Cada investigador desengaja de cada inimigo engajado com ele e pode se mover para um local conectado. Mova O Organista 1 local para longe do investigador mais próximo (para um local sem investigadores, se possível).\nVerifique o Registro da Campanha. Se Jordan Perry não estiver listado na seção \"VIPs Mortos,\" procure Jordan Perry <i>(Uma Presença Imponente)</i> na coleção e faça-o surgir em Montparnasse."
     },
     {
         "code": "03203",
         "flavor": "Na sua terceira noite em Paris, uma determinação desesperada se apodera de vocês. Esse jogo de gato e rato não pode mais continuar. De uma forma ou de outra, tudo vai terminar nesta noite.",
         "name": "A Terceira Noite",
-        "text": "Enquanto vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, esta agenda ganha:\n“Ao verificar o limiar de perdição, as perdições sobre cartas que não sejam esta agenda subtraem do total de perdições em jogo em vez de somarem para o total.”",
+        "text": "Enquanto vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, esta agenda ganha:\n\"Ao verificar o limiar de perdição, as perdições sobre cartas que não sejam esta agenda subtraem do total de perdições em jogo em vez de somarem para o total.\"",
         "back_name": "Finalmente Amanhece",
         "back_flavor": "O sol se ergue e dispersa as trevas. Uma névoa cálida envolve a cidade, ocultando o céu.",
-        "back_text": "Verifique o Registro da Campanha.\n◇ Se vocês tiverem mais (ou a mesma quantidade de) <b>Dúvidas</b> do que <b>Convicções</b>, vá para <b>(→R3)</b>.\n◇ Se vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>: avance para o ato 2b."
+        "back_text": "Verifique o Registro da Campanha.\n- Se vocês tiverem mais (ou a mesma quantidade de) <b>Dúvidas</b> do que <b>Convicções</b>, vá para <b>(→R3)</b>.\n- Se vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>: avance para o ato 2b."
     },
     {
         "code": "03204",
-        "flavor": "You pass the Church of St. Barnabé as you exit the train station and cannot help but overhear the organ playing. Is there a sermon this late in the evening? You marvel at the wild and strange chords for a moment before continuing. Paris is a big city, and you have very few leads…",
+        "flavor": "Vocês passam pela Igreja de St. Barnabé quando saem da estação de trem e acabam entreouvindo um órgão sendo tocado. Estão ministrando um sermão tão tarde da noite? Vocês ficam maravilhados com os estranhos acordes por alguns instantes antes de continuar. Paris é uma cidade grande, e vocês têm poucas pistas...",
         "name": "A Conspiração Parisiense (v. I)",
-        "text": "<i>Vocês passam pela Igreja de St. Barnabé quando saem da estação de trem e acabam entrevistando um órgão sendo tocado. Estão ministrando um sermão tão tarde da noite? Vocês ficam maravilhados com os estranhos acordes por alguns instantes antes de continuar. Paris é uma cidade grande, e vocês têm poucas pistas...</i>\n\n<b>Objective</b> - Gaste o número necessário de pistas para avançar.\n\n<b>Objective</b> - No final da roda, se houver 3 ou mais perdições em jogo, avance.",
+        "text": "<b>Objetivo</b> - Gaste o número necessário de pistas para avançar.\n<b>Objetivo</b> - No final da rodada, se houver 3 ou mais perdições em jogo, avance.",
         "back_name": "St. Barnabé",
-        "back_text": "<b>Se você gastou pistas para avançar:</b>\n<i>Vocês quase esbarram em um homem alto, com casaco e chapéu tão escuros quanto é pálida sua pele. Vocês se lembram de vê-lo através da janela da Igreja de St. Barnabé. A música do órgão que ele toca continua a assombrá-los...</i>\nFaça surgir o inimigo O Organista, que foi previamente separado, no local do investigador líder, com o lado (<i>Envolto em Mistério</i>) virado para cima. Avance para o Ato 2a - Pursuing Shadows.\n<hr><b>Caso contrário:</b>\n<i>O órgão que vocês ouviram mais cedo continua a assombrá-los. Não importa onde estejam, os acordes torturantes não param de tocar em suas cabeças. Assustados, vocês perguntan a uma transeunte sobre a igreja. \"St. Barnabé?\" pergunta ela com um sotaque forte. \"Não existe esse lugar.\"</i>\nCada investigador sofre 2 de horror.\nFaça surgir o inimigo O Organista, que foi previamente separado, no local mais distante de todos os investigadores, com o lado (<i>Envolto em Mistério</i>) virado para cima. Avance para o Ato 2a - Perseguindo Sombras."
+        "back_text": "<b>Se você gastou pistas para avançar:</b>\n<blockquote><i>Vocês quase esbarram em um homem alto, com casaco e chapéu tão escuros quanto é pálida sua pele. Vocês se lembram de vê-lo através da janela da Igreja de St. Barnabé. A música do órgão que ele tocava continua a assombrá-los...</i></blockquote>\nFaça surgir o inimigo O Organista, que foi previamente separado, no local do investigador líder, com o lado <i>(Envolto em Mistério)</i> virado para cima. Avance para o Ato 2a - Perseguindo Sombras.\n<hr><b>Caso contrário:</b>\n<blockquote><i>O órgão que vocês ouviram mais cedo continua a assombrá-los. Não importa onde estejam, os acordes torturantes não param de tocar em suas cabeças. Assustados, vocês perguntam a uma transeunte sobre a igreja. \"St. Barnabé?\", pergunta ela com um sotaque forte. \"Não existe esse lugar.\"</i></blockquote>\nCada investigador sofre 2 de horror.\nFaça surgir o inimigo O Organista, que foi previamente separado, no local mais distante de todos os investigadores, com o lado <i>(Envolto em Mistério)</i> virado para cima. Avance para o Ato 2a - Perseguindo Sombras."
     },
     {
         "code": "03205",
@@ -46,32 +46,32 @@
         "name": "A Conspiração Parisiense (v. II)",
         "text": "<b>Objetivo</b> - Gaste o número necessário de pistas para avançar.\n<b>Objetivo</b> - No final da rodada, se houver 3 ou mais perdições em jogo, avance.",
         "back_name": "O Verdadeiro Mal",
-        "back_text": "<b>Se você gastou pistas para avançar:</b>\n\nO órgão que vocês ouviram mais cedo continua a assombrá-los. Não importa onde estejam, os acordes torturantes não param de tocar em suas cabeças. A sensação de estarem sendo observados perturba suas mentes.\n\nFaça surgir o inimigo O Organistá, que foi previamente separado, no local mais distante de todos os investigadores, com o lado (Sem Esperança, o Desafiei) virado para cima. Avance para o Ato 2a - Esprejitado por Sombras.\n\n<hr><b>Caso contrário:</b>\n\nVocês quase esbarram em um homem alto, com casaco e chapéu tão escuros quanto é pálida sua pele. Ele lhes dá um olhar de ódio, tão intenso e mortal quanto já viram. Vocês recuam à mera visão dele, e sombras se reúnem ao redor dos pés dele, conforme ele avança contra vocês.\n\nCada investigador sofre 2 de horror.\n\nFaça surgir o inimigo O Organista, que foi previamente separado, no local do investigador líder, com o lado (Sem Esperança, o Desafiei) virado para cima. Avance para o Ato 2a - Esprejitado por Sombras."
+        "back_text": "<b>Se você gastou pistas para avançar</b>:\n<blockquote><i>O órgão que vocês ouviram mais cedo continua a assombrá-los. Não importa onde estejam, os acordes torturantes não param de tocar em suas cabeças. A sensação de estarem sendo observados perturba suas mentes.</i></blockquote>\nFaça surgir o inimigo O Organista, que foi previamente separado, no local mais distante de todos os investigadores, com o lado <i>(Sem Esperança, o Desafiei)</i> virado para cima. Avance para o Ato 2a - Espreitado por Sombras.\n<hr><b>Caso contrário:</b>\n<blockquote><i>Vocês quase esbarram em um homem alto, com casaco e chapéu tão escuros quanto é pálida sua pele. Ele lhes dá um olhar de ódio, tão intenso e mortal quanto já viram. Vocês recuam à mera visão dele, e sombras se reúnem ao redor dos pés dele, conforme ele avança contra vocês.</i></blockquote>\nCada investigador sofre 2 de horror.\nFaça surgir o inimigo O Organista, que foi previamente separado, no local do investigador líder, com o lado <i>(Sem Esperança, o Desafiei)</i> virado para cima. Avance para o Ato 2a - Espreitado por Sombras."
     },
     {
         "code": "03206",
-        "flavor": "The chords that echo in your mind, the infernal man whose organ-playing intrigues and terrifies you… Perhaps there is a connection between this shadowy presence and <u>The King in Yellow</u>?",
+        "flavor": "Acordes ecoam em suas mentes, aquele homem infernal, cujo soar do órgão os intriga e os aterroriza... talvez haja uma conexão entre essa presença sombria e <i>O Rei de Amarelo</i>?",
         "name": "Perseguindo Sombras",
-        "text": "<i>Acordes ecoam em suas mentes, aquele homem infernal, cujo soar do órgão os intriga e os aterroriza... talvez haja uma conexão entre essa presença sombria e O Rei de Amarelo?</i>\n\n[reaction] Após ter tido sucesso atacando O Organistá: Um investigador em seu local pode colocar 1 das pistas dele sobre O Organistá. (Limite de grupo de 1 [per_investigator] vezes por rodada.)\n<b>Objetivo</b> - Se houver 3 [per_investigator] pistas sobre O Organistá, avance.",
+        "text": "[reaction] Após você ter sucesso atacando O Organista: Um investigador em seu local pode colocar 1 das pistas dele sobre O Organista. (Limite de grupo de 1 [per_investigator] vezes por rodada.)\n<b>Objetivo</b> - Se houver 3 [per_investigator] pistas sobre O Organista, avance.",
         "back_name": "Cordeiro Perdido",
-        "back_flavor": "You pursue your quarry through a narrow avenue, passing a set of heavy iron gates. You are in a dead end - a court with tall, old houses on either side. You close the gates behind you and turn back toward the shadowed figure just as day begins to break. Rays of light peek out over the skyline, and you lift your hand to block the gaze of the sun. Then, as though dispersed by the sunlight, the figure you had been chasing folds into the shadows and vanishes. You search the court for the mysterious figure, but there is no sign of him anywhere. Just as you are about to leave, you spot a plaque next to a red-brown door atop a steep, narrow staircase. It reads: \"N. Engram.\"",
-        "back_text": "Você perseguem sua presa através de uma avenida estreita, passando por um conjunto de pesados portões de ferro. Vocês estão em um beco sem saída — um pátio com casas velhas e altas em ambos os lados. Vocês fecham os portões atrás e se viram em direção à figura sombria logo quando o dia começa a raiar. Raios de luz aparecem no horizonte, e vocês erguem a mão para cobrir a vista do sol. Então, como se fosse dispersada pela luz solar, a figura que vocês vinham perseguindo se mistura às sombras e desaparece. Vocês vasculham o pátio em busca da figura misteriosa, mas não há mais sinal dela. Quando vocês estão para sair, notam uma placa ao lado de uma porta castanha no topo de uma escadaria estreita e íngreme. Ela diz: \"N. Engram.\"\n\nVerifique o Registro da Campanha.\n• Se vocês vislumbraram uma reunião secreta, vá para <b>(→R2)</b>.\n• Caso contrário, vá para <b>(→R1)</b>."
+        "back_flavor": "Vocês perseguem sua presa através de uma avenida estreita, passando por um conjunto de pesados portões de ferro. Vocês estão em um beco sem saída - um pátio com casas velhas e altas em ambos os lados. Vocês fecham os portões atrás e se viram em direção à figura sombria logo quando o dia começa a raiar. Raios de luz aparecem no horizonte, e vocês erguem a mão para cobrir a vista do sol. Então, como se fosse dispersada pela luz solar, a figura que vocês vinham perseguindo se mistura às sombras e desaparece. Vocês vasculham o pátio em busca da figura misteriosa, mas não há mais sinal dela. Quando vocês estão para sair, notam uma placa ao lado de uma porta castanha no topo de uma escadaria estreita e íngreme. Ela diz: \"N. Engram.\"",
+        "back_text": "Verifique o Registro da Campanha.\n- <i>Se vocês vislumbraram uma reunião secreta</i>, vá para <b>(→R2)</b>.\n- Caso contrário, vá para <b>(→R1)</b>."
     },
     {
         "code": "03207",
-        "flavor": "Eu sabia que sempre que o encontrava o deixava mais perto de cumprir o seu propósito e meu destino. E, ainda assim, eu tentava salvar a mim mesmo.\n- Robert W. Chambers, \"Na Corte do Dragão\", \"O Rei de Amarelo\"",
+        "flavor": "Eu sabia que sempre que o encontrava o deixava mais perto de cumprir o seu propósito e meu destino. E, ainda assim, eu tentava salvar a mim mesmo.\n- Robert W. Chambers, \"Na Corte do Dragão,\" <i>O Rei de Amarelo</i>",
         "name": "Espreitado por Sombras",
         "text": "[fast] Gastem 1 [per_investigator] pistas, em grupo: Coloque 1 perdição sobre a agenda atual ou automaticamente evada O Organista. (Limite de grupo de uma vez por rodada.)\n<b>Objetivo</b> - Sobreviva três noites. <i>(Não avance até ser instruído a fazer isso.)</i>",
         "back_name": "Cajado do Pastor",
-        "back_flavor": "Vocês se perdem pela cidade enquanto fogem por suas vidas. Seus pés se movem sozinhos. O bater de asas vigorosas e o grito das criaturas acima de vocês lhes impele adiante. Logo vocês se encontram correndo por uma avenida estreita, passando por um conjunto de pesados portões de ferro. Vocês estão em um beco sem saída — um pátio com casas velhas e altas em ambos os lados. Vocês se viram para a entrada e suspiram de alívio quando veem o sol se erguendo mais uma vez sobre o horizonte de Paris. Então, como se fosse dispersada pela luz solar, a figura que vinha perseguindo vocês se mistura às sombras e desaparece. Quando vocês estão para sair, notam uma placa ao lado de uma porta castanha no topo de uma escadaria estreita e íngreme. Ela diz: \"N. Engram.\"",
-        "back_text": "Verifique o Registro da Campanha.\n- Se vocês vislumbraram uma reunião secreta, vá para <b>(→R2)</b>.\n- Caso contrário, vá para <b>(→R1)</b>."
+        "back_flavor": "Vocês se perdem pela cidade enquanto fogem por suas vidas. Seus pés se movem sozinhos. O bater de asas vigorosas e o grito das criaturas acima de vocês lhes impele adiante. Logo vocês se encontram correndo por uma avenida estreita, passando por um conjunto de pesados portões de ferro. Vocês estão em um beco sem saída - um pátio com casas velhas e altas em ambos os lados. Vocês se viram para a entrada e suspiram de alívio quando veem o sol se erguendo mais uma vez sobre o horizonte de Paris. Então, como se fosse dispersada pela luz solar, a figura que vinha perseguindo vocês se mistura às sombras e desaparece. Quando vocês estão para sair, notam uma placa ao lado de uma porta castanha no topo de uma escadaria estreita e íngreme. Ela diz: \"N. Engram.\"",
+        "back_text": "Verifique o Registro da Campanha.\n- <i>Se vocês vislumbraram uma reunião secreta</i>, vá para <b>(→R2)</b>.\n- Caso contrário, vá para <b>(→R1)</b>."
     },
     {
         "code": "03208",
         "name": "Montparnasse",
-        "text": "[free] Discard a card from your hand: Gain resources equal to the number of [willpower] icons on the discarded card. (Limit once per round.)",
-        "traits": "Paris. Rail.",
-        "back_flavor": "This area is known for its cafés and bars, and is often frequented by starving artists. Perhaps some of these creative types will become famous someday. Most, you assume, will fade into obscurity."
+        "text": "[fast] Descarte uma carta da sua mão: Ganhe uma quantidade de recursos igual à quantidade de ícones de [willpower] na carta descartada. (Limite de uma vez por rodada.)",
+        "traits": "Paris. Trilhos.",
+        "back_flavor": "Esta região é conhecida por seus cafés e bares e muitas vezes é frequentada por artistas famintos. Talvez alguns desses tipos criativos fiquem famosos algum dia. A maioria, você supõe, cairá no esquecimento."
     },
     {
         "code": "03209",
@@ -79,8 +79,7 @@
         "name": "Montmartre",
         "text": "[action]: Revele a carta do topo do baralho de cada investigador. Você pode jogar um ativo revelado por este efeito <i>(pagando seu custo)</i>, sob seu controle. Embaralhe o baralho de cada investigador. (Limite de grupo de uma vez por rodada.)",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "Vocês ouviram falar que este distrito é vibrante e amigável, mas as ruas parecem estranhamente solitárias para vocês.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "Vocês ouviram falar que este distrito é vibrante e amigável, mas as ruas parecem estranhamente solitárias para vocês."
     },
     {
         "code": "03210",
@@ -88,18 +87,16 @@
         "name": "Montmartre",
         "text": "[action] Gaste 1 recurso: Adicione 1 ficha de suprimento ou de munição a uma carta que você controla. (Limite de uma vez por rodada.)",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "Vocês ouviram falar que este distrito é vibrante e amigável, mas as ruas parecem estranhamente solitárias para vocês.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "Vocês ouviram falar que este distrito é vibrante e amigável, mas as ruas parecem estranhamente solitárias para vocês."
     },
     {
         "code": "03211",
-        "flavor": "Parece que o teatro está apresentando uma peça sobre insanidade. Vocês se perguntam se eles já apresentaram O Rei de Amarelo.",
+        "flavor": "Parece que o teatro está apresentando uma peça sobre insanidade. Vocês se perguntam se eles já apresentaram <i>O Rei de Amarelo</i>.",
         "name": "Grand Guignol",
         "subname": "Teatro do Grande Boneco",
-        "text": "<b>Forçado</b> – Após você revelar Grand Guignol:\nVocê deve sofrer 2 de horror ou embaralhar todas as cartas não fraqueza da sua mão em seu baralho, então comprar uma quantidade igual de cartas.",
+        "text": "<b>Forçado</b> - Após você revelar Grand Guignol: Você deve sofrer 2 de horror ou embaralhar todas as cartas não fraqueza da sua mão em seu baralho, então comprar uma quantidade igual de cartas.",
         "traits": "Paris.",
-        "back_flavor": "Le Théâtre du Grand-Guignol se especializa em apresentações de horror de natureza gráfica e às vezes amoral. Está entre uma das menores casas de Paris e também é uma das mais populares.",
-        "back_traits": "Paris."
+        "back_flavor": "Le Théâtre du Grand-Guignol se especializa em apresentações de horror de natureza gráfica e às vezes amoral. Está entre uma das menores casas de Paris e também é uma das mais populares."
     },
     {
         "code": "03212",
@@ -107,44 +104,38 @@
         "name": "Opéra Garnier",
         "text": "Enquanto você estiver investigando a Opéra Garnier, dobre a quantidade de ícones de perícia em cartas comprometidas nesse teste de perícia.",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "O Palais Garnier é uma obra-prima arquitetônica. Todo ornamentado, é uma das casas de ópera mais famosas do mundo. Estranhamente, vocês encontram as portas principais escancaradas e uma névoa sombria rasteja de dentro.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "O Palais Garnier é uma obra-prima arquitetônica. Todo ornamentado, é uma das casas de ópera mais famosas do mundo. Estranhamente, vocês encontram as portas principais escancaradas e uma névoa sombria rasteja de dentro."
     },
     {
         "code": "03213",
-        "flavor": "Uma trilha de sangue sobe pela grande escadaria.\nUma névoa profunda e fria envolve a sala.\nVocês têm uma sensação inconfundível de que há alguma coisa inhumana na casa de ópera...",
+        "flavor": "Uma trilha de sangue sobe pela grande escadaria. Uma névoa profunda e fria envolve a sala. Vocês têm uma sensação inconfundível de que há alguma coisa inumana na casa de ópera...",
         "name": "Opéra Garnier",
         "text": "Enquanto você estiver investigando a Opéra Garnier, dobre o valor base de sua perícia.",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "O Palais Garnier é uma obra-prima arquitetônica.\nTodo ornamentado, é uma das casas de ópera mais famosas do mundo. Estranhamente, vocês encontram as portas principais escancaradas e uma névoa sombria rasteja de dentro.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "O Palais Garnier é uma obra-prima arquitetônica. Todo ornamentado, é uma das casas de ópera mais famosas do mundo. Estranhamente, vocês encontram as portas principais escancaradas e uma névoa sombria rasteja de dentro."
     },
     {
         "code": "03214",
         "flavor": "Vocês esperavam que a estação estivesse cheia de gente, mas está sinistramente abandonada, a não ser por alguns passageiros, que vagam pela estação com passos lentos e vacilantes.",
         "name": "Gare d'Orsay",
-        "text": "[action] Gaste 1 recurso: Mova-se para qualquer local com <b>Trilhos</b>.",
+        "text": "[action] Gaste 1 recurso: Mova-se para qualquer local com [[Trilhos]].",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "Construída em 1900, esta estação de trem foi a primeira estação urbana do mundo a usar apenas trens elétricos.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "Construída em 1900, esta estação de trem foi a primeira estação urbana do mundo a usar apenas trens elétricos."
     },
     {
         "code": "03215",
         "flavor": "Caminhos de pedra serpenteiam através de fileiras de lápides e inúmeros mausoléus. Este cemitério denso e sinuoso aprisionou vocês em um estado de melancolia, cercados de morte por todos os lados.",
         "name": "Cemitério Père Lachaise",
-        "text": "<b>Forçado</b> – Após você investigar Cemitério Père Lachaise com sucesso: Você não pode sair do Cemitério Père Lachaise até o final da rodada.",
+        "text": "<b>Forçado</b> - Após você investigar Cemitério Père Lachaise com sucesso: Você não pode sair do Cemitério Père Lachaise até o final da rodada.",
         "traits": "Paris.",
-        "back_flavor": "O maior cemitério de Paris, e seu primeiro cemitério jardim, o Père Lachaise é tão belo quanto é assombroso.",
-        "back_traits": "Paris."
+        "back_flavor": "O maior cemitério de Paris, e seu primeiro cemitério jardim, o Père Lachaise é tão belo quanto é assombroso."
     },
     {
         "code": "03216",
         "name": "Canal Saint-Martin",
         "text": "[reaction] Após você evadir um inimigo no Canal Saint-Martin: Mova esse inimigo para um local conectado. (Limite de uma vez por rodada.)",
         "traits": "Paris.",
-        "back_flavor": "This underground canal connects the river Seine to the Canal de l’Ourcq. An old, cracked staircase leads down to the canal’s entrance.",
-        "back_traits": "Paris.",
-        "back_text": "Este canal subterrâneo conecta o rio Sena ao Canal de l’Ourcq. Uma escadaria velha e rachada leva até a entrada dele."
+        "back_flavor": "Este canal subterrâneo conecta o rio Sena ao Canal de l'Ourcq. Uma escadaria velha e rachada leva até a entrada dele."
     },
     {
         "code": "03217",
@@ -152,86 +143,82 @@
         "name": "Le Marais",
         "text": "[reaction] Quando seu turno começar, se você estiver em Le Marais: Compre 1 carta. (Limite de grupo de uma vez por rodada.)",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "Este distrito histórico recentemente vem se tornando menos aristocrático, mas as velhas belas obras arquitetônicas permanecem.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "Este distrito histórico recentemente vem se tornando menos aristocrático, mas as velhas belas obras arquitetônicas permanecem."
     },
     {
         "code": "03218",
         "flavor": "Nesta região, você não consegue afastar o sentimento de estar sendo observado. Alguma coisa que está nos telhados se abaixa e sai de vista sempre que você olha para cima.",
         "name": "Le Marais",
-        "text": "<b>Forçado</b> – Após você entrar em Le Marais:\nPelo restante da rodada, você não pode sair de Le Marais.",
+        "text": "<b>Forçado</b> - Após você entrar em Le Marais: Pelo restante da rodada, você não pode sair de Le Marais.",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "Este distrito histórico recentemente vem se tornando menos aristocrático, mas as velhas belas obras arquitetônicas permanecem.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "Este distrito histórico recentemente vem se tornando menos aristocrático, mas as velhas belas obras arquitetônicas permanecem."
     },
     {
         "code": "03219",
         "name": "Notre-Dame",
         "text": "Cada inimigo em Notre-Dame recebe -1 de Luta e +1 de Evasão.\n[action]: Teste [willpower] (6). Se você tiver sucesso coloque 1 perdição sobre a agenda atual ou remova 1 perdição da agenda atual. (Limite de grupo de uma vez por jogo.)",
         "traits": "Paris. Trilhos.",
-        "back_flavor": "A catedral mais famosa de toda Paris, e um dos maiores exemplos da arquitetura gótica no mundo, a Notre-Dame de Paris — ou \"Nossa Dama de Paris\" — é um ícone da cidade.\nLuzes brilham por suas janelas de vitrais, e é possível ouvir um órgão lá dentro, tocando uma melodia bizarra e caótica.",
-        "back_traits": "Paris. Trilhos."
+        "back_flavor": "A catedral mais famosa de toda Paris, e um dos maiores exemplos da arquitetura gótica no mundo, a Notre-Dame de Paris - ou \"Nossa Dama de Paris\" - é um ícone da cidade. Luzes brilham por suas janelas de vitrais, e é possível ouvir um órgão lá dentro, tocando uma melodia bizarra e caótica."
     },
     {
         "code": "03220",
         "name": "Jardins de Luxemburgo",
-        "text": "Enquanto um inimigo <b>Byakhee</b> estiver se movendo, se houver um investigador em Jardins de Luxemburgo, o local desse inimigo é considerado conectado a Jardins de Luxemburgo.",
+        "text": "Enquanto um inimigo [[Byakhee]] estiver se movendo, se houver um investigador em Jardins de Luxemburgo, o local desse inimigo é considerado conectado a Jardins de Luxemburgo.",
         "traits": "Paris.",
-        "back_flavor": "Os jardins do Palácio de Luxemburgo contêm centenas de estátuas, monumentos e fontes. Seria uma caminhada agradável se você não estivesse aqui para fugir de criaturas aladas que guincham e dão rasantes pelo céu escuro acima.",
-        "back_traits": "Paris."
+        "back_flavor": "Os jardins do Palácio de Luxemburgo contêm centenas de estátuas, monumentos e fontes. Seria uma caminhada agradável se você não estivesse aqui para fugir de criaturas aladas que guincham e dão rasantes pelo céu escuro acima."
     },
     {
         "code": "03221",
-        "flavor": "… o que mais me apavorava eram os seus olhos infernais.\n– Robert W. Chambers, \"Na Corte do Dragão,\"\nO Rei de Amarelo",
+        "flavor": "... o que mais me apavorava eram os seus olhos infernais. - Robert W. Chambers, \"Na Corte do Dragão,\" <i>O Rei de Amarelo</i>",
         "name": "O Organista",
         "subname": "Sem Esperança, o Desafiei",
-        "text": "Caçador. Não pode sofrer dano.\n<b>Forçado</b> - Após O Organista se mover através da palavra-chave caçador, se ele não estiver engajado: Resolva sua palavra-chave caçador novamente. O Organista não pode atacar nesta fase. (Limite de uma vez por rodada).",
+        "text": "Caçador. Não pode sofrer dano.\n<b>Forçado</b> - Após O Organista se mover através da palavra-chave caçador, se ele não estiver engajado: Resolva sua palavra-chave caçador novamente. O Organista não pode atacar nesta fase. (Limite de uma vez por rodada.)",
         "traits": "Humanoide. Avatar. Elite."
     },
     {
         "code": "03221b",
-        "flavor": "Eu estava rastejando, meus pés quase se recusavam a se mover.\n– Robert W. Chambers, \"Na Corte do Dragão,\"\nO Rei de Amarelo",
+        "flavor": "Eu estava rastejando, meus pés quase se recusavam a se mover. - Robert W. Chambers, \"Na Corte do Dragão,\" <i>O Rei de Amarelo</i>",
         "name": "O Organista",
         "subname": "Envolto em Mistério",
-        "text": "Arredio. Não pode sofrer dano.\n<b>Forçado</b> – No final da fase dos inimigos: Se O Organista não estiver engajado, mova-o 1 local para longe do investigador mais próximo (para um local sem investigadores, se possível). Se ele estiver engajado, em vez disso, desengaje-o.",
+        "text": "Arredio. Não pode sofrer dano.\n<b>Forçado</b> - No final da fase dos inimigos: Se O Organista não estiver engajado, mova-o 1 local para longe do investigador mais próximo (para um local sem investigadores, se possível). Se ele estiver engajado, em vez disso, desengaje-o.",
         "traits": "Humanoide. Avatar. Elite."
     },
     {
         "code": "03222",
         "flavor": "Se você puder ouvir o bater de asas coriáceas, já é tarde demais.",
         "name": "Byakhee Furtivo",
-        "text": "<b>Caçador.</b>\nEnquanto Byakhee Furtivo estiver esgotado, ele recebe -3 de Luta.",
+        "text": "Caçador.\nEnquanto Byakhee Furtivo estiver esgotado, ele recebe -3 de Luta.",
         "traits": "Monstro. Byakhee."
     },
     {
         "code": "03223",
         "flavor": "As implicações estragam o que, de outra forma, seria um belo pôr do sol.",
         "name": "Sóis Gêmeos",
-        "text": "<b>Revelação</b> – Teste [intellect] (4). Se você falhar, você deve remover 1 perdição da agenda atual ou sofrer 1 de horror para cada ponto que você falhar.",
+        "text": "<b>Revelação</b> - Teste [intellect] (4). Se você falhar, você deve remover 1 perdição da agenda atual ou sofrer 1 de horror para cada ponto que você falhar.",
         "traits": "Presságio."
     },
     {
         "code": "03224",
         "name": "Destino Mortal",
-        "text": "<b>Revelação</b> – Teste [willpower] (3). Se você falhar, descarte cartas do topo do baralho de encontros até que um inimigo seja descartado. Você deve comprar esse inimigo ou esse inimigo ataca você <i>(da pilha de descarte)</i>.\nSe nenhum inimigo for descartado, sofra 1 de horror em vez disso.",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Se você falhar, descarte cartas do topo do baralho de encontros até que um inimigo seja descartado. Você deve comprar esse inimigo ou esse inimigo ataca você <i>(da pilha de descarte)</i>. Se nenhum inimigo for descartado, sofra 1 de horror em vez disso.",
         "traits": "Presságio."
     },
     {
         "code": "03225",
         "name": "Acordes Torturantes",
-        "text": "<b>Revelação</b> – Teste [willpower] (5). Se você falhar, coloque Acordes Torturantes em jogo na sua área de ameaças com 1 recurso sobre ele para cada ponto que você falhar.\nCada vez que você jogar uma carta, aumente o custo da carta em 1 e remova 1 recurso de Acordes Torturantes.\nSe Acordes Torturantes não tiver recursos, descarte-o.",
+        "text": "<b>Revelação</b> - Teste [willpower] (5). Se você falhar, coloque Acordes Torturantes em jogo na sua área de ameaças com 1 recurso sobre ele para cada ponto que você falhar.\nCada vez que você jogar uma carta, aumente o custo da carta em 1 e remova 1 recurso de Acordes Torturantes.\nSe Acordes Torturantes não tiver recursos, descarte-o.",
         "traits": "Sortilégio. Terror."
     },
     {
         "code": "03226",
         "name": "Paralisado de Medo",
-        "text": "<b>Revelação</b> – Coloque Paralisado de Medo em jogo em sua área de ameaças.\nNa primeira vez que você realizar uma das seguintes ações (mover-se, lutar ou evadir) em cada rodada, ela custa 1 ação adicional.\n<b>Forçado</b> – No final do seu turno: Teste [willpower] (3). Se você tiver sucesso, descarte Paralisado de Medo.",
+        "text": "<b>Revelação</b> - Coloque Paralisado de Medo em jogo em sua área de ameaças.\nNa primeira vez que você realizar uma das seguintes ações (mover-se, lutar ou evadir) em cada rodada, ela custa 1 ação adicional.\n<b>Forçado</b> - No final do seu turno: Teste [willpower] (3). Se você tiver sucesso, descarte Paralisado de Medo.",
         "traits": "Terror."
     },
     {
         "code": "03227",
         "name": "Alma Perdida",
-        "text": "<b>Revelação</b> – Verifique o Registro da Campanha.\n- Se vocês tiverem mais (a mesma quantidade de) <b>Dúvidas</b> do que <b>Convicções</b>, teste [intellect] (X), onde X é sua [willpower]. Se você falhar, sofra 2 de dano.\n- Se vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, teste [willpower] (X), onde X é seu [intellect]. Se você falhar, sofra 2 de dano.",
+        "text": "<b>Revelação</b> - Verifique o Registro da Campanha.\n- Se vocês tiverem mais (ou a mesma quantidade de) <b>Dúvidas</b> do que <b>Convicções</b>, teste [intellect] (X), onde X é sua [willpower]. Se você falhar, sofra 2 de dano.\n- Se vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, teste [willpower] (X), onde X é seu [intellect]. Se você falhar, sofra 2 de dano.",
         "traits": "Loucura. Pacto."
     }
 ]

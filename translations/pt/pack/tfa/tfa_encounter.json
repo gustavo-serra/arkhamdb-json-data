@@ -2,8 +2,8 @@
     {
         "code": "04043",
         "name": "Os Ermos Indômitos",
-        "text": "FÁCIL / MÉDIO\n[skull]: -X. X é o número de pontos de vingança no painel de vitórias.\n[cultist]: -X. X é o número de locais em jogo (máximo de 5).\n[tablet]: -X. X é o número de cartas no baralho de exploração (máximo de 5).\n[elder_thing]: -2. Se você estiver envenenado, este teste falha automaticamente em vez disso.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -X. X é 1 mais o número de pontos de vingança no painel de vitórias.\n[cultist]: -X. X é o número de locais em jogo.\n[tablet]: -X. X é o número de cartas no baralho de exploração (mínimo de 3).\n[elder_thing]: -3. Se você estiver envenenado, este teste falha automaticamente em vez disso. Se você não estiver envenenado e falhar, coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças."
+        "text": "Fácil / Médio\n[skull]: -X. X é o número de pontos de vingança no painel de vitórias.\n[cultist]: -X. X é o número de locais em jogo (máximo de 5).\n[tablet]: -X. X é o número de cartas no baralho de exploração (máximo de 5).\n[elder_thing]: -2. Se você estiver envenenado, este teste falha automaticamente em vez disso.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é 1 mais o número de pontos de vingança no painel de vitórias.\n[cultist]: -X. X é o número de locais em jogo.\n[tablet]: -X. X é o número de cartas no baralho de exploração (mínimo de 3).\n[elder_thing]: -3. Se você estiver envenenado, este teste falha automaticamente em vez disso. Se você não estiver envenenado e falhar, coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças."
     },
     {
         "code": "04044",
@@ -27,9 +27,9 @@
         "code": "04046",
         "flavor": "Hoje você parte de seu acampamento para encontrar as ruínas que Alejandro busca. Se é que elas existem...",
         "name": "Explorando a Floresta Tropical",
-        "text": "<b>Objetivo</b> - Quando a rodada terminar, os investigadores em locais não <b>Acampamento</b> podem gastar o número necessário de pistas, em grupo, para avançar.",
+        "text": "<b>Objetivo</b> - Quando a rodada terminar, os investigadores em locais não [[Acampamento]] podem gastar o número necessário de pistas, em grupo, para avançar.",
         "back_name": "Os Nativos",
-        "back_flavor": "Explorando a densa selva, você de repente se depara com diversos nativos. À primeira vista, parecem ser guerreiros de uma cidade-estado asteca: talvez até mesmo a que você está buscando. Mas como eles podem ter sobrevivido por tanto tempo sem serem descobertos?\nMesmo com as notas de Alejandro, você mal consegue traduzir o que os guerreiros dizem, apenas que chamam você de \"intruso\" e imploram para que você deixe a floresta imediatamente. Você tenta explicar que está procurando \"Eztli\", o que faz com que eles murmurem e discutam entre si. Por fim, um deles fala com você em um espanhol rudimentar. \"Ichtaca saberá o que fazer com você, intruso.\" Ele sopra uma ocarina de argila decorada, produzindo uma nota estridente que ecoa pela selva.\nOs guerreiros partem tão repentinamente quanto apareceram.",
+        "back_flavor": "Explorando a densa selva, você de repente se depara com diversos nativos. À primeira vista, parecem ser guerreiros de uma cidade-estado asteca: talvez até mesmo a que você está buscando. Mas como eles podem ter sobrevivido por tanto tempo sem serem descobertos?\nMesmo com as notas de Alejandro, você mal consegue traduzir o que os guerreiros dizem, apenas que chamam você de \"intruso\" e imploram para que você deixe a floresta imediatamente. Você tenta explicar que está procurando \"Eztli\", o que faz com que eles murmurem e discutam entre si. Por fim, um deles fala com você em um espanhol rudimentar. \"Ichtaca saberá o que fazer com você, intruso.\" Ele sopra uma ocarina de argila decorada, produzindo uma nota estridente que ecoa pela selva. Os guerreiros partem tão repentinamente quanto apareceram.",
         "back_text": "Coloque o inimigo separado Ichtaca em jogo no local do investigador líder.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
@@ -38,8 +38,7 @@
         "name": "Caçadora de Eztli",
         "text": "<b>Objetivo</b> - Se Ichtaca for derrotada, avance.\n<b>Objetivo</b> - Se houver 1 [per_investigator] pistas em Ichtaca, coloque-a no painel de vitórias e avance.",
         "back_name": "A Resposta de Ichtaca",
-        "back_text": "<b>Se houver 1 [per_investigator] pistas em Ichtaca:</b>\n<blockquote><i>\"Interessante. Você não está aqui simplesmente para derramar sangue\", Ichtaca diz com um traço de admiração na voz, e você se surpreende ao ouvi-la falar em inglês perfeito.</i></blockquote>\nLembre-se de que \"Ichtaca está conduzindo vocês\". Adicione 1 [cultist] ficha à bolsa de caos pelo resto da campanha.\nEmbaralhe os 3 locais separados de <b>Ruínas</b> no baralho de exploração e avance para o Ato 3a — \"Busca pelas Ruínas\".\n<hr>\n<b>Se você derrotou Ichtaca:</b>\n<blockquote><i>\"Tolos!\" Ichtaca grita para você, a dor se mostrando em sua voz. \"Vocês não entendem as forças com que estão se metendo. Se querem mesmo morrer, encontrarão o templo cruzando o rio para o sul.\"</i></blockquote>\nLembre-se de que \"vocês lutaram contra Ichtaca\". Escolha um investigador para assumir o controle do ativo separado Alejandro Vela. Adicione 1 [tablet] ficha à bolsa de caos pelo resto da campanha.\nEmbaralhe os 3 locais separados de <b>Ruínas</b> no baralho de exploração e avance para o Ato 3a — \"As Ruínas Vigiadas\".",
-        "subname": "Ato 2a"
+        "back_text": "<b>Se houver 1 [per_investigator] pistas em Ichtaca:</b>\n<blockquote><i>\"Interessante. Você não está aqui simplesmente para derramar sangue\", Ichtaca diz com um traço de admiração na voz, e você se surpreende ao ouvi-la falar em inglês perfeito.</i></blockquote>\nLembre-se de que \"Ichtaca está conduzindo vocês\". Adicione 1 ficha [cultist] à bolsa de caos pelo resto da campanha.\nEmbaralhe os 3 locais separados de [[Ruínas]] no baralho de exploração e avance para o Ato 3a - \"Busca pelas Ruínas\".\n<hr><b>Se você derrotou Ichtaca:</b>\n<blockquote><i>\"Tolos!\" Ichtaca grita para você, a dor se mostrando em sua voz. \"Vocês não entendem as forças com que estão se metendo. Se querem mesmo morrer, encontrarão o templo cruzando o rio para o sul.\"</i></blockquote>\nLembre-se de que \"vocês lutaram contra Ichtaca\". Escolha um investigador para assumir o controle do ativo separado Alejandro Vela. Adicione 1 ficha [tablet] à bolsa de caos pelo resto da campanha.\nEmbaralhe os 3 locais separados de [[Ruínas]] no baralho de exploração e avance para o Ato 3a - \"As Ruínas Vigiadas\"."
     },
     {
         "code": "04048",
@@ -48,7 +47,7 @@
         "text": "Cada inimigo Guardião de Eztli não pode atacar nem ser atacado. Ignore os efeitos de cada traição Flechas Vindas das Árvores.\n<b>Objetivo</b> - Apenas os investigadores nas Ruínas de Eztli podem gastar o número necessário de pistas, em grupo, para avançar.",
         "back_name": "Descoberta de Uma Vida",
         "back_flavor": "O que você encontrou vai muito além das suas expectativas. Apesar da suposta idade, as ruínas parecem preservadas no tempo. Vários aspectos da arquitetura são estranhamente futuristas. Você parte para investigar imediatamente.",
-        "back_text": "(→R1)"
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "04049",
@@ -57,30 +56,29 @@
         "text": "Cada inimigo Guardião de Eztli ganha +1 de luta e +1 de evasão. Cada traição Flechas Vindas das Árvores ganha ímpeto.\n<b>Objetivo</b> - Apenas os investigadores nas Ruínas de Eztli podem gastar o número necessário de pistas, em grupo, para avançar.",
         "back_name": "Descoberta de Uma Vida",
         "back_flavor": "O que você encontrou vai muito além das suas expectativas. Apesar da suposta idade, as ruínas parecem preservadas no tempo. Vários aspectos da arquitetura são estranhamente futuristas. Você parte para investigar imediatamente.",
-        "back_text": "(→R2)"
+        "back_text": "<b>(→R2)</b>"
     },
     {
         "code": "04050",
         "flavor": "A expedição tomou seu lugar na selva, e a selva não parece nada feliz com isso.",
         "name": "Acampamento da Expedição",
-        "text": "[action]: <b>Renuncie.</b> A mata é perigosa demais!\n[action]: Verifique seus suprimentos. Se você tiver um mapa, olhe as 3 cartas do topo do baralho de exploração. Coloque 1 no fundo e as outras 2 no topo, em qualquer ordem.",
+        "text": "[action]: <b>Renúncia.</b> A mata é perigosa demais!\n[action]: Verifique seus suprimentos. Se você tiver um mapa, olhe as 3 cartas do topo do baralho de exploração. Coloque 1 no fundo e as outras 2 no topo, em qualquer ordem.",
         "traits": "Acampamento. Selva.",
-        "back_flavor": "O acampamento está cheio de agitação e pavor. Alguns membros da expedição estão montando barracas adicionais para suprimentos, enquanto outros estão aglomerados em volta de um mapa incompleto do extremo norte da floresta.",
-        "back_traits": "Acampamento. Selva."
+        "back_flavor": "O acampamento está cheio de agitação e pavor. Alguns membros da expedição estão montando barracas adicionais para suprimentos, enquanto outros estão aglomerados em volta de um mapa incompleto do extremo norte da floresta."
     },
     {
         "code": "04051",
         "name": "Alejandro Vela",
         "subname": "Renomado Historiador",
-        "text": "Você recebe +1 de valor de perícia ao investigar em um local <b>Remoto</b>.\n[action] Se você estiver em um local <b>Remoto</b>, esgote Alejandro Vela: Compre 2 cartas.",
+        "text": "Você recebe +1 de valor de perícia ao investigar em um local [[Remoto]].\n[action] Se você estiver em um local [[Remoto]], esgote Alejandro Vela: Compre 2 cartas.",
         "traits": "Aliado. Viajante.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "04052",
         "name": "Ichtaca",
         "subname": "Guardiã de Eztli",
-        "text": "Alerta. Retaliação.\n[action]: <b>Negociata.</b> Teste [intellect] (4) para convencer Ichtaca de que você não é inimigo dela. Se você tiver sucesso, coloque 1 pista (da reserva de fichas) nela. Se você falhar e Ichtaca estiver preparada, ela ataca você.",
+        "text": "Alerta. Retaliação.\n[action]: <b>Negociata.</b> Teste [intellect] (4) para convencer Ichtaca de que você não é inimigo dela. Se você tiver sucesso, coloque 1 pista <i>(da reserva de fichas)</i> nela. Se você falhar e Ichtaca estiver preparada, ela ataca você.",
         "traits": "Humanoide. Eztli. Elite."
     },
     {
@@ -93,8 +91,8 @@
     {
         "code": "04054",
         "name": "A Perdição de Eztli",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3 em vez disso se houver perdição em seu local).\n[cultist] [tablet]: -X. X é o número de locais com perdição sobre eles.\n[elder_thing]: Revele outra ficha de caos. Se você falhar, coloque 1 perdição no seu local.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (-4 em vez disso se houver perdição em seu local).\n[cultist] [tablet]: -X. X é o número total de perdição nos locais em jogo.\n[elder_thing]: Revele outra ficha de caos. Coloque 1 perdição no seu local."
+        "text": "Fácil / Médio\n[skull]: -1 (-3 em vez disso se houver perdição em seu local).\n[cultist] [tablet]: -X. X é o número de locais com perdição sobre eles.\n[elder_thing]: Revele outra ficha de caos. Se você falhar, coloque 1 perdição no seu local.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4 em vez disso se houver perdição em seu local).\n[cultist] [tablet]: -X. X é o número total de perdição nos locais em jogo.\n[elder_thing]: Revele outra ficha de caos. Coloque 1 perdição no seu local."
     },
     {
         "code": "04055",
@@ -120,42 +118,41 @@
         "name": "Entrando nas Ruínas",
         "text": "[action]: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local conectado, coloque-o em jogo e mova-se para ele.",
         "back_name": "Corredores Ocultos",
-        "back_flavor": "As ruínas são muito mais vastas do que Alejandro previa. Entalhes nas paredes e hieróglifos gravados em altares de pedra sugerem a existência de uma câmara central no subterrâneo. Talvez uma passagem secreta mostrará a você o caminho para essa câmara — o coração das ruínas do templo.",
-        "back_text": "Embaralhe o local separado Câmara do Tempo no baralho de exploração.\n\nAo passar pelos estranhos glifos nas paredes, as ruínas rangem e chiam em protesto e os entalhes emitem um brilho sinistro. Um pus viscoso vaza das pedras ao redor, e anos de deterioração apagaram o padrão dos glifos. Se houvesse alguma forma de restaurá-los...\n\nVerifique seus suprimentos. Se algum investigador tiver giz, remova este ato do jogo. Caso contrário, coloque este ato no painel de vitórias. Ele ganha <b>Vingança 1</b>."
+        "back_flavor": "As ruínas são muito mais vastas do que Alejandro previu. Entalhes nas paredes e hieróglifos gravados em altares de pedra sugerem a existência de uma câmara central no subterrâneo. Talvez uma passagem secreta mostrará a você o caminho para essa câmara - o coração das ruínas do templo.",
+        "back_text": "Embaralhe o local separado Câmara do Tempo no baralho de exploração.\n<blockquote><i>Ao passar pelos estranhos glifos nas paredes, as ruínas rangem e chiam em protesto e os entalhes emitem um brilho sinistro. Um pus viscoso vaza das pedras ao redor, e anos de deterioração apagaram o padrão dos glifos. Se houvesse alguma forma de restaurá-los...</i></blockquote>\nVerifique seus suprimentos. Se algum investigador tiver giz, remova este ato do jogo. Caso contrário, coloque este ato no painel de vitórias. Ele ganha <b>Vingança 1</b>."
     },
     {
         "code": "04058",
-        "flavor": "O que quer que esteja dentro desta Câmara central deve ser muito importante, sua localização foi ocultada de maneira cuidadosa.",
+        "flavor": "O que quer que esteja dentro desta câmara central deve ser muito importante, sua localização foi ocultada de maneira cuidadosa.",
         "name": "Magia e Ciência",
         "text": "[action]: <b>Explore.</b> Compre a carta do topo do baralho de exploração. Se for um local conectado, coloque-o em jogo e mova-se para ele.\n<b>Objetivo</b> - Apenas os investigadores na Câmara do Tempo podem gastar o número necessário de pistas, em grupo, para avançar.",
         "back_name": "A Relíquia",
         "back_flavor": "A relíquia zumbe de poder e vibra nas suas mãos. A energia do dispositivo flui para os corredores das ruínas e a estrutura do templo se altera.",
-        "back_text": "Escolha um investigador na Câmara do Tempo para assumir o controle da Relíquia das Eras.\nMude o posicionamento de cada local para formar uma linha reta, com a Câmara do Tempo na esquerda e a Entrada na direita. Posicione cada outro local, da esquerda para a direita, entre esses dois locais, em ordem de quanta perdição há sobre eles, da menor quantidade à maior <i>(em caso de empate, você pode escolher a ordem)</i>.\nAté o fim do cenário, ignore todas as conexões entre locais. Em vez disso, cada local está conectado a cada local à esquerda e à direita dele."
+        "back_text": "Escolha um investigador na Câmara do Tempo para assumir o controle da Relíquia das Eras.\nMude o posicionamento de cada local para formar uma linha reta, com a Câmara do Tempo na esquerda e a Entrada na direita. Posicione cada outro local, da esquerda para a direita, entre esses dois locais; em ordem de quanta perdição há sobre eles, da menor quantidade à maior <i>(em caso de empate, você pode escolher a ordem)</i>.\nAté o fim do cenário, ignore todas as conexões entre locais. Em vez disso, cada local está conectado a cada local à esquerda e à direita dele."
     },
     {
         "code": "04059",
         "flavor": "As ruínas tremem com um enorme poder. Você teme que a estrutura possa desabar se isso continuar. Você precisa escapar com a relíquia!",
         "name": "Fuga das Ruínas",
-        "text": "Enquanto houver 3 ou mais pontos de vingança no painel de vitórias, cada inimigo <b>Serpente</b> recebe +1 de evasão.\n<b>Objetivo</b> - Se todos os investigadores não derrotados renunciaram, avance.",
+        "text": "Enquanto houver 3 ou mais pontos de vingança no painel de vitórias, cada inimigo [[Serpente]] recebe +1 de evasão.\n<b>Objetivo</b> - Se todos os investigadores não derrotados renunciaram, avance.",
         "back_name": "Evitando a Perdição",
         "back_flavor": "Assim que você cruza o limiar da entrada, algo dentro do templo começa a mudar...",
-        "back_text": "<b>Se um investigador renunciou com a Relíquia das Eras sob seu controle:</b>\nO chão do templo para de chacoalhar e o zumbido abafado nas paredes silencia. Sem a relíquia na câmara, as ruínas parecem ter adormecido novamente. Você ainda não tem ideia do que o objeto é ou qual seria seu propósito, mas não se atreve a se demorar mais para descobrir.\n(→R1)\n<hr><b>Caso contrário:</b>\nPor um momento, o templo continua a tremer, a arquitetura dobrando-se e contorcendo-se de forma estranha. Satisfeito de estar inteiro novamente, o templo retorna a seu estado dormente.\n(→R3)"
+        "back_text": "<b>Se um investigador renunciou com a Relíquia das Eras sob seu controle:</b>\n<blockquote><i>O chão do templo para de chacoalhar e o zumbido abafado nas paredes silencia. Sem a relíquia na câmara, as ruínas parecem ter adormecido novamente. Você ainda não tem ideia do que o objeto é ou qual seria seu propósito, mas não se atreve a se demorar mais para descobrir.</i></blockquote>\n<b>(→R1)</b>\n<hr><b>Caso contrário:</b>\n<blockquote><i>Por um momento, o templo continua a tremer, a arquitetura dobrando-se e contorcendo-se de forma estranha. Satisfeito de estar inteiro novamente, o templo retorna a seu estado dormente.</i></blockquote>\n<b>(→R3)</b>"
     },
     {
         "code": "04060",
         "flavor": "Muitos séculos atrás, este templo talvez tenha sido um bastião de beleza e reverência nesta perigosa selva.",
         "name": "Entrada",
-        "text": "[action]: <b>Renuncie.</b> Você escapou... por enquanto.\n[action]: Verifique seus suprimentos. Se você tiver tochas, olhe as 2 cartas do topo do baralho de exploração. Descarte cada traição que você olhar com este efeito. Embaralhe o baralho de exploração.",
+        "text": "[action]: <b>Renúncia.</b> Você escapou... por enquanto.\n[action]: Verifique seus suprimentos. Se você tiver tochas, olhe as 2 cartas do topo do baralho de exploração. Descarte cada traição que você olhar com este efeito. Embaralhe o baralho de exploração.",
         "traits": "Remoto. Ruínas.",
-        "back_flavor": "O sol se põe sobre as ruínas do templo, banhando as pedras com luz quente. Os sons da floresta tropical já estão distantes no momento em que você cruza a entrada pintada. Do lado de dentro, os corredores estão mergulhados na escuridão.",
-        "back_traits": "Remoto. Ruínas."
+        "back_flavor": "O sol se põe sobre as ruínas do templo, banhando as pedras com luz quente. Os sons da floresta tropical já estão distantes no momento em que você cruza a entrada pintada. Do lado de dentro, os corredores estão mergulhados na escuridão."
     },
     {
         "code": "04061",
-        "flavor": "You have no idea what it is or what it might have been used for. But perhaps with time, you could discover its true purpose.",
-        "name": "Relic of Ages",
-        "subname": "…A Device, of Some Sort",
-        "traits": "Item. Relic."
+        "flavor": "Você não faz ideia do que seja ou para que teria sido usada. Mas talvez, com tempo, você possa descobrir seu verdadeiro propósito.",
+        "name": "Relíquia das Eras",
+        "subname": "... Alguma Espécie de Dispositivo",
+        "traits": "Item. Relíquia."
     },
     {
         "code": "04062",
@@ -227,7 +224,7 @@
     {
         "code": "04072",
         "name": "Lar da Serpente",
-        "text": "Cada inimigo <b>Serpente</b> no Lar da Serpente recebe +1 de luta.\n<b>Forçado</b> - Após você investigar ou explorar enquanto estiver no Lar da Serpente, se você estiver envenenado: Sofra 1 de dano.",
+        "text": "Cada inimigo [[Serpente]] no Lar da Serpente recebe +1 de luta.\n<b>Forçado</b> - Após você investigar ou explorar enquanto estiver no Lar da Serpente, se você estiver envenenado: Sofra 1 de dano.",
         "traits": "Selva."
     },
     {
@@ -254,33 +251,33 @@
     {
         "code": "04076",
         "name": "Mata Cerrada",
-        "text": "<b>Revelação</b> – Anexe ao seu local. Limite de 1 por local.\nVocê não pode explorar no local anexado.\n[action]: Teste [combat] (4) para abrir caminho à força ou [intellect] (4) para encontrar outra rota. Se você tiver sucesso, descarte Mata Cerrada.",
+        "text": "<b>Revelação</b> - Anexe ao seu local. Limite de 1 por local.\nVocê não pode explorar no local anexado.\n[action]: Teste [combat] (4) para abrir caminho à força ou [intellect] (4) para encontrar outra rota. Se você tiver sucesso, descarte Mata Cerrada.",
         "traits": "Obstáculo."
     },
     {
         "code": "04077",
         "name": "Voz da Selva",
-        "text": "<b>Revelação</b> – Coloque Voz da Selva em jogo na sua área de ameaças.\n<b>Forçado</b> – Ao final do seu turno, se você não explorou com sucesso neste turno: Sofra 1 de horror.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Voz da Selva.",
+        "text": "<b>Revelação</b> - Coloque Voz da Selva em jogo na sua área de ameaças.\n<b>Forçado</b> - Ao final do seu turno, se você não explorou com sucesso neste turno: Sofra 1 de horror.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Voz da Selva.",
         "traits": "Poder."
     },
     {
         "code": "04078",
         "flavor": "Mais mortal do que parece.",
         "name": "Víbora do Poço",
-        "text": "<b>Forçado</b> - Após Víbora do Poço causar dano a você com um ataque: Se você não estiver envenenado, coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças.\n\nVingança 1.",
+        "text": "<b>Forçado</b> - Após Víbora do Poço causar dano a você com um ataque: Se você não estiver envenenado, coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças.",
         "traits": "Criatura. Serpente."
     },
     {
         "code": "04079",
         "flavor": "Quatro metros de fome e escamas.",
         "name": "Jiboia Constritora",
-        "text": "<b>Caçador</b>.\n<b>Forçado</b> - Após Jiboia Constritora atacar você: Durante a próxima fase de manutenção, suas cartas esgotadas não podem ser preparadas.",
+        "text": "Caçador.\n<b>Forçado</b> - Após Jiboia Constritora atacar você: Durante a próxima fase de manutenção, suas cartas esgotadas não podem ser preparadas.",
         "traits": "Criatura. Serpente."
     },
     {
         "code": "04080",
         "name": "Mordida de Cobra",
-        "text": "<b>Revelação</b> - Teste [agility] (3). Se você falhar, você deve (escolha um):\n[action] Cause 5 de dano a um ativo de <i>Aliado</i> que você controla.\n[action] Sofra 1 de dano direto. Se você não estiver envenenado, coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças.",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Se você falhar, você deve (escolha um):\n- Cause 5 de dano a um ativo de [[Aliado]] que você controla.\n- Sofra 1 de dano direto. Se você não estiver envenenado, coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças.",
         "traits": "Risco. Veneno."
     },
     {
@@ -292,47 +289,47 @@
     {
         "code": "04082",
         "name": "Suprimentos Acabando",
-        "text": "Perigo.\n<b>Revelação</b> - Você deve decidir (escolha um):\n[action] Cada investigador perde 2 recursos.\n[action] Cada investigador sofre 1 de dano.\n[action] Cada investigador escolhe e descarta um ativo que ele controla.",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve decidir (escolha um):\n- Cada investigador perde 2 recursos.\n- Cada investigador sofre 1 de dano.\n- Cada investigador escolhe e descarta um ativo que ele controla.",
         "traits": "Tropeço."
     },
     {
         "code": "04083",
         "flavor": "Uma criatura serpentina com braços escamados, portando armadura e armamento antigos.",
         "name": "Prole de Yig",
-        "text": "<b>Caçador.</b>\nProle de Yig recebe +1 de luta para cada ponto de vingança no painel de vitórias.",
+        "text": "Caçador.\nProle de Yig recebe +1 de luta para cada ponto de vingança no painel de vitórias.",
         "traits": "Humanoide. Monstro. Serpente."
     },
     {
         "code": "04084",
         "name": "Serpente de Yoth",
-        "text": "Enquanto houver 1 ou mais pontos de vingança no painel de vitórias, Serpente de Yoth ganha <b>retaliação</b>.\nEnquanto houver 2 ou mais pontos de vingança no painel de vitórias, Serpente de Yoth ganha <b>caçador</b>.\nEnquanto houver 3 ou mais pontos de vingança no painel de vitórias, Serpente de Yoth sofre 1 de dano a menos de cada ataque realizado contra ela.",
+        "text": "Enquanto houver 1 ou mais pontos de vingança no painel de vitórias, Serpente de Yoth ganha retaliação.\nEnquanto houver 2 ou mais pontos de vingança no painel de vitórias, Serpente de Yoth ganha caçador.\nEnquanto houver 3 ou mais pontos de vingança no painel de vitórias, Serpente de Yoth sofre 1 de dano a menos de cada ataque realizado contra ela.",
         "traits": "Humanoide. Monstro. Serpente."
     },
     {
         "code": "04085",
         "name": "Maldição de Yig",
-        "text": "<b>Revelação</b> – Coloque Maldição de Yig em jogo na sua área de ameaças.\nVocê recebe -1 [combat], -1 de vida e ganha a Propriedade <b>Serpente</b>.\n[action]: Teste [willpower] (2). Este teste recebe +1 de dificuldade para cada ponto de vingança no painel de vitórias. Se você tiver sucesso, descarte Maldição de Yig.",
+        "text": "<b>Revelação</b> - Coloque Maldição de Yig em jogo na sua área de ameaças.\nVocê recebe -1 [combat], -1 de vida e ganha a propriedade [[Serpente]].\n[action]: Teste [willpower] (2). Este teste recebe +1 de dificuldade para cada ponto de vingança no painel de vitórias. Se você tiver sucesso, descarte Maldição de Yig.",
         "traits": "Maldição."
     },
     {
         "code": "04086",
         "flavor": "O segredo deve ser guardado.",
         "name": "Guardião de Eztli",
-        "text": "<b>Surgir</b> - Qualquer local vazio (<b>Remoto</b>, se possível).\nAlerta. Arredio.\n<b>Forçado</b> - Quando os inimigos atacarem durante a fase dos inimigos, se Guardião de Eztli estiver preparado e desengajado: Ele ataca cada investigador em cada local conectado.",
+        "text": "<b>Surgir</b> - Qualquer local vazio ([[Remoto]], se possível).\nAlerta. Arredio.\n<b>Forçado</b> - Quando os inimigos atacarem durante a fase dos inimigos, se Guardião de Eztli estiver preparado e desengajado: Ele ataca cada investigador em cada local conectado.",
         "traits": "Humanoide. Eztli."
     },
     {
         "code": "04087",
         "flavor": "Você é pego por uma saraivada de flechas com ponta de obsidiana, lançadas por atacantes que você não consegue ver; um terrível aviso para deixar este lugar imediatamente.",
         "name": "Flechas Vindas das Árvores",
-        "text": "<b>Revelação</b> – Sofra 1 de dano, mais 1 de dano adicional para cada ativo de <b>Aliado</b> que você controla. Cada outro investigador em um local <b>Remoto</b> também deve resolver este efeito.",
+        "text": "<b>Revelação</b> - Sofra 1 de dano, mais 1 de dano adicional para cada ativo de [[Aliado]] que você controla. Cada outro investigador em um local [[Remoto]] também deve resolver este efeito.",
         "traits": "Esquema."
     },
     {
         "code": "04088",
         "flavor": "Ousaremos seguir os passos dele?",
         "name": "Último Equívoco",
-        "text": "<b>Revelação</b> – Teste [agility] (2). Este teste recebe +1 de dificuldade para cada perdição no seu local.\nSe você falhar, sofra 2 de dano.",
+        "text": "<b>Revelação</b> - Teste [agility] (2). Este teste recebe +1 de dificuldade para cada perdição no seu local. Se você falhar, sofra 2 de dano.",
         "traits": "Armadilha."
     },
     {
@@ -343,46 +340,46 @@
     },
     {
         "code": "04090",
-        "flavor": "“Conceitualizamos o tempo como uma linha reta, que se move para frente de um ponto a outro. A verdade é bem diferente.”",
+        "flavor": "\"Conceitualizamos o tempo como uma linha reta, que se move para frente de um ponto a outro. A verdade é bem diferente.\"",
         "name": "Uma Fenda no Tempo",
-        "text": "<b>Revelação</b> – Teste [willpower] (3). Para cada ponto que você falhar, você deve perder 1 ação ou sofrer 1 de horror.",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Para cada ponto que você falhar, você deve perder 1 ação ou sofrer 1 de horror.",
         "traits": "Sortilégio."
     },
     {
         "code": "04091",
         "name": "Perdido no Tempo",
-        "text": "<b>Revelação</b> – Embaralhe um ativo não história que você controla no seu baralho, movendo todo dano e todo horror desse ativo para o seu investigador. Se nenhum ativo for embaralhado no seu baralho devido a este efeito, escolha e descarte 3 cartas da sua mão.",
+        "text": "<b>Revelação</b> - Embaralhe um ativo não história que você controla no seu baralho, movendo todo dano e todo horror desse ativo para o seu investigador. Se nenhum ativo for embaralhado no seu baralho devido a este efeito, escolha e descarte 3 cartas da sua mão.",
         "traits": "Sortilégio."
     },
     {
         "code": "04092",
         "flavor": "Não foi morte natural.",
         "name": "Mau Agouro",
-        "text": "Perigo.\n<b>Revelação</b> – Escolha um local onde haja pelo menos 1 investigador. Coloque 1 perdição nesse local. Cada investigador no local escolhido sofre 1 de horror.",
+        "text": "Perigo.\n<b>Revelação</b> - Escolha um local onde haja pelo menos 1 investigador. Coloque 1 perdição nesse local. Cada investigador no local escolhido sofre 1 de horror.",
         "traits": "Presságio. Terror."
     },
     {
         "code": "04093",
         "name": "Temor Ancestral",
-        "text": "Perigo. Ímpeto.\n<b>Revelação</b> – Você deve (escolha um):\n[action] Coloque 1 perdição no seu local e descarte Temor Ancestral <i>(em vez de colocá-lo no painel de vitórias)</i>.\n[action] Coloque Temor Ancestral no painel de vitórias.\n\nVingança 1.",
+        "text": "Perigo. Ímpeto.\n<b>Revelação</b> - Você deve (escolha um):\n- Coloque 1 perdição no seu local e descarte Temor Ancestral <i>(em vez de colocá-lo no painel de vitórias)</i>.\n- Coloque Temor Ancestral no painel de vitórias.",
         "traits": "Terror."
     },
     {
         "code": "04094",
         "name": "Escuridão Profunda",
-        "text": "<b>Revelação</b> – Coloque Escuridão Profunda em jogo próxima ao baralho de agendas.\nCada investigador não pode descobrir mais do que 1 pista de cada local a cada rodada.\n<b>Forçado</b> – Ao final da rodada: Descarte 1 cópia de Escuridão Profunda de jogo. (Máximo de uma vez por rodada.)",
+        "text": "<b>Revelação</b> - Coloque Escuridão Profunda em jogo próxima ao baralho de agendas.\nCada investigador não pode descobrir mais do que 1 pista de cada local a cada rodada.\n<b>Forçado</b> - Ao final da rodada: Descarte 1 cópia de Escuridão Profunda de jogo. (Máximo de uma vez por rodada.)",
         "traits": "Risco."
     },
     {
         "code": "04095",
         "name": "Cultista da Irmandade",
-        "text": "<b>Caçador</b>.\nCultista da Irmandade recebe +1 de luta e +1 de evasão para cada perdição nele.\n<b>Forçado</b> - Quando você iniciar um ataque contra Cultista da Irmandade: Coloque 1 perdição em Cultista da Irmandade.",
+        "text": "Caçador.\nCultista da Irmandade recebe +1 de luta e +1 de evasão para cada perdição nele.\n<b>Forçado</b> - Quando você iniciar um ataque contra Cultista da Irmandade: Coloque 1 perdição em Cultista da Irmandade.",
         "traits": "Humanoide. Cultista."
     },
     {
         "code": "04096",
         "name": "Seguido",
-        "text": "<b>Revelação</b> – Se não houver inimigos <b>Cultistas</b> em jogo, sofra 1 de horror e Seguido ganha ímpeto. Caso contrário, encontre o inimigo <b>Cultista</b> mais próximo de você. Coloque 1 perdição nesse inimigo e teste [willpower] (X), onde X é o valor de luta desse inimigo. Se você falhar, sofra 2 de horror.",
+        "text": "<b>Revelação</b> - Se não houver inimigos [[Cultistas]] em jogo, sofra 1 de horror e Seguido ganha ímpeto. Caso contrário, encontre o inimigo [[Cultista]] mais próximo de você. Coloque 1 perdição nesse inimigo e teste [willpower] (X), onde X é o valor de luta desse inimigo. Se você falhar, sofra 2 de horror.",
         "traits": "Esquema."
     },
     {
@@ -400,13 +397,13 @@
     {
         "code": "04099",
         "name": "Flagelo da Serpente",
-        "text": "<b>Revelação</b> – Coloque Flagelo da Serpente em jogo na sua área de ameaças. Se você estiver envenenado, Flagelo da Serpente ganha ímpeto.\nTrate cada um de seus ativos de <i>Item</i> não fraqueza como se sua caixa de texto estivesse em branco (exceto pelas <i>Propriedades</i>).\n<b>Forçado</b> – Ao final da rodada: Descarte Flagelo da Serpente.",
+        "text": "<b>Revelação</b> - Coloque Flagelo da Serpente em jogo na sua área de ameaças. Se você estiver envenenado, Flagelo da Serpente ganha ímpeto.\nTrate cada um de seus ativos de [[Item]] não fraqueza como se sua caixa de texto estivesse em branco (exceto pelas [[Propriedades]]).\n<b>Forçado</b> - Ao final da rodada: Descarte Flagelo da Serpente.",
         "traits": "Maldição."
     },
     {
         "code": "04100",
         "name": "Chamado da Serpente",
-        "text": "<b>Revelação</b> – Você deve (escolha um): Coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças ou compre as 2 cartas do topo do baralho de encontros.",
+        "text": "<b>Revelação</b> - Você deve (escolha um): Coloque uma fraqueza separada Envenenado em jogo na sua área de ameaças ou compre as 2 cartas do topo do baralho de encontros.",
         "traits": "Poder."
     },
     {
@@ -419,7 +416,7 @@
     {
         "code": "04102",
         "name": "Envenenado",
-        "text": "Limite de 1 por investigador. Limite de 1 por baralho.\n<b>Permanente.</b>\nVocê está envenenado. (Isso não tem efeito de jogo por si só. Outros efeitos de cartas podem mudar ou se tornar mais fortes enquanto você estiver envenenado.)",
+        "text": "Limite de 1 por investigador. Limite de 1 por baralho.\nPermanente.\nVocê está envenenado. <i>(Isso não tem efeito de jogo por si só. Outros efeitos de cartas podem mudar ou se tornar mais fortes enquanto você estiver envenenado.)</i>",
         "traits": "Veneno."
     }
 ]

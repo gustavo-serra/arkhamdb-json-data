@@ -2,8 +2,8 @@
     {
         "code": "05043",
         "name": "Desaparecimento na Mansão Crepuscular",
-        "text": "FÁCIL / MÉDIO\n[skull]: -3. Se você falhar e isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -5. Se você falhar e isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local."
+        "text": "Fácil / Médio\n[skull]: -3. Se você falhar e isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.",
+        "back_text": "Difícil / Experiente\n[skull]: -5. Se você falhar e isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local."
     },
     {
         "code": "05044",
@@ -11,84 +11,84 @@
         "name": "O JULGAMENTO • XX",
         "text": "<b>Forçado</b> - Após alguma perdição ser colocada em qualquer carta: Cada investigador deve sofrer 1 de dano ou 1 de horror (2 de dano ou 2 de horror, em vez disso, se houver 5 ou mais perdições em jogo).\n<b>Forçado</b> - Quando algum investigador for derrotado, esse investigador deve avançar esta agenda. Não remova nenhuma perdição desta agenda quando ela avançar.",
         "back_name": "Seu Amargo Fim",
-        "back_text": "Na seção \"Desaparecimentos\" do seu Registro da Campanha, ao lado do perfil do seu personagem, anote o destino desse personagem, conforme instruído. Então vire esta agenda para o outro lado.\n- Se você foi derrotado pelo ataque de O Observador Espectral, anote que (nome do personagem) foi levado pelo Observador.\n- Se você foi derrotado pelo ataque de um inimigo <b>Monstro</b>, anote que (nome do personagem) foi levado pelos espectros.\n- Se havia 7 ou mais perdições em jogo quando esta agenda avançou, e você foi derrotado pelo horror ou pelo dano causado pela habilidade <b>Forçado</b> da agenda 1a, anote que (nome do personagem) desapareceu nas brumas.\n- Se você foi derrotado por qualquer outro efeito, anote que (nome do personagem) foi puxado para o reino espectral."
+        "back_text": "Na seção \"Desaparecimentos\" do seu Registro da Campanha, ao lado do perfil do seu personagem, anote o destino desse personagem, conforme instruído. Então vire esta agenda para o outro lado.\n- Se você foi derrotado pelo ataque de O Observador Espectral, anote que <i>(nome do personagem) foi levado pelo Observador.</i>\n- Se você foi derrotado pelo ataque de um inimigo [[Monstro]], anote que <i>(nome do personagem) foi levado pelos espectros.</i>\n- Se havia 7 ou mais perdições em jogo quando esta agenda avançou, e você foi derrotado pelo horror ou pelo dano causado pela habilidade <b>Forçado</b> da agenda 1a, anote que <i>(nome do personagem) desapareceu nas brumas.</i>\n- Se você foi derrotado por qualquer outro efeito, anote que <i>(nome do personagem) foi puxado para o reino espectral.</i>"
     },
     {
         "code": "05045",
         "flavor": "Algo terrível invadiu a casa de Josef Meiger. Nos momentos seguintes, você luta para sobreviver.",
         "name": "O Desaparecimento",
-        "text": "<b>Forçado</b> - Quando um investigador for eliminado: Coloque cada uma das pistas desse investigador neste ato em vez de no local dele.\n<b>Objective</b> - Descubra o máximo possível de pistas antes de seu amargo e inevitável fim.",
+        "text": "<b>Forçado</b> - Quando um investigador for eliminado: Coloque cada uma das pistas desse investigador neste ato em vez de no local dele.\n<b>Objetivo</b> - Descubra o máximo possível de pistas antes de seu amargo e inevitável fim.",
         "back_name": "...?",
-        "back_flavor": "Sombros se agitam na espiral do éter\nPerdidos estamos, por obra do portal\nO desespero abomina corações que batem\nMortos ou vivos, uma dúvida letal\nTrono mais negro no vazio do espaço\nA que assinou conhece o caminho como tal\nFareja nossas almas, conhece nosso destino\nOs olhos brilhantes nos têm em domínio total",
-        "back_text": "Anote no Registro da Campanha que você está sendo caçado.\nVire esta carta para o lado com o ato 1a."
+        "back_flavor": "SOMBRAS SE AGITAM NA ESPIRAL DO ÉTER\nPERDIDOS ESTAMOS, POR OBRA DO PORTAL\nO DESESPERO ABOMINA CORAÇÕES QUE BATEM\nMORTOS OU VIVOS, UMA DÚVIDA LETAL\nTRONO MAIS NEGRO NO VAZIO DO ESPAÇO\nA QUE ASSINOU CONHECE O CAMINHO COMO TAL\nFAREJA NOSSAS ALMAS, CONHECE NOSSO DESTINO\nOS OLHOS BRILHANTES NOS TÊM EM DOMÍNIO TOTAL",
+        "back_text": "Anote no Registro da Campanha que <i>você está sendo caçado.</i>\nVire esta carta para o lado com o ato 1a."
     },
     {
         "code": "05046",
         "name": "Gavriella Mizrah",
-        "subname": "Private Security",
-        "text": "[reaction] After an enemy attacks you, even if that attack was canceled: Discover 1 clue at your location. (Limit once per round.)\n[elder_sign] effect: +1. Heal 1 damage and 1 horror.",
-        "traits": "Veteran.",
-        "back_flavor": "A former member of the Haganah, Gavriella Mizrah now works private security for wealthy homeowners. Josef Meiger - a man who takes confidentiality quite seriously - has retained Gavriella to make sure there are no problems during tonight's event. But even she is not prepared for what is to come.",
-        "back_text": "<b>Setup</b>: You begin play in the Victorian Halls. Place 1 damage on The Spectral Watcher. Search the gathered cards for 1 copy of Fate of All Fools and put it into play in your threat area. You begin with 1 resource instead of 5.\n<b>Starting Play Area</b>: .45 Automatic <i>(Core 16)</i> with 2 ammo tokens remaining, Physical Training <i>(Core 17)</i>.\n<b>Opening Hand</b>: First Aid <i>(Core 19)</i>, Guard Dog <i>(Core 21)</i>, Evidence! <i>(Core 22)</i>, Dodge <i>(Core 23)</i>, Extra Ammunition <i>(level 1) (Core 26)</i>, 2 copies of Delay the Inevitable <i>(TCU 21)</i>."
+        "subname": "Segurança Privada",
+        "text": "[reaction] Após um inimigo atacar você, mesmo se esse ataque foi cancelado: Descubra 1 pista em seu local. (Limite de uma vez por rodada.)\n[elder_sign] efeito: +1. Cure 1 de dano e 1 de horror.",
+        "traits": "Veterano.",
+        "back_flavor": "Ex-membro do Haganah, Gavriella Mizrah agora trabalha como segurança em propriedades abastadas. Josef Meiger - um homem que leva sua confidencialidade bastante a sério - contratou Gavriella para garantir que nenhum problema ocorra no evento desta noite. Mas nem mesmo ela está preparada para o que está por vir.",
+        "back_text": "<b>Preparação</b>: Você começa o jogo nos Corredores Vitorianos. Coloque 1 de dano em O Observador Espectral. Procure nas cartas reunidas 1 cópia de O Destino de Todos os Tolos e coloque-a em jogo em sua área de ameaças. Você começa com 1 recurso em vez de 5.\n<b>Área de Jogo Inicial</b>: .45 Automática <i>(Base 16)</i> com 2 fichas de munição restantes, Preparo Físico <i>(Base 17)</i>.\n<b>Mão Inicial</b>: Primeiros Socorros <i>(Base 19)</i>, Cão de Guarda <i>(Base 21)</i>, Evidência! <i>(Base 22)</i>, Esquiva <i>(Base 23)</i>, Munição Extra <i>(nível 1) (Base 26)</i>, 2 cópias de Atrasar o Inevitável <i>(OCD 21)</i>."
     },
     {
         "code": "05047",
         "name": "Jerome Davids",
-        "subname": "Josef's Secretary",
-        "text": "[reaction] When an investigator at your location draws a treachery from the encounter deck, discard cards from your hand with a total of at least 2 [intellect] icons: Cancel that card's revelation effect. (Limit once per round.)\n[elder_sign] effect: +1. Discover 1 clue at your location.",
-        "traits": "Assistant. Silver Twilight.",
-        "back_flavor": "Jerome is Josef Meiger's personal assistant and secretary. He is a close friend of Josef's and is also an upstanding member of the Silver Twilight Lodge. He helps keep the Meiger estate's vast finances in order and manages Josef's time, which has become increasingly precious of late.",
-        "back_text": "<b>Setup</b>: You begin play in the Office. Search the gathered cards for 1 copy of Nether Mist and 1 copy of Obscuring Fog. Spawn the Nether Mist in the Office and attach Obscuring Fog to the Office. You begin with 3 resources instead of 5.\n<b>Starting Play Area</b>: Nothing.\n<b>Opening Hand</b>: Hyperawareness <i>(Core 34)</i>, Mind over Matter <i>(Core 36)</i>, Working a Hunch <i>(Core 37)</i>, Barricade <i>(Core 38)</i>, Deduction <i>(Core 39)</i>, Magnifying Glass <i>(level 1) (Core 40)</i>, Fingerprint Kit <i>(TCU 24)</i>, Connect the Dots <i>(TCU 25)</i>, 2 copies of Curiosity <i>(TCU 26)</i>."
+        "subname": "Secretário de Josef",
+        "text": "[reaction] Quando um investigador em seu local comprar uma traição do baralho de encontros, descarte cartas de sua mão com um total de pelo menos 2 ícones [intellect]: Cancele o efeito de revelação dessa carta. (Limite de uma vez por rodada.)\n[elder_sign] efeito: +1. Descubra 1 pista em seu local.",
+        "traits": "Assistente. Crepúsculo Prateado.",
+        "back_flavor": "Jerome é o secretário e assistente pessoal de Josef Meiger. Ele é amigo próximo de Josef e também um membro respeitado da Loja do Crepúsculo Prateado. Ele ajuda a manter as vastas finanças da mansão de Meiger em ordem e gerencia o tempo de Josef, que tem ficado cada vez mais precioso ultimamente.",
+        "back_text": "<b>Preparação</b>: Você começa o jogo no Escritório. Procure nas cartas reunidas 1 cópia de Brumas do Submundo e 1 cópia de Névoa Obscura. Faça Brumas do Submundo surgir no Escritório e anexe Névoa Obscura ao Escritório. Você começa com 3 recursos em vez de 5.\n<b>Área de Jogo Inicial</b>: Nada.\n<b>Mão Inicial</b>: Hiperconsciência <i>(Base 34)</i>, Mente sobre Matéria <i>(Base 36)</i>, Seguir um Palpite <i>(Base 37)</i>, Barricada <i>(Base 38)</i>, Dedução <i>(Base 39)</i>, Lupa <i>(nível 1) (Base 40)</i>, Kit de Impressões Digitais <i>(OCD 24)</i>, Ligar os Pontos <i>(OCD 25)</i>, 2 cópias de Curiosidade <i>(OCD 26)</i>."
     },
     {
         "code": "05048",
         "name": "Valentino Rivas",
-        "subname": "Wealthy Philanthropist",
-        "text": "[free] During a skill test you are performing, spend 2 resources: Reduce the difficulty of this test by 1. (Limit once per round.)\n[elder_sign] effect: +1. Gain 2 resources.",
-        "traits": "Silver Twilight. Socialite.",
-        "back_flavor": "\"Tino\" is a wealthy philanthropist and one of tonight's most esteemed guests. The recipient of a fortuitous windfall, Valentino lives a life of luxury and recreation. Despite his wealth, he remains connected to his community, and he takes great joy in giving large sums of money to good causes.",
-        "back_text": "<b>Setup</b>: You begin play in the Billiards Room. Search the gathered cards for 1 copy of Shadow Hound and 1 copy of Terror in the Night. Spawn the Shadow Hound engaged with you and put Terror in the Night into play next to the agenda deck. You begin with 10 resources instead of 5.\n<b>Starting Play Area</b>: Well Connected <i>(TCU 28)</i>.\n<b>Opening Hand</b>: .41 Derringer <i>(Core 47)</i>, Opportunist <i>(Core 53)</i>, Sure Gamble <i>(level 3) (Core 56)</i>, 2 copies of Money Talks <i>(TCU 29)</i>, 2 copies of Cunning <i>(TCU 30)</i>."
+        "subname": "Filantropo Abastado",
+        "text": "[fast] Durante um teste de perícia que você está realizando, gaste 2 recursos: Reduza a dificuldade desse teste em 1. (Limite de uma vez por rodada.)\n[elder_sign] efeito: +1. Ganhe 2 recursos.",
+        "traits": "Crepúsculo Prateado. Socialite.",
+        "back_flavor": "\"Tino\" é um filantropo abastado e um dos convidados mais estimados desta noite. Agraciado com uma sorte inesperada, Valentino vive uma vida de luxúria e lazer. Apesar da sua riqueza, ele permanece conectado à sua comunidade, e é com grande alegria que doa grandes somas para boas causas.",
+        "back_text": "<b>Preparação</b>: Você começa o jogo na Sala de Bilhar. Procure nas cartas reunidas 1 cópia de Cão das Sombras e 1 cópia de Terrores na Noite. Faça Cão das Sombras surgir engajado com você e coloque Terrores na Noite em jogo, perto do baralho de agendas. Você começa com 10 recursos em vez de 5.\n<b>Área de Jogo Inicial</b>: Bem-Conectado <i>(OCD 28)</i>.\n<b>Mão Inicial</b>: Derringer .41 <i>(Base 47)</i>, Oportunista <i>(Base 53)</i>, Jogo Ganho <i>(nível 3) (Base 56)</i>, 2 cópias de A Língua do Dinheiro <i>(OCD 29)</i>, 2 cópias de Astúcia <i>(OCD 30)</i>."
     },
     {
         "code": "05049",
         "name": "Penny White",
-        "subname": "Josef's Housekeeper",
-        "text": "[reaction] After you succeed at a skill test during a revelation effect: Discover 1 clue at your location. (Limit once per round.)\n[elder_sign] effect: +1. If this is a skill test during a revelation effect, you may take an additional action during your next turn.",
-        "traits": "Assistant.",
-        "back_flavor": "Penny White is the Meiger estate's head housekeeper. She has been working in the Meiger estate for several years. Though she has only spoken with Josef a few times, his overly fastidious nature has kept her quite busy. Tonight, she is tasked with keeping the manor spotless, the food hot, and the hooch flowing.",
-        "back_text": "<b>Setup</b>: You begin play at the Balcony. Search the gathered cards for 1 copy of Wraith and 1 copy of Whispers in the Dark. Spawn the Wraith engaged with you and put Whispers in the Dark into play next to the agenda deck. You begin with 2 resources instead of 5.\n<b>Starting Play Area</b>: Dig Deep <i>(Core 77)</i>, Knife <i>(Core 86)</i>, Flashlight <i>(Core 87)</i> with 2 supply tokens remaining.\n<b>Opening Hand</b>: Stray Cat <i>(Core 76)</i>, Lucky! <i>(Core 80)</i>, Knife <i>(Core 86)</i>, Flashlight <i>(Core 87)</i>, 2 copies of Act of Desperation <i>(TCU 37)</i>, 2 copies of Able Bodied <i>(TCU 38)</i>."
+        "subname": "Governanta de Josef",
+        "text": "[reaction] Após você ter sucesso em um teste de perícia durante um efeito de revelação: Descubra 1 pista em seu local. (Limite de uma vez por rodada.)\n[elder_sign] efeito: +1. Se este for um teste de perícia durante um efeito de revelação, você pode realizar uma ação adicional durante o seu próximo turno.",
+        "traits": "Assistente.",
+        "back_flavor": "Penny White é a governanta da mansão Meiger. Ela já trabalha na propriedade há alguns anos. Embora tenha falado com Josef apenas algumas vezes, a natureza excessivamente meticulosa do patrão a manteve bastante ocupada. Esta noite, ela foi incumbida de manter a mansão impecável, a comida quente e as bebidas fluindo.",
+        "back_text": "<b>Preparação</b>: Você começa o jogo na Sacada. Procure nas cartas reunidas 1 cópia de Aparição e 1 cópia de Sussurros nas Trevas. Faça a Aparição surgir engajada com você e coloque Sussurros nas Trevas em jogo, perto do baralho de agendas. Você começa com 2 recursos em vez de 5.\n<b>Área de Jogo Inicial</b>: Esforço Extra <i>(Base 77)</i>, Faca <i>(Base 86)</i>, Lanterna <i>(Base 87)</i> com 2 fichas de suprimento restantes.\n<b>Mão Inicial</b>: Gato de Rua <i>(Base 76)</i>, Sorte Grande! <i>(Base 80)</i>, Faca <i>(Base 86)</i>, Lanterna <i>(Base 87)</i>, 2 cópias de Ato de Desespero <i>(OCD 37)</i>, 2 cópias de Aptidão Física <i>(OCD 38)</i>."
     },
     {
         "code": "05050",
         "name": "A Hora das Bruxas",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1. Para cada ponto que você falhar, descarte a carta do topo do baralho de encontros.\n[tablet]: -1. Se você falhar, após este teste ser resolvido, compre a carta de traição mais ao fundo na pilha de descarte de encontros.\n[elder_thing]: -3. Se você falhar, escolha um inimigo <b>Bruxa</b> em seu local ou em um local conectado que esteja esgotado ou que tenha sofrido dano. Prepare esse inimigo e cure todo o dano dele.",
-        "back_text": "DIFÍCICL / EXPERIENTE\n[skull]: -2. Descarte um número cartas do topo do baralho de encontros igual à dificuldade deste teste.\n[tablet]: -2. Se você falhar, após este teste ser resolvido, compre a carta de traição mais ao fundo na pilha de descarte de encontros.\n[elder_thing]: -4. Se você falhar, prepare cada inimigo <b>Bruxa</b> em seu local e em cada local conectado. Cure todo o dano de cada um desses inimigos."
+        "text": "Fácil / Médio\n[skull]: -1. Para cada ponto que você falhar, descarte a carta do topo do baralho de encontros.\n[tablet]: -1. Se você falhar, após este teste ser resolvido, compre a carta de traição mais ao fundo na pilha de descarte de encontros.\n[elder_thing]: -3. Se você falhar, escolha um inimigo [[Bruxa]] em seu local ou em um local conectado que esteja esgotado ou que tenha sofrido dano. Prepare esse inimigo e cure todo o dano dele.",
+        "back_text": "Difícil / Experiente\n[skull]: -2. Descarte um número de cartas do topo do baralho de encontros igual à dificuldade deste teste.\n[tablet]: -2. Se você falhar, após este teste ser resolvido, compre a carta de traição mais ao fundo na pilha de descarte de encontros.\n[elder_thing]: -4. Se você falhar, prepare cada inimigo [[Bruxa]] em seu local e em cada local conectado. Cure todo o dano de cada um desses inimigos."
     },
     {
         "code": "05051",
-        "flavor": "REMAIN CALM AND YOU MAY PEER INTO AN UNCERTAIN FUTURE.\nTHE BALANCE OF THE UNIVERSE HAS TILTED.\nYOU ARE THE FULCRUM.\nBE PATIENT, AND ALL WILL BE REVEALED.",
-        "name": "TEMPERANCE • XIV",
-        "back_name": "The Rite Commences",
-        "back_flavor": "The moon reaches the height of its arc in the night sky. The trees begin to shift and twist in the breeze, as though made of something other than solid matter. Dozens of birds suddenly scatter from every treetop. In the distance, you can hear a faint melody, the pitch blending in the wind.\nA cloaked figure emerges from the darkness beyond the brush, a vortex of magical energy coalescing at her feet. \"Are you the ones who have been meddling with our works?\" she wonders aloud, gazing at you suspiciously from underneath her thick hood. \"It is no matter. You are not welcome here,\" she threatens. \"Begone, or face the consequences.\"",
-        "back_text": "Discard all but the last 5 cards from the encounter deck. The investigator with the most cards in his or her play area must draw the topmost [[Witch]] enemy in the encounter discard pile."
+        "flavor": "MANTENHA A CALMA E VOCÊ PODERÁ VISLUMBRAR UM FUTURO INCERTO.\nO EQUILÍBRIO DO UNIVERSO FOI ALTERADO.\nVOCÊ É O FULCRO.\nSEJA PACIENTE E TUDO SERÁ REVELADO.",
+        "name": "A TEMPERANÇA • XIV",
+        "back_name": "O Rito Começa",
+        "back_flavor": "A lua chega ao pico de seu arco no céu noturno. As árvores começam a se mover e se contorcer com a brisa, como se fossem feitas de algo que não é matéria sólida. Dezenas de pássaros debandam de repente das copas de cada árvore. Ao longe, você consegue ouvir uma melodia tênue, o tom mudando com o vento.\nUma figura de manto emerge da escuridão além dos arbustos, um vórtex de energia mágica coalescendo aos pés dela. \"É você quem tem interferido em nossa obra?\", ela pensa em voz alta, olhando para você com suspeita debaixo de seu grosso capuz. \"Não importa. Você não é bem-vindo aqui\", ela ameaça. \"Parta ou sofra as consequências.\"",
+        "back_text": "Descarte todas as cartas do baralho de encontros, exceto as 5 últimas. O investigador com mais cartas em sua área de jogo deve comprar o inimigo [[Bruxa]] mais acima na pilha de descarte de encontros."
     },
     {
         "code": "05052",
         "flavor": "À medida que a meia-noite se aproxima, a floresta começa a assumir outra forma. Uma cúpula de escuridão encobre as estrelas. O vento se intensifica, seu assovio ecoando pelas árvores. Um poder perigoso se reúne no fundo da mata, atraindo apenas os perversos e os tolos.",
         "name": "A Noite Uiva",
-        "text": "<b>Forced</b> - No final da rodada:\nColoque 1 perdição sobre esta agenda para cada inimigo <b>Bruxa</b> no Círculo das Bruxas.",
-        "back_name": "Reincarnation",
+        "text": "<b>Forçado</b> - No final da rodada: Coloque 1 perdição sobre esta agenda para cada inimigo [[Bruxa]] no Círculo das Bruxas.",
+        "back_name": "Reencarnação",
         "back_flavor": "Uma coluna de relâmpagos fulgura no céu, junto a um trovão ensurdecedor que ressoa pela mata. A terra treme e o vento uiva enquanto corre à sua volta, entrelaçado ao que soa como gritos e guinchos de alguém atormentado pela angústia e pelo sofrimento. É aí que começa o som de flautas.",
-        "back_text": "Cada investigador sobrevivente é derrotado e deve procurar uma fraqueza básica aleatória de <i><b>Presságio</b></i> ou de <i><b>Maldição</b></i> na coleção e adicioná-la ao próprio baralho. Cada investigador que não puder fazer isso sofre 1 trauma mental em vez disso."
+        "back_text": "Cada investigador sobrevivente é derrotado e deve procurar uma fraqueza básica aleatória de [[Presságio]] ou de [[Maldição]] na coleção e adicioná-la ao próprio baralho. Cada investigador que não puder fazer isso sofre 1 trauma mental em vez disso."
     },
     {
         "code": "05053",
-        "flavor": "Você acordou sozinho nas profundezas da mata ao sul de Arkham. A vidente misteriosa não está em lugar nenhum. Você se levanta da trilha enlamada e tenta se orientar. Há um peso opressivo pairando no ar.",
+        "flavor": "Você acordou sozinho nas profundezas da mata ao sul de Arkham. A vidente misteriosa não está em lugar nenhum. Você se levanta da trilha enlameada e tenta se orientar. Há um peso opressivo pairando no ar.",
         "name": "Perdido na Mata",
         "text": "Os locais à sua frente estão conectados entre si. Você não pode entrar em locais à frente de outros investigadores.\n<b>Objetivo</b> - No final da rodada, os investigadores podem, em grupo, gastar o número necessário de pistas para avançar.",
         "back_name": "Nas Profundezas da Mata",
-        "back_flavor": "As the rain lets up, a dense fog rolls in throughout the area. Soon all of the woods have vanished within the hazy fog. You call out for your companions, but none answer. You grope blindly in the haze, searching for something, anything to which you can cling.",
-        "back_text": "Enquanto a chuva se abranda, um denso nevoeiro se espalha pela área. Logo toda a mata desaparece dentro da névoa confusa. Você chama por seus companheiros, mas ninguém responde. Às cegas na névoa, você procura alguma coisa, qualquer coisa à qual possa se segurar.\nCada investigador deve escolher aleatoriamente 1 dos locais Floresta de Arkham previamente separados, colocá-lo em jogo à sua frente e se mover imediatamente para esse local (não pode ser cancelado).\nCada investigador faz surgir um inimigo Prole de Bode previamente separado em seu local (se houver 4 investigadores no jogo, em vez disso, o investigador líder faz surgir o inimigo Inexorável Jovem Sombrio separado e cada outro investigador faz surgir um inimigo Prole de Bode separado). Então, cada investigador testa [willpower] ou [agility] (3). Cada investigador que tiver sucesso esgota esse inimigo e desengaja dele.\nEmbaralhe uma das cópias previamente separadas de Flauteio Demoníaco no baralho de encontros. Coloque as outras duas cópias na pilha de descarte de encontros."
+        "back_flavor": "Enquanto a chuva se abranda, um denso nevoeiro se espalha pela área. Logo toda a mata desaparece dentro da névoa confusa. Você chama por seus companheiros, mas ninguém responde. Às cegas na névoa, você procura alguma coisa, qualquer coisa à qual possa se segurar.",
+        "back_text": "Cada investigador deve escolher aleatoriamente 1 dos locais Floresta de Arkham previamente separados, colocá-lo em jogo à sua frente e se mover imediatamente para esse local (não pode ser cancelado).\nCada investigador faz surgir um inimigo Prole de Bode previamente separado em seu local (se houver 4 investigadores no jogo, em vez disso, o investigador líder faz surgir o inimigo Inexorável Jovem Sombrio separado e cada outro investigador faz surgir um inimigo Prole de Bode separado). Então, cada investigador testa [willpower] ou [agility] (3). Cada investigador que tiver sucesso esgota esse inimigo e desengaja dele.\nEmbaralhe uma das cópias previamente separadas de Flauteio Demoníaco no baralho de encontros. Coloque as outras duas cópias na pilha de descarte de encontros."
     },
     {
         "code": "05054",
@@ -96,37 +96,35 @@
         "name": "Assombrações das Bruxas",
         "text": "Os locais à sua frente estão conectados entre si. Você não pode entrar em locais à frente de outros investigadores.\n<b>Objetivo</b> - Se um único investigador gastar o número necessário de pistas, avance.",
         "back_name": "Estranhas Melodias",
-        "back_flavor": "Enquanto vasculha a mata procurando respostas — ou um caminho que leve você de volta para casa — você se vê atraído para fora da trilha por uma hipnótica melodia de flautas ressonantes. Cada vez mais, você se aprofunda na mata úmida e enevoada, procurando a fonte da estranha música. Finalmente, você chega a uma clareira cheia de neblina, no centro da qual está um toco de árvore meio apodrecido. Uma velha, mas delicadamente entalhada flauta de madeira jaz sobre o toco, silenciosamente implorando que você se aproxime. Assim que você encosta no instrumento, a melodia de flautas que o atraiu até aqui é interrompida e a densa névoa à sua volta se dissipa com uma brisa súbita.",
+        "back_flavor": "Enquanto vasculha a mata procurando respostas - ou um caminho que leve você de volta para casa - você se vê atraído para fora da trilha por uma hipnótica melodia de flautas ressonantes. Cada vez mais, você se aprofunda na mata úmida e enevoada, procurando a fonte da estranha música. Finalmente, você chega a uma clareira cheia de neblina, no centro da qual está um toco de árvore meio apodrecido. Uma velha, mas delicadamente entalhada flauta de madeira jaz sobre o toco, silenciosamente implorando que você se aproxime. Assim que você encosta no instrumento, a melodia de flautas que o atraiu até aqui é interrompida e a densa névoa à sua volta se dissipa com uma brisa súbita.",
         "back_text": "Pelo restante do cenário, os investigadores agora podem entrar em locais à frente de outros investigadores."
     },
     {
         "code": "05055",
-        "flavor": "With the strange fog dispersed, you are now able to explore the woods. You are unable to find the main path that leads back to Uptown, but this is your chance to discover more about the ritual the witches are conducting.",
+        "flavor": "Com a estranha névoa dispersada, você agora pode explorar a mata. Você não consegue encontrar o caminho principal que leva a Uptown, mas é sua chance de descobrir mais sobre o ritual que as bruxas estão conduzindo.",
         "name": "Caminhos para o Crepúsculo",
-        "text": "Com a estranha névoa dispersada, você agora pode explorar a mata. Você não consegue encontrar o caminho principal que leva a Uptown, mas é sua chance de descobrir mais sobre o ritual que as bruxas estão conduzindo.\n\nOs locais à sua frente estão conectados entre si.",
-        "subname": "Ato 3a",
-        "back_text": "<b>Revelação</b> - Coloque o Círculo das Bruxas em jogo no centro da área de jogo, à frente de nenhum dos investigadores. O investigador líder faz surgir o inimigo Anette Mason previamente separado no Círculo das Bruxas.\n<b>Forçado</b> - Após a fase dos inimigos começar: Mova cada inimigo <i>Bruxa</i> que esteja preparado e desengajado uma vez em direção ao Círculo das Bruxas."
+        "text": "Os locais à sua frente estão conectados entre si."
     },
     {
         "code": "05055b",
         "name": "Círculo das Bruxas",
-        "text": "<b>Revelação</b> - Coloque o Círculo das Bruxas em jogo no centro da área de jogo, à frente de nenhum dos investigadores. O investigador líder faz surgir o inimigo Anette Mason previamente separado no Círculo das Bruxas.\n<b>Forced</b> - Após a fase dos inimigos começar: Mova cada inimigo <i>Bruxa</i> que esteja preparado e desengajado uma vez em direção ao Círculo das Bruxas.",
+        "text": "<b>Revelação</b> - Coloque o Círculo das Bruxas em jogo no centro da área de jogo, à frente de nenhum dos investigadores. O investigador líder faz surgir o inimigo Anette Mason previamente separado no Círculo das Bruxas.\n<b>Forçado</b> - Após a fase dos inimigos começar: Mova cada inimigo [[Bruxa]] que esteja preparado e desengajado uma vez em direção ao Círculo das Bruxas.",
         "traits": "Floresta. Círculo."
     },
     {
         "code": "05056",
         "flavor": "Você encontra uma clareira na qual um círculo ritualístico foi construído. Várias figuras encapuzadas estão paradas em transe, alheias à sua presença. Supervisionando o ritual está uma mulher de porte musculoso, que brande uma longa adaga sinuosa ao ver você se aproximar. \"Vá embora imediatamente!\", ela ordena.",
         "name": "Um Círculo Inviolado",
-        "text": "Os locais à sua frente estão conectados entre si.\n<b>Objective</b> - Se Anette Mason for derrotada, avance.\n<b>Objective</b> - Se não houver pistas no Círculo das Bruxas, avance.",
+        "text": "Os locais à sua frente estão conectados entre si.\n<b>Objetivo</b> - Se Anette Mason for derrotada, avance.\n<b>Objetivo</b> - Se não houver pistas no Círculo das Bruxas, avance.",
         "back_name": "Um Círculo Desfeito",
-        "back_text": "<b>Se você avançou por ter derrotado Anette Mason:</b>\n<blockquote><i>\"Pare!\", a líder do coven grita com uma voz autoritária, uma expressão de dor das feridas que você provocou. Você não tem certeza se ela está falando com você ou com as mulheres encapuzadas à sua volta; mas, de qualquer forma, há uma súbita pausa na clareira em volta do círculo.</i></blockquote>\n<b>(→R1)</b>\n<hr><b>Se você avançou por ter descoberto todas as pistas no Círculo das Bruxas:</b>\n<blockquote><i>Um estalo alto ecoa pela mata quando você rompe o círculo e reverte o feitiço das bruxas. \"Não! Ele arruinou o ritual!\", uma das bruxas grita quando a energia do feitiço se dissipa. Um relâmpago incandescente atinge o centro do campo, fazendo voar terra e destroços por todos os lados. Você se encolhe para se proteger.</i></blockquote>\n<b>(→R2)</b>"
+        "back_text": "<b>Se você avançou por ter derrotado Anette Mason:</b>\n<blockquote><i>\"Pare!\", a líder do coven grita com uma voz autoritária, uma expressão de dor das feridas que você provocou. Você não tem certeza se ela está falando com você ou com as mulheres encapuzadas à sua volta; mas, de qualquer forma, há uma súbita pausa na clareira em volta do círculo.</i></blockquote>\n<b>(→R1)</b>\n<hr><b>Se você avançou por ter descoberto todas as pistas no Círculo das Bruxas:</b>\n<blockquote><i>Um estalo alto ecoa pela mata quando você rompe o círculo e reverte o feitiço das bruxas. \"Não! Eles arruinaram o ritual!\", uma das bruxas grita quando a energia do feitiço se dissipa. Um relâmpago incandescente atinge o centro do campo, fazendo voar terra e destroços por todos os lados. Você se encolhe para se proteger.</i></blockquote>\n<b>(→R2)</b>"
     },
     {
         "code": "05057",
         "flavor": "\"Venham, irmãs. Nossa hora é agora.\"",
         "name": "Anette Mason",
         "subname": "A Suma Sacerdotisa",
-        "text": "Retaliação.\n<b>Forçado</b> - Após a fase dos inimigos começar: Descarte as 3 cartas do topo do baralho de encontros. Faça surgir cada inimigo <i>Bruxa</i> descartado por este efeito no local de Anette Mason. Se nenhum inimigo <i>Bruxa</i> for descartado por este efeito, prepare-a.",
+        "text": "Retaliação.\n<b>Forçado</b> - Após a fase dos inimigos começar: Descarte as 3 cartas do topo do baralho de encontros. Faça surgir cada inimigo [[Bruxa]] descartado por este efeito no local de Anette Mason. Se nenhum inimigo [[Bruxa]] for descartado por este efeito, prepare-a.",
         "traits": "Humanoide. Bruxa. Elite."
     },
     {
@@ -135,8 +133,7 @@
         "subname": "Mina Abandonada",
         "text": "Você não pode investigar este local enquanto tiver entre 3 e 10 recursos.\n[fast]: Escolha um investigador em uma Mata Assombrada por Bruxas diferente. Mova até 3 dos seus recursos para a reserva de recursos desse investigador ou vice-versa. (Limite de grupo de uma vez por rodada.)",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05059",
@@ -145,8 +142,7 @@
         "subname": "Pedras Cerimoniais",
         "text": "<b>Forçado</b> - Após qualquer número de pistas deste local serem descobertas: Cada investigador neste local perde essa mesma quantidade de recursos.",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05060",
@@ -155,8 +151,7 @@
         "subname": "A Árvore Solitária",
         "text": "Você não pode investigar este local enquanto tiver entre 3 e 5 cartas na mão.\n[fast]: Você escolhe e descarta 1 carta da sua mão, então um investigador em uma Mata Assombrada por Bruxas diferente compra 1 carta, ou vice-versa. (Limite de uma vez por rodada.)",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05061",
@@ -164,8 +159,7 @@
         "subname": "Casinha na Árvore",
         "text": "<b>Forçado</b> - Quando a última pista deste local for descoberta: Faça o inimigo mais acima na pilha de descarte de encontros surgir neste local. (Se não houver inimigos na pilha de descarte de encontros, em vez disso, descarte cartas do topo do baralho de encontros até que um inimigo seja descartado e faça esse inimigo surgir.)",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05062",
@@ -174,8 +168,7 @@
         "subname": "Poço Maculado",
         "text": "Os investigadores em outros locais Mata Assombrada por Bruxas podem comprometer 1 carta em cada teste de perícia realizado neste local e vice-versa.",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05063",
@@ -184,136 +177,131 @@
         "subname": "Casa do Eremita",
         "text": "<b>Forçado</b> - Após qualquer número de pistas deste local serem descobertas: Cada investigador neste local deve descartar aleatoriamente essa mesma quantidade de cartas da própria mão.",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05064",
-        "flavor": "Nada viveu neste celeiro por décadas.\nPelo menos, que você saiba.",
+        "flavor": "Nada viveu neste celeiro por décadas. Pelo menos, que você saiba.",
         "name": "Mata Assombrada por Bruxas",
         "subname": "Celeiro Viçoso",
         "text": "[reaction] Quando um inimigo for surgir em uma Mata Assombrada por Bruxas diferente: Faça-o surgir neste local em vez disso. Então, ele faz um ataque imediato contra cada investigador neste local.",
         "traits": "Floresta.",
-        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham.",
-        "back_traits": "Floresta."
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "05065",
         "name": "Na Soleira da Morte",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1 (-3 em vez disso se o seu local for assombrado.)\n[tablet]: -2. Se você falhar e isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.\n[elder_thing]: -2. Se houver um inimigo <b>Espectral</b> em seu local, sofra 1 de dano.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2 (-4 em vez disso se o seu local for assombrado.)\n[tablet]: -3. Se isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.\n[elder_thing]: -4. Se houver um inimigo <b>Espectral</b> em seu local, sofra 1 de dano e 1 de horror."
+        "text": "Fácil / Médio\n[skull]: -1 (-3 em vez disso se o seu local for assombrado.)\n[tablet]: -2. Se você falhar e isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.\n[elder_thing]: -2. Se houver um inimigo [[Espectral]] em seu local, sofra 1 de dano.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4 em vez disso se o seu local for assombrado.)\n[tablet]: -3. Se isso for um ataque ou uma tentativa de evasão, resolva cada habilidade assombrado em seu local.\n[elder_thing]: -4. Se houver um inimigo [[Espectral]] em seu local, sofra 1 de dano e 1 de horror."
     },
     {
         "code": "05066",
-        "flavor": "SEJA VERDADEIRO CONSIGO,\nE BUSQUE A VERDADE NOS OUTROS.\nVOCÊ DEVE EQUILIBRAR A BALANÇA.\nUM DIA VOCÊ TERÁ DE PRESTAR CONTAS\nPELAS SUAS AÇÕES.",
+        "flavor": "SEJA VERDADEIRO CONSIGO, E BUSQUE A VERDADE NOS OUTROS.\nVOCÊ DEVE EQUILIBRAR A BALANÇA.\nUM DIA VOCÊ TERÁ DE PRESTAR CONTAS PELAS SUAS AÇÕES.",
         "name": "A JUSTIÇA • XI",
-        "text": "Os inimigos Crepúsculo Prateado não podem sofrer dano ou serem derrotados.\n<b>Forçado</b> - Quando você comprar um inimigo Monstro: Em vez de fazê-lo surgir, separe-o, fora de jogo, e coloque 1 perdição nesta agenda. Este efeito pode fazer com que esta agenda avance.",
+        "text": "Os inimigos [[Crepúsculo Prateado]] não podem sofrer dano ou serem derrotados.\n<b>Forçado</b> - Quando você comprar um inimigo [[Monstro]]: Em vez de fazê-lo surgir, separe-o, fora de jogo, e coloque 1 perdição nesta agenda. Este efeito pode fazer com que esta agenda avance.",
         "back_name": "Arrastado para as Sombras",
-        "back_flavor": "You have uncovered some of the evidence pertaining to the disappearances, but the truth has yet to be unveiled.",
-        "back_text": "Você descobriu algumas evidências sobre os desaparecimentos, mas a verdade ainda está por ser desvelada.\n\nSe os investigadores não possuírem 3 [per_investigator] pistas em grupo, eles perdem todas as pistas deles.\nSe os investigadores possuírem pelo menos 3 [per_investigator] pistas em grupo, eles devem gastar 3 [per_investigator] pistas e fazer surgir o inimigo Josef Meiger previamente separado no local mais distante de todos os investigadores, que não seja o Saguão de Entrada.\nAbra o Guia de Campanha e avance para Interlúdio I: Um Registro dos que Foram Perdidos.\nApós este interlúdio ser resolvido, remova todas as pistas de cada local em jogo e avance para o ato 1b."
+        "back_flavor": "Você descobriu algumas evidências sobre os desaparecimentos, mas a verdade ainda está por ser desvelada.",
+        "back_text": "Se os investigadores não possuírem 3 [per_investigator] pistas em grupo, eles perdem todas as pistas deles.\nSe os investigadores possuírem pelo menos 3 [per_investigator] pistas em grupo, eles devem gastar 3 [per_investigator] pistas e fazer surgir o inimigo Josef Meiger previamente separado no local mais distante de todos os investigadores, que não seja o Saguão de Entrada.\nAbra o Guia de Campanha e avance para <b>Interlúdio I: Um Registro dos que Foram Perdidos</b>.\nApós este interlúdio ser resolvido, remova todas as pistas de cada local em jogo e avance para o ato 1b."
     },
     {
         "code": "05067",
         "flavor": "Teria isso alguma relação com as quatro pessoas desaparecidas? E, se for o caso, o que isso significa para sua sobrevivência?",
         "name": "Além do Limiar",
-        "text": "Cada inimigo <b>Crepúsculo Prateado</b> ganha <b>Vitória 0</b> e conta como um investigador para o propósito de determinar para onde inimigos caçadores se movem durante a fase dos inimigos.\n<b>Forced</b> - Após a etapa \"Inimigos caçadores se movem\" na fase dos inimigos: Cada inimigo <b>Espectral</b> preparado causa o valor de dano dele a cada inimigo <b>Humanoide</b> no local dele.",
+        "text": "Cada inimigo [[Crepúsculo Prateado]] ganha <b>Vitória 0</b> e conta como um investigador para o propósito de determinar para onde inimigos caçadores se movem durante a fase dos inimigos.\n<b>Forçado</b> - Após a etapa \"Inimigos caçadores se movem\", na fase dos inimigos: Cada inimigo [[Espectral]] preparado causa o valor de dano dele a cada inimigo [[Humanoide]] no local dele.",
         "back_name": "Fuja, Se Puder",
         "back_flavor": "As brumas continuam a se infiltrar pelas paredes e pela fundação do edifício, preenchendo os corredores da mansão. Dentro delas, você não consegue deixar de ver rostos gritando, o tormento enlouquecido dos espíritos aprisionados nas brumas. A agonia deles emana pelos corredores, perfurando sua mente. Um surto de loucura o domina. Você deve fugir antes que você também se perca para sempre. Antes que perceba, já está correndo para a saída.",
         "back_text": "- Se os investigadores estiverem no ato 2, eles ficam presos dentro do reino espectral. <b>(→R3)</b>\n- Se os investigadores estiverem no ato 3, eles mal conseguem escapar com vida. Cada investigador que não renunciou é derrotado e sofre 1 trauma físico."
     },
     {
         "code": "05068",
-        "flavor": "Ao se aproximar do pátio da mansão Meiger, um homem de terno elegante verifica o seu convite na porta. Lá dentro, os convidados se misturam e conversam entre sí, mas boa parte das conversas é estranha e concisa. Uma tensão silenciosa tomou conta do local, e você não sabe dizer o porquê.",
+        "flavor": "Ao se aproximar do pátio da mansão Meiger, um homem de terno elegante verifica o seu convite na porta. Lá dentro, os convidados se misturam e conversam entre si, mas boa parte das conversas é estranha e concisa. Uma tensão silenciosa tomou conta do local, e você não sabe dizer o porquê.",
         "name": "Planos Ocultos",
         "text": "<b>Objetivo</b> - Encontre informações sobre os desaparecimentos descobrindo o máximo possível de pistas. <i>(Não avance até ser instruído.) (Dica: pode valer a pena investigar os últimos locais conhecidos das pessoas desaparecidas.)</i>",
         "back_name": "A Morte se Aproxima",
-        "back_flavor": "Before you can investigate further, the building is suddenly plunged into icy darkness. All of the lights flicker once and are snuffed out. A thick, otherworldly mist begins to seep into the corridors, causing everything it touches to decay.",
-        "back_text": "Antes que você consiga investigar mais, a mansão subitamente é dominada por uma escuridão gélida. Todas as luzes piscam uma vez e se apagam. Brumas densas e sobrenaturais começam a preencher os corredores, apodrecendo tudo o que tocam.\n\nMova cada investigador e cada inimigo atualmente no Saguão de Entrada para os Corredores Vitorianos.\n\nPara cada local em jogo, encontre a versão <b>Espectral</b> previamente separada desse local e troque-os <i>(considera-se que todas as fichas e cartas que estavam no local antigo agora estão no novo local)</i>. Se houver um investigador nesse local, revele-o.\n\nNa ordem dos jogadores, cada investigador faz surgir em seu próprio local um dos inimigos <b>Monstro</b> previamente separados, até que cada inimigo <b>Monstro</b> separado tenha surgido.\n\nFaça surgir o inimigo O Observador Espectral previamente separado no Saguão de Entrada. Embaralhe o restante do conjunto de encontros O Observador previamente separado e o conjunto de encontros Reino da Morte previamente separado no baralho de encontros, junto com a pilha de descarte de encontros.",
-        "subname": "Ato 1a"
+        "back_flavor": "Antes que você consiga investigar mais, a mansão subitamente é dominada por uma escuridão gélida. Todas as luzes piscam uma vez e se apagam. Brumas densas e sobrenaturais começam a preencher os corredores, apodrecendo tudo o que tocam.",
+        "back_text": "Mova cada investigador e cada inimigo atualmente no Saguão de Entrada para os Corredores Vitorianos.\nPara cada local em jogo, encontre a versão [[Espectral]] previamente separada desse local e troque-os <i>(considera-se que todas as fichas e cartas que estavam no local antigo agora estão no novo local)</i>. Se houver um investigador nesse local, revele-o.\nNa ordem dos jogadores, cada investigador faz surgir em seu próprio local um dos inimigos [[Monstros]] previamente separados, até que cada inimigo [[Monstro]] separado tenha surgido.\nFaça surgir o inimigo O Observador Espectral previamente separado no Saguão de Entrada. Embaralhe o restante do conjunto de encontros <i>O Observador</i> previamente separado e o conjunto de encontros <i>Reino da Morte</i> previamente separado no baralho de encontros, junto com a pilha de descarte de encontros."
     },
     {
         "code": "05069",
-        "flavor": "In the blink of an eye, everything has changed. A sudden, oppressive silence fills the halls of Josef Meiger's manor. Gone is the din of idle chatter from the banquet hall, the clinking of glasses, the laughter of oblivious guests. Save for only you and several others, all of the people in the house have vanished without a trace. All that is left is the dark mist… and the beings that inhabit it.",
-        "name": "The Spectral Realm",
-        "back_name": "A Way Out",
-        "back_flavor": "You find the corpse of one of the others trapped here - a member of the Silver Twilight Lodge, you surmise, although his outfit of blue and silver robes suggests something more esoteric. Gripped tightly in his withered hands is a small tome bearing the insignia of the Lodge. Browsing through its pages, you are surprised to find all manner of information regarding the mist and the creatures you have encountered, including a spell to \"release the bonds of death\" and escape the mist. How long has this man been here, studying this realm? Regardless, at least you have a way out now…",
-        "back_text": "The mist blocking your escape recedes. Reveal the Entry Hall.\nShuffle the encounter discard pile into the encounter deck."
+        "flavor": "Num piscar de olhos, tudo mudou. Um silêncio súbito e opressivo preenche os corredores da mansão de Josef Meiger. O burburinho das conversas desapareceu do salão de banquetes, também se foram o tintilar dos copos e as risadas dos convidados. A não ser por você e alguns outros, todas as outras pessoas na casa desapareceram sem deixar vestígios. Tudo o que restou são as brumas sombrias... e os seres que fazem delas sua morada.",
+        "name": "O Reino Espectral",
+        "back_name": "Uma Saída",
+        "back_flavor": "Você encontra o cadáver de uma das outras pessoas que estavam aprisionadas aqui - um membro da Loja do Crepúsculo Prateado, você supõe, embora sua túnica azul e prateada sugira algo mais esotérico. Agarrado com firmeza em suas mãos ressequidas há um pequeno tomo que traz a insígnia da Loja. Folheando as páginas, você se surpreende ao encontrar todo tipo de informação sobre as brumas e as criaturas que você encontrou, incluindo um feitiço para \"quebrar os grilhões da morte\" e escapar das brumas. Há quanto tempo esse homem estava aqui estudando este reino? Independentemente da resposta, pelo menos agora você tem uma forma de escapar...",
+        "back_text": "As brumas que estão bloqueando sua fuga retrocedem. Revele o Saguão de Entrada.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "05070",
-        "flavor": "Agora que as brumas retroceram, vocês podem escapar com vida… mas e Josef Meiger e os outros membros da Loja que foram deixados para trás? Vocês devem ficar para garantir que eles escapem ou fugir enquanto podem?",
+        "flavor": "Agora que as brumas retrocederam, vocês podem escapar com vida... mas e Josef Meiger e os outros membros da Loja que foram deixados para trás? Vocês devem ficar para garantir que eles escapem ou fugir enquanto podem?",
         "name": "Fuja da Jaula",
-        "text": "<b>Forçado</b> - No final da rodada: Cada inimigo Crepúsculo Prateado no Saguão de Entrada escapa; coloque-os embaixo do Saguão de Entrada, fora de jogo. Mova cada inimigo Crepúsculo Prateado preparado com a palavra-chave arredio uma vez em direção ao Saguão de Entrada.\n<b>Objetivo</b> - Se cada investigador não derrotado renunciou, avance.",
-        "back_name": "Vivo… Por Enquanto",
-        "back_flavor": "Coming to this place was a terrible mistake. You had hoped to uncover evidence pertaining to the disappearances at the estate, not become victims yourselves. As you tear through the entry hall and slam through the manor's heavy front doors, you vow to put as much distance between you and the Meiger estate as you possible can. Unfortunately, your plan is quickly derailed…",
-        "back_text": "Vir para este lugar foi um erro terrível. Vocês esperavam descobrir evidências relacionadas aos desaparecimentos na mansão, não se tornarem novas vítimas. Enquanto atravessam o saguão de entrada e batem as pesadas portas da propriedade, juram colocar o máximo de distância possível entre vocês e a mansão Meiger. \nInfelizmente, esse plano logo se mostrou impossível…\n\n(→R1)"
+        "text": "<b>Forçado</b> - No final da rodada: Cada inimigo [[Crepúsculo Prateado]] no Saguão de Entrada escapa; coloque-os embaixo do Saguão de Entrada, fora de jogo. Mova cada inimigo [[Crepúsculo Prateado]] preparado com a palavra-chave arredio uma vez em direção ao Saguão de Entrada.\n<b>Objetivo</b> - Se cada investigador não derrotado renunciou, avance.",
+        "back_name": "Vivo... Por Enquanto",
+        "back_flavor": "Vir para este lugar foi um erro terrível. Vocês esperavam descobrir evidências relacionadas aos desaparecimentos na mansão, não se tornarem novas vítimas. Enquanto atravessam o saguão de entrada e batem as pesadas portas da propriedade, juram colocar o máximo de distância possível entre vocês e a mansão Meiger. Infelizmente, esse plano logo se mostrou impossível...",
+        "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "05071",
         "flavor": "A maior parte da mansão está fora dos limites para os convidados que não são membros da Loja do Crepúsculo Prateado. Mas sua investigação é mais importante, então você espera o momento certo para se esgueirar por aí...",
         "name": "Saguão de Entrada",
-        "text": "[action]: <b>Renuncie.</b> \"Acho que, no fim das contas, não tinha nada de extraordinário naqueles desaparecimentos.\"",
+        "text": "[action]: <b>Renúncia.</b> \"Acho que, no fim das contas, não tinha nada de extraordinário naqueles desaparecimentos.\"",
         "back_flavor": "Claramente, qualquer que seja o negócio em que Josef Meiger esteja envolvido, está indo bem. Um carpete vermelho macio guia você pelo salão opulento, ladeado por pequenas estátuas de mármore e marfim. Acima, um candelabro reluzente lança uma luz brilhante sobre o piso polido e as escadas de madeira."
     },
     {
         "code": "05072",
         "name": "Corredores Vitorianos",
-        "text": "[action]: Você parte em busca de problemas. Descarte cartas do topo do baralho de encontros até que um inimigo <b>Crepúsculo Prateado</b> seja descartado. Faça esse inimigo surgir nos Salões Vitorianos. Então ganhe 2 pistas <i>(da reserva de fichas)</i>. (Limite de grupo de uma vez por jogo).",
+        "text": "[action]: Você parte em busca de problemas. Descarte cartas do topo do baralho de encontros até que um inimigo [[Crepúsculo Prateado]] seja descartado. Faça esse inimigo surgir nos Corredores Vitorianos. Então ganhe 2 pistas <i>(da reserva de fichas)</i>. (Limite de grupo de uma vez por jogo.)",
         "back_flavor": "Até mesmo os corredores desta mansão são repletos de luxo, decorados com tapetes espessos, obras de arte bizarras e inquietantes estátuas feitas de pedaços de metal. Raios de sol brilham através das cortinas enquanto o sol se põe sobre Arkham."
     },
     {
         "code": "05073",
         "flavor": "Cabeças de animais adornam as paredes com painéis de madeira deste recinto, junto a outros artefatos da coleção de Josef. Dominando a sala, diversas poltronas estofadas dispostas ao redor de uma mesa baixa com uma garrafa de conhaque feita de cristal.",
         "name": "Sala dos Troféus",
-        "text": "[action]: Você passa algum tempo batendo papo com os outros convidados. Ganhe 2 recursos, ou gaste 2 recursos para ganhar 1 pista (da reserva de fichas).\n(Limite de uma vez por rodada.)",
+        "text": "[action]: Você passa algum tempo batendo papo com os outros convidados. Ganhe 2 recursos, ou gaste 2 recursos para ganhar 1 pista <i>(da reserva de fichas)</i>. (Limite de uma vez por rodada.)",
         "back_flavor": "Ladeando esta porta estão duas cabeças de cervo montadas ao longo da parede, dispostas quase como se estivessem guardando a entrada."
     },
     {
         "code": "05074",
-        "flavor": "Uma mesa de bilhar luxuosa e polida fica no centro desta sala, envolta por fumaça de charuto e iluminada por duas lamparinas ornamentadas. Alguns convidados relaxam ao redor da mesa, jogando casualmente ou conversando uns com os outros.",
+        "flavor": "Uma mesa de bilhar luxuosa e polida fica no centro desta sala, envolta por fumaça de cigarro e iluminada por duas lamparinas ornamentadas. Alguns convidados relaxam ao redor da mesa, jogando casualmente ou conversando uns com os outros.",
         "name": "Sala de Bilhar",
         "text": "[action]: Teste [agility] (3) para competir com os outros convidados. Se você tiver sucesso, ganhe 1 pista <i>(da reserva de fichas)</i>. (Limite de uma vez por rodada.)",
         "back_flavor": "Do lado de fora desta sala, você consegue ouvir o típico estalar de bolas de bilhar chocando-se umas contra as outras, junto ao burburinho de conversas e risadas."
     },
     {
         "code": "05075",
-        "flavor": "Sem sombra de dúvidas, esse deve ser o quarto de Josef Meiger. A peça central do quarto é uma enorme cama com dossel, cujos suportes foram entalhados com ornamentos. Você não vê sinal algum do Sr. Meiger.",
+        "flavor": "Sem sombra de dúvidas, esse deve ser o quarto de Josef Meiger. A peça central do quarto é uma enorme cama com dossel, cujos suportes foram entalhados com ornamentos. Você não vê sinal algum de uma Sra. Meiger.",
         "name": "Quarto Principal",
-        "text": "<b>Forçado</b> - Quando a rodada terminar, se houver pelo menos 1 investigador no Quarto Principal: Coloque 1 perdição no inimigo <i>Crepúsculo Prateado</i> mais próximo.",
+        "text": "<b>Forçado</b> - Quando a rodada terminar, se houver pelo menos 1 investigador no Quarto Principal: Coloque 1 perdição no inimigo [[Crepúsculo Prateado]] mais próximo.",
         "back_flavor": "Esta porta sem identificação é grande e bem polida, situada em um canto do corredor do andar de cima, fora das vistas dos convidados e de outros olhares indiscretos."
     },
     {
         "code": "05076",
         "name": "Sacada",
-        "text": "[action] Descarte cartas da sua mão com um total de pelo menos 3 ícones [intellect]: <b>Negociata.</b> O convidado aqui sabe mais sobre a Loja do Crepúsculo Prateado do que quer admitir. Ganhe 2 pistas (da reserva de fichas).\n(Limite de grupo de uma vez por jogo).",
+        "text": "[action] Descarte cartas da sua mão com um total de pelo menos 3 ícones [intellect]: <b>Negociata.</b> O convidado aqui sabe mais sobre a Loja do Crepúsculo Prateado do que quer admitir. Ganhe 2 pistas <i>(da reserva de fichas)</i>. (Limite de grupo de uma vez por jogo.)",
         "back_flavor": "Uma porta de vidro aberta leva à sacada do lado de fora do quarto principal da mansão."
     },
     {
         "code": "05077",
         "flavor": "O escritório de Josef é tanto uma exibição de poder e riqueza quanto um local de trabalho.",
         "name": "Escritório",
-        "text": "Cada inimigo <b>Crepúsculo Prateado</b> no Escritório perde arredio.\n<b>Forçado</b> - Se você revelar um símbolo [skull], [cultist], [tablet], [elder_thing], ou [auto_fail] enquanto investiga o Escritório: Coloque 1 perdição no inimigo <b>Crepúsculo Prateado</b> mais próximo.",
+        "text": "Cada inimigo [[Crepúsculo Prateado]] no Escritório perde arredio.\n<b>Forçado</b> - Se você revelar um símbolo [skull], [cultist], [tablet], [elder_thing], ou [auto_fail] enquanto investiga o Escritório: Coloque 1 perdição no inimigo [[Crepúsculo Prateado]] mais próximo.",
         "back_flavor": "No topo de uma escadaria íngreme que leva ao terceiro andar da mansão, longe da agitação da festa abaixo, uma solitária porta de carvalho está de guarda, protegendo os maiores segredos do Sr. Meiger.",
-        "back_text": "Cada inimigo <b>Crepúsculo Prateado</b> no Escritório perde arredio."
+        "back_text": "Cada inimigo [[Crepúsculo Prateado]] no Escritório perde arredio."
     },
     {
         "code": "05078",
         "flavor": "As brumas sombrias começam a se afastar, e o saguão de entrada da mansão de Josef lentamente retorna ao seu estado original conforme elas se dissipam.",
         "name": "Saguão de Entrada",
-        "text": "[action]: <b>Renuncie.</b> Você sai desesperado pela porta principal da mansão, fugindo do reino espectral e deixando o restante dos sobreviventes à própria sorte.",
+        "text": "[action]: <b>Renúncia.</b> Você sai desesperado pela porta principal da mansão, fugindo do reino espectral e deixando o restante dos sobreviventes à própria sorte.",
         "traits": "Espectral.",
         "back_flavor": "Uma parede de brumas sombrias bloqueia sua fuga, apodrecendo tudo o que toca. Mãos fantasmagóricas despontam das brumas, estendendo-se em sua direção, desesperadamente tentando puxá-lo. Você suspeita que, se tentasse atravessar as brumas, não chegaria vivo do outro lado.",
-        "back_text": "O Saguão de Entrada está bloqueado por uma parede de brumas espectrais. Você não pode entrar no Saguão de Entrada. Os inimigos <b>Crepúsculo Prateado</b> não podem surgir no Saguão de Entrada.",
-        "back_traits": "Espectral."
+        "back_text": "O Saguão de Entrada está bloqueado por uma parede de brumas espectrais. Você não pode entrar no Saguão de Entrada. Os inimigos [[Crepúsculo Prateado]] não podem surgir no Saguão de Entrada."
     },
     {
         "code": "05079",
         "flavor": "Uma quietude assombrosa perdura pelos corredores frios e mortos. As muitas pinturas que adornam as paredes desbotaram e ficaram irreconhecíveis, e as estatuetas de metal que ladeavam os corredores enferrujaram completamente.",
         "name": "Corredores Vitorianos",
-        "text": "<b>Assombrado</b> – Perca 1 [action].",
+        "text": "<b>Assombrado</b> - Perca 1 ação.",
         "traits": "Espectral.",
-        "back_flavor": "Os cálidos raios de luz que anteriormente iluminavam estes corredores deram lugar a uma luz de luar fria e cinzenta que brilha através da poeira espalhada pelo ar e dos vestígios de brumas sombrias.",
-        "back_traits": "Espectral."
+        "back_flavor": "Os cálidos raios de luz que anteriormente iluminavam estes corredores deram lugar a uma luz de luar fria e cinzenta que brilha através da poeira espalhada pelo ar e dos vestígios de brumas sombrias."
     },
     {
         "code": "05080",
@@ -321,8 +309,7 @@
         "name": "Sala dos Troféus",
         "text": "<b>Assombrado</b> - Perca 2 recursos. Para cada recurso que você não puder perder com este efeito, sofra 1 de horror.",
         "traits": "Espectral.",
-        "back_flavor": "Ladeando esta porta estão duas cabeças de cervo apodrecendo montadas na parede. Elas encaram você com olhos mortos e vazios.",
-        "back_traits": "Espectral."
+        "back_flavor": "Ladeando esta porta estão duas cabeças de cervo apodrecendo montadas na parede. Elas encaram você com olhos mortos e vazios."
     },
     {
         "code": "05081",
@@ -330,8 +317,7 @@
         "name": "Sala de Bilhar",
         "text": "<b>Assombrado</b> - Você deve descartar um ativo que você controla ou sofrer 1 de dano.",
         "traits": "Espectral.",
-        "back_flavor": "Do lado de fora desta sala, você ouve o estalar de madeira velha e o ruído de passos leves pelo chão.",
-        "back_traits": "Espectral."
+        "back_flavor": "Do lado de fora desta sala, você ouve o estalar de madeira velha e o ruído de passos leves pelo chão."
     },
     {
         "code": "05082",
@@ -339,40 +325,37 @@
         "name": "Quarto Principal",
         "text": "<b>Assombrado</b> - Coloque 1 de suas pistas no Quarto Principal.",
         "traits": "Espectral.",
-        "back_flavor": "Esta porta sem indicações está velha e parcialmente apodrecida, disposta em um canto silencioso do corredor do andar de cima. Brumas espessas e escuras passam por debaixo da porta e flutuam ao redor dos seus pés.",
-        "back_traits": "Espectral."
+        "back_flavor": "Esta porta sem indicações está velha e parcialmente apodrecida, disposta em um canto silencioso do corredor do andar de cima. Brumas espessas e escuras passam por debaixo da porta e flutuam ao redor dos seus pés."
     },
     {
         "code": "05083",
         "flavor": "Nuvens de brumas sombrias pairam sobre a região de French Hill. Formas espectrais cercam a sacada, gemendo e se retorcendo em tormento.",
         "name": "Sacada",
-        "text": "<b>Assombrado</b> – Cada uma de suas cartas com vida sofre 1 de dano direto.",
+        "text": "<b>Assombrado</b> - Cada uma de suas cartas com vida sofre 1 de dano direto.",
         "traits": "Espectral.",
-        "back_flavor": "Uma porta de vidro quebrada leva à sacada do lado de fora do quarto principal da mansão.",
-        "back_traits": "Espectral."
+        "back_flavor": "Uma porta de vidro quebrada leva à sacada do lado de fora do quarto principal da mansão."
     },
     {
         "code": "05084",
         "flavor": "Uma névoa espessa e opressiva preenche o que antes era um escritório impressionante. Rachaduras sobem e descem pelos painéis de madeira das paredes, e as estantes de livros que ficam ao redor da escrivaninha de Josef estão tortas devido ao peso de livros apodrecidos.",
         "name": "Escritório",
-        "text": "<b>Assombrado</b> – Escolha e descarte uma carta da sua mão.",
+        "text": "<b>Assombrado</b> - Escolha e descarte uma carta da sua mão.",
         "traits": "Espectral.",
-        "back_flavor": "A porta solitária no topo da escadaria do segundo andar apodreceu e se deteriorou como se centenas de anos tivessem se passado. O carvalho, antes polido, agora está manchado e distorcido. A porta pode desabar a qualquer momento.",
-        "back_traits": "Espectral."
+        "back_flavor": "A porta solitária no topo da escadaria do segundo andar apodreceu e se deteriorou como se centenas de anos tivessem se passado. O carvalho, antes polido, agora está manchado e distorcido. A porta pode desabar a qualquer momento."
     },
     {
         "code": "05085",
         "flavor": "\"Não desperte a fera que você não compreende.\"",
         "name": "Josef Meiger",
         "subname": "Anfitrião da Loja",
-        "text": "Retaliação.\n[action] Se nenhum outro inimigo Crepúsculo Prateado tiver perdição sobre ele: <b>Negociata.</b> Teste [intellect] (4) para convencer Josef de que isso não é obra sua. Se você falhar, Josef Meiger ataca você. Se você tiver sucesso, vire esta carta para o outro lado e resolva seu texto.",
+        "text": "Retaliação.\n[action] Se nenhum outro inimigo [[Crepúsculo Prateado]] tiver perdição sobre ele: <b>Negociata.</b> Teste [intellect] (4) para convencer Josef de que isso não é obra sua. Se você falhar, Josef Meiger ataca você. Se você tiver sucesso, vire esta carta para o outro lado e resolva seu texto.",
         "traits": "Humanoide. Cultista. Crepúsculo Prateado. Elite."
     },
     {
         "code": "05085b",
         "flavor": "Josef abaixa a arma e estuda você por um instante. \"Talvez você esteja dizendo a verdade. Mas se isso for verdade...\" Ele pondera sobre a situação, então guarda a arma no coldre e checa o relógio de bolso. \"Mesmo assim, temos pouco tempo. Se minha estimativa estiver correta, a anomalia vai regredir em breve. Precisamos sair da mansão antes disso, ou ficaremos presos aqui.\"\nVocê pergunta como ele sabe de tudo isso, mas Josef apenas balança a cabeça. \"Não é hora para isso. Pergunte novamente se conseguirmos sair daqui vivos.\"",
         "name": "O Plano de Josef",
-        "text": "Remove todas as perdições desta carta.\nPelo restante do jogo, não é possível colocar perdição sobre inimigos <b>Crepúsculo Prateado</b>, e Josef Meiger ganha arredio.\nVire esta carta de volta para o lado de inimigo e desengaje-a de todos os investigadores."
+        "text": "Remova todas as perdições desta carta.\nPelo restante do jogo, não é possível colocar perdição sobre inimigos [[Crepúsculo Prateado]], e Josef Meiger ganha arredio.\nVire esta carta de volta para o lado de inimigo e desengaje-a de todos os investigadores."
     },
     {
         "code": "05086",
@@ -396,21 +379,21 @@
     },
     {
         "code": "05089",
-        "name": "Flauteio Demoniaco",
-        "text": "Ímpeto.\n<b>Revelação</b> - Se Flautistade de Azathoth estiver em jogo, cause 1 de horror a cada investigador no local dele e em cada local conectado. Caso contrário, coloque Flauteio Demoniaco em jogo, perto do baralho de agendas.\nSe houver 3 cópias de Flauteio Demoniaco em jogo, descarte-as e faça surgir o Flautista de Azathoth engajado com sua presa <i>(de qualquer área fora de jogo)</i>.",
+        "name": "Flauteio Demoníaco",
+        "text": "Ímpeto.\n<b>Revelação</b> - Se Flautista de Azathoth estiver em jogo, cause 1 de horror a cada investigador no local dele e em cada local conectado. Caso contrário, coloque Flauteio Demoníaco em jogo, perto do baralho de agendas.\nSe houver 3 cópias de Flauteio Demoníaco em jogo, descarte-as e faça surgir o Flautista de Azathoth engajado com sua presa <i>(de qualquer área fora de jogo)</i>.",
         "traits": "Poder. Terror."
     },
     {
         "code": "05090",
-        "flavor": "\"Os cultos secretos a que essas bruxas pertenciam frequentemente protegem e transmitiam surpreendentes segredos de éons antigos e esquecidos...\"\n- H. P. Lovecraft, Os Sonhos na Casa da Bruxa",
+        "flavor": "\"Os cultos secretos a que essas bruxas pertenciam frequentemente protegiam e transmitiam surpreendentes segredos de éons antigos e esquecidos...\" - H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>",
         "name": "Iniciada do Coven",
-        "text": "<b>Revelação</b> - Descarte as 2 cartas do topo do baralho de encontros. Se este efeito fizer com que o baralho de encontros fique sem cartas, compre a carta de <i>Sortilégio</i> mais acima na pilha de descarte de encontros.",
+        "text": "<b>Revelação</b> - Descarte as 2 cartas do topo do baralho de encontros. Se este efeito fizer com que o baralho de encontros fique sem cartas, compre a carta de [[Sortilégio]] mais acima na pilha de descarte de encontros.",
         "traits": "Humanoide. Bruxa."
     },
     {
         "code": "05091",
         "name": "Sacerdotisa do Coven",
-        "text": "Retaliação.\nSacerdotisa do Coven recebe +1 de luta e +1 de evasão para cada inimigo <b>Bruxa</b> na pilha de descarte de encontros (até um máximo de +3 de luta e +3 de evasão).\n<b>Forçado</b> - Quando o baralho de encontros ficar sem cartas: Sacerdotisa do Coven é preparada e ataca cada investigador no local dela.",
+        "text": "Retaliação.\nSacerdotisa do Coven recebe +1 de luta e +1 de evasão para cada inimigo [[Bruxa]] na pilha de descarte de encontros (até um máximo de +3 de luta e +3 de evasão).\n<b>Forçado</b> - Quando o baralho de encontros ficar sem cartas: Sacerdotisa do Coven é preparada e ataca cada investigador no local dela.",
         "traits": "Humanoide. Bruxa."
     },
     {
@@ -423,13 +406,13 @@
     {
         "code": "05093",
         "name": "Arruinado",
-        "text": "<b>Revelação</b> - Coloque Arruinado em jogo em sua área de ameaças.\nVocê recebe -1 em cada uma de suas perícias durante o primeiro teste de perícia que realizar a cada rodada.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Arruinado. Se houver um inimigo <b>Bruxa</b> esgotado em seu local, este teste é automaticamente bem-sucedido.",
+        "text": "<b>Revelação</b> - Coloque Arruinado em jogo em sua área de ameaças.\nVocê recebe -1 em cada uma de suas perícias durante o primeiro teste de perícia que realizar a cada rodada.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Arruinado. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
         "traits": "Sortilégio."
     },
     {
         "code": "05094",
         "name": "Atormentado",
-        "text": "<b>Revelação</b> – Coloque Atormentado em jogo em sua área de ameaças.\nVocê não pode ativar habilidades [action] nas cartas que você controla.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Atormentado. Se houver um inimigo <b>Bruxa</b> esgotado em seu local, este teste é automaticamente bem-sucedido.",
+        "text": "<b>Revelação</b> - Coloque Atormentado em jogo em sua área de ameaças.\nVocê não pode ativar habilidades [action] nas cartas que você controla.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Atormentado. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
         "traits": "Sortilégio."
     },
     {
@@ -447,7 +430,7 @@
     {
         "code": "05097",
         "name": "Mistérios da Loja",
-        "text": "<b>Revelação</b> – Coloque 1 perdição sobre o inimigo <i>Cultista</i> mais próximo. Então, até o final da rodada, aumente em 2 a dificuldade para lutar, evadir ou negociar com esse inimigo. Se nenhuma perdição for colocada por este efeito, Mistérios da Loja ganha ímpeto.",
+        "text": "<b>Revelação</b> - Coloque 1 perdição sobre o inimigo [[Cultista]] mais próximo. Então, até o final da rodada, aumente em 2 a dificuldade para lutar, evadir ou negociar com esse inimigo. Se nenhuma perdição for colocada por este efeito, Mistérios da Loja ganha ímpeto.",
         "traits": "Esquema."
     },
     {
@@ -460,14 +443,14 @@
         "code": "05099",
         "flavor": "Talvez seja melhor deixar esses mistérios sem resposta.",
         "name": "Séculos de Segredos",
-        "text": "<b>Revelação</b> - Teste [willpower] (5). Para cada ponto que você falhar, descarte a carta do topo do baralho de encontros. Se uma traição de <i>Maldição</i> for descartada por este efeito, cause 1 de dano direto ao seu investigador e a cada um dos seus ativos de <i>Aliado</i>.",
+        "text": "<b>Revelação</b> - Teste [willpower] (5). Para cada ponto que você falhar, descarte a carta do topo do baralho de encontros. Se uma traição de [[Maldição]] for descartada por este efeito, cause 1 de dano direto ao seu investigador e a cada um dos seus ativos de [[Aliado]].",
         "traits": "Maldição."
     },
     {
         "code": "05100",
         "flavor": "Suplicamos aos mortos, mas realmente queremos vê-los?",
         "name": "Brumas do Submundo",
-        "text": "<b>Presa</b> – Investigador no local com mais pistas.\nArredio. Caçador.\nO local de Brumas do Submundo ganha: \"<b>Assombrado</b> – Brumas do Submundo ataca você.\"",
+        "text": "<b>Presa</b> - Investigador no local com mais pistas.\nArredio. Caçador.\nO local de Brumas do Submundo ganha: \"<b>Assombrado</b> - Brumas do Submundo ataca você.\"",
         "traits": "Monstro. Espectral."
     },
     {
@@ -481,13 +464,13 @@
         "code": "05102",
         "flavor": "Silêncio, criança. Vai acabar logo logo.",
         "name": "Sussurros nas Trevas",
-        "text": "<b>Revelação</b> – Coloque Sussurros nas Trevas em jogo perto do baralho de agendas.\nCada local ganha: \"<b>Assombrado</b> – Sofra 1 de horror.\"\n<b>Forçado</b> – Quando a rodada terminar: Descarte Sussurros nas Trevas.",
+        "text": "<b>Revelação</b> - Coloque Sussurros nas Trevas em jogo perto do baralho de agendas.\nCada local ganha: \"<b>Assombrado</b> - Sofra 1 de horror.\"\n<b>Forçado</b> - Quando a rodada terminar: Descarte Sussurros nas Trevas.",
         "traits": "Presságio. Espectral."
     },
     {
         "code": "05103",
         "name": "Aparição",
-        "text": "Caçador.\n<b>Forçado</b> – Quando Aparição for derrotada por dano (exceto de uma <i>Magia</i> ou <i>Relíquia</i>): Em vez de descartar Aparição, anexe-a ao local dela. O local anexado ganha: \"<b>Assombrado</b> – Faça Aparição surgir neste local.\"",
+        "text": "Caçador.\n<b>Forçado</b> - Quando Aparição for derrotada por dano (exceto de uma [[Magia]] ou [[Relíquia]]): Em vez de descartar Aparição, anexe-a ao local dela. O local anexado ganha: \"<b>Assombrado</b> - Faça Aparição surgir neste local.\"",
         "traits": "Monstro. Geist. Espectral."
     },
     {
@@ -504,9 +487,9 @@
     },
     {
         "code": "05106",
-        "flavor": "“Isso é... não, não pode ser. Deve ser apenas minha imaginação. Com certeza.”",
+        "flavor": "\"Isso é... não, não pode ser. Deve ser apenas minha imaginação. Com certeza.\"",
         "name": "Formas nas Brumas",
-        "text": "Ímpeto.\n<b>Revelação</b> – Resolva cada habilidade assombrado em seu local.",
+        "text": "Ímpeto.\n<b>Revelação</b> - Resolva cada habilidade assombrado em seu local.",
         "traits": "Terror. Espectral."
     },
     {
@@ -518,7 +501,7 @@
     {
         "code": "05108",
         "name": "O Destino de Todos os Tolos",
-        "text": "Perigo.\n<b>Revelação</b> — Você deve decidir (escolha um):\n[reaction] Se não houver outra cópia de O Destino de Todos os Tolos em jogo, coloque O Destino de Todos os Tolos em jogo em sua área de ameaças.\n[reaction] Um investigador com outra cópia de O Destino de Todos os Tolos na área de ameaças dele sofre 2 de dano direto.\n[reaction] Coloque 1 perdição sobre outra cópia de O Destino de Todos os Tolos.",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve decidir (escolha um):\n- Se não houver outra cópia de O Destino de Todos os Tolos em jogo, coloque O Destino de Todos os Tolos em jogo em sua área de ameaças.\n- Um investigador com outra cópia de O Destino de Todos os Tolos na área de ameaças dele sofre 2 de dano direto.\n- Coloque 1 perdição sobre outra cópia de O Destino de Todos os Tolos.",
         "traits": "Presságio. Espectral."
     }
 ]

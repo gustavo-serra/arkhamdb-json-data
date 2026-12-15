@@ -1,26 +1,26 @@
 [
     {
         "code": "02040",
-        "flavor": "Armitage sabia que ele estaria se intrometendo com poderes terríveis, e no entanto, percebia que não havia outra forma de combater a intromissão mais profunda e maligna que outros haviam feito antes dele.\n—H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "Armitage sabia que ele estaria se intrometendo com poderes terríveis, e no entanto, percebia que não havia outra forma de combater a intromissão mais profunda e maligna que outros haviam feito antes dele. - H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Dr. Henry Armitage",
         "subname": "O Bibliotecário Chefe",
         "text": "[reaction] Após você comprar uma carta que não seja de fraqueza, descarte-a e esgote Dr. Henry Armitage: Ganhe 3 recursos.",
         "traits": "Aliado. Miskatonic.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "02041",
         "name": "Atividade Extracurricular",
-        "text": "FÁCIL / MÉDIO\n[skull]: -1. Se você falhar, descarte as 3 cartas do topo do seu baralho.\n[cultist]: -1 (-3, em vez disso, se houver 10 ou mais cartas em sua pilha de descarte).\n[elder_thing]: -X. Descarte as 2 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -2. Se você falhar, descarte as 5 cartas do topo do seu baralho.\n[cultist]: -1 (-5, em vez disso, se houver 10 ou mais cartas em sua pilha de descarte).\n[elder_thing]: -X. Descarte as 3 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas."
+        "text": "Fácil / Médio\n[skull]: -1. Se você falhar, descarte as 3 cartas do topo do seu baralho.\n[cultist]: -1 (-3, em vez disso, se houver 10 ou mais cartas em sua pilha de descarte).\n[elder_thing]: -X. Descarte as 2 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas.",
+        "back_text": "Difícil / Experiente\n[skull]: -2. Se você falhar, descarte as 5 cartas do topo do seu baralho.\n[cultist]: -1 (-5, em vez disso, se houver 10 ou mais cartas em sua pilha de descarte).\n[elder_thing]: -X. Descarte as 3 cartas do topo do seu baralho. X é o custo impresso total das cartas descartadas."
     },
     {
         "code": "02042",
-        "flavor": "You have arrived at the Miskatonic University campus in search of Professor Warren Rice. Classes are over, and a mysterious silence hangs in the air over the quad.",
-        "name": "Quiet Halls",
-        "back_name": "Something Stirs",
-        "back_flavor": "The university is dead silent. The shadows coil about your feet as you walk, and you swear there is something following you with each step you take. Is it just your imagination? Or is there really someone - or something - stalking you?",
-        "back_text": "Each investigator with 5 or more cards in his or her discard pile takes 1 horror. Each investigator with 10 or more cards in his or her discard pile takes 2 horror, instead.\nIf the players have completed The House Always Wins, advance directly to agenda 2b. If Extracurricular Activity is the first scenario in the campaign, advance to agenda 2a."
+        "flavor": "Vocês chegaram ao campus da Universidade Miskatonic em busca do Professor Warren Rice. As aulas acabaram e um silêncio misterioso paira sobre o ar do pátio.",
+        "name": "Corredores Silenciosos",
+        "back_name": "Algo Se Agita",
+        "back_flavor": "A universidade está em completo silêncio. As sombras se acumulam perto de seus pés, e vocês conseguem jurar que alguma coisa os segue a cada passo que dão. Será apenas imaginação? Ou realmente há alguém - ou alguma coisa - os espreitando?",
+        "back_text": "Cada investigador com 5 ou mais cartas em sua pilha de descarte sofre 1 de horror. Cada investigador com 10 ou mais cartas em sua pilha de descarte sofre 2 de horror, em vez disso.\nSe os jogadores tiverem completado A Casa Sempre Vence, avance diretamente para a agenda 2b. Se Atividade Extracurricular for o primeiro cenário da campanha, avance para a agenda 2a."
     },
     {
         "code": "02043",
@@ -37,16 +37,16 @@
         "name": "A Fera Libertada",
         "text": "<b>Forçado</b> - Quando esta agenda for avançar por alcançar seu limiar de perdição: Em vez disso, remova toda perdição em jogo e mova O Experimento 1 local em direção a Dormitórios.\n<b>Objetivo</b> - Se O Experimento entrar em Dormitórios, avance.",
         "back_name": "Lento Demais",
-        "back_flavor": "Before you are able to act, you hear screaming from the northern side of the campus. You begin to make your way toward the screaming, your vision darkening with each step. As soon as the creature enters sight, you feel the darkness overtake you, and a force pulls you out of your consciousness. Everything goes black, and you pass out.",
-        "back_text": "Antes que vocês consigam agir, ouvem gritos vindo do lado norte do campus. Vocês começam a seguir em direção à gritaria, sentindo a visão escurecer a cada passo. Assim que a criatura entra no campo de visão, vocês sentem a escuridão dominá-los, e uma força repele suas consciências. Tudo fica escuro e vocês desmaiam.\nCada investigador sofre imediatamente 3 de horror. Então, vá para <b>(→R4)</b>."
+        "back_flavor": "Antes que vocês consigam agir, ouvem gritos vindo do lado norte do campus. Vocês começam a seguir em direção à gritaria, sentindo a visão escurecer a cada passo. Assim que a criatura entra no campo de visão, vocês sentem a escuridão dominá-los, e uma força repele suas consciências. Tudo fica escuro e vocês desmaiam.",
+        "back_text": "Cada investigador sofre imediatamente 3 de horror. Então, vá para <b>(→R4)</b>."
     },
     {
         "code": "02045",
-        "flavor": "Professor Rice was last seen several hours ago by one of Armitage's students, in the Humanities building.",
-        "name": "After Hours",
-        "back_name": "The Head Janitor",
-        "back_flavor": "You were unable to find Professor Rice, but one of the students you spoke with mentioned a strange man entering Rice's office. Unfortunately, the door leading to the faculty offices is locked at this late hour. The student says that the head janitor, \"Jazz\", might be able to let you in, if you can find him.",
-        "back_text": "Shuffle the encounter discard pile and the set-aside \"Jazz\" Mulligan into the encounter deck."
+        "flavor": "O Professor Rice foi visto pela última vez horas atrás por um dos estudantes de Armitage, no prédio de Humanidades.",
+        "name": "Depois das Aulas",
+        "back_name": "O Zelador-Chefe",
+        "back_flavor": "Vocês não conseguiram encontrar o Professor Rice, mas um dos estudantes com quem falaram mencionou um homem estranho entrando no escritório de Rice. Infelizmente, a porta que leva para os escritórios dos professores está trancada a essa hora. O estudante diz que o zelador-chefe, \"Jazz\", talvez possa deixá-los entrar, se conseguirem encontrá-lo.",
+        "back_text": "Embaralhe no baralho de encontros a pilha de descarte de encontros e a carta \"Jazz\" Mulligan que foi previamente separada."
     },
     {
         "code": "02046",
@@ -59,26 +59,26 @@
     },
     {
         "code": "02047",
-        "flavor": "Vocês têm apenas alguns instantes para reagir. Vocês poderiam alertar os estudantes nos dormitórios e escortá-los para a segurança, ou continuar sua tarefa de vasculhar os escritórios dos professores em busca do Professor Rice. Também existe a possibilidade de tentar matar a criatura que está ameaçando o campus.",
+        "flavor": "Vocês têm apenas alguns instantes para reagir. Vocês poderiam alertar os estudantes nos dormitórios e escoltá-los para a segurança, ou continuar sua tarefa de vasculhar os escritórios dos professores em busca do Professor Rice. Também existe a possibilidade de tentar matar a criatura que está ameaçando o campus.",
         "name": "Segurança do Campus",
         "text": "<b>Objetivo</b> - Encontre e complete um objetivo em outra carta de encontros.",
         "back_name": "A Morte da Fera",
-        "back_flavor": "A criatura monstruosa emite um guincho terrível conforme sucumbe aos ferimentos e desaba ao chão. Um fedor nefasto emana do corpo enquanto a carne começa a borbulhar e espumar. Seu alívio se transforma em nojo quando o corpo começa a encolher e se desintegrar. Minutos depois, a carcaça já evaporou quase completamente, deixando para trás uma massa grudenta, e o odor terrível desaparece. Dentro dos restos do corpo da criatura, tudo o que vocês encontram é um conjunto de ossos - a estrutura esquelética de um canino.",
-        "back_text": "(→R3)"
+        "back_flavor": "A criatura monstruosa emite um guincho terrível conforme sucumbe aos ferimentos e desaba ao chão. Um fedor nefasto emana do corpo enquanto a carne começa a borbulhar e espumar. Seu alívio se transforma em nojo quando o corpo começa a encolher e se desintegrar. Minutos depois, a carcaça já evaporou quase completamente, deixando para trás uma massa grudenta, e o odor terrível desapareceu. Dentro dos restos do corpo da criatura, tudo o que vocês encontram é um conjunto de ossos - a estrutura esquelética de um canino.",
+        "back_text": "<b>(→R3)</b>"
     },
     {
         "code": "02048",
-        "flavor": "Surrounded by fences and gates of wrought iron, you can't help but feel as much a prisoner here as a guest.",
-        "name": "Miskatonic Quad",
-        "text": "[action]: <b>Resign</b>. \"We can't find Rice anywhere...\" You leave the campus, hoping Armitage will forgive you.",
+        "flavor": "Cercados por cercas e portões de ferro, vocês não conseguem deixar de sentir que são tanto prisioneiros quanto hóspedes aqui.",
+        "name": "Pátio da Miskatonic",
+        "text": "[action]: <b>Renúncia.</b> \"Não conseguimos encontrar Rice em lugar algum...\" Vocês deixam o campus, torcendo para que Armitage os perdoe.",
         "traits": "Miskatonic.",
-        "back_flavor": "A too-early winter has stripped the trees bare. Their dead branches whistle as a sharp, cold wind cuts across the empty quad."
+        "back_flavor": "Um inverno antecipado demais deixou as árvores nuas. Seus ramos mortos assoviam com um vento frio e afiado que corta pelo pátio vazio."
     },
     {
         "code": "02049",
         "flavor": "A eletricidade caiu, lançando os corredores do prédio em um pesado manto de escuridão. Não há sinal do Professor Rice.",
         "name": "Prédio de Humanidades",
-        "text": "<b>Forçado</b> – No final do seu turno, se você estiver em Prédio de Humanidades: Descarte as X cartas do topo do seu baralho, onde X é a quantidade de horror sobre você.",
+        "text": "<b>Forçado</b> - No final do seu turno, se você estiver em Prédio de Humanidades: Descarte as X cartas do topo do seu baralho, onde X é a quantidade de horror sobre você.",
         "traits": "Miskatonic.",
         "back_flavor": "O Professor Rice foi visto pela última vez no prédio de Humanidades, ministrando uma de suas aulas de Latim. As janelas turvas dessa estrutura desgastada pelo tempo não emitem luz alguma, e a noite está silenciosa ao redor de vocês."
     },
@@ -88,8 +88,7 @@
         "name": "Biblioteca Orne",
         "text": "Você deve gastar 1 ação adicional para investigar a Biblioteca Orne.",
         "traits": "Miskatonic.",
-        "back_flavor": "Com três andares de granito cinza desgastado, a biblioteca mais parece com um relicário do que com um lugar de aprendizado. Gárgulas de pedra rosnam de cima de janelas arqueadas, e frases em Latim serpenteiam pelas portas duplas que encimam um amplo conjunto de degraus de pedra.",
-        "back_traits": "Miskatonic."
+        "back_flavor": "Com três andares de granito cinza desgastado, a biblioteca mais parece com um relicário do que com um lugar de aprendizado. Gárgulas de pedra rosnam de cima de janelas arqueadas, e frases em Latim serpenteiam pelas portas duplas que encimam um amplo conjunto de degraus de pedra."
     },
     {
         "code": "02051",
@@ -104,43 +103,41 @@
         "name": "Dormitórios",
         "text": "<b>Objetivo</b> - Se os investigadores que estão nos Dormitórios gastarem 3 [per_investigator] pistas, em grupo: <b>(→R2)</b>",
         "traits": "Miskatonic.",
-        "back_flavor": "Os tijolos vermelhos do dormitório oeste podiam ser vistos através das árvores...\n- Graham McNeill, Carniçais do Miskatonic",
+        "back_flavor": "Os tijolos vermelhos do dormitório oeste podiam ser vistos através das árvores...\n-Graham McNeill, <i>Carniçais do Miskatonic</i>",
         "back_text": "A porta que leva aos Dormitórios está trancada. Você não pode entrar nos Dormitórios."
     },
     {
         "code": "02053",
         "name": "Prédio de Administração",
-        "text": "<b>Forçado</b> – Após Prédio de Administração ser revelado: Coloque em jogo a carta Escritórios dos Professores previamente separada.\n<b>Forçado</b> – No final do seu turno, se você estiver no Prédio de Administração: Descarte a carta do topo do seu baralho.",
+        "text": "<b>Forçado</b> - Após Prédio de Administração ser revelado: Coloque em jogo a carta Escritórios dos Professores previamente separada.\n<b>Forçado</b> - No final do seu turno, se você estiver no Prédio de Administração: Descarte a carta do topo do seu baralho.",
         "traits": "Miskatonic.",
-        "back_flavor": "Ao redor do envelhecido prédio de administração, gavinhas de trepadeira se erguem do solo, em um esforço para reivindicá-lo. O velho salão jaz sozinho em uma seção isolada do campus, longe do burburinho cotidiano dos estudantes.",
-        "back_traits": "Miskatonic."
+        "back_flavor": "Ao redor do envelhecido prédio de administração, gavinhas de trepadeira se erguem do solo, em um esforço para reivindicá-lo. O velho salão jaz sozinho em uma seção isolada do campus, longe do burburinho cotidiano dos estudantes."
     },
     {
         "code": "02054",
         "name": "Escritórios dos Professores",
         "subname": "A Noite Ainda é Jovem",
-        "text": "<b>Forçado</b> - Após Escritórios dos Professores ser revelado: Procure no baralho e na pilha de descarte de encontros por um inimigo <b>Humanoide</b> e faça-o surgir aqui. Embaralhe o baralho de encontros.\n<b>Objetivo</b> - Se os investigadores que estiverem nos Escritórios dos Professores gastarem 2 [per_investigator] pistas, em grupo: (→R1)",
+        "text": "<b>Forçado</b> - Após Escritórios dos Professores ser revelado: Procure no baralho e na pilha de descarte de encontros por um inimigo [[Humanoide]] e faça-o surgir aqui. Embaralhe o baralho de encontros.\n<b>Objetivo</b> - Se os investigadores que estiverem nos Escritórios dos Professores gastarem 2 [per_investigator] pistas, em grupo: <b>(→R1)</b>",
         "traits": "Miskatonic.",
         "back_flavor": "Vocês chegam a uma porta trancada no topo das escadas que levam ao terceiro andar do prédio de administração. Através da janela coberta de geada, vocês divisam uma sombra atravessando o corredor.",
         "back_text": "A porta que leva aos Escritórios dos Professores está trancada. Você não pode entrar nos Escritórios dos Professores."
     },
     {
         "code": "02055",
-        "flavor": "There is no sign of Professor Rice in his office. You call his name, and it echoes fruitlessly through the hall.",
-        "name": "Faculty Offices",
-        "subname": "The Hour is Late",
+        "flavor": "Não há sinal do Professor Rice em seu escritório. Vocês chamam o nome dele, mas suas vozes ecoam infrutiferamente pelo local.",
+        "name": "Escritórios dos Professores",
+        "subname": "Horas Tardias",
         "traits": "Miskatonic.",
-        "back_flavor": "You come to a locked door at the top of the stairs leading to the third floor of the administration building. Through its frosted window, you glimpse a shadow darting across the hall... or maybe it's just your imagination.",
-        "back_text": "The door leading into the Faculty Offices is locked. You cannot move into the Faculty Offices."
+        "back_flavor": "Vocês chegam a uma porta trancada no topo das escadas que levam ao terceiro andar do prédio de administração. Através da janela coberta de geada, vocês pensam divisar uma sombra atravessando o corredor... ou talvez seja apenas imaginação.",
+        "back_text": "A porta que leva aos Escritórios dos Professores está trancada. Você não pode entrar nos Escritórios dos Professores."
     },
     {
         "code": "02056",
         "flavor": "Uma trilha de gosma viscosa serpenteia pelos corredores do primeiro andar do prédio de Ciências, levando até o porão.",
         "name": "Prédio de Ciências",
-        "text": "<b>Forçado</b> - Após Prédio de Ciências ser revelado: Coloque em jogo a carta Laboratório de Alquimia previamente separada.\n<b>Forçado</b> - Quando você falhar em um teste [willpower] no Prédio de Ciências: Sofra 1 de dano.",
+        "text": "<b>Forçado</b> - Após Prédio de Ciências ser revelado: Coloque em jogo a carta Laboratórios de Alquimia previamente separada.\n<b>Forçado</b> - Quando você falhar em um teste [willpower] no Prédio de Ciências: Sofra 1 de dano.",
         "traits": "Miskatonic.",
-        "back_flavor": "O prédio de Ciências domina a seção leste do campus. Suas janelas estão escuras, com exceção de uma janela solitária brilhando fracamente no canto do porão.",
-        "back_traits": "Miskatonic."
+        "back_flavor": "O prédio de Ciências domina a seção leste do campus. Suas janelas estão escuras, com exceção de uma janela solitária brilhando fracamente no canto do porão."
     },
     {
         "code": "02057",
@@ -160,15 +157,15 @@
     },
     {
         "code": "02059",
-        "name": "Alchemical Concoction",
-        "text": "[action]: <b>Fight</b>. This attack uses [intellect] instead of [combat]. If used to attack The Experiment, this attack deals +6 damage. If you succeed, remove Alchemical Concoction from the game.",
-        "traits": "Item. Science."
+        "name": "Preparado Alquímico",
+        "text": "[action]: <b>Lute.</b> Este ataque usa [intellect] em vez de [combat]. Se for usado para atacar O Experimento, este ataque causa +6 de dano. Se você tiver sucesso, remova Preparado Alquímico do jogo.",
+        "traits": "Item. Ciência."
     },
     {
         "code": "02060",
         "name": "\"Jazz\" Mulligan",
         "subname": "O Zelador-Chefe",
-        "text": "<b>Revelação</b> – Coloque \"Jazz\" Mulligan em jogo no seu local.\nEnquanto \"Jazz\" Mulligan não for controlado por um investigador, ele ganha: \"[action]: <b>Negociata.</b> Teste [intellect] (3). Se você tiver sucesso, assuma o controle de 'Jazz' Mulligan.\"\nEnquanto você controlar \"Jazz\" Mulligan, você ignora o texto de cada local <b>Miskatonic</b> não revelado.",
+        "text": "<b>Revelação</b> - Coloque \"Jazz\" Mulligan em jogo no seu local.\nEnquanto \"Jazz\" Mulligan não for controlado por um investigador, ele ganha: \"[action]: <b>Negociata</b>. Teste [intellect] (3). Se você tiver sucesso, assuma o controle de 'Jazz' Mulligan.\"\nEnquanto você controlar \"Jazz\" Mulligan, você ignora o texto de cada local [[Miskatonic]] não revelado.",
         "traits": "Aliado. Miskatonic."
     },
     {
@@ -177,39 +174,39 @@
         "subname": "Professor de Línguas",
         "text": "Você recebe +1 [intellect].\n[reaction] Após você descobrir a última pista remanescente de seu local, esgote Professor Warren Rice: Compre 1 carta.",
         "traits": "Aliado. Miskatonic.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "02062",
         "name": "A Casa Sempre Vence",
-        "text": "FÁCIL / MÉDIO\n[skull]: -2. Você pode gastar 2 recursos para tratar essa ficha como um 0, em vez disso.\n[cultist]: -3. Se você tiver sucesso, ganhe 3 recursos.\n[tablet]: -2. Se você falhar, descarte 3 recursos.",
-        "back_text": "DIFÍCIL / EXPERIENTE\n[skull]: -3. Você pode gastar 3 recursos para tratar essa ficha como um 0, em vez disso.\n[cultist]: -3. Se você falhar, descarte 3 recursos.\n[tablet]: -2. Descarte 3 recursos."
+        "text": "Fácil / Médio\n[skull]: -2. Você pode gastar 2 recursos para tratar essa ficha como um 0, em vez disso.\n[cultist]: -3. Se você tiver sucesso, ganhe 3 recursos.\n[tablet]: -2. Se você falhar, descarte 3 recursos.",
+        "back_text": "Difícil / Experiente\n[skull]: -3. Você pode gastar 3 recursos para tratar essa ficha como um 0, em vez disso.\n[cultist]: -3. Se você falhar, descarte 3 recursos.\n[tablet]: -2. Descarte 3 recursos."
     },
     {
         "code": "02063",
         "flavor": "Vocês entraram no Clover Club Cassino em busca do Dr. Morgan. O clube está fervilhando a essa hora da noite, cheio de clientes querendo relaxar, beber e ganhar uma bolada. Vocês não parecem estar em muito perigo.",
         "name": "O Clover Club",
-        "text": "Cada inimigo <b>Criminoso</b> ganha Arredio.\n<b>Forçado</b> - Se um investigador causar dano a um inimigo <b>Criminoso</b>: Avance imediatamente.",
+        "text": "Cada inimigo [[Criminoso]] ganha Arredio.\n<b>Forçado</b> - Se um investigador causar dano a um inimigo [[Criminoso]]: Avance imediatamente.",
         "back_name": "Na Pista Certa",
         "back_flavor": "Suas perguntas atraíram a atenção de alguns homens - capangas contratados, ao que parece. \"Francis não quer ser incomodado,\" diz um deles. \"Sugerimos que deixem o estabelecimento antes que a gente bote vocês para fora.\"",
         "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\nSe os jogadores completaram Atividade Extracurricular, avance diretamente para a agenda 2b. Se A Casa Sempre Vence for o primeiro cenário da campanha, avance para a agenda 2a."
     },
     {
         "code": "02064",
-        "flavor": "Most of the other patrons seem oblivious to the mobsters and goons closing in around you. But you recognize this for what it really is - you're about to get roughed up.",
-        "name": "Underground Muscle",
-        "back_name": "Sudden Chaos",
-        "back_flavor": "You hear a crash from somewhere outside and screams of pain in the lounge. A terrible monstrosity smashes through the entrance to the club, crushing the stairwell and knocking over gangsters and patrons alike.",
-        "back_text": "Spawn a random enemy from the set-aside <em>Hideous Abominations</em> encounter set in Clover Club Lounge. Shuffle the rest of that encounter set, the set-aside <em>Striking Fear</em> encounter set, and the encounter discard pile into the encounter deck.\nMove all investigators and unengaged enemies from La Bella Luna to the Clover Club Lounge. Remove La Bella Luna from the game."
+        "flavor": "A maioria dos outros clientes parece não notar os capangas e mafiosos começando a cercar vocês. Mas vocês reconhecem o que está para acontecer - vocês vão levar uma surra.",
+        "name": "Músculos do Submundo",
+        "back_name": "Caos Repentino",
+        "back_flavor": "Vocês ouvem o barulho de algo quebrando vindo do lado de fora e gritos de dor no lounge. Uma monstruosidade terrível chega destruindo a entrada do clube, esmagando a escada e derrubando gângsteres e clientes.",
+        "back_text": "Faça surgir no Lounge do Clover Club um inimigo aleatório do conjunto de encontros <i>Abominações Horrendas</i> que foi previamente separado. Embaralhe no baralho de encontros o restante desse conjunto de encontros, o conjunto de encontros <i>Medo Avassalador</i> que foi previamente separado, e a pilha de descarte de encontros.\nMova todos os investigadores e inimigos não engajados de La Bella Luna para o Lounge do Clover Club. Remova La Bella Luna do jogo."
     },
     {
         "code": "02065",
         "flavor": "Em meio ao caos e à confusão, as estranhas abominações atacam todos no clube. Gritos ecoam pelos corredores e sangue começa a jorrar.",
         "name": "Caos no Clover Club",
-        "text": "<b>Forçado</b> - No início da fase dos inimigos: Descarte cada inimigo <b>Criminoso</b> que estiver no mesmo local que um inimigo <b>Abominação</b>.",
+        "text": "<b>Forçado</b> - No início da fase dos inimigos: Descarte cada inimigo [[Criminoso]] que estiver no mesmo local que um inimigo [[Abominação]].",
         "back_name": "O Prédio Desaba",
         "back_flavor": "Conforme as estranhas abominações continuam a causar destruição pelo clube, as fundações do prédio começam a estremecer. Vocês correm em direção à saída, mas são pegos por destroços conforme o clube começa a ruir.",
-        "back_text": "(→R4)"
+        "back_text": "<b>(→R4)</b>"
     },
     {
         "code": "02066",
@@ -217,8 +214,8 @@
         "name": "Sorte de Principiante",
         "text": "[reaction] Quando você revelar uma ficha de caos: Você pode tratar essa ficha como se fosse qualquer outra ficha da bolsa de caos. Se fizer isso, lembre-se de que você \"trapaceou.\" (Limite de uma vez por rodada para o grupo.)\n<b>Objetivo</b> - Quando os investigadores reunirem a quantidade de pistas necessárias, eles devem gastá-las imediatamente e então avançar.",
         "back_name": "Grande Jogador",
-        "back_flavor": "Após falar com diversos apostadores e garçons, parece que o Dr. Morgan tem estado com bastante sorte noite. Em vez de embolsar seus ganhos, ele foi convencido a dobrar as apostas. Ele foi visto pela última vez entrando no corredor protegido por guardas no fundo da sala de cartas.",
-        "back_text": "Coloque em jogo a carta Saguão Escurecido, que foi previamente separada.\nSe for Agenda 1, descarte cartas do topo do baralho de encontros até que um inimigo <b>Criminoso</b> seja descartado. Esse inimigo surge no Saguão Escurecido."
+        "back_flavor": "Após falar com diversos apostadores e garçons, parece que o Dr. Morgan tem estado com bastante sorte essa noite. Em vez de embolsar seus ganhos, ele foi convencido a dobrar as apostas. Ele foi visto pela última vez entrando no corredor protegido por guardas no fundo da sala de cartas.",
+        "back_text": "Coloque em jogo a carta Saguão Escurecido, que foi previamente separada.\nSe for Agenda 1, descarte cartas do topo do baralho de encontros até que um inimigo [[Criminoso]] seja descartado. Esse inimigo surge no Saguão Escurecido."
     },
     {
         "code": "02067",
@@ -226,25 +223,25 @@
         "name": "Jogo Manipulado",
         "text": "<b>Objetivo</b> - Apenas investigadores na Área VIP podem gastar a quantidade de pistas necessárias, em grupo, para avançar.",
         "back_name": "O Destino do Dr. Morgan",
-        "back_text": "<b>Se os jogadores não completaram Atividade Extracurricular:</b>\n<blockquote><i>Vocês encontram o Dr. Morgan apostando em uma das salas VIP... mas ele parece estar jogando cartas com dois corpos inconscientes, suas pupilas estão dilatadas, como se estivesse em transe. Ele não parece conseguir parar de rir, sorrir e conversar com os outros \"jogadores\".</i></blockquote>\nColoque em jogo na Área VIP a carta Dr. Morgan previamente separada. Avance para Ato 3a - \"Apostando Tudo.\"\n<hr><b>Se os jogadores completaram Atividade Extracurricular:</b>\n<blockquote><i>As salas VIP estão cheias dos corpos sangrentos e dilacerados de clientes desafortunados. Não parece haver sinal nenhum do Dr. Morgan. Vocês ouvem gritos e tiros vindos da área principal do clube.</i></blockquote>\nColoque em jogo no Bar do Clover Club a carta Peter Clover previamente separada. Procure no baralho de encontros (ou fora de jogo) por um inimigo <b>Abominação</b>. Esse inimigo surge no Bar do Clover Club. Avance para Ato 3a - \"Passando a Vez.\""
+        "back_text": "<b>Se os jogadores não completaram Atividade Extracurricular:</b>\n<blockquote><i>Vocês encontram o Dr. Morgan apostando em uma das salas VIP... mas ele parece estar jogando cartas com dois corpos inconscientes, suas pupilas estão dilatadas, como se estivesse em transe. Ele não parece conseguir parar de rir, sorrir e conversar com os outros \"jogadores.\"</i></blockquote>\nColoque em jogo na Área VIP a carta Dr. Morgan previamente separada. Avance para Ato 3a - \"Apostando Tudo.\"\n<hr><b>Se os jogadores completaram Atividade Extracurricular:</b>\n<blockquote><i>As salas VIP estão cheias dos corpos sangrentos e dilacerados de clientes desafortunados. Não parece haver sinal nenhum do Dr. Morgan. Vocês ouvem gritos e tiros vindos da área principal do clube.</i></blockquote>\nColoque em jogo no Bar do Clover Club a carta Peter Clover previamente separada. Procure no baralho de encontros (ou fora de jogo) por um inimigo [[Abominação]]. Esse inimigo surge no Bar do Clover Club. Avance para Ato 3a - \"Passando a Vez.\""
     },
     {
         "code": "02068",
-        "flavor": "Com ou sem o Dr. Morgan, vocês precisam dar o fora do lugar. É rápido.",
+        "flavor": "Com ou sem o Dr. Morgan, vocês precisam dar o fora do lugar. E rápido.",
         "name": "Apostando Tudo",
-        "text": "Enquanto Dr. Morgan não for controlado por um jogador, ele ganha: \"[action]: <b>Negociata.</b> Teste [willpower] (3) para tirar o Dr. Morgan de sua confusão. Se você tiver sucesso, coloque 1 pista do banco de pistas nele. Se houver 1 [per_investigator] pistas em Dr. Morgan, assuma o controle dele.\"\n<b>Objetivo</b> - Se todos os investigadores não derrotados renunciarem, avance.",
+        "text": "Enquanto Dr. Morgan não for controlado por um jogador, ele ganha: \"[action]: <b>Negociata.</b> Teste [willpower] (3) para tirar o Dr. Morgan de sua confusão. Se você tiver sucesso, coloque 1 pista da reserva de fichas nele. Se houver 1 [per_investigator] pistas em Dr. Morgan, assuma o controle dele.\"\n<b>Objetivo</b> - Se todos os investigadores não derrotados renunciarem, avance.",
         "back_name": "Seguros... Por Enquanto",
-        "back_flavor": "Vocês fogem do clube, fazendo o seu melhor para parecerem discretos conforme vários carros param perto da rua. Um punhado de homens e mulheres saem dos veículos, correndo em direção à entrada do restaurante para assumir o controle da situação. Um deles nota vocês, as mãos do homem seguram um revólver .38, mas felizmente ele volta sua atenção para o resto do bando e os segue para dentro do clube. Vocês suspiram de alívio...",
-        "back_text": "• Se um investigador renunciou com o Dr. Francis Morgan sob o seu controle, <b>(→R2)</b>\n• Caso contrário, <b>(→R1)</b>"
+        "back_flavor": "Vocês fogem do clube, fazendo o seu melhor para parecerem discretos conforme vários carros param perto da rua. Um punhado de homens e mulheres de rostos sombrios saem dos veículos, correndo em direção à entrada do restaurante para assumir o controle da situação. Um deles nota vocês, as mãos do homem seguram um revólver .38, mas felizmente ele volta sua atenção para o resto do bando e os segue para dentro do clube. Vocês suspiram de alívio...",
+        "back_text": "- Se um investigador renunciou com o Dr. Francis Morgan sob o seu controle, <b>(→R2)</b>\n- Caso contrário, <b>(→R1)</b>"
     },
     {
         "code": "02069",
         "flavor": "\"Bebidas gratuitas para quem me tirar deste lugar!\" Exclama um homem no bar.",
         "name": "Passando a Vez",
-        "text": "Enquanto Peter Clover não for controlado por um jogador, ele ganha: \"[action]: <b>Negociata.</b> Teste [willpower] (3) para convencer Peter a segui-lo. Se você tiver sucesso, coloque 1 pista do banco de pistas nele. Se houver 1 [per_investigator] pistas em Peter Clover, assuma o controle dele.\"\n<b>Objetivo</b> - Se todos os investigadores não derrotados renunciarem, avance.",
+        "text": "Enquanto Peter Clover não for controlado por um jogador, ele ganha: \"[action]: <b>Negociata.</b> Teste [willpower] (3) para convencer Peter a segui-lo. Se você tiver sucesso, coloque 1 pista da reserva de fichas nele. Se houver 1 [per_investigator] pistas em Peter Clover, assuma o controle dele.\"\n<b>Objetivo</b> - Se todos os investigadores não derrotados renunciarem, avance.",
         "back_name": "Fugindo do Clube",
-        "back_flavor": "You make your way toward the rain-slicked streets of Arkham.",
-        "back_text": "|| Vocês conseguem chegar nas ruas úmidas de chuva de Arkham.\n\n[reaction] Se um investigador renunciou com Peter Clover sob o seu controle, (→R3)\n[reaction] Caso contrário, (→R1)"
+        "back_flavor": "Vocês conseguem chegar nas ruas úmidas de chuva de Arkham.",
+        "back_text": "- Se um investigador renunciou com Peter Clover sob o seu controle, <b>(→R3)</b>\n- Caso contrário, <b>(→R1)</b>"
     },
     {
         "code": "02070",
@@ -252,24 +249,21 @@
         "name": "La Bella Luna",
         "text": "[action]: <b>Renúncia.</b> Isso foi uma perda de tempo.",
         "traits": "Arkham.",
-        "back_flavor": "La Bella Luna é um estabelecimento com \"múltiplos propósitos\".",
-        "back_text": "La Bella Luna é um estabelecimento com \"múltiplos propósitos\"."
+        "back_flavor": "La Bella Luna é um estabelecimento com \"múltiplos propósitos\"."
     },
     {
         "code": "02071",
         "name": "Lounge do Clover Club",
-        "text": "Enquanto for Ato 1, Lounge do Clover Club ganha:\n\"[action] Descarte um ativo de <b>Aliado</b> da sua mão: Ganhe 2 pistas da reserva de fichas. (Limite de uma vez por jogo.)\"",
+        "text": "Enquanto for Ato 1, Lounge do Clover Club ganha:\n\"[action] Descarte um ativo de [[Aliado]] da sua mão: Ganhe 2 pistas da reserva de fichas. (Limite de uma vez por jogo.)\"",
         "traits": "Clover Club.",
-        "back_flavor": "Poltronas de couro confortáveis, móveis de mogno e diversas belas obras de arte recebem os apostadores, tentando-os a querer viver a vida dos abastados.",
-        "back_traits": "Clover Club."
+        "back_flavor": "Poltronas de couro confortáveis, móveis de mogno e diversas belas obras de arte recebem os apostadores, tentando-os a querer viver a vida dos abastados."
     },
     {
         "code": "02072",
         "name": "Bar do Clover Club",
         "text": "Enquanto for o Ato 1, Bar do Clover Club ganha:\n\"[action] Gaste 2 recursos: Ganhe 2 pistas da reserva de fichas e compre 2 cartas. Lembre-se de que você 'tomou uma bebida.' (Limite de uma vez por jogo.)\"",
         "traits": "Clover Club.",
-        "back_flavor": "As prateleiras atrás do bar estão tortas devido ao peso de todo tipo de bebida contrabandeada, cervejas baratas, moonshine, garrafas de vinho caro e uísque envelhecido. Se pelo menos vocês tivessem algumas horas para matar...",
-        "back_traits": "Clover Club."
+        "back_flavor": "As prateleiras atrás do bar estão tortas devido ao peso de todo tipo de bebida contrabandeada, cervejas baratas, moonshine, garrafas de vinho caro e uísque envelhecido. Se pelo menos vocês tivessem algumas horas para matar..."
     },
     {
         "code": "02073",
@@ -284,8 +278,7 @@
         "name": "Saguão Escurecido",
         "text": "<b>Forçado</b> - Quando Saguão Escurecido for revelado: Coloque em jogo os 3 locais Porta do Saguão Posterior que foram separados.",
         "traits": "Clover Club.",
-        "back_flavor": "Uma pesada porta de carvalho jaz em um canto isolado do clube. Quando vocês se aproximam, o ar fica pesado e o clamor da sala de cartas desvanece atrás de vocês.",
-        "back_traits": "Clover Club."
+        "back_flavor": "Uma pesada porta de carvalho jaz em um canto isolado do clube. Quando vocês se aproximam, o ar fica pesado e o clamor da sala de cartas desvanece atrás de vocês."
     },
     {
         "code": "02075",
@@ -294,8 +287,7 @@
         "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando a Galeria de Arte: Perca 2 recursos.",
         "traits": "Clover Club.",
         "back_name": "Porta do Saguão Posterior",
-        "back_flavor": "Vocês se aproximam de uma porta não marcada, nos fundos do Clover Club.",
-        "back_traits": "Clover Club."
+        "back_flavor": "Vocês se aproximam de uma porta não marcada, nos fundos do Clover Club."
     },
     {
         "code": "02076",
@@ -304,30 +296,28 @@
         "text": "Enquanto você estiver na Área VIP, você não pode comprar cartas ou ganhar recursos durante a fase de manutenção.",
         "traits": "Clover Club.",
         "back_name": "Porta do Saguão Posterior",
-        "back_flavor": "Vocês se aproximam de uma porta não marcada, nos fundos do Clover Club.",
-        "back_traits": "Clover Club."
+        "back_flavor": "Vocês se aproximam de uma porta não marcada, nos fundos do Clover Club."
     },
     {
         "code": "02077",
-        "flavor": "Uma escadaria íngreme e estreita sobe até uma porta sem indicações. Para sua surpresa, ela leva até um beco lateral atrás do La Bella Luna. Deve ser por onde eles contrabandeiam a \"mercadoria.\"",
+        "flavor": "Uma escadaria íngreme e estreita sobe até uma segunda porta sem indicações. Para sua surpresa, ela leva até um beco lateral atrás do La Bella Luna. Deve ser por onde eles contrabandeiam a \"mercadoria.\"",
         "name": "Beco dos Fundos",
         "text": "[action]: <b>Renúncia.</b> Podemos sair por aqui!",
         "traits": "Clover Club.",
         "back_name": "Porta do Saguão Posterior",
-        "back_flavor": "Vocês se aproximam de uma porta não marcada, nos fundos do Clover Club.",
-        "back_traits": "Clover Club."
+        "back_flavor": "Vocês se aproximam de uma porta não marcada, nos fundos do Clover Club."
     },
     {
         "code": "02078",
         "name": "Gerente do Clover Club",
-        "text": "<b>Presa</b> – Maior [intellect].\n<b>Caçador</b>.\n<b>Forçado</b> – Após um investigador no local de Gerente do Clover Club ganhar qualquer quantidade de pistas: Gerente do Clover Club é preparado, engaja com esse investigador, e ataca imediatamente.",
+        "text": "<b>Presa</b> - Maior [intellect].\nCaçador.\n<b>Forçado</b> - Após um investigador no local de Gerente do Clover Club ganhar qualquer quantidade de pistas: Gerente do Clover Club é preparado, engaja com esse investigador, e ataca imediatamente.",
         "traits": "Humanoide. Criminoso. Elite."
     },
     {
         "code": "02079",
         "name": "Peter Clover",
         "subname": "Com Todas as Cartas na Mão",
-        "text": "<b>Forçado</b> - No início da fase dos inimigos, se nenhum investigador controlar Peter Clover: Cause 1 de dano a Peter Clover.\n[fast] Esgote Peter Clover: Evada automaticamente um inimigo <b>Criminoso</b> em seu local.",
+        "text": "<b>Forçado</b> - No início da fase dos inimigos, se nenhum investigador controlar Peter Clover: Cause 1 de dano a Peter Clover.\n[fast] Esgote Peter Clover: Evada automaticamente um inimigo [[Criminoso]] em seu local.",
         "traits": "Humanoide. Criminoso."
     },
     {
@@ -336,7 +326,7 @@
         "subname": "Professor de Arqueologia",
         "text": "Você recebe +1 [combat].\n[reaction] Após você derrotar um inimigo, esgote Dr. Francis Morgan: Compre 1 carta.",
         "traits": "Aliado. Miskatonic.",
-        "slot": "Ally"
+        "slot": "Aliado"
     },
     {
         "code": "02081",
@@ -349,95 +339,95 @@
         "code": "02082",
         "flavor": "Todos os olhos estão sobre você, observando cada movimento.",
         "name": "Levantando Suspeitas",
-        "text": "<b>Revelação</b> – Coloque 1 perdição em cada inimigo <i>Criminoso</i> em seu local. Se nenhuma perdição for colocada por este efeito, perca 2 recursos."
+        "text": "<b>Revelação</b> - Coloque 1 perdição em cada inimigo [[Criminoso]] em seu local. Se nenhuma perdição for colocada por este efeito, perca 2 recursos."
     },
     {
         "code": "02083",
         "flavor": "Seriam visões de coisas por vir, ou coisas que poderiam ser? Ou esses horrores já teriam acontecido?",
         "name": "Visões de Futuros Pretéritos",
-        "text": "<b>Revelação</b> – Teste [willpower] (5). Para cada ponto que você falhar, descarte a carta do topo do seu baralho.",
+        "text": "<b>Revelação</b> - Teste [willpower] (5). Para cada ponto que você falhar, descarte a carta do topo do seu baralho.",
         "traits": "Sortilégio."
     },
     {
         "code": "02084",
         "name": "Além do Véu",
-        "text": "Ímpeto.\n<b>Revelação</b> – Coloque Além do Véu em jogo em sua área de ameaça se não houver uma cópia de Além do Véu em sua área de ameaça.\n<b>Forçado</b> – Se não houver cartas no seu baralho: Sofra 10 de dano e descarte Além do Véu.",
+        "text": "Ímpeto.\n<b>Revelação</b> - Coloque Além do Véu em jogo em sua área de ameaças se não houver uma cópia de Além do Véu em sua área de ameaças.\n<b>Forçado</b> - Se não houver cartas no seu baralho: Sofra 10 de dano e descarte Além do Véu.",
         "traits": "Sortilégio."
     },
     {
         "code": "02085",
         "name": "Luz de Aforgomon",
-        "text": "Perigo.\n<b>Revelação</b> – Você deve anexar Luz de Aforgomon à agenda atual ou ao ato atual.\nLimite de 1 por agenda/ato. Trate todo o dano como dano direto e todo horror como horror direto.",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve anexar Luz de Aforgomon à agenda atual ou ao ato atual.\nLimite de 1 por agenda/ato. Trate todo o dano como dano direto e todo horror como horror direto.",
         "traits": "Pacto. Poder."
     },
     {
         "code": "02086",
         "flavor": "Uma malevolência dominou suas mentes, transformando-os em títeres sem alma.",
         "name": "Servo",
-        "text": "<b>Surgir</b> – Local com mais pistas.\nRetaliação.",
+        "text": "<b>Surgir</b> - Local com mais pistas.\nRetaliação.",
         "traits": "Humanoide. Monstro. Abominação."
     },
     {
         "code": "02087",
         "name": "Mago de Yog-Sothoth",
-        "text": "<b>Presa</b> – Menos cartas na mão.\nCaçador.\n<b>Forçado</b> – Quando o investigador engajado comprar uma carta de <i>Sortilégio</i> ou <i>Pacto</i>: Mago de Yog-Sothoth ataca esse investigador.",
+        "text": "<b>Presa</b> - Menos cartas na mão.\nCaçador.\n<b>Forçado</b> - Quando o investigador engajado comprar uma carta de [[Sortilégio]] ou [[Pacto]]: Mago de Yog-Sothoth ataca esse investigador.",
         "traits": "Humanoide. Feiticeiro."
     },
     {
         "code": "02088",
         "name": "Terra Profanada",
-        "text": "<b>Revelação</b> – Coloque Terra Profanada em jogo em sua área de ameaça.\nVocê não pode jogar ativos <i>Aliado</i>. Trate a caixa de texto impresso de cada ativo <i>Aliado</i> que você controla como se estivesse em branco.\n<b>Forçado</b> – No final do seu turno: Teste [willpower] (3). Se você tiver sucesso, descarte Terra Profanada.",
+        "text": "<b>Revelação</b> - Coloque Terra Profanada em jogo em sua área de ameaça.\nVocê não pode jogar ativos [[Aliado]]. Trate a caixa de texto impresso de cada ativo [[Aliado]] que você controla como se estivesse em branco.\n<b>Forçado</b> - No final do seu turno: Teste [willpower] (3). Se você tiver sucesso, descarte Terra Profanada.",
         "traits": "Terror."
     },
     {
         "code": "02089",
         "name": "Sórdido e Silente",
-        "text": "<b>Revelação</b> – Anexe Sórdido e Silente ao seu local.\n<b>Forçado</b> – No final da rodada: Cada investigador no local anexado sofre 1 de horror.\n<b>Forçado</b> – Quando a agenda avançar: Descarte Sórdido e Silente.",
+        "text": "<b>Revelação</b> - Anexe Sórdido e Silente ao seu local.\n<b>Forçado</b> - No final da rodada: Cada investigador no local anexado sofre 1 de horror.\n<b>Forçado</b> - Quando a agenda avançar: Descarte Sórdido e Silente.",
         "traits": "Terror."
     },
     {
         "code": "02090",
         "flavor": "Jurava-se de pés juntos que os pássaros eram psicopompos aguardando pelas almas dos moribundos...\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Curiango",
-        "text": "<b>Arredio</b>. <b>Caçador</b>.\nCada investigador no local de Curiango recebe -1 [willpower], -1 [intellect], -1 [combat], e -1 [agility].",
+        "text": "Arredio. Caçador.\nCada investigador no local de Curiango recebe -1 [willpower], -1 [intellect], -1 [combat], e -1 [agility].",
         "traits": "Criatura."
     },
     {
         "code": "02091",
-        "flavor": "Quando eles capturam uma alma errante que deixa o corpo, imediatamente voam em alvoroço, chilreando uma risada demoníaca...\n–H. P. Lovecraft, \"O Horror de Dunwich\"",
+        "flavor": "Quando eles capturam uma alma errante que deixa o corpo, imediatamente voam em alvoroço, chilreando uma risada demoníaca...\n-H. P. Lovecraft, \"O Horror de Dunwich\"",
         "name": "Ávido por Morte",
-        "text": "<b>Revelação</b> – Teste [willpower] (2). Aumente a dificuldade deste teste de perícia em 1 para cada dano que você tiver. Se você falhar, sofra 2 de horror.",
+        "text": "<b>Revelação</b> - Teste [willpower] (2). Aumente a dificuldade deste teste de perícia em 1 para cada dano que você tiver. Se você falhar, sofra 2 de horror.",
         "traits": "Presságio."
     },
     {
         "code": "02092",
         "name": "Sorte Maldita",
-        "text": "<b>Revelação</b> – Coloque Sorte Maldita em jogo na sua área de ameaça.\nVocê recebe –1 valor de perícia em testes de perícia.\n<b>Forçado</b> – Após você ter sucesso em um teste de perícia por 1 ou mais: Descarte Sorte Maldita.",
+        "text": "<b>Revelação</b> - Coloque Sorte Maldita em jogo na sua área de ameaça.\nVocê recebe -1 valor de perícia em testes de perícia.\n<b>Forçado</b> - Após você ter sucesso em um teste de perícia por 1 ou mais: Descarte Sorte Maldita.",
         "traits": "Presságio."
     },
     {
         "code": "02093",
         "name": "Reviravolta do Destino",
-        "text": "<b>Revelação</b> – Revele uma ficha aleatória da bolsa de caos.\nSe você revelar um símbolo [elder_sign] ou um número positivo, nada acontece.\nSe você revelar qualquer outro número, sofra 1 de dano.\nSe você revelar um símbolo [skull], [cultist], [tablet], [elder_thing], ou [auto_fail], sofra 2 de horror.",
+        "text": "<b>Revelação</b> - Revele uma ficha aleatória da bolsa de caos.\nSe você revelar um símbolo [elder_sign] ou um número positivo, nada acontece.\nSe você revelar qualquer outro número, sofra 1 de dano.\nSe você revelar um símbolo [skull], [cultist], [tablet], [elder_thing], ou [auto_fail], sofra 2 de horror.",
         "traits": "Presságio."
     },
     {
         "code": "02094",
         "name": "Servo Aviano",
-        "text": "<b>Presa</b> – Menor [intellect].\n<b>Caçador</b>.\nEnquanto Servo Aviano estiver sendo atacado usando um ativo <i>À Distância</i>, <i>Arma de Fogo</i> ou <i>Feitiço</i>, ele recebe –3 de luta.",
+        "text": "<b>Presa</b> - Menor [intellect].\nCaçador.\nEnquanto Servo Aviano estiver sendo atacado usando um ativo [[À Distância]], [[Arma de Fogo]] ou [[Magia]], ele recebe -3 de luta.",
         "traits": "Criatura. Monstro. Abominação."
     },
     {
         "code": "02095",
         "flavor": "Que tipo de lobo tem tantos dentes?",
         "name": "Servo Lupino",
-        "text": "<b>Surgir</b> – Local mais distante de você.\n<b>Presa</b> – Menor [agility].\n<b>Caçador</b>. <b>Retaliação</b>.",
+        "text": "<b>Surgir</b> - Local mais distante de você.\n<b>Presa</b> - Menor [agility].\nCaçador. Retaliação.",
         "traits": "Criatura. Monstro. Abominação."
     },
     {
         "code": "02096",
         "name": "Besta Alterada",
-        "text": "<b>Revelação</b> – Se não houver inimigos <i>Abominação</i> em jogo, Besta Alterada ganha ímpeto. Caso contrário, escolha um inimigo <i>Abominação</i>. Cure todo o dano do inimigo escolhido e anexe Besta Alterada nele.\n<b>Forçado</b> – Quando você entrar no local de um inimigo anexado (ou vice-versa): Sofra 1 de horror.",
+        "text": "<b>Revelação</b> - Se não houver inimigos [[Abominação]] em jogo, Besta Alterada ganha ímpeto. Caso contrário, escolha um inimigo [[Abominação]]. Cure todo o dano do inimigo escolhido e anexe Besta Alterada nele.\n<b>Forçado</b> - Quando você entrar no local de um inimigo anexado (ou vice-versa): Sofra 1 de horror.",
         "traits": "Poder."
     },
     {
@@ -449,7 +439,7 @@
     },
     {
         "code": "02098",
-        "flavor": "“É melhor dar o fora, meu chapa, a não ser que esteja querendo levar chumbo e bicuda de bota.”",
+        "flavor": "\"É melhor dar o fora, meu chapa, a não ser que esteja querendo levar chumbo e bicuda de bota.\"",
         "name": "Mafioso",
         "text": "Retaliação.\n<b>Forçado</b> - Após Mafioso atacá-lo: Perca 1 recurso.",
         "traits": "Humanoide. Criminoso. Sindicato."
@@ -457,37 +447,37 @@
     {
         "code": "02099",
         "name": "Caçado",
-        "text": "<b>Revelação</b> – Se não houver inimigos <i>Criminoso</i> em jogo, Caçado ganha ímpeto. Se houver 1 ou mais inimigos <i>Criminoso</i> não engajados, eles se movem 1 local em sua direção. Cada inimigo <i>Criminoso</i> que engajar com você como resultado deste efeito ataca imediatamente.",
+        "text": "<b>Revelação</b> - Se não houver inimigos [[Criminoso]] não engajados em jogo, Caçado ganha ímpeto. Se houver 1 ou mais inimigos [[Criminoso]] não engajados, eles se movem 1 local em sua direção. Cada inimigo [[Criminoso]] que engajar com você como resultado deste efeito ataca imediatamente.",
         "traits": "Tática."
     },
     {
         "code": "02100",
         "name": "Empurrado para o Além",
-        "text": "<b>Revelação</b> – Escolha e embaralhe em seu baralho um ativo que você controla que não seja de história, então descarte as 3 cartas do topo do seu baralho. Se uma cópia desse ativo for descartada, sofra 2 de horror.",
+        "text": "<b>Revelação</b> - Escolha e embaralhe em seu baralho um ativo que você controla que não seja de história, então descarte as 3 cartas do topo do seu baralho. Se uma cópia desse ativo for descartada, sofra 2 de horror.",
         "traits": "Sortilégio."
     },
     {
         "code": "02101",
         "name": "Terror do Além",
-        "text": "Perigo.\n<b>Revelação</b> – Escolha um dos seguintes tipos de carta (ativo, evento ou perícia). Cada jogador deve descartar cada carta do tipo escolhido que estiver em suas mãos. Se esta não for a primeira cópia de Terror do Além comprada nesta fase, em vez disso, escolha dois tipos de carta.",
+        "text": "Perigo.\n<b>Revelação</b> - Escolha um dos seguintes tipos de carta (ativo, evento ou perícia). Cada jogador deve descartar cada carta do tipo escolhido que estiver em suas mãos. Se esta não for a primeira cópia de Terror do Além comprada nesta fase, em vez disso, escolha dois tipos de carta.",
         "traits": "Sortilégio. Terror."
     },
     {
         "code": "02102",
         "name": "Barreira Arcana",
-        "text": "<b>Revelação</b> – Anexe ao seu local.\nComo um custo adicional para entrar ou sair do local anexado, teste [willpower] (4). Se tiver sucesso, descarte Barreira Arcana. Caso contrário, você deve ou cancelar os efeitos do movimento ou descartar as 5 cartas do topo do seu baralho.",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\nComo um custo adicional para entrar ou sair do local anexado, teste [willpower] (4). Se tiver sucesso, descarte Barreira Arcana. Caso contrário, você deve ou cancelar os efeitos do movimento ou descartar as 5 cartas do topo do seu baralho.",
         "traits": "Sortilégio. Obstáculo."
     },
     {
         "code": "02103",
         "name": "Conglomerado de Esferas",
-        "text": "<b>Presa</b> – Menor [willpower].\n<b>Caçador</b>.\n<b>Forçado</b> – Após você atacar Conglomerado de Esferas usando uma carta <b>Corpo a Corpo</b>: Descarte a carta utilizada.",
+        "text": "<b>Presa</b> - Menor [willpower].\nCaçador.\n<b>Forçado</b> - Após você atacar Conglomerado de Esferas usando uma carta [[Corpo a Corpo]]: Descarte a carta utilizada.",
         "traits": "Monstro. Abominação."
     },
     {
         "code": "02104",
         "name": "Servo do Espreitador",
-        "text": "<b>Presa</b> – Menor [agility].\n<b>Caçador</b>.\n<b>Forçado</b> – Quando Servo do Espreitador atacá-lo: Descarte as 2 cartas do topo do seu baralho.",
+        "text": "<b>Presa</b> - Menor [agility].\nCaçador.\n<b>Forçado</b> - Quando Servo do Espreitador atacá-lo: Descarte as 2 cartas do topo do seu baralho.",
         "traits": "Monstro. Abominação."
     }
 ]
