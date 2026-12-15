@@ -1,285 +1,285 @@
 [
     {
         "code": "50011",
-        "name": "Return to The Gathering",
-        "text": "Perform the setup as indicated in the <i>Night of the Zealot Campaign Guide</i>, with the following exceptions:<br/>- When gathering encounter sets, also gather the new encounter sets for Return to The Gathering shown here.<br/>- Remove Act 1a- \"Trapped\" from the game and replace it with the new Act 1a- \"Mysterious Gateway.\"<br/><b>(Continued on reverse side.)</b>",
-        "back_text": "- Remove the original Study location from the game and replace it with the new Study (Aberrant Gateway). Put the Study (<i>Aberrant Gateway</i>) into play. Each investigator begins play in the Study (<i>Aberrant Gateway</i>).<br/>- Put the new Guest Hall, Bedroom, and Bathroom locations into play.<br/>- Remove the original Hallway location from the game.<br/>- Choose one of the two Attic locations and one of the two Cellar locations at random, and set them aside, out of play. Remove the other versions of Attic and Cellar from the game.<br/>- Set each other location aside, out of play."
+        "name": "Retorno para A Assembleia",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>A Noite do Zelote</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para A Assembleia</i> como mostrados aqui.\n- Remova o Ato 1a - \"Encurralados\" do jogo e substitua-o pelo novo Ato 1a - \"Passagem Misteriosa\".\n<b>(Continua no verso).</b>",
+        "back_text": "- Remova o local original Escritório do jogo e substitua-o pelo novo Escritório <i>(Passagem Aberrante)</i>. Coloque o Escritório <i>(Passagem Aberrante)</i> em jogo. Cada investigador começa o jogo no Escritório <i>(Passagem Aberrante)</i>.\n- Coloque em jogo os novos locais Salão de Convidados, Quarto e Banheiro.\n- Remova do jogo o local original Corredor.\n- Escolha um dos dois locais Sótão e um dos dois locais Porão aleatoriamente e deixe-os separados, fora de jogo. Remova as outras versões do Sótão e Porão do jogo.\n- Deixe cada outro local separado, fora de jogo."
     },
     {
         "code": "50012",
-        "flavor": "As you leap to investigate, the door to your study vanishes before your eyes, leaving behind a strange gateway to another part of your house. There must be a reason why this is happening…",
-        "name": "Mysterious Gateway",
-        "text": "<b>Objective</b> - Only investigators in the Guest Hall may spend the requisite number of clues, as a group, to advance.",
-        "back_name": "Breaking the Wall",
-        "back_flavor": "The layout of your home is vastly different from its usual structure. Somehow, your guest hall seems to have looped around on itself, and you are stuck with no way to enter the main hallway near the front of the house.<br/>You notice that the wall between the guest bedroom and the bathroom is rotted and stained with what appears to be old blood. With no other way to proceed, you have no choice but to bust through the weak, rotted wall.",
-        "back_text": "Put into play the set-aside Hole in the Wall location.<br/>Choose an investigator in the Guest Hall. The chosen investigator immediately moves into the Hole in the Wall and reveals it. Then, he or she must test [willpower] (4). For each point that investigator fails by, he or she must discard a random card from his or her hand."
+        "flavor": "Quando você salta para investigar, a porta do seu escritório desaparece diante dos seus olhos, deixando para trás uma estranha passagem para outra parte da sua casa. Deve haver uma razão pela qual isso está acontecendo...",
+        "name": "Passagem Misteriosa",
+        "text": "<b>Objetivo</b> - Somente os investigadores no Salão de Convidados podem gastar o número necessário de pistas, como um grupo, para avançar.",
+        "back_name": "Quebrando a Parede",
+        "back_flavor": "O layout da sua casa está completamente diferente da estrutura habitual. De alguma forma, seu salão de convidados parece ter se contornado, e você não consegue entrar no corredor principal perto da frente da casa.\nVocê percebe que a parede entre o quarto de hóspedes e o banheiro está podre e manchada com o que parece ser sangue velho. Sem outra opção, você não tem escolha a não ser arrombar a parede frágil e apodrecida.",
+        "back_text": "Coloque em jogo o local separado Buraco na Parede.\nEscolha um investigador no Salão de Convidados. O investigador escolhido se move imediatamente para o Buraco na Parede e o revela. Então, ele ou ela deve testar [willpower] (4). Para cada ponto em que o investigador falhar, ele ou ela deve descartar uma carta aleatória de sua mão."
     },
     {
         "code": "50013",
-        "flavor": "The door to your study has vanished, leaving in its wake a gateway to another part of your house.",
-        "name": "Study",
-        "subname": "Aberrant Gateway",
-        "text": "[action][action]: Draw 3 cards. Only the lead investigator can activate this ability.<br/><b>Forced</b> - When an enemy attempts to spawn at a location that is not in play: Put that location into play and spawn that enemy there.",
-        "back_flavor": "You’ve been investigating the strange events occurring in Arkham for several months now. Your desk is covered in newspaper articles, police reports, and witness accounts."
+        "flavor": "A porta do seu escritório desapareceu, deixando uma passagem para outra parte da sua casa.",
+        "name": "Escritório",
+        "subname": "Passagem Aberrante",
+        "text": "[action][action]: Compre 3 cartas. Somente o investigador líder pode ativar esta habilidade.\n<b>Forçado</b> - Quando um inimigo tenta surgir em um local que não está em jogo: Coloque esse local em jogo e faça esse inimigo surgir lá.",
+        "back_flavor": "Há meses, você investiga os estranhos eventos ocorrendo em Arkham. Sua mesa está coberta de artigos de jornais, relatórios policiais e relatos de testemunhas."
     },
     {
         "code": "50014",
-        "flavor": "How did you end up here… ?",
-        "name": "Guest Hall",
-        "text": "Investigators in this location cannot take draw actions.",
-        "back_flavor": "Somehow you’ve ended up in a completely different part of your house."
+        "flavor": "Como você acabou aqui... ?",
+        "name": "Salão de Convidados",
+        "text": "Os investigadores neste local não podem executar ações de comprar.",
+        "back_flavor": "De alguma forma, você acabou em uma parte completamente diferente da sua casa."
     },
     {
         "code": "50015",
-        "flavor": "The bedsheets are tattered, and a strange symbol is drawn on the fabric. Blood pools at the foot of the closet door, and you can hear something chewing inside.",
-        "name": "Bedroom",
-        "text": "<b>Forced</b> - After you fail a skill test while investigating the Bedroom: Discard 1 card at random from your hand.",
-        "back_flavor": "A shadow dances across the floor beneath the bedroom door as you approach."
+        "flavor": "Os lençóis estão esfarrapados e um símbolo estranho está desenhado no tecido. O sangue escorre ao pé da porta do armário, e você consegue ouvir algo mastigando de dentro.",
+        "name": "Quarto",
+        "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto investiga o Quarto: Descarte 1 carta aleatoriamente da sua mão.",
+        "back_flavor": "Uma sombra dança no chão sob a porta do quarto quando você se aproxima."
     },
     {
         "code": "50016",
-        "flavor": "The guest bathroom looks as though it hasn't been cleaned in years. A viscous green liquid fills the bathtub in the far corner of the room, and mold has grown across the walls.",
-        "name": "Bathroom",
-        "text": "<b>Forced</b> - After you reveal a [skull], [cultist], [tablet], or [auto_fail] symbol while investigating the Bathroom: Lose all remaining actions and end your turn.",
-        "back_flavor": "As you approach the bathroom door, the weight of the putrid, unnatural air causes you to gag."
+        "flavor": "O Banheiro de hóspedes parece que não é limpo há anos. Um líquido verde viscoso enche a banheira no canto mais distante do cômodo, e o mofo cresceu através das paredes.",
+        "name": "Banheiro",
+        "text": "<b>Forçado</b> - Após você revelar um símbolo [skull], [cultist], [tablet], ou [auto_fail] enquanto investiga o Banheiro: Perca todas as ações restantes e termine o seu turno.",
+        "back_flavor": "Ao se aproximar da porta do banheiro, o peso do ar podre e antinatural faz com que você engasgue."
     },
     {
         "code": "50017",
-        "flavor": "The walls of your house are splattered with mud, and your hardwood floor is gone, replaced with a dirt path.",
-        "name": "Hallway",
-        "text": "<b>Forced</b> - After you reveal this location: Put the set-aside Attic, Cellar, and Parlor locations into play.",
-        "back_name": "Hole in the Wall",
-        "back_flavor": "I need this like I need a hole in my wall."
+        "flavor": "As paredes da sua casa estão salpicadas de lama e o piso de madeira se foi, substituído por um caminho de terra.",
+        "name": "Corredor",
+        "text": "<b>Forçado</b> - Após você revelar este local: Coloque os locais separados Sótão, Porão e Sala de Visitas em jogo.",
+        "back_name": "Buraco na Parede",
+        "back_flavor": "Preciso disso como eu preciso de um buraco na minha parede."
     },
     {
         "code": "50018",
-        "flavor": "The bloody carcass of some sort of beast swings from a meat hook chained to the ceiling. Blood drains slowly from the carcass, dripping into a small barrel. To your surprise, a wooden ladder at the far end of the attic ascends through your roof, to an even higher area",
-        "name": "Attic",
-        "text": "<b>Forced</b> - After you reveal the Attic: Put the set-aside Far Above Your House location into play.",
-        "back_flavor": "The smell of rotten meat assaults your nostrils as you approach the attic stairs."
+        "flavor": "A carcaça sangrenta de algum tipo de animal balança de um gancho de carne acorrentado ao teto. O sangue escorre lentamente da carcaça, pingando em um pequeno barril. Para sua surpresa, uma escada de madeira no outro extremo do sótão sobe através do seu telhado, até uma área ainda mais alta.",
+        "name": "Sótão",
+        "text": "<b>Forçado</b> - Após você revelar o Sótão: Coloque o local separado Muito Acima da Sua Casa em jogo.",
+        "back_flavor": "O cheiro de carne podre invade suas narinas conforme você se aproxima das escadas do sótão."
     },
     {
         "code": "50019",
-        "flavor": "You climb the ladder and emerge from a pit in the ground amidst an endless field of graves. Each bears a branch from your family tree.",
-        "name": "Field of Graves",
-        "text": "<b>Forced</b> - After you reveal Field of Graves: Test [willpower] (4). For each point you fail by, discard 1 card at random from each player's hand.",
-        "back_name": "Far Above Your House",
-        "back_flavor": "You struggle to believe this is even possible, considering the attic is the highest point in your home. Or at least…was."
+        "flavor": "Você sobe a escada e sai de uma cova no chão em meio a um campo interminável de túmulos. Cada um tem um ramo da sua árvore genealógica.",
+        "name": "Campo de Sepulturas",
+        "text": "<b>Forçado</b> - Após você revelar Campo de Sepulturas: Teste [willpower] (4). Para cada ponto que você falhar, descarte 1 carta aleatoriamente da mão de cada jogador.",
+        "back_name": "Muito Acima da Sua Casa",
+        "back_flavor": "Você se esforça para acreditar que isso é mesmo possível, considerando que o sótão é o ponto mais alto da sua casa. Ou pelo menos... era."
     },
     {
         "code": "50020",
-        "flavor": "Your cellar seems to have been replaced with an underground network of icy tunnels and caverns. The tunnels continue for miles, deeper and deeper beneath the surface.",
-        "name": "Cellar",
-        "text": "<b>Forced</b> - After you reveal the Cellar: Put the set-aside Deep Below Your House location into play.",
-        "back_flavor": "The stairs leading down to your cellar are slick, and glisten with a thin layer of ice…"
+        "flavor": "Seu porão parece ter sido substituído por uma rede subterrânea de túneis e cavernas geladas. Os túneis continuam por quilômetros, cada vez mais fundo abaixo da superfície.",
+        "name": "Porão",
+        "text": "<b>Forçado</b> - Após você revelar o Porão: Coloque o local separado Profundamente Abaixo da Sua Casa em jogo.",
+        "back_flavor": "As escadas que levam ao seu porão estão escorregadias e brilham com uma fina camada de gelo..."
     },
     {
         "code": "50021",
-        "flavor": "These pits seem to be the creatures' lairs. They are ice-cold and filled with the decaying remains of humans and other animals.",
-        "name": "Ghoul Pits",
-        "text": "<b>Forced</b> - After you reveal Ghoul Pits: Test [agility] (3). For each point you fail by, search the encounter deck and discard pile for a copy of Swarm of Rats and draw it. Shuffle the encounter deck.",
-        "back_name": "Deep Below Your House",
-        "back_flavor": "The tunnels extend for miles in every direction. Everywhere you look, strange canine creatures skitter on all fours in the distance, scrambling from one shadow to the next."
+        "flavor": "Esses fossos parecem ser os covis das criaturas. Eles são gelados e cheios de restos em decomposição de humanos e outros animais.",
+        "name": "Fossos de Carniçais",
+        "text": "<b>Forçado</b> - Após você revelar Fossos de Carniçais: Teste [agility] (3). Para cada ponto que você falhar, procure no baralho de encontros e na pilha de descarte por uma cópia de Enxame de Ratos e compre-a. Embaralhe o baralho de encontros.",
+        "back_name": "Profundamente Abaixo da Sua Casa",
+        "back_flavor": "Os túneis se estendem por quilômetros em todas as direções. Para onde quer que você olhe, estranhas criaturas caninas deslizam de quatro ao longe, pulando de uma sombra para outra."
     },
     {
         "code": "50022",
-        "flavor": "Behind the door to your closet, the creature finishes its meal. Its appetite insatiable, it quickly turns its attention to you.",
-        "name": "Corpse-Hungry Ghoul",
-        "text": "<b>Spawn</b> - Bedroom.<br/>Hunter.",
-        "traits": "Humanoid. Monster. Ghoul."
+        "flavor": "Atrás da porta do seu armário, a criatura termina sua refeição. Seu apetite é insaciável e, rapidamente, volta sua atenção para você.",
+        "name": "Carniçal Faminto por Corpos",
+        "text": "<b>Surgir</b> - Quarto.\nCaçador.",
+        "traits": "Humanoide. Monstro. Carniçal."
     },
     {
         "code": "50023",
-        "flavor": "Tearing its way out of the floor, a crazed beast emerges from the tunnels below. Its eyes are red with hunger and hate.",
-        "name": "Ghoul from the Depths",
-        "text": "<b>Spawn</b> - Bathroom.<br/>Retaliate.<br/>",
-        "traits": "Humanoid. Monster. Ghoul."
+        "flavor": "Abrindo caminho do chão, uma besta enlouquecida emerge dos túneis abaixo. Seus olhos estão vermelhos de fome e ódio.",
+        "name": "Carniçal das Profundezas",
+        "text": "<b>Surgir</b> - Banheiro.\nRetaliação.",
+        "traits": "Humanoide. Monstro. Carniçal."
     },
     {
         "code": "50024",
-        "flavor": "The third seal will be the last.",
-        "name": "The Zealot's Seal",
-        "text": "<b>Revelation</b> - Each investigator with 3 or fewer cards in hand must take 1 damage and 1 horror. Each investigator with 4 or more cards in hand tests [willpower] (2). Each investigator who fails must discard 2 cards at random from his or her hand.",
-        "traits": "Hex."
+        "flavor": "O terceiro selo será o último.",
+        "name": "O Selo do Zelote",
+        "text": "<b>Revelação</b> - Cada investigador com 3 ou menos cartas na mão deve sofrer 1 de dano e 1 de horror. Cada investigador com 4 ou mais cartas na mão testa [willpower] (2). Cada investigador que falhar deve descartar 2 cartas aleatoriamente da sua mão.",
+        "traits": "Sortilégio."
     },
     {
         "code": "50025",
-        "name": "Return to The Midnight Masks",
-        "text": "Perform the setup as indicated in the <i>Night of the Zealot Campaign</i> Guide, with the following exceptions:<br/>- When gathering encounter sets, also gather the new encounter sets for <i>Return to the Midnight Masks</i> shown here.<br/>- Construct the act deck using one of the two copies of Agenda 1a- \"Predator or Prey\" at random, without looking at their other sides. Remove the other version of Agenda 1a from the game.<br/><b>(Continued on reverse side.)</b>",
-        "back_text": "- Choose one of the two Easttown locations, one of the two Northside locations, one of the two Rivertown locations, and one of the two Miskatonic University locations at random. Put those locations into play. Remove the other versions of Easttown, Northside, Rivertown, and Miskatonic University from the game.<br/>- When creating the \"Cultist deck,\" include the 3 new <i>Cult of Umôrdhoth</i> cards included in this expansion. Shuffle the Cultist deck and remove 3 random cards from it, without looking at them. (<i>You should be left with a 5-card Cultist deck.</i>)<br/>- If you are instructed to search the encounter deck for an Acolyte, search the encounter deck for any 1-health [[Cultist]] enemy, instead."
+        "name": "Retorno para As Máscaras da Meia-Noite",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>A Noite do Zelote</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para As Máscaras da Meia-Noite</i> como mostrados aqui.\n- Construa o baralho de agendas usando aleatoriamente uma das duas cópias da Agenda 1a - \"Caça ou Caçador?\", sem olhar no seu verso. Remova a outra versão da Agenda 1a do jogo.\n<b>(Continua no verso).</b>",
+        "back_text": "- Escolha um dos dois locais Easttown, um dos dois locais Northside, um dos dois locais Rivertown e um dos dois locais Universidade de Miskatonic aleatoriamente. Coloque esses locais em jogo. Remova as outras versões de Easttown, Northside, Rivertown e Universidade de Miskatonic do jogo.\n- Ao criar o \"Baralho de Cultistas\", adicione as 3 novas cartas de <i>Culto de Umôrdhoth</i> incluídas nesta expansão. Embaralhe o baralho de Cultistas e remova 3 cartas aleatórias, sem olhar. (<i>Você deve ficar com um baralho de Cultistas de 5 cartas</i>).\n- Se você for instruído a procurar no baralho de encontros por um Acólito, em vez disso, procure no baralho de encontros por qualquer inimigo [[Cultista]] com 1 de vida."
     },
     {
         "code": "50026a",
-        "flavor": "Lita seems convinced of a conspiracy within the city of Arkham. She believes that a secret cult serves the ghouls that live in the crypts beneath the city, and that several of the cult’s prominent members are scattered throughout Arkham. As you begin searching for them, you can’t shake the feeling that you, too, are being hunted.",
-        "name": "Predator or Prey?",
-        "text": "[action]: <b>Resign</b>. You don't want to risk taking too long, so you head to safety with the information you've gathered."
+        "flavor": "Lita parece estar convencida de que há uma conspiração na cidade de Arkham. Ela acredita que um culto secreto serve os carniçais que vivem nas criptas debaixo da cidade e que vários dos proeminentes membros do culto estão espalhados por toda Arkham. Conforme buscam por eles, vocês não conseguem se livrar do sentimento que também estão sendo caçados.",
+        "name": "Caça ou Caçador?",
+        "text": "[action]: <b>Renúncia.</b> Receosos de estarem demorando muito, vocês buscam segurança com as informações que coletaram."
     },
     {
         "code": "50026b",
         "name": "Narôgath",
-        "subname": "The Charnel Lord",
-        "text": "<b>Spawn</b> - Engaged with Prey.<br/><b>Prey</b> - Nearest to another [[Cultist]] enemy.<br/>Hunter.<br/>Narôgath gets +3 health per investigator.<br/>While Narôgath is ready, each investigator at its location or a connecting location cannot <b>Parley</b> with [[Cultist]] enemies.",
-        "traits": "Humanoid. Monster. Cultist. Elite."
+        "subname": "O Senhor do Sepulcro",
+        "text": "<b>Surgir</b> - Engajado com a Presa.\n<b>Presa</b> - Investigador mais próximo de outro [[Cultista]].\nCaçador.\nNarôgath recebe +3 de vida por investigador.\nEnquanto Narôgath estiver preparado, cada investigador em seu local ou local conectado não poderá realizar <b>Negociata</b> com inimigos [[Cultista]].",
+        "traits": "Humanoide. Monstro. Cultista. Elite."
     },
     {
         "code": "50027",
-        "flavor": "You doubt that Sheriff Engle will believe your story, but you might be able to convince some of the other officers to assist in your investigation.",
+        "flavor": "Você duvida que o xerife Engle acredite em sua história, mas talvez consiga convencer alguns dos outros oficiais a ajudar na sua investigação.",
         "name": "Easttown",
-        "subname": "Arkham Police Station",
-        "text": "[action]: Add 2 supply tokens or ammo tokens to an asset you control. (Limit once per game.)",
+        "subname": "Delegacia de Arkham",
+        "text": "[action]: Adicione 2 fichas de suprimento ou munição a um ativo que você controla. (Limite de uma vez por jogo).",
         "traits": "Arkham.",
-        "back_flavor": "The Easttown neighborhood, situated on the northern banks of the Miskatonic River, contains lower-class housing, the Arkham Police Station, and popular eateries like Velma’s Diner."
+        "back_flavor": "O bairro de Easttown, situado na margem norte do Rio Miskatonic, contém casas de classe baixa, a Delegacia de Polícia de Arkham e restaurantes populares como a Lanchonete da Velma."
     },
     {
         "code": "50028",
-        "flavor": "The train has many stops throughout Arkham, and many more beyond. You are tempted to leave all of this behind.",
+        "flavor": "O trem tem muitas paradas em Arkham e muito mais além. Você é tentado a deixar tudo isso para trás.",
         "name": "Northside",
-        "subname": "Train Station",
-        "text": "[action]: Move to any [[Arkham]] location. (Limit once per game.)",
+        "subname": "Estação de Trem",
+        "text": "[action]: Mova-se para qualquer local [[Arkham]]. (Limite de uma vez por jogo.)",
         "traits": "Arkham.",
-        "back_flavor": "Northside is a commercial district that contains many offices and factories, as well as the train station."
+        "back_flavor": "Northside é um distrito comercial que contém muitos escritórios e fábricas, assim como uma estação de trem."
     },
     {
         "code": "50029",
-        "flavor": "The university's museum holds many peculiar exhibits and ominous relics from expeditions all over the world.",
-        "name": "Miskatonic University",
-        "subname": "Miskatonic Museum",
-        "text": "[action] Take 2 horror: Gain 1 clue from the token pool. (Limit once per game.)",
+        "flavor": "O museu da universidade possui muitas exposições peculiares e relíquias sinistras de expedições em todo o mundo.",
+        "name": "Universidade de Miskatonic",
+        "subname": "Museu Miskatonic",
+        "text": "[action] Sofra 2 de horror: Receba 1 pista da reserva de fichas (Limite de uma vez por jogo).",
         "traits": "Arkham.",
-        "back_flavor": "Miskatonic University is one of the most prestigious colleges in the Northeast. The university library is famous for its collection of occult books maintained by the esteemed Dr. Henry Armitage."
+        "back_flavor": "A Universidade de Miskatonic é uma das faculdades mais prestigiosas de Northeast. A biblioteca da universidade é famosa por sua coleção de livros ocultos mantidos pelo estimado Dr. Henry Armitage."
     },
     {
         "code": "50030",
-        "flavor": "The lone warehouse next to the river is quiet and secluded: an ideal venue for unsavory dealings.",
+        "flavor": "O único armazém próximo ao rio é calmo e isolado: o local ideal para transações desagradáveis.",
         "name": "Rivertown",
-        "subname": "Abandoned Warehouse",
-        "text": "[action] Discard a card with X [willpower] icons: Remove X doom from a [[Cultist]] enemy in play. (Group limit once per game.)",
+        "subname": "Armazém Abandonado",
+        "text": "[action] Descarte uma carta com X ícones [willpower]: Remova X perdições de um inimigo [[Cultista]] em jogo. (Limite de grupo de uma vez por jogo).",
         "traits": "Arkham. Central.",
-        "back_flavor": "The banks of the Miskatonic River are lined with docks, warehouses and small shops in a district aptly named Rivertown."
+        "back_flavor": "As margens do Rio Miskatonic são ladeadas por docas, depósitos e pequenas lojas em um distrito apropriadamente chamado de Rivertown."
     },
     {
         "code": "50031",
-        "flavor": "\"Umôrdhoth…Umôrdhoth…Umôrdhoth…\"",
-        "name": "Masked Horrors",
-        "text": "<b>Revelation</b> - Each investigator with 2 or more clues takes 2 horror. If no horror is dealt by this effect, place 1 doom on the current agenda. This effect can cause the current agenda to advance.",
-        "traits": "Power. Scheme."
+        "flavor": "\"Umôrdhoth... Umôrdhoth... Umôrdhoth...\"",
+        "name": "Horrores Mascarados",
+        "text": "<b>Revelação</b> - Cada investigador com 2 ou mais pistas sofre 2 de horror. Se nenhum horror for distribuído por este efeito, coloque 1 perdição na agenda atual. Este efeito pode fazer com que a agenda avance.",
+        "traits": "Poder. Esquema."
     },
     {
         "code": "50032a",
-        "name": "Return to The Devourer Below",
-        "text": "Perform the setup as indicated in the <i>Night of the Zealot</i> Campaign Guide, with the following exceptions:<br/>- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Devourer Below</i> shown here.<br/>- When choosing 4 Arkham Woods locations to put into play at random, include the 4 new Arkham Woods locations included in this encounter set, for a total of 10 possibilities.<br/>- After setting the Umôrdhoth enemy aside, flip this card over and attach it to Umôrdhoth."
+        "name": "Retorno para O Devorador das Profundezas",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>A Noite do Zelote</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para O Devorador das Profundezas</i> como mostrados aqui.\n- Quando escolher os 4 locais Floresta de Arkham para colocar em jogo aleatoriamente, adicione as 4 novas cartas de locais Floresta de Arkham incluídas nesta expansão, para um total de 10 possibilidades.\n- Após separar o inimigo Umôrdhoth, vire esta carta e anexe-a a Umôrdhoth."
     },
     {
         "code": "50032b",
-        "name": "Vault of Earthly Demise",
-        "text": "Vault of Earthly Demise cannot leave play. <br/>Umôrdhoth gets +X health per investigator and gets +X fight, where X is the number of resources on this card.<br/><b>Forced</b> - When Umôrdhoth enters play, place 1 resource on this card for each act remaining in the act deck.",
-        "traits": "Eldritch. Otherworld."
+        "name": "Cofre da Morte Terrena",
+        "text": "Cofre da Morte Terrena não pode sair de jogo.\nUmôrdhoth recebe +X de vida por investigador e +X de luta, onde X é o número de recursos nesta carta.\n<b>Forçado</b> - Quando Umôrdhoth entra em jogo, coloque 1 recurso nesta carta para cada ato restante no baralho de atos.",
+        "traits": "Sobrenatural. Outro Mundo."
     },
     {
         "code": "50033",
-        "flavor": "It seems to groan and twist in the chill wind, as though alive.",
-        "name": "Arkham Woods",
-        "subname": "Great Willow",
-        "text": "<b>Forced</b> - After an investigator at this location succeeds at a skill test on a treachery: That treachery gains surge. (Group limit once per round.)",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "flavor": "Parece gemer e torcer com o vento frio, como se estivesse vivo.",
+        "name": "Floresta de Arkham",
+        "subname": "Grande Salgueiro",
+        "text": "<b>Forçado</b> - Após um investigador neste local ser bem-sucedido em um teste de perícia em uma traição: Essa traição ganha ímpeto. (Limite de grupo de uma vez por rodada).",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "50034",
-        "flavor": "This used to be a popular spot for fishing, but it doesn't look like anybody has fished here in years.",
-        "name": "Arkham Woods",
-        "subname": "Lakeside",
-        "text": "<b>Forced</b> - After you reveal a chaos token from the chaos bag while investigating this location: Reveal and resolve an additional chaos token. (Limit once per test.)",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "flavor": "Este costumava ser um local popular para a pesca, mas não parece que alguém tenha pescado aqui há anos.",
+        "name": "Floresta de Arkham",
+        "subname": "Beira do Lago",
+        "text": "<b>Forçado</b> - Após você revelar uma ficha da bolsa de caos enquanto investiga este local: Revele e resolva uma ficha de caos adicional. (Limite de uma vez por teste).",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "50035",
-        "flavor": "The remains of half-eaten animal corpses litter this section of the woods, befouling the air with their stench.",
-        "name": "Arkham Woods",
-        "subname": "Corpse-Ridden Clearing",
-        "text": "Each enemy at this location cannot take more than 1 damage from each attack performed against it.",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "flavor": "Os restos de cadáveres de animais meio comidos estão espalhados por esse trecho da floresta, contaminando o ar com seu fedor.",
+        "name": "Floresta de Arkham",
+        "subname": "Clareira Amontoada de Cadáveres",
+        "text": "Cada inimigo neste local não pode sofrer mais de 1 de dano por cada ataque realizado contra ele.",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "50036",
-        "flavor": "Not even on a dare would you attempt to cross this rotted, rickety bridge.",
-        "name": "Arkham Woods",
-        "subname": "Wooden Bridge",
-        "text": "<b>Forced</b> - After you reveal a chaos token from the chaos bag during an evasion attempt at this location: Reveal and resolve an additional chaos token. (Limit once per test.)",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "flavor": "Nem mesmo você se atreve a tentar atravessar essa ponte podre e deteriorada.",
+        "name": "Floresta de Arkham",
+        "subname": "Ponte de Madeira",
+        "text": "<b>Forçado</b> - Após você revelar uma ficha da bolsa de caos durante uma tentativa de evasão neste local: Revele e resolva uma ficha de caos adicional (Limite de uma vez por teste).",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "50037",
-        "flavor": "It prefers to feast on the rot of the deceased, but when the hunger is overpowering, the living will suffice.",
-        "name": "Umôrdhoth's Hunger",
-        "text": "<b>Revelation</b> - Each investigator must discard 1 card at random from his or her hand. Each investigator who has no cards in his or her hand is killed. Heal 1 damage from each enemy in play.",
-        "traits": "Power."
+        "flavor": "Prefere se deliciar com a podridão dos falecidos, mas quando a fome é esmagadora, os vivos são suficientes.",
+        "name": "Fome de Umôrdhoth",
+        "text": "<b>Revelação</b> - Cada investigador deve descartar 1 carta aleatoriamente de sua mão. Cada investigador que não tem cartas na mão é morto. Cure 1 de dano de cada inimigo em jogo.",
+        "traits": "Poder."
     },
     {
         "code": "50038",
-        "flavor": "Its position was a kind of crouch, and as one looked one felt that at any moment it might drop its present prey and seek a juicier morsel.\n-H. P. Lovecraft, “Pickman’s Model”",
-        "name": "Grave-Eater",
-        "text": "<b>Forced</b> - After Grave-Eater attacks you: Discard 1 card at random from your hand.",
-        "traits": "Humanoid. Monster. Ghoul."
+        "flavor": "Sua posição era uma espécie de agachamento, e, quando se olhava, sentia-se que a qualquer momento poderia soltar sua presa atual e procurar um pedaço mais suculento.\n- H. P. Lovecraft, \"Modelo de Pickman\"",
+        "name": "Devorador de Túmulos",
+        "text": "<b>Forçado</b> - Após Devorador de Túmulos atacar você: Descarte 1 carta aleatoriamente da sua mão.",
+        "traits": "Humanoide. Monstro. Carniçal."
     },
     {
         "code": "50039",
-        "flavor": "Its dreadful mask conceals the true horror beneath.",
-        "name": "Acolyte of Umôrdhoth",
-        "text": "<b>Prey</b> - Fewest cards in hand.<br/>While engaged with an investigator with no cards in his or her hand, Acolyte of Umôrdhoth cannot be evaded.",
-        "traits": "Humanoid. Monster. Ghoul."
+        "flavor": "Sua máscara terrível esconde o verdadeiro horror abaixo.",
+        "name": "Acólito de Umôrdhoth",
+        "text": "<b>Presa</b> - Menos cartas na mão.\nEnquanto estiver engajado com um investigador sem cartas na mão, Acólito de Umôrdhoth não pode ser evadido.",
+        "traits": "Humanoide. Monstro. Carniçal."
     },
     {
         "code": "50040",
-        "flavor": "The ground is covered in ice and frost, and a deep chill courses through the air.",
-        "name": "Chill from Below",
-        "text": "<b>Revelation</b> - Test [willpower] (3). For each point you fail by, you must discard 1 card at random from your hand. For each card you cannot discard, take 1 damage.",
-        "traits": "Hazard."
+        "flavor": "O chão está coberto de gelo e geada, e um frio profundo percorre o ar.",
+        "name": "Frio Vindo de Baixo",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Para cada ponto que você falhar, você deve descartar 1 carta aleatoriamente da sua mão. Para cada carta que você não puder descartar, sofra 1 de dano.",
+        "traits": "Risco."
     },
     {
         "code": "50041",
-        "flavor": "Placate the beast, and we are allowed to live. When we die, it will feast on our remains.",
-        "name": "Disciple of the Devourer",
-        "text": "<b>Spawn</b> - Farthest empty location.<br/><b>Forced</b> - After you spawn Disciple of the Devourer: You must either place 1 doom on it or place 1 of your clues on its location. If the current agenda is not agenda 1, do both instead.",
-        "traits": "Humanoid. Cultist."
+        "flavor": "Aplaque a besta e nós podemos viver. Quando morrermos, ele se banqueteará com nossos restos mortais.",
+        "name": "Discípulo do Devorador",
+        "text": "<b>Surgir</b> - Local vazio mais distante.\n<b>Forçado</b> - Após Discípulo do Devorador surgir: Você deve colocar 1 perdição sobre ele ou colocar 1 de suas pistas no seu local. Se a agenda atual não for a agenda 1, faça as duas coisas.",
+        "traits": "Humanoide. Cultista."
     },
     {
         "code": "50042",
-        "name": "Corpse-Taker",
-        "text": "<b>Spawn</b> - Farthest empty location.<br/><b>Forced</b> - At the end of the mythos phase: Place 1 doom on Corpse-Taker.<br/><b>Forced</b> - At the end of the enemy phase: Corpse-Taker moves once toward Rivertown or Main Path. If Corpse-Taker is already at Rivertown or Main Path, move all doom from Corpse-Taker to the current agenda, instead.",
-        "traits": "Monster. Servitor. Cultist."
+        "name": "Raptor de Cadáver",
+        "text": "<b>Surgir</b> - Local vazio mais distante.\n<b>Forçado</b> - No final da fase de mythos: Coloque 1 perdição sobre Raptor de Cadáver.\n<b>Forçado</b> - No final da fase dos inimigos: Raptor de Cadáver se move uma vez em direção a Rivertown ou Caminho Principal. Se o Raptor de Cadáver já estiver em Rivertown ou Caminho Principal, mova toda a perdição sobre Raptor de Cadáver para a agenda atual.",
+        "traits": "Monstro. Serviçal. Cultista."
     },
     {
         "code": "50043",
-        "name": "Mask of Umôrdhoth",
-        "text": "<b>Revelation</b> - Attach to the farthest [[Cultist]] enemy and place 1 doom on that enemy. If there are no [[Cultist]] enemies in play, search the encounter deck and discard pile for a [[Cultist]] enemy, draw it, and attach Mask of Umôrdhoth to it. Shuffle the encounter deck.<br/>Attached enemy gets +2 health. If attached enemy is unique, it gains retaliate. If it is non-unique, it gains aloof instead.",
-        "traits": "Item. Mask."
+        "name": "Máscara de Umôrdhoth",
+        "text": "<b>Revelação</b> - Anexe ao inimigo [[Cultista]] mais distante e coloque 1 perdição sobre ele. Se não houver inimigos [[Cultista]] em jogo, procure no baralho de encontros e na pilha de descarte por um inimigo [[Cultista]], compre-o e anexe Máscara de Umôrdhoth a ele. Embaralhe o baralho de encontros.\nO inimigo anexado recebe +2 de vida. Se o inimigo anexado não for único, ele recebe arredio. Se for único, recebe retaliação.",
+        "traits": "Item. Máscara."
     },
     {
         "code": "50044",
-        "flavor": "He seems a little too interested in what you’ve been up to these days.",
+        "flavor": "Ele parece um pouco interessado no que você tem feito ultimamente.",
         "name": "Jeremiah Pierce",
-        "subname": "Your Next-Door Neighbor",
-        "text": "<b>Spawn</b> - Your House. Otherwise, Rivertown.<br/>[action]: <b>Parley.</b> Add Jeremiah Pierce to the victory display. Then, test [willpower] (4). Place 1 doom on the current agenda for each point you fail by (this can cause the current agenda to advance).",
-        "traits": "Humanoid. Cultist."
+        "subname": "Seu Vizinho do Lado",
+        "text": "<b>Surgir</b> - Sua Casa. Caso contrário, Rivertown.\n[action]: <b>Negociata.</b> Adicione Jeremiah Pierce ao painel de vitórias. Então, teste [willpower] (4). Coloque 1 perdição na agenda atual para cada ponto que você falhar (isso pode fazer com que a agenda atual avance).",
+        "traits": "Humanoide. Cultista."
     },
     {
         "code": "50045",
-        "flavor": "The cops have been writing off these disappearances as animal attacks. One cop, in particular…",
+        "flavor": "Os policiais têm reportado esses desaparecimentos como ataques de animais. Um policial, em particular...",
         "name": "Billy Cooper",
-        "subname": "The Crooked Cop",
-        "text": "<b>Spawn</b> - Easttown.<br/><b>Forced</b> - After a [[Monster]] enemy is defeated at Billy Cooper's location: Add Billy Cooper to the victory display.",
-        "traits": "Humanoid. Cultist."
+        "subname": "O Policial Desonesto",
+        "text": "<b>Surgir</b> - Easttown.\n<b>Forçado</b> - Após um inimigo [[Monstro]] ser derrotado no local de Billy Cooper: Adicione Billy Cooper ao painel de vitórias.",
+        "traits": "Humanoide. Cultista."
     },
     {
         "code": "50046",
-        "flavor": "Miss Hill has been preventing other members of the Historical Society from researching similar disappearances. What is she afraid of?",
+        "flavor": "Senhorita Hill tem impedido outros membros da Sociedade Histórica de investigar desaparecimentos semelhantes. Do que ela tem medo?",
         "name": "Alma Hill",
-        "subname": "The Inquisitive Historian",
-        "text": "<b>Spawn</b> - Southside.<br/>[action]: <b>Parley.</b> Draw the top 3 cards of the encounter deck. Then, add Alma Hill to the victory display.",
-        "traits": "Humanoid. Cultist."
+        "subname": "A Historiadora Inquisitiva",
+        "text": "<b>Surgir</b> - Southside.\n[action]: <b>Negociata.</b> Compre as 3 cartas do topo do baralho de encontros. Então, adicione Alma Hill ao painel de vitórias.",
+        "traits": "Humanoide. Cultista."
     }
 ]

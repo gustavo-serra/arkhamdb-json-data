@@ -1,492 +1,492 @@
 [
     {
         "code": "52014",
-        "name": "Return to Curtain Call",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Curtain Call</i> shown here.\n- Construct the act deck using all six copies of Act 2a - \"The Stranger.\"\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para Fecham-se as Cortinas",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Fecham-se as Cortinas</i> como mostrados aqui.\n- Construa o baralho de Ato usando todas as seis cópias do Ato 2a - \"O Estranho\".\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- Attach this card to Royal Emissary. It gains the following text:\n\"This card cannot be detached from Royal Emissary (even if Royal Emissary leaves play).\n<b>Forced</b> - After Royal Emissary is added to the victory display: Place 1 resource on this card, as a warning.\nFor each warning on this card, Royal Emissary gets +1 [per_investigator] health.\""
+        "back_text": "- Anexe esta carta a Emissário Real. Ele ganha o seguinte texto:\n\"Esta carta não pode ser desanexada de Emissário Real (mesmo se Emissário Real sair do jogo).\n<b>Forçado</b> - Após Emissário Real ser adicionado ao Painel de Vitórias: Coloque 1 recurso nesta carta, como um aviso.\nPara cada aviso nesta carta, Emissário Real recebe +1 [per_investigator] de vida.\""
     },
     {
         "code": "52015",
-        "flavor": "The mysterious Stranger from The King in Yellow might know something about what happened during the intermission. You must find and confront him if you are to discover the truth.",
-        "name": "The Stranger",
-        "text": "<b>Objective</b> - When The Man in the Pallid Mask would be discarded from play, advance.",
-        "back_name": "Alaran Mists",
-        "back_flavor": "As you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is everyone?\" you ask, but he does not respond. \"What is going on?\" He remains silent and steps back as you approach, until his back is against the corner of the room. Suddenly, his body dissolves into a vortex of silvery mist, which slams into your body and knocks you to the floor before whirling past you and spreading into the air.",
-        "back_text": "Instead of discarding The Man in the Pallid Mask, move him to the Lobby.\nAdd 1 [cultist] and 1 [tablet] token to the chaos bag.\nPlace 1 horror on Backstage. Until the end of the scenario, horror on locations represents the creeping mist, and each location with horror gains: \"<b>Forced</b> - When you would leave this location: Test [willpower] (3). If you fail, you must either cancel the effects of the move or lose all remaining actions and end your turn after completing the effects of the move.\"\nKeep this card next to the act deck as a reminder, and advance to act 3a."
+        "flavor": "O misterioso Estranho de O Rei de Amarelo pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
+        "name": "O Estranho",
+        "text": "<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
+        "back_name": "Brumas de Alaran",
+        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. De repente, o corpo dele se dissolve em um vórtice de névoa prateada, que bate em seu corpo e o derruba no chão antes de passar por você e se espalhar no ar.",
+        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 1 ficha [cultist] e 1 ficha [tablet] à bolsa de caos.\nColoque 1 de horror em Bastidores. Até o final do cenário, o horror nos locais representa a névoa rasteira, e cada local com horror ganha: \"<b>Forçado</b> - Quando você for sair deste local: Teste [willpower] (3). Se você falhar, você deve cancelar os efeitos do movimento ou perder todas suas ações restantes e terminar o seu turno após completar os efeitos do movimento.\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
     },
     {
         "code": "52016",
-        "flavor": "The mysterious Stranger from The King in Yellow might know something about what happened during the intermission. You must find and confront him if you are to discover the truth.",
-        "name": "The Stranger",
-        "text": "<b>Objective</b> - When The Man in the Pallid Mask would be discarded from play, advance.",
-        "back_name": "Under the City",
-        "back_flavor": "As you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is everyone?\" you ask, but he does not respond. \"What is going on?\" He remains silent and steps back as you approach, until his back is against the corner of the room. The ground shakes, and you hear an uproarious collapse from above as vines, tree roots, and alien overgrowth tear into the ceiling of the room. You turn ack to the Stranger, but he is gone.",
-        "back_text": "Instead of discarding The Man in the Pallid Mask, move him to the Lobby.\nAdd 1 [cultist] and 1 [elder_thing] token to the chaos bag.\nPlace 1 horror on the Balcony. Until the end of the scenario, horror on locations represents entangling overgrowth, and each location with horror gains: \"<b>Forced</b> - After you leave this location: Test [willpower] (4). If you fail, discard an [[Item]] or [[Ally]] asset you control (if you cannot, take 2 damage instead).\"\nKeep this card next to the act deck as a reminder, and advance to act 3a."
+        "flavor": "O misterioso Estranho de O Rei de Amarelo pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
+        "name": "O Estranho",
+        "text": "<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
+        "back_name": "Sob a Cidade",
+        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. O chão treme e você ouve um estrondoso colapso vindo de cima, enquanto videiras, raízes de árvores e vegetação alienígena rasgam o teto da sala. Você se volta para o Estranho, mas ele se foi.",
+        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 1 ficha [cultist] e 1 ficha [elder_thing] à bolsa de caos.\nColoque 1 de horror em Camarote. Até o final do cenário, o horror nos locais representa o crescimento excessivo emaranhado, e cada local com horror ganha: \"<b>Forçado</b> - Após você sair deste local: Teste [willpower] (4). Se você falhar, descarte um ativo [[Item]] ou [[Aliado]] que você controla (se não puder, sofra 2 de dano).\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
     },
     {
         "code": "52017",
-        "flavor": "The mysterious Stranger from The King in Yellow might know something about what happened during the intermission. You must find and confront him if you are to discover the truth.",
-        "name": "The Stranger",
-        "text": "<b>Objective</b> - When The Man in the Pallid Mask would be discarded from play, advance.",
-        "back_name": "Here Is My Reply",
-        "back_flavor": "As you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is everyone?\" you ask, but he does not respond. \"What is going on?\" He remains silent and steps back as you approach, until his back is against the corner of the room. Then he opens his mouth and out emerges the most horrifying sound you have ever heard. It is as if the buzzing of a hundred locusts and the grating of rusted metal hide an even more terrible scream of pain and agony within. By the time you recover, the Stranger is gone.",
-        "back_text": "Instead of discarding The Man in the Pallid Mask, move him to the Lobby.\nAdd 1 [tablet] and 1 [elder_thing] token to the chaos bag.\nPlace 1 horror on the Lobby. Until the end of the scenario, horror on locations represents the awful screeching of the Stranger, and each location with horror gains: \"<b>Forced</b> - After you enter this location or end your turn at this location: Test [willpower] (2). If you fail, take 1 horror. (Limit once per round.)\"\nKeep this card next to the act deck as a reminder, and advance to act 3a."
+        "flavor": "O misterioso Estranho de O Rei de Amarelo pode saber algo sobre o que aconteceu durante a intermissão. Vocês precisam encontrá-lo e confrontá-lo se quiserem descobrir a verdade.",
+        "name": "O Estranho",
+        "text": "<b>Objetivo</b> - Quando O Homem da Máscara Pálida for descartado de jogo, avance.",
+        "back_name": "Aqui Está Minha Resposta",
+        "back_flavor": "Enquanto confrontam o Estranho, vocês sentem que ele está sorrindo por baixo de sua máscara pálida e sem feições. \"Onde estão todos?\" você pergunta, mas ele não responde. \"O que está acontecendo?\" Ele permanece em silêncio e se afasta conforme vocês se aproximam, até que esteja com as costas no canto do recinto. Então ele abre a boca e sai o som mais horrível que você já ouviu. É como se o zumbido de cem gafanhotos e o ranger do metal enferrujado escondessem um grito ainda mais terrível de dor e agonia por dentro. No momento em que você se recupera, o Estranho se foi.",
+        "back_text": "Em vez de descartar O Homem da Máscara Pálida, mova-o para o Saguão.\nAdicione 1 ficha [tablet] e 1 ficha [elder_thing] à bolsa de caos.\nColoque 1 de horror em Saguão. Até o final do cenário, o horror nos locais representa o grito terrível do Estranho, e cada local com horror ganha: \"<b>Forçado</b> - Após você entrar neste local ou terminar o seu turno neste local: Teste [willpower] (2). Se você falhar, sofra 1 de horror. (Limite de uma vez por rodada).\"\nMantenha esta carta próxima ao baralho de atos, como um lembrete, e avance para o ato 3a."
     },
     {
         "code": "52018",
-        "name": "Theatre Lounge",
-        "text": "<b>Forced</b> - After you reveal the Theatre Lounge: Shuffle the encounter discard pile into the encounter deck. Search the encounter deck for the 2 topmost hidden cards and secretly add both of those cards to your hand. Shuffle the encounter deck.",
-        "traits": "Private.",
-        "back_name": "Lobby Doorway",
-        "back_flavor": "An ornate wooden door leads into one of the front areas of the theatre."
+        "name": "Lounge do Teatro",
+        "text": "<b>Forçado</b> - Após você revelar Lounge do Teatro: Embaralhe a pilha de descarte de encontros no baralho de encontros. Procure no baralho de encontros pelas 2 cartas veladas mais ao topo e secretamente adicione ambas as cartas à sua mão. Embaralhe o baralho de encontros.",
+        "traits": "Privado.",
+        "back_name": "Porta do Saguão",
+        "back_flavor": "Uma porta de madeira ornamentada leva para uma das áreas frontais do teatro."
     },
     {
         "code": "52019",
-        "name": "Prop Shop",
-        "text": "While you are investigating Prop Shop, it gets -1 shroud for each horror on you.\n<b>Forced</b> - After you fail a skill test while investigating the Prop Shop: Take 1 horror.",
-        "traits": "Private.",
-        "back_name": "Backstage Doorway",
-        "back_flavor": "A simple wooden door leads into the back of the theatre, far from the prying eyes of patrons."
+        "name": "Loja de Adereços",
+        "text": "Enquanto você estiver investigando Loja de Adereços, ela recebe -1 de véu para cada horror em você.\n<b>Forçado</b> - Após você falhar em um teste de perícia enquanto investiga a Loja de Adereços: Sofra 1 de horror.",
+        "traits": "Privado.",
+        "back_name": "Porta dos Bastidores",
+        "back_flavor": "Uma porta de madeira simples leva para os fundos de teatro, longe dos olhos curiosos do público."
     },
     {
         "code": "52020",
         "name": "La Comtesse",
-        "subname": "Subverter of Plans",
-        "text": "<b>Spawn</b> - Balcony.\nHunter.\n<b>Forced</b> - After you defeat La Comtesse: Place her in your hand, as a hidden card. While La Comtesse is in your hand, she gains: \"La Comtesse counts as 4 cards instead of 1 while checking your hand size. <b>Forced</b> - After you discard 1 or more cards from your hand during the upkeep phase: Take 1 horror.\"",
-        "traits": "Humanoid. Servitor."
+        "subname": "Subversora de Planos",
+        "text": "<b>Surgir</b> - Camarote.\nCaçador.\n<b>Forçado</b> - Após você derrotar La Comtesse: Coloque-a em sua mão, como uma carta velada. Enquanto La Comtesse estiver em sua mão, ela recebe: \"La Comtesse conta como 4 cartas em vez de 1 enquanto verifica o tamanho da sua mão. <b>Forçado</b> - Após você descartar 1 ou mais cartas de sua mão durante a fase de manutenção: Sofra 1 de horror.\"",
+        "traits": "Humanoide. Serviçal."
     },
     {
         "code": "52021",
-        "name": "Return to The Last King",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Last King</i> shown here.\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para O Último Rei",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para O Último Rei</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- Remove Agenda 1a - \"Fashionably Late\" from the game and replace it with the new Agenda 1a - \"Better Never Than Late.\"\n- Remove the original Dianne Devine <i>(Mercurial and Mischevious)</i> from the game and replace it with the new version of Dianne Devine <i>(Hiding an Oath Unspoken)</i>.\n- Place the 3 new \"Sickening Reality\" cards underneath the scenario reference card, along with the 5 original ones, for a total of 8.\n- Set the Shocking Display treachery aside, out of play."
+        "back_text": "- Remova a Agenda 1a - \"Elegantemente Atrasada\" do jogo e substitua pela nova Agenda 1a - \"Melhor Nunca do que Tarde.\"\n- Remova a Dianne Devine <i>(Caprichosa e Diabólica)</i> original do jogo e substitua pela nova versão, Dianne Devine <i>(Esconde um Juramento Indizível)</i>.\n- Coloque as 3 cartas \"Realidade Doentia\" novas embaixo da carta de referência do cenário, junto com as 5 cópias originais, para um total de 8.\n- Deixe a traição Exibição Chocante separada, fora de jogo."
     },
     {
         "code": "52022",
-        "flavor": "As you pull up to the manor, you notice that something is wrong. A trail of blood leads up the porch steps, and the front door is smashed. Muted music comes from within the house, its warped and discordant notes painful to your ears. Has the madness of <u>The King in Yellow</u> already made its way here?",
-        "name": "Better Never Than Late",
-        "back_name": "Guest of Honor",
-        "back_flavor": "\"Ah, if it isn't our final guest,\" the doorman announces. \"Miss Devine, your presence here has been long awaited.\" The woman wears a devilish dress and similar grin. You swear you've seen the symbol on her amulet before. \"Well, now the real party can begin,\" she declares, then heads off to mingle with the other party-goers.",
-        "back_text": "Find the [[Bystander]] asset with the fewest clues on it (among [[Bystander]] assets with at least one clue). Spawn the set-aside Dianne Devine asset at that asset's location.\nShuffle Shocking Display into the encounter deck, along with the encounter discard pile."
+        "flavor": "Quando vocês chegam à mansão, percebem que algo está errado. Um rastro de sangue leva aos degraus do pórtico e a porta principal foi destruída. Uma música abafada emana dentro da casa, suas notas distorcidas e discordantes são dolorosas aos seus ouvidos. Teria a loucura de <i>O Rei de Amarelo</i> já chegado até aqui?",
+        "name": "Melhor Nunca do que Tarde",
+        "back_name": "Convidada de Honra",
+        "back_flavor": "\"Ah, se não é nossa última convidada,\" anuncia o porteiro. \"Srta. Devine, sua presença é muito aguardada.\" A mulher está com um vestido de matar, e um sorriso no mesmo estilo para acompanhá-lo. Vocês poderiam jurar que já viram o símbolo do amuleto dela antes. \"Bem, agora a verdadeira festa pode começar,\" declara ela, e então avança para se misturar às outras pessoas da festa.",
+        "back_text": "Encontre o ativo de [[Espectador]] com a menor quantidade de pistas sobre ele (dentre os ativos de [[Espectador]] com pelo menos 1 pista). Faça surgir o ativo Dianne Devine previamente separada no local desse ativo.\nEmbaralhe Exibição Chocante no baralho de encontros, junto da pilha de descarte de encontros."
     },
     {
         "code": "52023",
         "name": "Dianne Devine",
-        "subname": "Knows What You're Up To",
-        "text": "<b>Prey</b> - Most clues.\nHunter.\nDianne Devine gets +3 [per_investigator] health.\n<b>Forced</b> - After any investigator performs a parley action: Move Dianne Devine once toward that investigator.",
-        "traits": "Monster. Cultist. Possessed. Elite."
+        "subname": "Sabe o que Você Está Fazendo",
+        "text": "<b>Presa</b> - Mais pistas.\nCaçador.\nDianne Devine recebe +3 [per_investigator] de vida.\n<b>Forçado</b> - Após um investigador realizar uma ação de negociata: Mova Dianne Devine uma vez em direção a esse investigador.",
+        "traits": "Monstro. Cultista. Possuído. Elite."
     },
     {
         "code": "52023b",
-        "flavor": "“It’s so good to see you again.” The woman in the yellow dress speaks fondly and quietly to one of the other VIPs, like they are old friends just seeing each other for the first time in years. Dianne’s voice is soothing at first, but there lies within it an undercurrent of something else - something primal, something menacing. “I trust you have held fast to our promise?” You don’t catch their reply, but Dianne’s smile spreads into a manic grin. Her skin begins to bubble and boil as though there is something hidden beneath the surface, threatening to escape. “Oh, is that so?” She turns directly toward you, her eyes ablaze with fury. “Is. That. So.”",
-        "name": "Sickening Reality",
-        "text": "Each investigator at Dianne Devine's location takes 1 horror.\nFlip this card to its enemy side, and switch it with the asset version of Dianne Devine, removing that version from the game."
+        "flavor": "\"É tão bom ver você de novo.\" A mulher de vestido amarelo fala carinhosa e baixinho com um dos outros convidados, como se fossem velhos amigos se vendo pela primeira vez em anos. A voz de Dianne é tranquilizadora a princípio, mas existe nela uma corrente oculta de outra coisa - algo primitivo, algo ameaçador. \"Eu acredito que você manteve nossa promessa?\" Você não entende a resposta, mas o sorriso de Dianne se transforma em um sorriso maníaco. Sua pele começa a borbulhar e ferver como se houvesse algo escondido sob a superfície, ameaçando escapar. \"Ah, é mesmo?\" Ela se vira diretamente para você, os olhos brilhando de fúria. \"Ah. É. Mesmo.\"",
+        "name": "Realidade Doentia",
+        "text": "Cada investigador no local de Dianne Devine sofre 1 de horror.\nVire esta carta para o seu lado de inimigo, e coloque-a no lugar da versão ativo de Dianne Devine, removendo aquela versão do jogo."
     },
     {
         "code": "52024",
-        "name": "Crazed Guest",
-        "text": "Hunter.\n[action]: <b>Parley.</b> Test [intellect] (4). If you succeed, you manage to get through to them for just a moment; automatically evade Crazed Guest. If you fail, your words fall on deaf ears.",
-        "traits": "Humanoid. Monster. Possessed."
+        "name": "Convidada Enlouquecida",
+        "text": "Caçador.\n[action]: <b>Negociata.</b> Teste [intellect] (4). Se você tiver sucesso, você consegue a convencer por um momento; automaticamente evada Convidada Enlouquecida. Se você falhar, suas palavras cairão em ouvidos surdos.",
+        "traits": "Humanoide. Monstro. Possuído."
     },
     {
         "code": "52024b",
-        "name": "Sickening Reality",
-        "text": "If there are no Party Guests in play, place this card back underneath the scenario reference card and randomly choose a new Sickening Reality card to resolve. Otherwise, read the following:\n\n<blockquote><i>A chorus of laughter erupts nearby as one of the guests dances to the bizarre music. You head over to discover what is so funny, but what you find is no laughing matter at all. The guest’s dance partner lies sprawled on the floor, limp and bloodied, a gaping, gory hole in their chest. The guest turns to you with a disturbing look in their eye and a wicked grin spreading on their lips.</i></blockquote>Choose a Party Guest in play. \nEach investigator at that Party Guest's location takes 1 damage.\nPlace 1 doom on the current agenda.\nFlip this card to its enemy side, and switch it with the chosen version of Party Guest, removing that version from the game."
+        "name": "Realidade Doentia",
+        "text": "Se não houver Convidada da Festa em jogo, coloque esta carta de volta abaixo da carta de referência do cenário e escolha aleatoriamente uma nova carta de Realidade Doentia para resolver. Caso contrário, leia o seguinte:\n<blockquote><i>Um coro de risadas irrompe nas proximidades enquanto uma das convidadas dança ao som da música bizarra. Você vai descobrir o que é tão engraçado, mas o que você encontra não é motivo de riso. O parceiro de dança da convidada está esparramado no chão, mole e ensanguentado, com um buraco sangrento no peito. A convidada se vira para você com um olhar perturbador e um sorriso perverso se espalhando em seus lábios.</i></blockquote>\nEscolha uma Convidada da Festa em jogo.\nCada investigador no local da Convidada da Festa escolhida sofre 1 de dano.\nColoque 1 perdição na agenda atual.\nVire esta carta para o lado inimigo e troque-a pela versão escolhida de Convidada da Festa, removendo essa versão do jogo."
     },
     {
         "code": "52025",
         "name": "Dianne Devine",
-        "subname": "Hiding an Oath Unspoken",
-        "text": "Each investigator at Dianne Devine's location cannot discover or take control of clues.\n<b>Forced</b> - At the beginning of the enemy phase: Find the [[Bystander]] asset with the fewest clues on it (among [[Bystander]] assets with at least one clue). Move Dianne Devine to that asset's location, if able.",
-        "traits": "Cultist."
+        "subname": "Esconde um Juramento Indizível",
+        "text": "Cada investigador no local de Dianne Devine não pode descobrir ou obter controle de pistas.\n<b>Forçado</b> - No início da fase dos inimigos: Encontre o ativo de [[Espectador]] com menos pistas sobre ele (dentre os ativos de [[Espectador]] com pelo menos 1 pista). Mova Dianne Devine para o local desse ativo, se possível.",
+        "traits": "Cultista."
     },
     {
         "code": "52026",
-        "name": "Party Guest",
-        "text": "<b>Revelation</b> - Find the [[Bystander]] asset with the most clues on it, and put Party Guest into play at that asset's location.\nInvestigators cannot parley with [[Bystander]] assets at Party Guest's location.\n[action] Spend 2 resources: <b>Parley.</b> Move Party Guest to a connecting location."
+        "name": "Convidada da Festa",
+        "text": "<b>Revelação</b> - Encontre o ativo de [[Espectador]] com mais pistas sobre ele, e coloque Convidada da Festa em jogo no local desse ativo.\nInvestigadores não podem fazer negociata com ativos de [[Espectador]] no local de Convidada da Festa.\n[action] Gaste 2 recursos: <b>Negociata.</b> Mova Convidada da Festa para um local conectado."
     },
     {
         "code": "52027",
-        "name": "Shocking Display",
-        "text": "<b>Revelation</b> - Randomly resolve one of the Sickening Reality cards underneath the scenario reference card. Cannot be canceled.",
+        "name": "Exibição Chocante",
+        "text": "<b>Revelação</b> - Resolva aleatoriamente uma das cartas Realidade Doentia embaixo da carta de referência do cenário. Não pode ser cancelada.",
         "traits": "Terror."
     },
     {
         "code": "52028",
-        "name": "Return to Echoes of the Past",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Echoes of the Past</i> shown here.\n- Randomly choose one [[Basement]] Historical Society location and remove it from the game, without looking at its revealed side.\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para Ecos do Passado",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Ecos do Passado</i> como mostrados aqui.\n- Escolha aleatoriamente um local [[Porão]] da Sociedade Histórica e remova-o do jogo, sem olhar seu lado revelado.\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- When putting locations into play, put all 3 copies of Quiet Halls into play, along with the remaining 8 Historical Society locations. (The 3 [[basement]] locations should be placed to form a bottom row below the 3 [[ground floor]] locations.)\n- Set both Keeper of the Oath enemies aside, out of play.\n<hr>For the duration of this scenario, the following additional rule applies:\n\"<b>Forced</b> - After the investigators advance to act 2 or act 3: Spawn a set-aside Keeper of the Oath in any empty Historical Society location.\"\nAttach this card to the scenario reference card as a reminder."
+        "back_text": "- Ao colocar locais em jogo, coloque todas as 3 cópias de Corredores Silenciosos em jogo, junto com os 8 locais Sociedade Histórica restantes. (Os 3 locais [[Porão]] devem ser colocados formando uma linha abaixo dos locais [[Primeiro Andar]].)\n- Deixe os inimigos Guardião do Juramento separados, fora do jogo.\n<hr>Durante toda duração deste cenário, as regras adicionais a seguir serão aplicadas:\n\"<b>Forçado</b> - Após os investigadores avançarem para o Ato 2 ou Ato 3: Faça surgir um inimigo Guardião do Juramento separado previamente em qualquer local vazio da Sociedade Histórica.\"\nAnexe esta carta à carta de referência de cenário como um lembrete."
     },
     {
         "code": "52029",
-        "name": "Quiet Halls",
-        "text": "Entry Hall is connected to Quiet Halls.\nQuiet Halls is connected to each other [[Basement]] location.\n[action] If each location in play is revealed and there are no clues on locations in play: Place 1 [per_investigator] clues on Quiet Halls <i>(from the token bank)</i>.",
-        "traits": "Basement.",
-        "back_flavor": "Your footsteps echo off the stone floor as you descend into the basement below the manor.",
-        "back_text": "Entry Hall is connected to Quiet Halls.\nQuiet Halls is connected to each other [[Basement]] location."
+        "name": "Corredores Silenciosos",
+        "text": "Saguão de Entrada está conectado aos Corredores Silenciosos.\nCorredores Silenciosos está conectado a cada outro local [[Porão]].\n[action] Se cada local em jogo estiver revelado e não houver pistas nos locais em jogo: Coloque 1 [per_investigator] pistas em Corredores Silenciosos <i>(da reserva de fichas)</i>.",
+        "traits": "Porão.",
+        "back_flavor": "Seus passos ecoam pelo chão de pedra conforme você desce para o porão abaixo da mansão.",
+        "back_text": "Saguão de Entrada está conectado aos Corredores Silenciosos.\nCorredores Silenciosos está conectado a cada outro local [[Porão]]."
     },
     {
         "code": "52030",
-        "name": "Historical Society",
-        "subname": "Dusty Archives",
-        "text": "While you have at least 1 hidden card in your hand, you cannot investigate this location.",
-        "traits": "Basement. Passageway.",
-        "back_flavor": "An unadorned wooden door leads to one of the basement rooms used by the Historical Society.",
-        "back_text": "<b>Forced</b> - When an enemy spawns at this location: Reveal this location."
+        "name": "Sociedade Histórica",
+        "subname": "Arquivos Empoeirados",
+        "text": "Enquanto você tiver pelo menos 1 carta velada em sua mão, você não pode investigar este local.",
+        "traits": "Porão. Passagem.",
+        "back_flavor": "Uma porta de madeira comum leva a uma das salas do porão usadas pela Sociedade Histórica.",
+        "back_text": "<b>Forçado</b> - Quando um inimigo surgir neste local: Revele este local."
     },
     {
         "code": "52031",
-        "name": "Historical Society",
-        "subname": "Museum Storage",
-        "text": "<b>Forced</b> - When you investigate this location, if there is at least 1 [[Cultist]] enemy in play: This location gets -3 shroud for this investigation. If a [skull], [cultist], [tablet], [elder_thing], or [auto_fail] symbol is revealed during this test, move 1 clue from this location to the [[Cultist]] enemy farthest from you <i>(before resolving the effects of the test)</i>.",
-        "traits": "Basement. Passageway.",
-        "back_flavor": "An unadorned wooden door leads to one of the basement rooms used by the Historical Society.",
-        "back_text": "<b>Forced</b> - When an enemy spawns at this location: Reveal this location."
+        "name": "Sociedade Histórica",
+        "subname": "Almoxarifado do Museu",
+        "text": "<b>Forçado</b> - Quando você investigar este local, se tiver pelo menos 1 inimigo [[Cultista]] em jogo: Este local recebe -3 de véu para esta investigação. Se um símbolo [skull], [cultist], [tablet], [elder_thing] ou [auto_fail] for revelado durante este teste, mova 1 pista deste local para o inimigo [[Cultista]] mais longe de você <i>(antes de resolver os efeitos do teste)</i>.",
+        "traits": "Porão. Passagem.",
+        "back_flavor": "Uma porta de madeira comum leva a uma das salas do porão usadas pela Sociedade Histórica.",
+        "back_text": "<b>Forçado</b> - Quando um inimigo surgir neste local: Revele este local."
     },
     {
         "code": "52032",
-        "name": "Historical Society",
-        "subname": "Boiler Room",
-        "text": "<b>Forced</b> - After you discover 1 or more clues at this location: One at a time, draw that many cards from the top of the encounter deck.",
-        "traits": "Basement.",
-        "back_flavor": "An unadorned wooden door leads to one of the basement rooms used by the Historical Society.",
-        "back_text": "<b>Forced</b> - When an enemy spawns at this location: Reveal this location."
+        "name": "Sociedade Histórica",
+        "subname": "Sala da Caldeira",
+        "text": "<b>Forçado</b> - Após você descobrir 1 ou mais pistas neste local: Uma de cada vez, compre o mesmo valor de cartas do topo do baralho de encontros.",
+        "traits": "Porão.",
+        "back_flavor": "Uma porta de madeira comum leva a uma das salas do porão usadas pela Sociedade Histórica.",
+        "back_text": "<b>Forçado</b> - Quando um inimigo surgir neste local: Revele este local."
     },
     {
         "code": "52033",
-        "name": "Keeper of the Oath",
-        "text": "While the number of the current act is greater than the number of the current agenda, Keeper of the Oath gains hunter.\n<b>Forced</b> - At the end of the enemy phase: Find each investigator whose location shares a [[Trait]] with Keeper of the Oath's location. Move 1 clue from each of those investigators to Keeper of the Oath.",
-        "traits": "Humanoid. Cultist."
+        "name": "Guardião do Juramento",
+        "text": "Enquanto o número do Ato atual for maior que o número da Agenda atual, Guardião do Juramento ganha Caçador.\n<b>Forçado</b> - No final da fase dos inimigos: Encontre cada investigador que esteja num local que compartilhe a mesma [[Propriedade]] que o local de Guardião do Juramento. Mova 1 pista de cada um desses investigadores para o Guardião do Juramento.",
+        "traits": "Humanoide. Cultista."
     },
     {
         "code": "52034",
-        "name": "Return to The Unspeakable Oath",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Unspeakable Oath</i> shown here.\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para O Juramento Indizível",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para O Juramento Indizível</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- Set the Host of Insanity enemy and the Radical Treatment treachery aside, out of play.\n- When determining which version of act 2 to use, do not follow the original setup instructions. Instead, remove the original versions of act 2 from the game, and check the Campaign Log. If you have more (or equal) <b>Conviction</b> than <b>Doubt</b>, use the new Act 2 - \"The Really Bad Ones\" (v. III). If you have more <b>Doubt</b> than <b>Conviction</b>, use the new Act 2 - \"The Really Bad Ones\" (v. IV)."
+        "back_text": "- Deixe o inimigo Hospedeiro da Insanidade e a Traição Tratamento Radical separados, fora de jogo.\n- Quando for determinar qual versão do Ato 2 usar, não siga as instruções de preparação original. Em vez disso, remova as versões originais do Ato 2 do jogo e verifique o Registro da Campanha. Se vocês tiverem mais (ou igual) <b>Convicções</b> do que <b>Dúvidas</b>, use a nova carta de Ato 2 - \"Os Verdadeiros Vilões\" (v. III). Se vocês tiverem mais <b>Dúvidas</b> do que <b>Convicções</b>, use a nova carta de Ato 2 - \"Os Verdadeiros Vilões\" (v. IV)."
     },
     {
         "code": "52035",
-        "flavor": "Daniel is somewhere in the secured basement where the most dangerous patients are kept. Now that you have the key, you can explore this area of the asylum.",
-        "name": "\"The Really Bad Ones\" (v. III)",
-        "text": "Ignore the text on the unrevealed side of [[Arkham Asylum]] locations.\n<b>Objective</b> - Find the Patient Confinement location with Daniel Chesterfield. <i>(You will be instructed when to advance.)</i>",
-        "back_name": "The Tale Retold",
-        "back_flavor": "When you enter his cell, you find Daniel huddled in a corner of the room, sobbing and rocking back and forth on the ground. “No mask, no mask…” he stammers over and over. You help him to his feet and ask him what he remembers about The King in Yellow, but he interrupts you. “I already told you!” he exclaims frantically, his eyes wide with a yellow glow. “Don’t you remember? The last time you came here?” His words make no sense. You’ve only just arrived here…haven’t you? “No, no, no…” The man stammers, falling backward onto the dirty cot in the corner of his room. “It will never end. It will never end until HE is gone for good, and he will never be gone so long as you are here! Get me out! I want out-” Daniel screams for help, but the only response is the creature that suddenly emerges from beneath his cot. Before you can react, its tendrils have wrapped around his body, devouring him whole. His final screams are muffled by the creature’s enormity.",
-        "back_text": "Spawn the set-aside Host of Insanity at Patient Confinement <i>(Daniel's Cell)</i>. Shuffle the encounter discard pile and each enemy beneath the act deck into the encounter deck."
+        "flavor": "Daniel está em algum lugar do porão de segurança, onde os pacientes mais perigosos são mantidos. Agora que vocês têm a chave, podem explorar essa área do asilo.",
+        "name": "\"Os Verdadeiros Vilões\" (v. III)",
+        "text": "Ignore o texto do lado não revelado de locais [[Asilo Arkham]].\n<b>Objetivo</b> - Encontre o local Cela de Paciente com Daniel Chesterfield. <i>(Você será instruído sobre quando avançar.)</i>",
+        "back_name": "O Conto Recontado",
+        "back_flavor": "Quando vocês entram na cela, encontram Daniel agachado em um canto do recinto, chorando e se mexendo para frente e para trás no chão. \"Máscara não, máscara não...\" ele repete diversas vezes. Vocês o ajudam a se levantar e perguntam o que ele se lembra sobre O Rei de Amarelo, mas Daniel interrompe vocês. \"Eu já contei para vocês\" exclama ele freneticamente, seus olhos arregalados com um brilho amarelo. \"Não se lembra? A última vez que vieram aqui?\" As palavras dele não fazem sentido. Vocês acabaram de chegar... não é? \"Não, não, não...\" ele repete, caindo de costas na cama suja no canto do quarto. \"Isso nunca vai acabar. Isso nunca terminará até que ELE se vá para sempre, e ele nunca irá embora enquanto vocês estiverem aqui! Tire-me daqui! Eu quero sair...\" Daniel grita por socorro, mas a única resposta é a criatura que surge de repente debaixo de sua cama. Antes que vocês possam reagir, seus tentáculos envolveram o corpo de Daniel, devorando-o inteiro. Seus gritos finais são abafados pela enormidade da criatura.",
+        "back_text": "Faça surgir Hospedeiro da Insanidade na Cela de Paciente <i>(Cela de Daniel)</i>. Embaralhe a pilha de descarte de encontros e cada inimigo que está embaixo do baralho de atos no baralho de encontros."
     },
     {
         "code": "52036",
-        "flavor": "Daniel is somewhere in the secured basement where the most dangerous patients are kept. Now that you have the key, you can explore this area of the asylum.",
-        "name": "\"The Really Bad Ones\" (v. IV)",
-        "text": "Ignore the text on the unrevealed side of [[Arkham Asylum]] locations.\n<b>Objective</b> - Find the Patient Confinement location with Daniel Chesterfield. <i>(You will be instructed when to advance.)</i>",
-        "back_name": "Again and Again",
-        "back_flavor": "When you enter Daniel’s cell, you see him sitting on a chair facing the corner of his room. He is scrawling something on the wall, his expression calm. No, not calm - almost devoid of emotion entirely. You ask him what he knows of The King in Yellow, and though he does not speak, you spot his reply written on the wall: “We both know how this ends.” Dumbfounded, you check the rest of his room. There are similar messages along the wall: “You already know of the oath,” “The price has been paid,” “The path has been opened again and again.” None of it makes any sense, but your instincts warn you there is more truth in these messages than there is lunacy. You help Daniel to his feet and try to usher him out of the room, hoping there is something you can do to help him.",
-        "back_text": "Choose an investigator at Patient Confinement <i>(Daniel's Cell)</i>. Put the set-aside Daniel Chesterfield card (asset side faceup) into play under that investigator's control. Then, attach the set-aside Radical Treatment treachery to Daniel Chesterfield.\nShuffle the encounter discard pile and each enemy beneath the act deck into the encounter deck."
+        "flavor": "Daniel está em algum lugar do porão de segurança, onde os pacientes mais perigosos são mantidos. Agora que vocês têm a chave, podem explorar essa área do asilo.",
+        "name": "\"Os Verdadeiros Vilões\" (v. IV)",
+        "text": "Ignore o texto do lado não revelado de locais [[Asilo Arkham]].\n<b>Objetivo</b> - Encontre o local Cela de Paciente com Daniel Chesterfield. <i>(Você será instruído sobre quando avançar.)</i>",
+        "back_name": "De Novo e De Novo",
+        "back_flavor": "Ao entrar na cela de Daniel, você o vê sentado em uma cadeira de frente para o canto do quarto. Ele está rabiscando algo na parede, com uma expressão calma. Não, não calmo - quase totalmente desprovido de emoção. Você pergunta o que ele sabe sobre O Rei de Amarelo e embora ele não fale, você vê a resposta dele escrita na parede: \"Nós dois sabemos como isso termina\". Estupefato, você verifica o resto do quarto dele. Há mensagens semelhantes ao longo da parede: \"Você já conhece o juramento\", \"O preço foi pago\", \"O caminho foi aberto de novo e de novo\". Nada disso faz sentido, mas seus instintos avisam que há mais verdade nessas mensagens do que loucura. Você ajuda Daniel a se levantar e tenta tirá-lo do quarto, esperando que haja algo que você possa fazer para ajudá-lo.",
+        "back_text": "Escolha um investigador na Cela de Paciente <i>(Cela de Daniel)</i>. Coloque sob o controle desse investigador a carta Daniel Chesterfield que foi previamente separada (com lado de ativo para cima). Em seguida, anexe a traição Tratamento Radical a Daniel Chesterfield.\nEmbaralhe a pilha de descarte de encontros e cada inimigo que está embaixo do baralho de atos no baralho de encontros."
     },
     {
         "code": "52037",
-        "name": "Host of Insanity",
-        "text": "Massive. Hunter.\nHost of Insanity gets +2 [per_investigator] health.\n[action] If you control Clasp of Black Onyx: <b>Parley.</b> You reveal the clasp to the creature. It freezes in place, whispering a garbled prayer. Automatically evade Host of Insanity.",
+        "name": "Hospedeiro da Insanidade",
+        "text": "Massivo. Caçador.\nHospedeiro da Insanidade recebe +2 [per_investigator] de vida.\n[action] Se você controla Broche de Ônix Negra: <b>Negociata.</b> Você mostra o broche para a Criatura. Ela congela no lugar, sussurrando uma oração distorcida. Automaticamente evada Hospedeiro da Insanidade.",
         "traits": "Avatar. Elite."
     },
     {
         "code": "52038",
-        "name": "Radical Treatment",
-        "text": "<b>Forced</b> - At the end of the round: Daniel Chesterfield's controller takes 2 horror.\n[action] If you are at Infirmary: Test [willpower] or [intellect] (6). If you succeed, detach Radical Treatment and add it to the victory display. If you control Clasp of Black Onyx, reduce the difficulty of this test by 3."
+        "name": "Tratamento Radical",
+        "text": "<b>Forçado</b> - No final da rodada: O controlador de Daniel Chesterfield sofre 2 de horror.\n[action] Se estiver na Enfermaria: Teste [willpower] ou [intellect] (6). Se tiver sucesso, desanexe Tratamento Radical e adicione-o ao Painel de Vitórias. Se você controla Broche de Ônix Negra, reduza a dificuldade deste teste em 3."
     },
     {
         "code": "52039",
-        "name": "Clouded Memory",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Forget something an investigator has \"remembered\" from an ability on a location. <i>(It is no longer true.)</i>\n- Take 1 horror and Clouded Memory gains surge.",
+        "name": "Memória Anuviada",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve decidir (escolha um):\n- Esqueça algo que um investigador se \"lembrou\" de uma habilidade em um local. <i>(Já não é mais uma verdade)</i>\n- Sofra 1 de horror e Memória Anuviada ganha Ímpeto.",
         "traits": "Terror."
     },
     {
         "code": "52040",
-        "name": "Return to A Phantom of Truth",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to A Phantom of Truth</i> shown here.\n- Randomly choose 1 of the 2 Montparnasse locations, 1 of the 2 Grand Guignol locations, 1 of the 2 Père Lachaise Cemetery locations...\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para Um Fantasma da Verdade",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Um Fantasma da Verdade</i> como mostrados aqui.\n- Aleatoriamente escolha 1 dentre os 2 locais Montparnasse, 1 dos 2 locais Grand Guignol, 1 dos 2 locais Cemitério Père Lachaise...\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "...1 of the 2 Canal Saint-Martin locations, 1 of the 2 Notre-Dame locations, and 1 of the 2 Gardens of Luxembourg locations. Put those locations into play. Remove the other versions of those locations from the game.\n- Set both copies of Figure in the Shadows aside, out of play.\n<hr>For the duration of this scenario, the following additional rules apply:\n\"<b>Forced</b> - After The Organist enters play: Shuffle both set-aside copies of Figure in the Shadows into the encounter deck, along with the encounter discard pile.\"\nAttach this card to the scenario reference card as a reminder."
+        "back_text": "...1 dos 2 locais Canal Saint-Martin, 1 dos 2 locais Notre-Dame e 1 dos 2 locais Jardins de Luxemburgo. Coloque esses locais em jogo. Remova as outras versões desses locais do jogo.\n- Deixe as cópias de Figura nas Sombras separadas, fora de jogo.\n<hr>Durante todo esse cenário, as regras adicionais seguintes serão aplicadas:\n\"<b>Forçado</b> - Após O Organista entrar em jogo: Embaralhe ambas as cópias de Figura nas Sombras previamente separadas no baralho de encontros junto com a pilha de descarte de encontros.\"\nAnexe esta carta à carta de referência do cenário como um lembrete."
     },
     {
         "code": "52041",
         "name": "Montparnasse",
-        "text": "<b>Forced</b> - After you discover any number of clues from Montparnasse: Discard cards from your hand with that many [willpower] icons among them. If you cannot, take 1 horror.",
-        "traits": "Paris. Rail.",
-        "back_flavor": "This area is known for its cafés and bars, and is often frequented by starving artists. Perhaps some of these creative types will become famous someday. Most, you assume, will fade into obscurity."
+        "text": "<b>Forçado</b> - Após você descobrir qualquer número de pistas em Montparnasse: Descarte cartas da sua mão com essa mesma quantidade de ícones [willpower] dentre elas. Se não puder, sofra 1 de horror.",
+        "traits": "Paris. Trilhos.",
+        "back_flavor": "Esta região é conhecida por seus cafés e bares e muitas vezes é frequentada por artistas famintos. Talvez alguns desses tipos criativos fiquem famosos algum dia. A maioria, você supõe, cairá no esquecimento."
     },
     {
         "code": "52042",
-        "flavor": "It seems the theatre is performing a show about insanity. You wonder if they have ever performed <u>The King in Yellow</u>.",
+        "flavor": "Parece que o teatro está apresentando uma peça sobre insanidade. Vocês se perguntam se eles já apresentaram <i>O Rei de Amarelo</i>.",
         "name": "Grand Guignol",
-        "subname": "Theatre of the Great Puppet",
-        "text": "[action] Spend 5 resources: Either place 1 doom on the current agenda, or remove 1 doom from the current agenda. (Group limit once per game.)",
+        "subname": "Teatro do Grande Boneco",
+        "text": "[action] Gaste 5 recursos: Coloque 1 perdição na agenda atual ou remova 1 perdição da agenda atual. (Limite de grupo de uma vez por jogo.)",
         "traits": "Paris.",
-        "back_flavor": "Le Théâtre du Grand-Guignol specializes in horror shows of a graphic and sometimes amoral nature. It is among the smallest venues in Paris, and one of the most popular."
+        "back_flavor": "Le Théâtre du Grand-Guignol se especializa em apresentações de horror de natureza gráfica e às vezes amoral. Está entre uma das menores casas de Paris e também é uma das mais populares."
     },
     {
         "code": "52043",
-        "flavor": "Paths of stone wind through rows of graves and countless mausoleums. The dense, twisting cemetery has you trapped in a state of melanchoy, surrounded by death on all sides.",
-        "name": "Père Lachaise Cemetery",
-        "text": "<b>Forced</b> - After an enemy moves into Père Lachaise Cemetery: It gets +1 horror value for the remainder of the round.",
+        "flavor": "Caminhos de pedra serpenteiam através de fileiras de lápides e inúmeros mausoléus. Este cemitério denso e sinuoso aprisionou vocês em um estado de melancolia, cercados de morte por todos os lados.",
+        "name": "Cemitério Père Lachaise",
+        "text": "<b>Forçado</b> - Após um inimigo se mover para Cemitério Père Lachaise: Ele recebe +1 no valor de horror até o final da rodada.",
         "traits": "Paris.",
-        "back_flavor": "The largest cemetery in Paris, and its first garden cemetery, Père Lachaise is as beautiful as it is haunting."
+        "back_flavor": "O maior cemitério de Paris, e seu primeiro cemitério jardim, o Père Lachaise é tão belo quanto é assombroso."
     },
     {
         "code": "52044",
         "name": "Canal Saint-Martin",
-        "text": "While you are at Canal Saint-Martin, you must use your [combat] in place of your [agility], and vice versa.",
+        "text": "Enquanto você estiver em Canal Saint-Martin, você deve usar sua [combat] ao invés de sua [agility], e vice versa.",
         "traits": "Paris.",
-        "back_flavor": "This underground canal connects the river Seine to the Canal de l’Ourcq. An old, cracked staircase leads down to the canal’s entrance."
+        "back_flavor": "Este canal subterrâneo conecta o rio Sena ao Canal de l'Ourcq. Uma escadaria velha e rachada leva até a entrada dele."
     },
     {
         "code": "52045",
         "name": "Notre-Dame",
-        "text": "Each enemy at Notre-Dame gets +1 fight and -1 evade.\n[reaction] After you successfully evade an enemy at Notre-Dame by 3 or more during your turn: You may take an additional action this turn. (Group limit once per round.)",
-        "traits": "Paris. Rail.",
-        "back_flavor": "The most famous cathedral in all of Paris, and one of the finest examples of gothic architecture in the world, Notre-Dame de Paris - “Our Lady of Paris” - is an icon of the city. Light shines out from its stained glass windows, and you can hear a pipe organ inside blaring a bizarre, chaotic melody."
+        "text": "Cada inimigo em Notre-Dame recebe +1 de Luta e -1 de Evasão.\n[reaction] Após você evadir com sucesso um inimigo em Notre-Dame por 3 ou mais durante o seu turno: Você pode realizar uma ação adicional neste turno. (Limite de grupo de uma vez por rodada.)",
+        "traits": "Paris. Trilhos.",
+        "back_flavor": "A catedral mais famosa de toda Paris, e um dos maiores exemplos da arquitetura gótica no mundo, a Notre-Dame de Paris - ou \"Nossa Dama de Paris\" - é um ícone da cidade. Luzes brilham por suas janelas de vitrais, e é possível ouvir um órgão lá dentro, tocando uma melodia bizarra e caótica."
     },
     {
         "code": "52046",
-        "name": "Gardens of Luxembourg",
-        "text": "<b>Forced</b> - After you enter Gardens of Luxembourg, if there is at least 1 [[Byakhee]] enemy in play: Reveal a random token from the chaos bag. If you reveal a [skull], [cultist], [tablet], [elder_thing], or [auto_fail] symbol, each [[Byakhee]] enemy in play readies and moves to Gardens of Luxembourg.",
+        "name": "Jardins de Luxemburgo",
+        "text": "<b>Forçado</b> - Após você entrar em Jardins de Luxemburgo, se houver pelo menos 1 inimigo [[Byakhee]] em jogo: Revele uma ficha aleatória da bolsa de caos. Se você revelar um símbolo [skull], [cultist], [tablet], [elder_thing] ou [auto_fail], cada inimigo [[Byakhee]] em jogo fica preparado e se move para Jardins de Luxemburgo.",
         "traits": "Paris.",
-        "back_flavor": "The gardens of Luxembourg Palace contain hundreds of scattered statues, monuments, and fountains. It would make for a relaxing walk if you hadn’t come here to escape the winged creatures that screech and soar in the dark sky overhead."
+        "back_flavor": "Os jardins do Palácio de Luxemburgo contêm centenas de estátuas, monumentos e fontes. Seria uma caminhada agradável se você não estivesse aqui para fugir de criaturas aladas que guincham e dão rasantes pelo céu escuro acima."
     },
     {
         "code": "52047",
-        "name": "Figure in the Shadows",
-        "text": "<b>Revelation</b> - Check Campaign Log.\n- If you have more (or equal) <b>Doubt</b> than <b>Conviction</b>, move The Organist 1 location away from the nearest investigator (to a location with no investigators, if possible).\n- If you have more <b>Conviction</b> than <b>Doubt</b>, resolve The Organist's hunter keyword.",
-        "traits": "Scheme."
+        "name": "Figura nas Sombras",
+        "text": "<b>Revelação</b> - Verifique o Registro da Campanha.\n- Se vocês tiverem mais (ou igual) <b>Dúvidas</b> do que <b>Convicções</b>, mova O Organista 1 local mais longe do investigador mais perto (para um local sem investigador, se possível).\n- Se vocês tiverem mais <b>Convicções</b> do que <b>Dúvidas</b>, resolva a palavra-chave Caçador em O Organista.",
+        "traits": "Esquema."
     },
     {
         "code": "52048",
-        "name": "Return to The Pallid Mask",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter set for <i>Return to The Pallid Mask</i> shown here.\n- When building the Catacombs deck, first set aside the Tomb of Shadows and the Blocked Passage, as normal. \n- Next, add the 4 new Catacombs locations included in this encounter set with the remaining Catacombs locations, and determine your starting location, as normal.\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para A Máscara Pálida",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para A Máscara Pálida</i> como mostrados aqui.\n- Quando estiver construindo o baralho de catacumbas, primeiro separe a Tumba das Sombras e a Passagem Bloqueada, normalmente.\n- Em seguida, adicione os 4 novos locais de Catacumbas inclusos neste conjunto de encontros com os locais de Catacumbas restantes, e determine seu local inicial, normalmente.\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- Next, randomly choose 4 Catacombs locations and remove them from the game, without looking at them.\n- Build the remainder of the Catacombs deck as normal.\n<hr>For the duration of this scenario, the following additional rules apply:\n\"For the purposes of Corpse Dweller's spawn ability, The Man in the Pallid Mask does not count as a [[Humanoid]] enemy.\nWhile it is act 2, The Man in the Pallid Mask cannot leave the Tomb of Shadows.\"\nAttach this card to the scenario reference card as a reminder."
+        "back_text": "- Em seguida, escolha aleatoriamente 4 locais de Catacumbas e remova-os do jogo, sem olhá-los.\n- Construa o restante do baralho de Catacumbas normalmente.\n<hr>Durante todo esse cenário, as regras adicionais seguintes serão aplicadas:\n\"Para os propósitos da habilidade do Habitante de Cadáver, O Homem da Máscara Pálida não conta como um inimigo [[Humanoide]].\nEnquanto for o Ato 2, O Homem da Máscara Pálida não pode sair da Tumba das Sombras.\"\nAnexe esta carta à carta de referência de cenário como um lembrete."
     },
     {
         "code": "52049",
-        "name": "Secret Passage",
-        "text": "[action] If you control Clasp of Black Onyx: You place the clasp within the skull's eye socket, and the passage opens. Reveal the Catacombs location to the right of Secret Passage.\n<b>Forced</b> - When Secret Passage is revealed: Put the topmost Catacombs in the Catacombs deck into play to the right of Secret Passage.",
-        "back_name": "Catacombs",
-        "back_flavor": "Skulls and bones decorate the walls of this wide hallway in a macabre fashion.",
-        "back_text": "As an additional cost for you to enter Catacombs, investigators at your location must spend 1 [per_investigator] clues, as a group."
+        "name": "Passagem Secreta",
+        "text": "[action] Se você controla Broche de Ônix Negra: Você coloca o broche dentro do encaixe no olho do crânio, e a passagem abre. Revele o local de Catacumbas à direita da Passagem Secreta.\n<b>Forçado</b> - Quando Passagem Secreta for revelada: Coloque a Catacumbas mais ao topo do baralho de Catacumbas em jogo à direita da Passagem Secreta.",
+        "back_name": "Catacumbas",
+        "back_flavor": "Crânios e ossos decoram as paredes desse grande corredor de um jeito macabro.",
+        "back_text": "Como um custo adicional para entrar nas Catacumbas, os investigadores no seu local devem gastar 1 [per_investigator] pistas, em grupo."
     },
     {
         "code": "52050",
-        "name": "Mound of Bones",
-        "text": "<b>Forced</b> - When Mound of Bones is revealed: Put the top 4 Catacombs in the Catacombs deck into play above, below, to the left, and to the right of Mound of Bones. At the end of the current round, search the encounter deck and discard pile for a Malformed Skeleton and spawn it at Mound of Bones.",
-        "back_name": "Catacombs",
-        "back_flavor": "Skulls and bones decorate the walls of this wide hallway in a macabre fashion.",
-        "back_text": "As an additional cost for you to enter Catacombs, investigators at your location must spend 1 [per_investigator] clues, as a group."
+        "name": "Túmulo de Ossos",
+        "text": "<b>Forçado</b> - Quando Túmulo de Ossos for revelado: Coloque as 4 cartas do topo do baralho de Catacumbas em jogo, acima, abaixo, à esquerda e à direita do Túmulo de Ossos. No final da rodada atual, procure no baralho de encontros e pilha de descarte por um Esqueleto Disforme e faça-o surgir em Túmulo de Ossos.",
+        "back_name": "Catacumbas",
+        "back_flavor": "Crânios e ossos decoram as paredes desse grande corredor de um jeito macabro.",
+        "back_text": "Como um custo adicional para entrar nas Catacumbas, os investigadores no seu local devem gastar 1 [per_investigator] pistas, em grupo."
     },
     {
         "code": "52051",
-        "name": "Research Site",
-        "text": "[reaction] After you successfully investigate Research Site: Reveal any Catacombs location. (Group limit once per game.)\n<b>Forced</b> - When Research Site is revealed: Put the topmost Catacombs in the Catacombs deck into play above, below, or to the right of any other location.",
-        "back_name": "Catacombs",
-        "back_flavor": "Skulls and bones decorate the walls of this wide hallway in a macabre fashion.",
-        "back_text": "As an additional cost for you to enter Catacombs, investigators at your location must spend 1 [per_investigator] clues, as a group."
+        "name": "Local de Pesquisa",
+        "text": "[reaction] Após você investigar com sucesso Local de Pesquisa: Revele qualquer local de Catacumbas. (Limite de grupo de uma vez por jogo.)\n<b>Forçado</b> - Quando Local de Pesquisa for revelado: Coloque em jogo a carta de Catacumbas mais ao topo do baralho de Catacumbas em jogo, acima, abaixo ou à direita de qualquer outro local.",
+        "back_name": "Catacumbas",
+        "back_flavor": "Crânios e ossos decoram as paredes desse grande corredor de um jeito macabro.",
+        "back_text": "Como um custo adicional para entrar nas Catacumbas, os investigadores no seu local devem gastar 1 [per_investigator] pistas, em grupo."
     },
     {
         "code": "52052",
-        "name": "Sea of Skulls",
-        "text": "<b>Forced</b> - After you end your turn at Sea of Skulls: You must either take 1 direct horror or choose and discard 3 cards from your hand.\n<b>Forced</b> - When Sea of Skulls is revealed: Put the topmost Catacombs in the Catacombs deck into play above, below, or to the right of the location farthest from Sea of Skulls and mark it with a horror token. For the remainder of the game, Sea of Skulls is connected to the marked location.",
-        "back_name": "Catacombs",
-        "back_flavor": "Skulls and bones decorate the walls of this wide hallway in a macabre fashion.",
-        "back_text": "As an additional cost for you to enter Catacombs, investigators at your location must spend 1 [per_investigator] clues, as a group."
+        "name": "Mar de Crânios",
+        "text": "<b>Forçado</b> - Após você terminar seu turno em Mar de Crânios: Você deve sofrer 1 de horror direto ou escolher e descartar 3 cartas de sua mão.\n<b>Forçado</b> - Quando Mar de Crânios for revelado: Coloque em jogo as Catacumbas mais ao topo do baralho de Catacumbas acima, abaixo ou à direita do local mais distante de Mar de Crânios e marque-o com uma ficha de horror. Durante o restante do jogo, Mar de Crânios estará conectado ao local marcado.",
+        "back_name": "Catacumbas",
+        "back_flavor": "Crânios e ossos decoram as paredes desse grande corredor de um jeito macabro.",
+        "back_text": "Como um custo adicional para entrar nas Catacumbas, os investigadores no seu local devem gastar 1 [per_investigator] pistas, em grupo."
     },
     {
         "code": "52053",
-        "name": "Malformed Skeleton",
-        "text": "Hunter.\n<b>Forced</b> - When Malformed Skeleton would resolve its hunter keyword: If there are no investigators within 2 locations of Malformed Skeleton, instead of resolving its hunter keyword, move it to the Catacombs location nearest to an investigator.\n<b>Forced</b> - When Malformed Skeleton attacks you: It deals either its damage or its horror, instead of both.",
-        "traits": "Monster."
+        "name": "Esqueleto Disforme",
+        "text": "Caçador.\n<b>Forçado</b> - Quando Esqueleto Disforme for resolver sua palavra-chave de caçador: Se não houver investigadores a até 2 locais de distância do Esqueleto Disforme, em vez de resolver sua palavra-chave de caçador, mova-o para o local de Catacumbas mais próximo de um investigador.\n<b>Forçado</b> - Quando Esqueleto Disforme ataca você: Ele causa dano ou horror, em vez de ambos.",
+        "traits": "Monstro."
     },
     {
         "code": "52054",
-        "name": "Return to Black Stars Rise",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Black Stars Rise</i> shown here.\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para Ascensão das Estrelas Sombrias",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Ascensão das Estrelas Sombrias</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- Sort each copy of Cloister and Knight's Hall into two piles, based on the encounter set icon on their reverse side. One pile should consist of the original versions of Cloister and Knight's Hall, the other should consist of the new versions included in this encounter set. Flip each pile over so only the <i>Black Stars Rise</i> encounter set icon is showing. Randomize the two piles so you cannot tell which is which. Choose one pile at random to remove from the game and one pile at random to use throughout this scenario's setup."
+        "back_text": "- Organize cada cópia do Claustro e Salão do Cavaleiro em duas pilhas, baseadas no ícone do conjunto de encontros do seu lado inverso. Uma pilha deve conter as versões originais do Claustro e Salão do Cavaleiro, a outra deve conter as novas versões inclusas nesse conjunto de encontro. Vire cada pilha para que somente o símbolo do encontro de <i>Ascensão das Estrelas Sombrias</i> apareça. Aleatorize as pilhas para que não possa ser distinguida qual é qual. Escolha uma pilha aleatoriamente para remover do jogo e escolha a outra para usar durante a organização deste cenário."
     },
     {
         "code": "52055",
-        "flavor": "A lone monk patrols the covered walk, surrounding himself in whispered prayer. A large ringe of brass keys hangs from the sash around his waist.",
-        "name": "Cloister",
-        "text": "[action] If there are no clues on Cloister: <b>Parley.</b> Test [willpower] or [intellect] (4). If you succeed, remember that you have \"found the tower key.\"",
-        "back_flavor": "The open arcade of the cloister is normally restricted to the monastery’s monks and religious leaders, but with the abbey seemingly abandoned, it takes little effort for you to sneak your way in."
+        "flavor": "Um monge solitário patrulha o passadiço coberto, cercando-se com orações sussurradas. Um grande molho de chaves de latão pende da faixa em sua cintura.",
+        "name": "Claustro",
+        "text": "[action] Se não houver pistas no Claustro: <b>Negociata.</b> Teste [willpower] ou [intellect] (4). Se você tiver sucesso, lembre que você \"encontrou a chave da torre.\"",
+        "back_flavor": "A arcada aberta do claustro normalmente é restrita aos monges do monastério e líderes religiosos, mas com a abadia aparentemente abandonada, não é preciso muito esforço para entrar sorrateiramente."
     },
     {
         "code": "52056",
-        "flavor": "You hear pounding on a nearby door, as one of the abbey's monks tries to escape the destruction outside. \"Let me in!\" he cries, panicked. \"Please, I beg you!\"",
-        "name": "Knight's Hall",
-        "text": "[action] If there are no clues on Knight's Hall: Test [combat] or [agility] (3). If you succeed, remember that you have \"found a guide.\"",
-        "back_flavor": "Rows of symmetrical stone pillars give this hall a sense of calm serenity that clashes with the torrent outside."
+        "flavor": "Você ouve batidas em uma porta próxima, enquanto um dos monges da abadia tenta escapar da destruição lá fora. \"Me deixe entrar!\" ele grita, em pânico. \"Por favor, eu te imploro!\"",
+        "name": "Salão do Cavaleiro",
+        "text": "[action] Se não houver pistas em Salão do Cavaleiro: Teste [combat] ou [agility] (3). Se você tiver sucesso, lembre-se que você \"encontrou um guia.\"",
+        "back_flavor": "As fileiras de pilares de pedra deste salão transmitem calma e serenidade, contrastando com a torrente que cai lá fora."
     },
     {
         "code": "52057",
-        "name": "Hastur's Gaze",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add Hastur's Gaze to your hand.\n<b>Forced</b> - After 1 or more doom is placed on the \"c\" agenda: Take 2 horror and discard Hastur's Gaze from your hand.",
-        "traits": "Power."
+        "name": "Olhar de Hastur",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Olhar de Hastur à sua mão.\n<b>Forçado</b> - Após 1 ou mais perdições serem colocadas na agenda \"c\": Sofra 2 de horror e descarte Olhar de Hastur da sua mão.",
+        "traits": "Poder."
     },
     {
         "code": "52058",
-        "name": "Hastur's Grasp",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add Hastur's Grasp to your hand.\n<b>Forced</b> - After 1 or more doom is placed on the \"a\" agenda: Take 2 damage and discard Hastur's Grasp from your hand.",
-        "traits": "Power."
+        "name": "Aperto de Hastur",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione Aperto de Hastur à sua mão.\n<b>Forçado</b> - Após 1 ou mais perdições serem colocadas na agenda \"a\": Sofra 2 de dano e descarte Aperto de Hastur da sua mão.",
+        "traits": "Poder."
     },
     {
         "code": "52059",
-        "name": "Return to Dim Carcosa",
-        "text": "Perform the setup as indicated in <i>The Path to Carcosa</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Dim Carcosa</i> shown here.\n<b>(Continued on reverse side.)</b>",
+        "name": "Retorno para Sombria Carcosa",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Caminho Para Carcosa</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Sombria Carcosa</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
         "traits": "Return.",
-        "back_text": "- Remove the original Palace of the King location from the game and replace it with the new Palace of the King <i>(Hastur's Domain)</i>. Proceed with location setup as normal.\n- Set the following new locations aside, out of play: Recesses of Your Own Mind, The Throne Room, and Stage of the Ward Theatre.\n<hr>For the duration of this scenario, the following additional rules apply:\n\"Hastur's health cannot be reduced to less than 2 [per_investigator] unless any investigator 'knows the secret.'\"\nAttach this card to the scenario reference card as a reminder."
+        "back_text": "- Remova a versão original do local O Palácio do Rei do jogo e substitua pelo novo O Palácio do Rei <i>(Domínio de Hastur)</i>. Prossiga com a organização dos locais normalmente.\n- Deixe os seguintes novos locais separados, fora de jogo: Recessos de Sua Própria Mente, A Sala do Trono e Palco do Teatro Ward.\n<hr>Pela duração desse cenário, as seguintes regras adicionais são aplicadas:\n\"A vida de Hastur não pode ser reduzida para menos de 2 [per_investigator] a menos que um investigador 'conheça o segredo.'\"\nAnexe esta carta à carta de referência de cenário como um lembrete."
     },
     {
         "code": "52060",
-        "flavor": "I pray God will curse the writer, as the writer has cursed the world with this beautiful, stupendous creation, terrible in its simplicity, irresistible in its truth…\n- Robert W. Chambers, “The Repairer of Reputations,” <u>The King in Yellow</u>",
-        "name": "Palace of the King",
-        "subname": "Hastur’s Domain",
-        "text": "Palace of the King cannot be flipped over while Hastur has more than 2 [per_investigator] remaining health.",
-        "traits": "Otherworld."
+        "flavor": "Oro para que Deus amaldiçoe o escritor, assim como o escritor amaldiçoou o mundo com sua bela e estupenda criação, terrível em sua simplicidade, irresistível em sua verdade...\n- Robert W. Chambers, \"O Reparador de Reputações,\" <i>O Rei de Amarelo</i>",
+        "name": "O Palácio do Rei",
+        "subname": "Domínio de Hastur",
+        "text": "O Palácio do Rei não pode ser virado para o verso enquanto Hastur tiver mais do que 2 [per_investigator] de vida restante.",
+        "traits": "Outro Mundo."
     },
     {
         "code": "52060b",
-        "flavor": "You stand before the palace of the King. Hastur’s incessant whispering fills your mind, and you find it difficult to block his poisonous words from your thoughts. Seeing the palace in all its spectacle and glory, you realize its true nature. You know now what you must do.\nThe doors to the palace open.",
-        "name": "Hastur's Last Stand",
-        "text": "Check Campaign Log:\n- If Hastur <i>(The King in Yellow)</i> is the version of Hastur that is in play: Put the set-aside Recesses of Your Own Mind location into play.\n- If Hastur <i>(Lord of Carcosa)</i> is the version of Hastur that is in play: Put the set-aside The Throne Room location into play. Move Hastur to The Throne Room.\n- If Hastur <i>(The Tattered King)</i> is the version of Hastur that is in play: Put the set-aside Stage of the Ward Theatre location into play.\nFlip this card back over. For the remainder of the game, it cannot be flipped over again."
+        "flavor": "Vocês estão diante do palácio do Rei. Os sussurros incessantes de Hastur preenchem suas mentes, e vocês têm dificuldade em manter essas palavras venenosas afastadas de seus pensamentos. Vendo o palácio em toda sua glória e maravilha, você percebe sua verdadeira natureza. Você agora sabe o que deve fazer.\nAs portas do palácio se abrem.",
+        "name": "Último Confronto de Hastur",
+        "text": "Verifique o Registro da Campanha:\n- Se Hastur <i>(O Rei de Amarelo)</i> é a versão de Hastur que está em jogo: Coloque em jogo o local Recessos de Sua Própria Mente que foi previamente separado.\n- Se Hastur <i>(Senhor de Carcosa)</i> é a versão de Hastur que está em jogo: Coloque em jogo o local A Sala do Trono que foi previamente separado. Mova Hastur para A Sala do Trono.\n- Se Hastur <i>(O Rei Esfarrapado)</i> é a versão de Hastur que está em jogo: Coloque em jogo o local Palco do Teatro Ward que foi previamente separado.\nVire esta carta novamente. Pelo resto do jogo, ela não poderá ser virada novamente."
     },
     {
         "code": "52061",
-        "name": "Recesses of Your Own Mind",
-        "text": "While you are in the Recesses of Your Own Mind, set the base value of your [willpower] to 0.\nEach investigator at Recesses of Your Own Mind is considered to be at a different copy of Recesses of Your Own Mind for the purposes of player card effects and committing cards to each other's skill tests.",
+        "name": "Recessos de Sua Própria Mente",
+        "text": "Enquanto você estiver em Recessos de Sua Própria Mente, defina o valor base da sua [willpower] como 0.\nCada investigador em Recessos de Sua Própria Mente é considerado estando em uma cópia diferente de Recessos de Sua Própria Mente para o propósito de efeitos de cartas de jogador e comprometer cartas para testes de perícias de outros.",
         "traits": "???."
     },
     {
         "code": "52061b",
-        "flavor": "You invented all of this, but that does not mean it is not real. It is the will of the Writer that makes it so. The stroke of a pen. The press of ink on paper. You hold within you the power to change your own fate. You are the author of your own demise.",
-        "name": "The Writer",
-        "text": "Remember that you \"know the secret.\"\nFlip this card back over. For the remainder of the game, it cannot be flipped over again."
+        "flavor": "Você inventou tudo isso, mas isso não significa que não seja real. É a vontade do Escritor que faz com que isso aconteça. O traço de uma caneta. A pressão da tinta sobre o papel. Você tem dentro de você o poder de mudar seu próprio destino. Você é o autor de sua própria morte.",
+        "name": "O Escritor",
+        "text": "Lembre-se de que vocês \"conhecem o segredo.\"\nVire esta carta novamente. Pelo resto do jogo, ela não poderá ser virada novamente."
     },
     {
         "code": "52062",
-        "name": "The Throne Room",
-        "text": "Hastur cannot leave The Throne Room.\nHastur cannot be exhausted.\nHastur cannot make attacks of opportunity.",
-        "traits": "Otherworld."
+        "name": "A Sala do Trono",
+        "text": "Hastur não pode sair de A Sala do Trono.\nHastur não pode ser esgotado.\nHastur não pode realizar ataques de oportunidade.",
+        "traits": "Outro Mundo."
     },
     {
         "code": "52062b",
-        "flavor": "The king and the throne are one and the same. It is his seat of power and his final resting place.",
-        "name": "The Entity",
-        "text": "Remember that you \"know the secret.\"\nFlip this card back over. For the remainder of the game, it cannot be flipped over again."
+        "flavor": "O rei e o trono são um e o mesmo. É o seu assento de poder e o seu local de descanso final.",
+        "name": "A Entidade",
+        "text": "Lembre-se de que vocês \"conhecem o segredo.\"\nVire esta carta novamente. Pelo resto do jogo, ela não poderá ser virada novamente."
     },
     {
         "code": "52063",
-        "name": "Stage of the Ward Theatre",
-        "text": "While Hastur is moving, if there is an investigator at Stage of the Ward Theatre, Hastur's location is considered to be connected to Stage of the Ward Theatre.\nWhile you are at Stage of the Ward Theatre, you cannot attack Hastur."
+        "name": "Palco do Teatro Ward",
+        "text": "Enquanto Hastur está se movendo, se houver um investigador no Palco do Teatro Ward, o local de Hastur é considerado conectado ao Palco do Teatro Ward.\nEnquanto você estiver no Palco do Teatro Ward, você não pode atacar Hastur."
     },
     {
         "code": "52063b",
-        "flavor": "The crowd’s applause is thundering. Ceaseless. Your heart is filled with overflowing joy and accomplishment.\nThe show must go on.",
-        "name": "The Delusion",
-        "text": "Remember that you \"know the secret.\"\nFlip this card back over. For the remainder of the game, it cannot be flipped over again."
+        "flavor": "Os aplausos da multidão são estrondosos. Incessante. Seu coração está cheio de alegria e realização transbordantes.\nO show deve continuar.",
+        "name": "A Ilusão",
+        "text": "Lembre-se de que vocês \"conhecem o segredo.\"\nVire esta carta novamente. Pelo resto do jogo, ela não poderá ser virada novamente."
     },
     {
         "code": "52064",
-        "name": "High Priest of Hastur",
-        "text": "<b>Spawn</b> - Palace of the King.\n<b>Prey</b> - Most cards in hand.\nHunter.\n<b>Forced</b> - When High Priest of Hastur attacks you, if you have a copy of Possession in your hand: Reveal it. The high priest welcomes you into the grand company of the King. You are eliminated and driven <b>insane</b>.",
-        "traits": "Humanoid. Cultist. Elite."
+        "name": "Sumo Sacerdote de Hastur",
+        "text": "<b>Surgir</b> - O Palácio do Rei.\n<b>Presa</b> - Mais cartas na mão.\nCaçador.\n<b>Forçado</b> - Quando Sumo Sacerdote de Hastur atacar você, se você tiver uma cópia de Possessão em sua mão: Revele-a. O Sumo Sacerdote recebe você na grande companhia do Rei. Você é eliminado e levado à <b>loucura</b>.",
+        "traits": "Humanoide. Cultista. Elite."
     },
     {
         "code": "52065",
-        "name": "Delusory Evils",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - You must either secretly add Delusory Evils to your hand, or place 1 doom on the current agenda and discard Delusory Evils (this effect may cause the current agenda to advance).\n<b>Forced</b> - When you would succeed at a skill test by 3 or more: You automatically fail, instead. Discard Delusory Evils from your hand.",
-        "traits": "Curse."
+        "name": "Males Ilusórios",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Você deve secretamente adicionar Males Ilusórios à sua mão, ou colocar 1 de perdição na agenda atual e descartar Males Ilusórios (este efeito pode fazer a agenda atual avançar).\n<b>Forçado</b> - Quando você for ter sucesso em um teste de perícia por 3 ou mais: Em vez disso, você falha automaticamente. Descarte Males Ilusórios da sua mão.",
+        "traits": "Maldição."
     },
     {
         "code": "52066",
-        "name": "Bleeding Walls",
-        "text": "<b>Revelation</b> - Test [willpower] (X). X is the shroud value of your location. If you fail, lose 1 action and take 1 horror.",
+        "name": "Paredes Sangrando",
+        "text": "<b>Revelação</b> - Teste [willpower] (X). X é o valor de véu do seu local. Se você falhar, perca 1 ação e sofra 1 de horror.",
         "traits": "Terror."
     },
     {
         "code": "52067",
-        "name": "Fragile Thoughts",
-        "text": "<b>Revelation</b> - Discard events from your hand with a total printed resource cost of at least X, where X is the shroud value of your location. If no cards are discarded by this effect, Fragile Thoughts gains surge.",
+        "name": "Pensamentos Frágeis",
+        "text": "<b>Revelação</b> - Descarte eventos da sua mão com um total de custo de recursos impressos de pelo menos X, onde X é o valor de véu do seu local. Se nenhuma carta for descartada por este efeito, Pensamentos Frágeis ganha ímpeto.",
         "traits": "Terror."
     },
     {
         "code": "52068",
-        "name": "Maggot Swarm",
-        "text": "Maggot Swarm's location gets +2 shroud.\nWhile Maggot Swarm is at a location with no clues, it gains hunter.",
-        "traits": "Creature."
+        "name": "Enxame de Larvas",
+        "text": "O local de Enxame de Larvas recebe +2 de véu.\nEnquanto Enxame de Larvas estiver num local sem pistas, ele ganha caçador.",
+        "traits": "Criatura."
     },
     {
         "code": "52069",
-        "name": "Preying Byakhee",
-        "text": "<b>Prey</b> - Lowest remaining sanity only.\nHunter.\nWhile engaged with an investigator with remaining sanity 4 or fewer, swap Preying Byakhee's fight and evade values.",
-        "traits": "Monster. Byakhee."
+        "name": "Byakhee Predador",
+        "text": "<b>Presa</b> - Somente menor sanidade restante.\nCaçador.\nEnquanto engajado com um investigador com sanidade 4 ou menos restante, troque os valores de Luta e de Evasão de Byakhee Predador.",
+        "traits": "Monstro. Byakhee."
     },
     {
         "code": "52070",
-        "name": "The Sign of Hastur",
-        "text": "Peril.\n<b>Revelation</b> - Attach The Sign of Hastur to either the current agenda or the current act.\nLimit 1 per agenda/act. \n<b>Forced</b> - Each time an investigator takes 1 or more horror: He or she takes 1 additional horror.",
-        "traits": "Pact. Power."
+        "name": "O Símbolo de Hastur",
+        "text": "Perigo.\n<b>Revelação</b> - Anexe O Símbolo de Hastur na agenda atual ou no ato atual.\nLimite de 1 por agenda/ato.\n<b>Forçado</b> - Cada vez que um investigador sofrer 1 ou mais de horror: Ele ou ela sofre 1 de horror adicional.",
+        "traits": "Pacto. Poder."
     },
     {
         "code": "52071",
-        "name": "Visions in Your Mind",
-        "subname": "Horrors",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\n<b>Forced</b> - When your turn ends, if you did not perform at least 1 play action during your turn: Discard this card from your hand and take 1 direct damage and 1 direct horror.",
+        "name": "Visões na Sua Mente",
+        "subname": "Horrores",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione esta carta na sua mão.\n<b>Forçado</b> - Quando seu turno terminar, se você não realizou pelo menos 1 ação de jogar cartas durante seu turno: Descarte esta carta da sua mão e sofra 1 de dano direto e 1 de horror direto.",
         "traits": "Terror."
     },
     {
         "code": "52072",
-        "name": "Visions in Your Mind",
-        "subname": "Failure",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\n<b>Forced</b> - When your turn ends, if you did not perform at least 1 resource action during your turn: Discard this card from your hand and take 1 direct damage and 1 direct horror.",
+        "name": "Visões na Sua Mente",
+        "subname": "Falha",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione esta carta na sua mão.\n<b>Forçado</b> - Quando seu turno terminar, se você não realizou pelo menos 1 ação de adquirir recursos durante seu turno: Descarte esta carta da sua mão e sofra 1 de dano direto e 1 de horror direto.",
         "traits": "Terror."
     },
     {
         "code": "52073",
-        "name": "Visions in Your Mind",
-        "subname": "Death",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\n<b>Forced</b> - When your turn ends, if you did not perform at least 1 move action during your turn: Discard this card from your hand and take 1 direct damage and 1 direct horror.",
+        "name": "Visões na Sua Mente",
+        "subname": "Morte",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione esta carta na sua mão.\n<b>Forçado</b> - Quando seu turno terminar, se você não realizou pelo menos 1 ação de mover durante seu turno: Descarte esta carta da sua mão e sofra 1 de dano direto e 1 de horror direto.",
         "traits": "Terror."
     },
     {
         "code": "52074",
-        "name": "Visions in Your Mind",
-        "subname": "Hatred",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\n<b>Forced</b> - When your turn ends, if you did not perform at least 1 draw action during your turn: Discard this card from your hand and take 1 direct damage and 1 direct horror.",
+        "name": "Visões na Sua Mente",
+        "subname": "Ódio",
+        "text": "Perigo. Velado.\n<b>Revelação</b> - Secretamente adicione esta carta na sua mão.\n<b>Forçado</b> - Quando seu turno terminar, se você não realizou pelo menos 1 ação de comprar carta durante seu turno: Descarte esta carta da sua mão e sofra 1 de dano direto e 1 de horror direto.",
         "traits": "Terror."
     },
     {
         "code": "52075",
-        "name": "Maddening Delusions",
-        "text": "Surge.\n<b>Revelation</b> - If you have 1 or more hidden cards in your hand, take 1 horror.",
+        "name": "Delírios Enlouquecedores",
+        "text": "Ímpeto.\n<b>Revelação</b> - Se você tiver 1 ou mais cartas veladas na sua mão, sofra 1 de horror.",
         "traits": "Terror."
     },
     {
         "code": "52076",
-        "name": "Voice of Tru'nembra",
-        "text": "Peril.\n<b>Revelation</b> - Test [willpower] (3). For each point you fail by, you must choose a different option: \n- Lose 2 resources.\n- Take 1 horror.\n- Get -2 to the next skill test you perform this round.",
+        "name": "Voz de Tru'nembra",
+        "text": "Perigo.\n<b>Revelação</b> - Teste [willpower] (3). Para cada ponto que você falhar, você deve escolher uma opção diferente:\n- Perca 2 recursos.\n- Sofra 1 de horror.\n- Receba -2 para o próximo teste de perícia que você realizar nesta rodada.",
         "traits": "Terror."
     },
     {
         "code": "52077",
-        "name": "Melancholy",
-        "text": "<b>Revelation</b> - Put Melancholy into play in your threat area.\nIncrease the resource cost of each card in your hand by 1.\n<b>Forced</b> - At the end of your turn: Test [willpower] (3). If you succeed, discard Melancholy.",
+        "name": "Melancolia",
+        "text": "<b>Revelação</b> - Coloque Melancolia em jogo na sua área de ameaça.\nAumente o custo de recurso de cada carta na sua mão em 1.\n<b>Forçado</b> - No final do seu turno: Teste [willpower] (3). Se você tiver sucesso, descarte Melancolia.",
         "traits": "Terror."
     },
     {
         "code": "52078",
-        "name": "Painful Reflection",
-        "text": "<b>Revelation</b> - Put Painful Reflection into play in your threat area.\n<b>Forced</b> - When you play an event: Reveal a random token from the chaos bag. If it is a [skull], [cultist], [tablet], [elder_thing], or [auto_fail] token, cancel that event, take 1 horror, and discard Painful Reflection.",
+        "name": "Reflexão Dolorosa",
+        "text": "<b>Revelação</b> - Coloque Reflexão Dolorosa em jogo na sua área de ameaça.\n<b>Forçado</b> - Quando você jogar um evento: Revele uma ficha de caos aleatória da bolsa de caos. Se for uma ficha de [skull], [cultist], [tablet], [elder_thing] ou [auto_fail], cancele esse evento, sofra 1 de horror e descarte Reflexão Dolorosa.",
         "traits": "Terror."
     }
 ]

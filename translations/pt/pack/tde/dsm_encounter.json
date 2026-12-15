@@ -1,211 +1,211 @@
 [
     {
         "code": "06206",
-        "name": "Dark Side of the Moon",
-        "text": "Easy / Standard\n[skull]: -X. X is half your alarm level (rounded up).\n[cultist]: Reveal another token. If you fail and your alarm level is higher than your modified skill value, after this skill test ends, draw the top card of the encounter deck.\n[tablet]: -1. If you fail, raise your alarm level by 1.\n[elder_thing]: +1. The black cat summons several other cats to help. If this token is revealed during an evasion attempt and you succeed, deal 2 damage to the evaded enemy.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is your alarm level.\n[cultist]: Reveal another token. If you fail and your alarm level is higher than your modified skill value, after this skill test ends, draw the top card of the encounter deck.\n[tablet]: -2. If you fail, raise your alarm level by 1.\n[elder_thing]: 0. The black cat summons several other cats to help. If this token is revealed during an evasion attempt and you succeed, deal 2 damage to the evaded enemy."
+        "name": "Lado Escuro da Lua",
+        "text": "Fácil / Médio\n[skull]: -X. X é metade do seu nível de alarme (arredondado para cima).\n[cultist]: Revele outra ficha. Se você falhar e o seu nível de alarme for maior do que o seu valor de perícia modificado, após este teste de perícia terminar, compre a carta do topo do baralho de encontros.\n[tablet]: -1. Se você falhar, aumente o seu nível de alarme em 1.\n[elder_thing]: +1. O gato preto convoca diversos outros gatos para ajudar. Se esta ficha for revelada durante uma tentativa de evasão e você tiver sucesso, cause 2 de dano ao inimigo evadido.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é seu nível de alarme.\n[cultist]: Revele outra ficha. Se você falhar e o seu nível de alarme for maior do que o seu valor de perícia modificado, após este teste de perícia terminar, compre a carta do topo do baralho de encontros.\n[tablet]: -2. Se você falhar, aumente o seu nível de alarme em 1.\n[elder_thing]: 0. O gato preto convoca diversos outros gatos para ajudar. Se esta ficha for revelada durante uma tentativa de evasão e você tiver sucesso, cause 2 de dano ao inimigo evadido."
     },
     {
         "code": "06207",
-        "flavor": "The silence of this place is deafening. There is no wind whistling through the air, no chirping of birds, no idle sound of any kind. This is a dead world. Though you know danger lurks around every corner, you hear no sign of the beasts or the Corsairs who call this place home. You must remain even quieter in order to stay hidden.",
-        "name": "Silent Stirring",
-        "back_name": "Throw Away the Key",
-        "back_flavor": "A single screech pierces the silence, and you instinctively duck for cover. You have seen these creatures before: horrid, eyeless monstrosities that fly alongside the Corsairs' black galleys. Terrible things of bone and leathery membranous skin.\nA flock circles and screeches overhead. Have you been spotted? It doesn't matter. You cannot stay here any longer.",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck.\nRaise each investigator's alarm level by 1."
+        "flavor": "O silêncio neste lugar é ensurdecedor. Não há barulho do vento cruzando o ar, nem o som de pássaros piando, nada de ruídos. É um mundo morto. Apesar de saber que o perigo espreita a cada esquina, você não ouve sinais de animais ou dos Corsários que vivem aqui. Você deve permanecer ainda mais quieto para continuar escondido.",
+        "name": "Agitação Silenciosa",
+        "back_name": "Jogue a Chave Fora",
+        "back_flavor": "Um único grito quebra o silêncio e, por instinto, você se encolhe para se proteger. Você já viu estas criaturas antes: monstruosidades horríveis sem olhos que voam junto com os navios sombrios dos Corsários. Criaturas terríveis de ossos e pele membranosa e coriácea.\nUm bando circula e grita no céu. Será que você foi visto? Não importa. Você não pode ficar mais aqui.",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\nAumente o nível de alarme de cada investigador em 1."
     },
     {
         "code": "06208",
-        "flavor": "Your pace quickens as the creatures’ pursuit grows more frenzied with each passing minute. The silence you once cursed is broken; the awful piercing screeches that punctuate the night are even worse.",
-        "name": "The Alarm Is Raised",
-        "back_name": "Run, Rabbit, Run!",
-        "back_flavor": "Your escape route is cut off as a pack of lithe creatures surrounds you. At first glance, you believe them to be cats, but they are only vaguely catlike in shape. What you mistook for fur is more akin to a series of patterns, like strange filigrees. You silently pray for aid...",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck.\nRaise each investigator's alarm level by 1.\n<hr><b>Check Campaign Log. <i>If the investigators forced their way into the temple</i>, read the following:</b>\n<i><blockquote>...but nobody comes.</blockquote></i>\nThe lead investigator searches the encounter deck and discard pile for 1 copy of Cats from Saturn and draws it.\n<hr><b>Otherwise, read the following:</b>\n<i><blockquote>...and to your surprise, an army of cats lands in front of you, having leaped through the void of space itself. You recognize the cat at the head of the formation as the grey old cat with the scar you met months ago. \"Go, human!\" he yells. \"We will hold them off!\"</blockquote></i>"
+        "flavor": "Seu ritmo acelera conforme a perseguição das criaturas fica mais frenética a cada minuto. O silêncio que você havia amaldiçoado é quebrado; os horríveis gritos lancinantes que interrompem a noite são ainda piores.",
+        "name": "O Alarme Aumenta",
+        "back_name": "Corra, Coelho, Corra!",
+        "back_flavor": "Sua rota de fuga é bloqueada quando um bando de criaturas ágeis cerca você. Num primeiro momento, você acha que são gatos, mas a forma delas é apenas vagamente parecida com a de um gato. O que você achou serem pelos se parece mais com uma série de padrões, como estranhas filigranas. Você reza por ajuda em silêncio...",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\nAumente o nível de alarme de cada investigador em 1.\n<hr><b>Verifique o Registro da Campanha. <i>Se os investigadores forçaram sua entrada no templo</i>, leia o texto a seguir:</b>\n<blockquote><i>...mas ninguém aparece.</i></blockquote>\nO investigador líder procura 1 cópia de Gatos de Saturno no baralho de encontros e na pilha de descarte e compra essa carta.\n<hr><b>Caso contrário, leia o texto a seguir:</b>\n<blockquote><i>...e para a sua surpresa, um exército de gatos aterrissa na sua frente, saltando do vazio do espaço. Você reconhece o gato na frente da formação como o velho gato cinza com a cicatriz que você encontrou há alguns meses. \"Vá, humano!\" ele grita. \"Nós os seguraremos!\"</i></blockquote>"
     },
     {
         "code": "06209",
-        "flavor": "The entirety of the Moon’s denizens are raised against you now. Behind every corner, a group of Corsairs lies in wait, or a pack of hunting cats lurks to herd you toward its vicious masters. The skies above swarm with winged beasts and black galleys. If you cannot find a way back to Earth, you will surely be captured.",
-        "name": "They Are Upon You!",
-        "text": "(Hint - The game will not end when this agenda advances... but the agents of Nyarlathotep will tighten their noose.)",
-        "back_name": "Time to Kill",
-        "back_flavor": "There is nowhere left to run.",
-        "back_text": "Raise each investigator's alarm level by 1.\nEach investigator takes horror equal to half their alarm level (rounded up).\nReset the agenda deck to agenda 3a. Then, place 2 doom on that agenda."
+        "flavor": "Todos os habitantes da Lua estão contra você agora. Atrás de cada esquina, um grupo de Corsários espera, ou um bando de gatos caçadores está à espreita para levá-lo até seus mestres cruéis. O céu está repleto de animais alados e navios sombrios. Se não conseguir encontrar um caminho de volta para a Terra, será capturado com certeza.",
+        "name": "Eles Estão Atrás de Você!",
+        "text": "(Dica - O jogo não acabará quando esta agenda avançar... mas os agentes de Nyarlathotep apertarão o cerco.)",
+        "back_name": "Hora de Matar",
+        "back_flavor": "Não há mais para onde fugir.",
+        "back_text": "Aumente o nível de alarme de cada investigador em 1.\nCada investigador sofre uma quantidade de horror igual à metade do nível de alarme dele (arredondado para cima).\nReinicie o baralho de agendas para a agenda 3a. Então, coloque 2 perdições nessa agenda."
     },
     {
         "code": "06210",
-        "flavor": "Virgil Gray is held captive somewhere in the vast, strange city of the moon-beasts. You must be quiet and cunning if you are to find him and escape unnoticed.",
-        "name": "In the Belly of the Moon-Beast",
-        "text": "<b>Objective</b> - Only investigators at the City of the Moon-Beasts may spend the requisite number of clues, as a group, to advance.",
-        "back_name": "Timely Rescue",
-        "back_flavor": "After hours of weaving around leprous stone towers and searching high and low, you finally spot a group of shackled captives being led single file from the docks to who knows where. Luckily, they are guarded by only two of the foul Corsairs. You create a distraction loud enough to separate the pair, then sneak by in order to free the captives.",
-        "back_text": "Choose an investigator at the City of the Moon-Beasts to take control of the set-aside Virgil Gray <i>(Truly Inspired)</i> story asset.\nCheck Campaign Log: <i>If Randolph was captured</i>, that card's owner puts the set-aside Randolph Carter <i>(Expert Dreamer)</i> story asset into their hand."
+        "flavor": "Virgil Gray está preso em algum lugar da vasta e estranha cidade das feras lunares. Você deve ficar quieto e ser astuto se quiser encontrá-lo e escapar sem que ninguém perceba.",
+        "name": "Na Barriga da Fera Lunar",
+        "text": "<b>Objetivo</b> - Apenas os investigadores que estiverem na Cidade das Feras Lunares podem gastar a quantidade exigida de pistas, em grupo, para avançar.",
+        "back_name": "Resgate Oportuno",
+        "back_flavor": "Após horas esgueirando-se entre as horríveis torres de pedra procurando por todos os cantos, você finalmente vê um grupo de prisioneiros acorrentados sendo levados, em fila única, das docas para sabe-se lá onde. Por sorte, eles são vigiados apenas por dois dos infames Corsários. Você cria uma distração suficientemente alta para que o par se separe, e se aproxima de forma furtiva para liberar os prisioneiros.",
+        "back_text": "Escolha um investigador na Cidade das Feras Lunares para assumir o controle do ativo de história Virgil Gray <i>(Realmente Inspirado)</i> previamente separado.\nVerifique o Registro da Campanha. <i>Se Randolph foi capturado</i>, o dono dessa carta coloca na mão dele o ativo de história Randolph Carter <i>(Sonhador Experiente)</i> previamente separado."
     },
     {
         "code": "06211",
-        "flavor": "Now that you are reunited, it is time to get off this rock. Randolph informs you that the light side of the Moon should be safe from the reach of the moon-beasts, who dwell only on this side. However, it is much too far for you to walk on foot. You’ll have to find another way to escape.",
-        "name": "Exploring the Moon",
-        "text": "<b>Objective</b> - Only investigators at the Temple of the Moon Lizard may spend the requisite number of clues, as a group, to advance.",
-        "back_name": "Through the Center",
-        "back_flavor": "While the majority of this temple is dedicated to an idol the moon-dwelling creatures refer to as the \"Moon Lizard,\" you also find several references to some kind of lake of primordial black ooze not far beneath the surface, that binds together the core of the Moon. \"These texts imply that the whole of the Moon's surface is connected by this 'core' across multiple dimensions. Perhaps we can use it to cross over to the Moon's other side,\" Randolph suggests.\n\"Or to the afterlife,\" Virgil adds.\n\"Yes, one or the other,\" Randolph replies nonchalantly. \"It is still our only option.\"",
-        "back_text": "\nPut the set-aside Caverns Beneath the Moon <i>(Dark Side)</i> and The Black Core locations into play.\nSpawn the set-aside Moon Lizard at The Black Core, exhausted.\nShuffle the encounter discard pile into the encounter deck."
+        "flavor": "Agora que vocês se reencontraram, é hora de sair desta rocha. Randolph informa que no lado iluminado da Lua não deve haver feras lunares; elas vivem apenas neste lado. Entretanto, é muito longe para irem a pé. Vocês precisarão encontrar outra forma de escapar.",
+        "name": "Explorando a Lua",
+        "text": "<b>Objetivo</b> - Apenas os investigadores que estiverem no Templo do Lagarto da Lua podem gastar o número necessário de pistas, em grupo, para avançar.",
+        "back_name": "Através do Centro",
+        "back_flavor": "Embora a maioria do templo seja dedicada a um ídolo chamado de \"Lagarto da Lua\" pelas criaturas lunares, você também encontra diversas referências a um tipo de lago de lodo negro primordial que fica logo abaixo da superfície e une o núcleo da Lua. \"Esses textos dão a entender que toda a superfície da Lua está conectada por esse 'núcleo' em múltiplas dimensões. Talvez possamos utilizá-lo para atravessar para o outro lado da Lua,\" sugere Randolph.\n\"Ou para o pós-vida\", acrescenta Virgil.\n\"Sim, ou um ou o outro,\" Randolph responde indiferente. \"É nossa única opção.\"",
+        "back_text": "Coloque em jogo os locais Cavernas Embaixo da Lua <i>(Lado Escuro)</i> e O Núcleo Negro previamente separados.\nFaça surgir em O Núcleo Negro o Lagarto da Lua previamente separado, esgotado.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "06212",
-        "flavor": "You suspend your disbelief and descend beneath the Moon’s crust. In order to reach the other side of the Moon, you must make your way though its black core, a transdimensional fluid from which nightmares are born.",
-        "name": "The Moon's Core",
-        "text": "Clues cannot be discovered from The Black Core except as a result of a successful investigation.\n<b>Objective</b> - If each surviving investigator is at The Black Core and it has no clues on it, advance.",
-        "back_name": "To the Other Side",
-        "back_flavor": "The lake of black ichor below the surface of the Moon is miles wide and bubbles with warm, noxious pockets of gas. Most of the lake bed is completely solid, and it seems for a moment that Randolph's plan is a dead end after all. Then, you take a final step, and your foot is caught by... nothing. Before you can react, you are yanked under the surface. You try to shout a warning to your companions, but your words are swallowed by the black core, along with the rest of your body. Your lungs barely have air. You struggle not to scream as you are carried by a fierce undertow. When you finally emerge, you are in another chamber just like the one you came from, only you can see a shaft of light piercing through the grey crust above you. Moments later, the rest of your party emerges. \"Did we make it?\" Virgil asks. \"Why, I thought that was the end, for sure. This will make for an exciting chapter!\"",
-        "back_text": "Put the set-aside Caverns Beneath the Moon <i>(Light Side)</i>, Light Side of the Moon, and The White Ship locations into play."
+        "flavor": "Você suprime sua descrença e desce pela crosta da Lua. Para alcançar o outro lado da Lua, você deve atravessar esse núcleo negro: um fluido transdimensional que dá origem aos pesadelos.",
+        "name": "O Núcleo da Lua",
+        "text": "Pistas não podem ser descobertas em O Núcleo Negro, exceto como resultado de uma investigação bem-sucedida.\n<b>Objetivo</b> - Se todos os investigadores sobreviventes estiverem em O Núcleo Negro e não houver pistas nele, avance.",
+        "back_name": "Para o Outro Lado",
+        "back_flavor": "O lago de icor escuro abaixo da superfície da Lua tem quilômetros de largura e borbulha com bolsões de um gás quente e tóxico. A maior parte do leito do lago é completamente sólida e, por um instante, parece que o plano de Randolph acabou antes mesmo de começar. Você, então, dá um último passo, e seu pé pousa em... nada. Antes que possa reagir, você é puxado para baixo da superfície. Você tenta gritar para avisar seus companheiros, mas suas palavras são engolidas pelo núcleo negro, juntamente com o restante do seu corpo. Quase não há ar em seus pulmões. Você tenta não gritar enquanto é carregado por uma forte corrente. Quando você finalmente emerge, você está em outra câmara como aquela de onde você veio, mas aqui você consegue ver um feixe de luz irrompendo da crosta cinza acima de você. Instantes depois, o restante de seu grupo aparece. \"Conseguimos?\" Virgil pergunta. \"Estava certo de que era o fim. Este será um capítulo interessante!\"",
+        "back_text": "Coloque em jogo os locais Cavernas Embaixo da Lua <i>(Lado Iluminado)</i>, Lado Iluminado da Lua e O Navio Branco previamente separados."
     },
     {
         "code": "06213",
-        "flavor": "The surface of the light side of the Moon is patrolled by ships that sail through the windless sky. One, however, looks different from the rest. Its hull is stark and shining, casting a white glow into the night. \"The White Ship!\" breathes Randolph.",
-        "name": "Unexpected Rescue",
-        "text": "<b>Objective</b> - Find a way off the Moon. <i>(You will be instructed when to advance.)</i>",
-        "back_name": "The Captain",
-        "back_flavor": "With your party safely aboard the White Ship, you beseech its captain to leave the Moon at once. You have no desire to stay in this perilous place any longer than you have to. \"Not yet,\" the captain replies with an amiable smile. You plead with him, but he raises a hand in a gesture of silence, peering out into the distance. You squint against the light from the sun, which hangs static in the dark sky. There, miles away, you spot the thing that drew the captain's eye: a bird with many wings and even more colors, its feathers bright and vivid. It perches on a ruined stone structure and preens itself. Then, just as your patience is beginning to wear thin, it launches itself into space, and the captain pulls up the ship's anchor.",
+        "flavor": "A superfície do lado iluminado da Lua é patrulhada por navios que viajam pelo céu sem vento. Um, porém, parece diferente dos outros. O casco dele é forte e brilhante, lançando um brilho branco na noite. \"O Navio Branco!\" suspira Randolph.",
+        "name": "Resgate Inesperado",
+        "text": "<b>Objetivo</b> - Encontre uma forma de sair da Lua. <i>(Você será instruído sobre quando avançar.)</i>",
+        "back_name": "O Capitão",
+        "back_flavor": "Com seu grupo seguro a bordo do Navio Branco, você suplica ao capitão que parta da Lua imediatamente. Você não quer ficar neste lugar perigoso nenhum minuto a mais do que o necessário. \"Ainda não\", o capitão responde com um sorriso amigável. Você implora a ele, mas ele levanta a mão pedindo silêncio, observando algo ao longe. Você aperta os olhos contra a luz do sol, que permanece estático no céu escuro. Lá, a quilômetros de distância, você vê a coisa que chamou a atenção do capitão: um pássaro com muitas asas e ainda mais cores, com penas brilhantes e vívidas. Ele está empoleirado em uma estrutura de pedra em ruínas, alisando as penas dele. Então, quando sua paciência está para acabar, ele se lança ao céu, e o capitão levanta a âncora do navio.",
         "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "06214",
-        "name": "Moon-Beast Galley",
-        "text": "Investigators cannot enter or leave Moon-Beast Galley via player card effects.\n[free] If there are no clues remaining on Moon-Beast Galley: Flip it over.\n<b>Forced</b> - At the end of the round, if there are 3 or more doom in play: Flip Moon-Beast Galley over.",
-        "traits": "Ship."
+        "name": "Navio das Feras Lunares",
+        "text": "Os investigadores não podem entrar ou sair de Navio das Feras Lunares por meio de efeitos de cartas de jogador.\n[fast] Se não houver pistas restantes no Navio das Feras Lunares: Vire-o para o outro lado.\n<b>Forçado</b> - No final da rodada, se houver 3 ou mais perdições em jogo: Vire Navio das Feras Lunares para o outro lado.",
+        "traits": "Navio."
     },
     {
         "code": "06214b",
-        "name": "Off the Galley",
-        "text": "<b>If there were no clues on this card when it was flipped, read the following:</b>\n<i><blockquote>Moving as stealthily as you can, you find a dinghy tied to the side of the ship, two oars left inside. If this galley can move through space using oars, surely this lifeboat can, too. Making sure to stay as quiet as possible, you hop inside the small boat and make your escape.</blockquote></i>\nMove each investigator here to the Moon-Forest.\nRemove this card from the game, discarding all enemies here.<hr>\n<b>If there were 1 or more clues on this card when it was flipped, read the following:</b>\n<i><blockquote>The ship docks at a great city of stone towers, and you slip away as the guards search for you.</blockquote></i>Each investigator here raises their alarm level by 1.\nMove each investigator here to the City of the Moon-Beasts, along with each enemy here.\nRemove this card from the game."
+        "name": "Fora do Navio",
+        "text": "<b>Se não havia pistas nesta carta quando ela foi virada, leia o texto a seguir:</b>\n<blockquote><i>Movendo-se o mais furtivamente possível, você encontra um pequeno barco a remo amarrado à lateral do navio, com dois remos dentro. Se este navio pode se mover pelo espaço usando remos, com certeza, este barco salva-vidas também consegue. Buscando ficar o mais quieto possível, você pula dentro do pequeno barco e escapa.</i></blockquote>\nMova cada investigador aqui para a Floresta da Lua. Remova esta carta do jogo, descartando todos os inimigos aqui.\n<hr><b>Se havia 1 ou mais pistas nesta carta quando ela foi virada, leia o texto a seguir:</b>\n<blockquote><i>O navio atraca em uma grande cidade de torres de pedra, e você foge enquanto os guardas o procuram.</i></blockquote>\nCada investigador aqui aumenta o nível de alarme dele em 1.\nMova cada investigador aqui para a Cidade das Feras Lunares, junto com cada inimigo aqui.\nRemova esta carta do jogo."
     },
     {
         "code": "06215",
-        "name": "City of the Moon-Beasts",
-        "text": "X is the highest alarm level among all investigators.\n<b>Forced</b> - At the end of the round: Each investigator at the City of the Moon-Beasts tests [agility] (2). Each investigator who fails must raise their alarm level by 1.",
-        "traits": "Surface. City.",
-        "back_flavor": "\"There presently rose ahead the jagged hills of a leprous-looking coast, and Carter saw the thick unpleasant grey towers of a city. The way they leaned and bent, the manner in which they were clustered, and the fact that they had no windows at all, was very disturbing to the prisoner...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "Cidade das Feras Lunares",
+        "text": "X é o maior nível de alarme entre todos os investigadores.\n<b>Forçado</b> - No final da rodada: Cada investigador na Cidade das Feras Lunares testa [agility] (2). Cada investigador que falhar deve aumentar o nível de alarme dele em 1.",
+        "traits": "Superfície. Cidade.",
+        "back_flavor": "\"De repente, surgiram no horizonte as colinas irregulares de uma costa esburacada, e Carter viu as espessas torres cinzentas de uma cidade. A maneira como estavam curvadas, o modo como se amontoavam e o fato de não terem janelas deixaram o prisioneiro perturbado...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06216",
-        "name": "The Dark Crater",
-        "text": "[action]: Test [intellect] (5) to hide within the crater. If you succeed, reduce your alarm level by 1. (Limit 1 success per game.)\n<b>Forced</b> - At the end of your turn, if you are at The Dark Crater and have discovered 1 or more of its clues this turn: Test [willpower] (3). If you fail, raise your alarm level by 1.",
-        "traits": "Surface.",
-        "back_flavor": "\"The ship made for the edge, and it soon became clear that its destination was that secret and mysterious side which is always turned away from the earth, and which no fully human person, save perhaps the dreamer Snireth-Ko, has ever beheld.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "A Cratera Escura",
+        "text": "[action]: Teste [intellect] (5) para se esconder na cratera. Se você tiver sucesso, reduza o seu nível de alarme em 1. (Limite de 1 sucesso por jogo.)\n<b>Forçado</b> - No final do seu turno, se você estiver em A Cratera Escura e tiver descoberto 1 ou mais das pistas dela neste turno: Teste [willpower] (3). Se você falhar, aumente o seu nível de alarme em 1.",
+        "traits": "Superfície.",
+        "back_flavor": "\"O navio seguiu em direção à borda, e logo ficou claro que seu destino era aquele lado secreto e misterioso que está sempre voltado para longe da Terra, e que nenhum ser completamente humano, salvo talvez o sonhador Snireth-Ko, jamais viu.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06217",
-        "name": "Temple of the Moon Lizard",
-        "text": "[action]: Test [willpower] (5) to hide inside the forbidden temple. If you succeed, reduce your alarm level by 1. (Limit 1 success per game.)\n<b>Forced</b> - After you discover any number of clues at the Temple of the Moon Lizard: You must either take that much horror or discard that many cards from your hand.",
-        "traits": "Surface.",
-        "back_flavor": "\"The dead temples on the mountains were so placed that they could have glorified no wholesome or suitable gods, and in the symmetries of the broken columns there seemed to lurk some dark and inner meaning which did not invite solution.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "Templo do Lagarto da Lua",
+        "text": "[action]: Teste [willpower] (5) para se esconder no templo proibido. Se você tiver sucesso, reduza o seu nível de alarme em 1. (Limite de 1 sucesso por jogo.)\n<b>Forçado</b> - Após você descobrir qualquer quantidade de pistas no Templo do Lagarto da Lua: Você deverá sofrer essa mesma quantidade de horror ou descartar essa mesma quantidade de cartas da sua mão.",
+        "traits": "Superfície.",
+        "back_flavor": "\"O posicionamento dos templos abandonados nas montanhas indicava que não tinham servido à glória de deuses íntegros ou corretos, e nas simetrias das colunas quebradas parecia haver um significado obscuro e secreto que não ensejava solução.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06218",
-        "name": "Moon-Forest",
-        "text": "[action]: Test [agility] (5) to hide among the strange trees. If you succeed, reduce your alarm level by 1. (Limit 1 success per game.)\n[free] During your turn, except during another action: <b>Evade.</b> If you fail, raise your alarm level by 1. (Limit once per round.)",
-        "traits": "Surface. Woods.",
-        "back_flavor": "\"As the coast drew nearer, and the hideous stench of that city grew stronger, he saw upon the jagged hills many forests, some of whose trees he recognised as akin to that solitary moon-tree in the enchanted wood of earth, from whose sap the small brown zoogs ferment their peculiar wine.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "Floresta da Lua",
+        "text": "[action]: Teste [agility] (5) para se esconder entre as estranhas árvores. Se você tiver sucesso, reduza o seu nível de alarme em 1. (Limite de 1 sucesso por jogo.)\n[fast] Durante o seu turno, exceto durante outra ação: <b>Evada.</b> Se você falhar, aumente o seu nível de alarme em 1. (Limite de uma vez por rodada.)",
+        "traits": "Superfície. Floresta.",
+        "back_flavor": "\"Conforme a costa se aproximava e o fedor terrível da cidade aumentava, ele viu diversas florestas cobrindo as escarpas, algumas das árvores ele reconheceu como semelhantes à solitária árvore lunar no bosque encantado da terra, de cuja seiva fermentada os pequenos zoogs marrons fazem o vinho característico deles.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06219",
-        "name": "Caverns Beneath the Moon",
-        "subname": "Dark Side",
-        "text": "<b>Forced</b> - After you fail a skill test while investigating Caverns Beneath the Moon: Until the end of your turn, reduce its shroud by 2.",
-        "traits": "Cave.",
-        "back_flavor": "\"...while in a black cave on a far unhallowed summit of the moon-mountains still vainly waited the crawling chaos Nyarlathotep.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "Cavernas Embaixo da Lua",
+        "subname": "Lado Escuro",
+        "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando as Cavernas Embaixo da Lua: Até o final do seu turno, reduza o véu deste local em 2.",
+        "traits": "Caverna.",
+        "back_flavor": "\"...em uma caverna escura no distante cume profano das montanhas lunares, o caos rastejante Nyarlathotep ainda aguardava em vão.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06220",
-        "name": "The Black Core",
-        "text": "X is the number of depth tokens on The Black Core.\n<b>Forced</b> - After The Black Core is revealed: Place 3 resources on it, as depth tokens, plus an additional 3 [per_investigator] depth tokens.\n[action]: Test [willpower] (2) or [combat] (2) to swim through the dark lake at the Moon's core. For each point you succeed by, remove 1 depth token from The Black Core.",
-        "traits": "Cave.",
-        "back_flavor": "A thick black sludge begins to impede your progress as you draw nearer and nearer to the Moon’s dark core...",
-        "back_text": "The path to the Moon's core is long and winding. You cannot enter The Black Core while Caverns Beneath the Moon <i>(Dark Side)</i> has clues on it."
+        "name": "O Núcleo Negro",
+        "text": "X é o número de fichas de profundidade em O Núcleo Negro.\n<b>Forçado</b> - Após O Núcleo Negro ser revelado: Coloque 3 recursos nele, como fichas de profundidade, mais 3 [per_investigator] fichas de profundidade adicionais.\n[action]: Teste [willpower] (2) ou [combat] (2) para nadar pelo lago negro no núcleo da Lua. Para cada ponto que você tiver sucesso, remova 1 ficha de profundidade de O Núcleo Negro.",
+        "traits": "Caverna.",
+        "back_flavor": "Uma lama espessa escura começa a atrapalhar o seu progresso conforme você se aproxima do núcleo negro da Lua...",
+        "back_text": "O caminho para o núcleo da Lua é longo e sinuoso. Você não pode entrar em O Núcleo Negro enquanto houver pistas em Cavernas Embaixo da Lua <i>(Lado Escuro)</i>."
     },
     {
         "code": "06221",
-        "name": "Caverns Beneath the Moon",
-        "subname": "Light Side",
-        "text": "<b>Forced</b> - After you fail a skill test while investigating Caverns Beneath the Moon: Until the end of your turn, reduce its shroud by 2.",
-        "traits": "Cave.",
-        "back_flavor": "\"The dead temples on the mountains were so placed that they could have glorified no wholesome or suitable gods...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "Cavernas Embaixo da Lua",
+        "subname": "Lado Iluminado",
+        "text": "<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando as Cavernas Embaixo da Lua: Até o final do seu turno, reduza o véu deste local em 2.",
+        "traits": "Caverna.",
+        "back_flavor": "\"O posicionamento dos templos abandonados nas montanhas indicava que não tinham servido à glória de deuses íntegros ou corretos...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06222",
-        "flavor": "\"...in the symmetries of the broken columns there seemed to lurk some dark and inner meaning which did not invite solution.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Light Side of the Moon",
-        "text": "[action]: Test [intellect] (1) or [agility] (1) to attempt to hide among the ruins. For every 3 points you succeed by, reduce your alarm level by 1. (Limit one success per round.)",
-        "traits": "Surface. Ruins.",
-        "back_text": "The path to the Moon's surface is long and winding. You cannot enter Light Side of the Moon while Caverns Beneath the Moon <i>(Light Side)</i> has clues on it."
+        "flavor": "\"...nas simetrias das colunas quebradas parecia haver um significado obscuro e secreto que não ensejava solução.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Lado Iluminado da Lua",
+        "text": "[action]: Teste [intellect] (1) ou [agility] (1) para tentar se esconder entre as ruínas. Para cada 3 pontos que você tiver sucesso, reduza o seu nível de alarme em 1. (Limite de 1 sucesso por rodada.)",
+        "traits": "Superfície. Ruínas.",
+        "back_text": "O caminho para a superfície da Lua é longo e sinuoso. Você não pode entrar no Lado Iluminado da Lua enquanto houver pistas em Cavernas Embaixo da Lua <i>(Lado Iluminado)</i>."
     },
     {
         "code": "06223",
-        "name": "The White Ship",
-        "text": "You cannot enter The White Ship while your alarm level is 5 or higher.\n<b>Forced</b> - After The White Ship is revealed: Put the set-aside The Captain story asset into play at The White Ship.",
-        "traits": "Ship.",
-        "back_flavor": "\"...it would always glide smoothly and silently, its sails distant and its long strange tiers of oars moving rhythmically.\" - H. P. Lovecraft, \"The White Ship\"",
-        "back_text": "The mysterious ship's captain cannot let you board until the pursuing moon-beasts have retreated. You cannot enter The White Ship while your alarm level is 5 or higher."
+        "name": "O Navio Branco",
+        "text": "Você não pode entrar em O Navio Branco enquanto seu nível de alarme for 5 ou mais.\n<b>Forçado</b> - Após O Navio Branco ser revelado: Coloque em jogo em O Navio Branco o ativo de história O Capitão previamente separado.",
+        "traits": "Navio.",
+        "back_flavor": "\"...ele sempre planava de forma suave e silenciosa, suas velas distantes e suas estranhas e longas fileiras de remos se moviam no mesmo ritmo.\" - H. P. Lovecraft, \"O Navio Branco\"",
+        "back_text": "O capitão do navio misterioso não pode deixá-lo embarcar até que as feras lunares que o perseguem recuem. Você não pode entrar em O Navio Branco enquanto seu nível de alarme for 5 ou mais."
     },
     {
         "code": "06224",
         "name": "Virgil Gray",
-        "subname": "Truly Inspired",
-        "text": "[reaction] After your alarm level is raised: Either draw 1 card, gain 1 resource, or heal 1 horror from Virgil Gray. If there is more than 1 investigator in the game, give control of Virgil Gray to another investigator.\n<b>Forced</b> - If Virgil Gray leaves play: Remove him from the game.",
-        "traits": "Ally. Dreamer."
+        "subname": "Realmente Inspirado",
+        "text": "[reaction] Após o seu nível de alarme ser aumentado: Compre 1 carta, ganhe 1 recurso ou cure 1 de horror de Virgil Gray. Se houver mais de 1 investigador no jogo, dê o controle de Virgil Gray a outro investigador.\n<b>Forçado</b> - Se Virgil Gray sair de jogo: Remova-o do jogo.",
+        "traits": "Aliado. Sonhador."
     },
     {
         "code": "06225",
-        "name": "The Captain",
-        "subname": "Dreamlands Navigator",
-        "text": "[action] If each undefeated investigator is at The White Ship: <b>Parley.</b> Test [willpower] (X) or [intellect] (X) to convince the captain to set sail. X is the highest alarm level among the investigators. If you succeed, advance the act. Any investigator at The White Ship may activate this ability.",
-        "traits": "Ally. Dreamer."
+        "name": "O Capitão",
+        "subname": "Navegador das Terras Oníricas",
+        "text": "[action] Se cada investigador não derrotado estiver em O Navio Branco: <b>Negociata.</b> Teste [willpower] (X) ou [intellect] (X) para convencer o capitão a partir. X é o maior nível de alarme entre os investigadores. Se você tiver sucesso, avance o ato. Qualquer investigador em O Navio Branco pode ativar esta habilidade.",
+        "traits": "Aliado. Sonhador."
     },
     {
         "code": "06226",
-        "name": "Moon Lizard",
-        "text": "Hunter.\nMoon Lizard can only enter [[Cave]] locations.\nWhile Moon Lizard is engaged with an investigator, X is that investigator's alarm level. Otherwise, X is 5.",
-        "traits": "Monster. Elite."
+        "name": "Lagarto da Lua",
+        "text": "Caçador.\nLagarto da Lua só pode entrar em locais de [[Caverna]].\nEnquanto Lagarto da Lua estiver engajado com um investigador, X é o nível de alarme desse investigador. Caso contrário, X é 5.",
+        "traits": "Monstro. Elite."
     },
     {
         "code": "06227",
-        "name": "Moonbound Byakhee",
-        "text": "<b>Spawn</b> - Nearest [[Surface]] location.\n<b>Prey</b> - Highest alarm level (3 or more only).\nAlert. Hunter.\nWhile moving or engaging, Moonbound Byakhee ignores investigators with an alarm level of 2 or less.",
-        "traits": "Monster. Byakhee."
+        "name": "Byakhee Destinado à Lua",
+        "text": "<b>Surgir</b> - Local de [[Superfície]] mais próximo.\n<b>Presa</b> - Maior nível de alarme (apenas 3 ou mais).\nAlerta. Caçador.\nEnquanto estiver se movendo ou engajado, Byakhee Destinado à Lua ignora investigadores com nível de alarme de 2 ou menos.",
+        "traits": "Monstro. Byakhee."
     },
     {
         "code": "06228",
-        "name": "Cats from Saturn",
-        "text": "Hunter. Swarming X.\nX is your alarm level (or the highest alarm level among investigators if there is no active investigator).\n<b>Forced</b> - After the host Cats from Saturn moves or is evaded: Discard 1 of its swarm cards.",
-        "traits": "Creature. Monster."
+        "name": "Gatos de Saturno",
+        "text": "Caçador. Enxame X.\nX é o seu nível de alarme (ou o maior nível de alarme entre os investigadores se não houver nenhum investigador ativo).\n<b>Forçado</b> - Após o hospedeiro de Gatos de Saturno se mover ou for evadido: Descarte 1 das cartas de enxame dele.",
+        "traits": "Criatura. Monstro."
     },
     {
         "code": "06229",
-        "name": "Moon-Beast",
-        "text": "Retaliate.\n<b>Forced</b> - After Moon-Beast enters play: Raise each investigator's alarm level by 1.\n<b>Forced</b> - After you defeat Moon-Beast: Reduce each investigator's alarm level by 1.",
-        "traits": "Monster. Servitor."
+        "name": "Fera Lunar",
+        "text": "Retaliação.\n<b>Forçado</b> - Após Fera Lunar entrar em jogo: Aumente o nível de alarme de cada investigador em 1.\n<b>Forçado</b> - Após você derrotar Fera Lunar: Reduza o nível de alarme de cada investigador em 1.",
+        "traits": "Monstro. Serviçal."
     },
     {
         "code": "06230",
-        "flavor": "Your heart pounds in your chest. You hold your breath, keep perfectly still, and pray they cannot see you.",
-        "name": "Close Watch",
-        "text": "<b>Revelation</b> - Test [agility] (4). If you fail, you must either discard the asset you control with the highest printed cost, or raise your alarm level by 1.",
-        "traits": "Scheme."
+        "flavor": "O seu coração bate forte no peito. Você segura a respiração, se mantém completamente parado e reza para que eles não o vejam.",
+        "name": "Vigiar de Perto",
+        "text": "<b>Revelação</b> - Teste [agility] (4). Se você falhar, você deverá descartar o ativo que você controla com o maior custo impresso ou aumentar o seu nível de alarme em 1.",
+        "traits": "Esquema."
     },
     {
         "code": "06231",
-        "name": "Forced into Hiding",
-        "text": "<b>Revelation</b> - Test [willpower] (X), where X is your alarm level.\n- If you fail, lose 1 action.\n- If you fail by 3 or more, lose 2 actions instead.\n- If you fail by 5 or more, lose 3 actions instead.",
+        "name": "Forçado a se Esconder",
+        "text": "<b>Revelação</b> - Teste [willpower] (X), onde X é o valor do seu nível de alarme.\n- Se você falhar, perca 1 ação.\n- Se você falhar por 3 ou mais, perca 2 ações em vez disso.\n- Se você falhar por 5 ou mais, perca 3 ações em vez disso.",
         "traits": "Terror."
     },
     {
         "code": "06232",
-        "name": "Lunar Patrol",
-        "text": "<b>Revelation</b> - Attach to your location.\n[action]: Test [agility] (3) to lose the patrol. If you succeed, discard Lunar Patrol.\n<b>Forced</b> - When an investigator leaves attached location: Raise that investigator's alarm level by 1.",
-        "traits": "Scheme."
+        "name": "Patrulha Lunar",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\n[action]: Teste [agility] (3) para despistar a patrulha. Se você tiver sucesso, descarte Patrulha Lunar.\n<b>Forçado</b> - Quando um investigador sair do local anexado: Aumente o nível de alarme desse investigador em 1.",
+        "traits": "Esquema."
     },
     {
         "code": "06233",
-        "name": "False Awakening",
-        "text": "False Awakening begins each game next to the agenda deck, with 1 doom on it.\n[action]: Test any skill (2). This test gets +1 [per_investigator] difficulty. If you succeed, remove False Awakening from the game. Any investigator may trigger this ability.",
-        "traits": "Curse."
+        "name": "Falso Despertar",
+        "text": "Falso Despertar começa cada jogo ao lado do baralho de agendas, com 1 perdição nele.\n[action]: Teste qualquer perícia (2). Este teste recebe +1 [per_investigator] de dificuldade. Se você tiver sucesso, remova Falso Despertar do jogo. Qualquer investigador pode ativar esta habilidade.",
+        "traits": "Maldição."
     }
 ]

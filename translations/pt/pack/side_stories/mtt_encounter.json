@@ -1,428 +1,470 @@
 [
     {
         "code": "87001",
-        "name": "Machinations Through Time",
-        "text": "Easy / Standard\n[skull]: -X. X is 1 plus the number of story cards in the victory display.\n[cultist]: -1. If you are at Tindalos, you automatically fail.\n[tablet]: -2 (-4 instead if a [[Scientist]] asset is at your location).\n[elder_thing]: -3. If you fail, deal 1 damage or 1 horror to an [[Ally]] asset at your location.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is 2 plus the number of story cards in the victory display.\n[cultist]: -2. If you are at Tindalos, you automatically fail.\n[tablet]: -3 (-6 instead of a [[Scientist]] asset is at your location).\n[elder_thing]: -4. If you fail, deal 1 damange or 1 horror to an [[Ally]] asset at your location."
+        "name": "Maquinações Através do Tempo",
+        "text": "Fácil / Médio\n[skull]: -X. X é igual a 1 mais a quantidade de cartas de história no painel de vitória.\n[cultist]: -1. Se você estiver em Tíndalos, você falha automaticamente.\n[tablet]: -2 (-4, em vez disso, se houver um ativo de [[Cientista]] em seu local.)\n[elder_thing]: -3. Se você falhar, cause 1 de dano ou 1 de horror a um ativo de [[Aliado]] em seu local.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é igual a 2 mais a quantidade de cartas de história no painel de vitória.\n[cultist]: -2. Se você estiver em Tíndalos, você falha automaticamente.\n[tablet]: -3 (-6, em vez disso, se houver um ativo de [[Cientista]] em seu local.)\n[elder_thing]: -4. Se você falhar, cause 1 de dano ou 1 de horror a um ativo de [[Aliado]] em seu local."
     },
     {
         "code": "87002",
-        "flavor": "In order to mend time, you must traverse the maze of winding pathways to rescue those trapped within Tindalos, then reconstruct the significant events of Thomas and Mary's journey.",
-        "name": "Into the Void",
-        "text": "<b>Forced</b> - When a [[Scientist]] asset would be defeated: It is abducted instead <i>(set it aside, out of play)</i>.",
-        "back_name": "Time Bends",
-        "back_flavor": "Traveling through time may cause unintended consequences...",
-        "back_text": "<b>If the Anomalies in Spacetime story card is in play:</b>\nPlace 1 [per_investigator] horror on a River Docks location, as anomalies. Then, add 1 anomaly to each location with an anomaly.<hr><b>If the Mob Troubles story card is in play:</b>\nFlip it over. Shuffle all 3 set-aside Sheldon Gang enemies into the encounter deck. If the [[Present]] Tick-Tock Club is in play, spawn the set-aside Old Sadie Sheldon enemy at it.<hr><b>If the Unspeakable Abomination story card is in play:</b>\nFlip it over. Spawn the set aside Tyr'thrha enemy at Tindalos.<hr><b>If the A Bitter Rivalry story card is in play:</b>\nFlip it over. If you are playing the past era, spawn the set-aside Edwin Bennet enemy at the lead investigator's location."
+        "flavor": "Para consertar o tempo, vocês precisam atravessar o labirinto de caminhos serpenteantes para resgatar as pessoas aprisionadas em Tíndalos, e então reconstruir os eventos significativos da jornada de Mary e Thomas.",
+        "name": "Rumo ao Vazio",
+        "text": "<b>Forçado</b> - Quando um ativo de [[Cientista]] for ser derrotado: O ativo é abduzido em vez disso <i>(separe-o, fora de jogo)</i>.",
+        "back_name": "O Tempo Distorce",
+        "back_flavor": "Viajar através do tempo pode causar consequências imprevistas...",
+        "back_text": "<b>Se a carta de história Anomalias no Espaço-Tempo estiver em jogo:</b>\nColoque 1 [per_investigator] de horror sobre um local Docas do Rio, como anomalias. Então, adicione 1 anomalia a cada local que já tenha uma anomalia.\n<hr><b>Se a carta de história Problemas com a Máfia estiver em jogo:</b>\nVire-a para o outro lado. Embaralhe no baralho de encontros todos os 3 inimigos Gangue de Sheldon que foram previamente separados. Se o Tick-Tock Club do [[Presente]] estiver em jogo, o inimigo Velho Sadie Sheldon que foi previamente separado surge nesse local.\n<hr><b>Se a carta de história Abominação Inominável estiver em jogo:</b>\nVire-a para o outro lado. O inimigo Tyr'thrha que foi previamente separado surge em Tíndalos.\n<hr><b>Se a carta de história Uma Rivalidade Amarga estiver em jogo:</b>\nVire-a para o outro lado. Se você estiver jogando na era do passado, o inimigo Edwin Bennet que foi previamente separado surge no local do investigador líder."
     },
     {
         "code": "87003",
-        "flavor": "The more you travel through Tindalos, the more likely its minions are to take notice and pursue you. If you don't complete your mission in time, you might become permanent guests of Tindalos.",
-        "name": "Time Marches On",
-        "text": "<b>Forced</b> - When a [[Scientist]] asset would be defeated: It is abducted instead <i>(set it aside, out of play)</i>.",
-        "back_name": "Imprisoned in Tindalos",
-        "back_flavor": "No matter what you do, no matter where you go, packs of Hounds harry and pursue you. They emerge from angular space to snatch you up and drag you to their realm of hellish torment. You can go on no further. You have failed to fix the broken timeline.",
-        "back_text": "Each remaining investigator in all eras is defeated and suffers 1 mental trauma.\nIf the Edwin Bennet asset is in play in any era, proceed to <b>(→R2)</b>.\nIf the Edwin Bennet enemy is in play in any era, proceed to <b>(→R3)</b>.\nOtherwise, proceed to <b>(→R4)</b>."
+        "flavor": "Quanto mais vocês viajam através de Tíndalos, mais provável é que seus servos notem sua presença e comecem a persegui-los. Se vocês não terminarem essa missão a tempo, podem acabar se tornando hóspedes permanentes em Tíndalos.",
+        "name": "As Marchas do Tempo",
+        "text": "<b>Forçado</b> - Quando um ativo de [[Cientista]] for ser derrotado: O ativo é abduzido em vez disso <i>(separe-o, fora de jogo)</i>.",
+        "back_name": "Aprisionados em Tíndalos",
+        "back_flavor": "Não importa o que vocês façam, não importa para onde vão, matilhas de Cães os perseguem e acossam. Eles emergem de espaços angulares para agarrá-los e arrastá-los para seu reino de tormentos infernais. Vocês não conseguem prosseguir. Acabaram falhando em consertar a linha do tempo.",
+        "back_text": "Cada investigador restante, em todas as eras, é derrotado e sofre 1 trauma mental.\nSe o ativo Edwin Bennet estiver em jogo em qualquer era, vá para <b>(→R2)</b>.\nSe o inimigo Edwin Bennet estiver em jogo em qualquer era, vá para <b>(→R3)</b>.\nCaso contrário, vá para <b>(→R4)</b>."
     },
     {
         "code": "87004",
-        "flavor": "Nervously, you step through a portal and enter the realm of angular time and infinite depths.",
-        "name": "Walking Through Time",
-        "text": "Abilities on [[Scientist]] assets can be triggered by any investigator at that asset's location.\n[reaction] When you move to a location, if one or more [[Scientist]] assets are at your location: Move any number of them with you.\n<b>Objective</b> - Restore the timeline by completing the objective on each story card. If Thomas Corrigan and Mary Zielinski are at non-Tindalos locations in all 3 eras, and each era has no story cards in play, advance.",
-        "back_name": "Time Mends",
-        "back_flavor": "You breathe a sigh of relief as you watch Thomas and Mary receive their well-earned award. The timeline appears to have been stitched back together, and things are as they should be. They thank you profusely, forever grateful for your integral contributions to their legacy. You wonder with cautious hope whether Edwin's machinations are truly over. The forces of Tindalos may never be defanged. You can only remain vigilant and hope that your meddling has caused no further paradox.",
+        "flavor": "Ansiosos, vocês atravessam um portal e entram em um reino de tempo angular e abismos infinitos.",
+        "name": "Caminhando Através do Tempo",
+        "text": "Habilidades em ativos de [[Cientista]] podem ser ativadas por qualquer investigador que esteja no local do ativo.\n[reaction] Quando você se mover para um local, se houver um ou mais ativos de [[Cientista]] em seu local: Mova qualquer quantidade deles com você.\n<b>Objetivo</b> - Restaurar a linha do tempo completando o objetivo de cada carta de história. Se Thomas Corrigan e Mary Zielinski estiverem em locais não Tíndalos em todas as 3 eras e nenhuma era tiver cartas de história em jogo, avance.",
+        "back_name": "O Tempo É Consertado",
+        "back_flavor": "Vocês suspiram de alívio quando testemunham Thomas e Mary receberem seu merecido prêmio. A linha do tempo parece ter retornado aos seus eixos, e as coisas são como deveriam ser. Eles lhes agradecem profusamente, para sempre gratos por suas contribuições ao legado que construíram. Vocês se perguntam com cautelosa esperança se as maquinações de Edwin realmente chegaram ao fim. As forças de Tíndalos nunca poderão ser derrotadas por completo. Tudo o que vocês podem fazer é permanecerem vigilantes e torcer para que suas ações não tenham causado mais nenhum paradoxo.",
         "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "87005a",
-        "name": "Tindalos",
-        "subname": "Realm of Angular Time",
-        "text": "Tindalos is connected to each [[Portal]] location, and vice versa.\n[fast] If it is your turn: Move to a [[Portal]] location.\n[action]: Test [combat] (2) or [agility] (2). If you succeed, rescue an abducted [[Scientist]] asset and put it into play at Tindalos, exhausted.",
-        "traits": "Past. Present. Future."
+        "name": "Tíndalos",
+        "subname": "Reino do Tempo Angular",
+        "text": "Tíndalos está conectado a cada local [[Portal]] e vice versa.\n[fast] Se for o seu turno: Mova-se para um local [[Portal]].\n[action]: Teste [combat] (2) ou [agility] (2). Se você tiver sucesso, resgate um ativo de [[Cientista]] abduzido e coloque-o em jogo em Tíndalos, esgotado.",
+        "traits": "Passado. Presente. Futuro."
     },
     {
         "code": "87005b",
-        "name": "Tindalos",
-        "subname": "Maze of Infinite Depths",
-        "text": "Tindalos is connected to each [[Portal]] location, and vice versa.\n[fast]: Place 1 of your clues on Tindalos, or take control of 1 clue on a Tindalos location in any era.\n[action]: Test [combat] (3) or [agility] (3). If you succeed, rescue an abducted [[Scientist]] asset and put it into play at Tindalos, exhausted.",
-        "traits": "Past. Present. Future."
+        "name": "Tíndalos",
+        "subname": "Labirinto de Infinitos Abismos",
+        "text": "Tíndalos está conectado a cada local [[Portal]] e vice versa.\n[fast]: Coloque 1 de suas pistas em Tíndalos, ou assuma o controle de 1 pista em um local Tíndalos em qualquer era.\n[action]: Teste [combat] (3) ou [agility] (3). Se você tiver sucesso, resgate um ativo de [[Cientista]] abduzido e coloque-o em jogo em Tíndalos, esgotado.",
+        "traits": "Passado. Presente. Futuro."
     },
     {
         "code": "87006",
-        "flavor": "Thomas and Mary met as promising undergraduate students attending Miskatonic University. It is paramount that these two gifted minds meet and form an everlasting friendship.\nFamed inventor Nikola Tesla is touring America and has arrived in Arkham by sea. You know Thomas and Mary witnessed Tesla's electrifying demonstration and regarded it as highly inspirational in their pursuit of science.\nIn its devotion to the sciences, the Universtiy is looking to upgrade and expand its campus. High on the wish list is an observatory, but a lack of funding makes such an exorbitant facility unlikely. A sizable donation would surely get the momentum started on such a notable project.",
-        "name": "A Noble Legacy (Past)",
-        "text": "<b>Setup</b>: Place the Nikola Tesla asset at the [[Past]] River Docks. Flip this story card over.",
-        "back_text": "[action] If you, Thomas Corrigan, and Mary Zielinski are all at the [[Past]] Miskatonic University: Announce \"Thomas and Mary have met.\"\n[action] If Thomas Corrigan, Mary Zielinski, and Nikola Tesla are all at the same location, spend 2 [per_investigator] clues, as a group: Announce \"Thomas and Mary are inspired by Nikola Tesla.\"\n[fast] If you are at the [[Past]] Miskatonic University, spend 2 [per_investigator] resources: Announce \"funding for an observatory has begun.\"\n<b>Objective</b> - If all 3 abilities on this story card have been triggered, add it to the victory display <i>(Place a resource token over each ability when it is triggered)</i>."
+        "flavor": "Thomas e Mary se conheceram quando eram promissores estudantes de graduação na Universidade Miskatonic. É de suma importância que essas duas mentes geniais se conheçam e formem uma amizade duradoura.\nO famoso inventor Nikola Tesla está viajando pela América e chegou a Arkham pelo mar. Vocês sabem que Thomas e Mary testemunharam a demonstração eletrizante de Tesla e que isso foi de grande inspiração para as pesquisas deles.\nEm sua devoção às ciências, a Universidade está querendo atualizar e expandir o campus. Uma de suas prioridades é um observatório, mas a falta de financiamento faz com que seja pouco provável que essa instalação caríssima saia do papel. Uma doação considerável com certeza iria ajudar a dar partida nesse grandioso projeto.",
+        "name": "Um Nobre Legado (Passado)",
+        "text": "<b>Preparação</b>: Coloque o ativo Nikola Tesla em Docas do Rio do [[Passado]]. Vire esta carta de história para o outro lado."
+    },
+    {
+        "code": "87006b",
+        "name": "Um Nobre Legado (Passado)",
+        "text": "[action] Se você, Thomas Corrigan e Mary Zielinski estiverem todos na Universidade Miskatonic do [[Passado]]: Anuncie \"Thomas e Mary se conheceram.\"\n[action] Se Thomas Corrigan, Mary Zielinski e Nikola Tesla estiverem todos no mesmo local, gaste 2 [per_investigator] pistas, como grupo: Anuncie \"Thomas e Mary foram inspirados por Nikola Tesla.\"\n[fast] Se você estiver na Universidade Miskatonic do [[Passado]], gaste 2 [per_investigator] recursos: Anuncie \"O observatório começou a ser financiado.\"\n<b>Objetivo</b> - Se todas as 3 habilidades desta carta de história tiverem sido ativadas, adicione esta carta ao painel de vitória <i>(coloque uma ficha de recurso em cada uma das habilidades conforme forem sendo ativadas)</i>."
     },
     {
         "code": "87007",
-        "name": "Arkham Gazette",
-        "text": "[action]: Test any skill (4). If you succeed, gain 1 clue <i>(from the token pool)</i>.\n[fast] Remove 1 newspaper from this location: Place 1 [per_investigator] clues <i>(from the token pool)</i> on this location. Look at the top 5 cards of the encounter deck, add 1 to the victory display, and put the rest on the top and/or bottom of that deck in any order.",
-        "traits": "Arkham. Portal. Past.",
-        "back_flavor": "The <u>Arkham Gazette</u> goes all the way back to the Revolutionary era, when the newspaper was a single handsheet publicizing local notices and businesses. Industrialization led to the <u>Gazette's</u> first automated printing press, and the newspaper's influence quickly spread beyond Arkham."
+        "name": "Gazeta de Arkham",
+        "text": "[action]: Teste qualquer perícia (4). Se você tiver sucesso, ganhe uma pista <i>(da reserva de fichas)</i>.\n[fast] Remova 1 jornal deste local: Coloque 1 [per_investigator] pistas <i>(da reserva de fichas)</i> neste local. Olhe as 5 cartas do topo do baralho de encontros, adicione 1 ao painel de vitória, e coloque o restante no topo e/ou fundo do baralho em qualquer ordem.",
+        "traits": "Arkham. Portal. Passado.",
+        "back_flavor": "A <i>Gazeta de Arkham</i> remonta à era da Revolução, quando o jornal era uma única folha publicando notícias locais e negócios. A industrialização levou à primeira prensa móvel da <i>Gazeta</i>, e a influência do jornal logo se estendeu para além de Arkham."
     },
     {
         "code": "87008",
-        "name": "O'Malley's Watch Shop",
-        "text": "[action] Remove 1 time from this location: Remove 1 doom from an agenda in any era. If Thomas Corrigan is at this location, you may exhaust him to place 1 resource <i>(from the token pool)</i> on the [[Present]] Tick-Tock Club, as time.",
-        "traits": "Arkham. Portal. Past.",
-        "back_flavor": "Exquisitely crafted timepieces of all shapes, sizes, and styles adorn the walls of O'Malley's Watch Shop. Each clock is unique and displays a different time, causing the serence ringing of various bells and chimes every few minutes."
+        "name": "Relojoaria do O'Malley",
+        "text": "[action] Remova 1 tempo deste local: Remova 1 perdição de uma agenda em qualquer era. Se Thomas Corrigan estiver neste local, você pode esgotá-lo para colocar 1 recurso <i>(da reserva de fichas)</i> no Tick-Tock Club do [[Presente]], contando como tempo.",
+        "traits": "Arkham. Portal. Passado.",
+        "back_flavor": "Relógios intrincados de todos os tamanhos, formatos e estilos adornam as paredes da Relojoaria do O'Malley. Cada relógio é único e apresenta um horário diferente, causando um sereno badalar de diversos sinos a cada alguns minutos."
     },
     {
         "code": "87009",
-        "name": "River Docks",
-        "text": "[action] Spend 2 resources or exhaust a [[Scientist]] asset at this location: Place 1 resource <i>(from the token pool)</i> on the [[Present]] or [[Future]] River Docks, as a shipment. (Limit once per turn.)",
-        "traits": "Arkham. Portal. Past.",
-        "back_flavor": "Whirling with activity at all hours, the River Docks along the banks of the Miskatonic are the heart of the Merchant District. Numerous goods and travelers from across the Eastern Seaboard pass through the harbor every day."
+        "name": "Docas do Rio",
+        "text": "[action] Gaste 2 recursos ou esgote um ativo de [[Cientista]] neste local: Coloque 1 recurso <i>(da reserva de fichas)</i> nas Docas do Rio do [[Presente]] ou do [[Futuro]], como carga. (Limite de uma vez por turno.)",
+        "traits": "Arkham. Portal. Passado.",
+        "back_flavor": "Fervilhando de atividade em todos os instantes, as Docas do Rio ao longo das margens do Miskatonic são o coração do Distrito Comercial. Diversos produtos e viajantes vindos de toda a Costa Leste passam por esse porto todos os dias."
     },
     {
         "code": "87010",
-        "flavor": "The brilliant minds of Miskatonic's College of Sciences motivate one another to ever-ascending heights.",
-        "name": "Miskatonic University",
-        "text": "[action][action] Remove 1 seed from this location: Announce \"a tree seed has been planted.\" Gain 1 resource for each [[Scientist]] asset at this location.",
-        "traits": "Arkham. Portal. Past.",
-        "back_flavor": "Founded in 1690, the prestigious Miskatonic University is one of New England's most notable institutions of higher learning. The university's lauded academic disciplines attract promising students from across the country and abroad."
+        "flavor": "As mentes brilhantes da Faculdade de Ciências da Miskatonic motivam umas às outras a alcançarem alturas cada vez maiores.",
+        "name": "Universidade Miskatonic",
+        "text": "[action][action] Remova 1 semente deste local: Anuncie \"A semente de uma árvore foi plantada.\" Ganhe 1 recurso para cada ativo de [[Cientista]] neste local.",
+        "traits": "Arkham. Portal. Passado.",
+        "back_flavor": "Fundada em 1690, a prestigiosa Universidade Miskatonic é uma das instituições acadêmicas mais notáveis da Nova Inglaterra. As elogiadas disciplinas da universidade atraem estudantes promissores de todo o país e do mundo."
     },
     {
         "code": "87011",
-        "name": "Childhood Home",
-        "text": "[action] If \"Thomas and Mary have met\" and Thomas Corrigan and Mary Zielinski are at this location: Announce \"Thomas and Mary have married.\"\n[action][action] If \"Corrigan Industries has been founded:\" Place 1 resource <i>(from the token pool)</i> on Corrigan Industries, as a time capsule. (Group limit once per game.)",
-        "traits": "Arkham. Past.",
-        "back_flavor": "Born and raised in a small yet cozy house built in 1858 by his father, Thomas Corrigan and his love for science grew rapidly as the ever changing seasons of New England passed."
+        "name": "Casa de Infância",
+        "text": "[action] Se \"Thomas e Mary se conheceram\" e Thomas Corrigan e Mary Zielinski estiverem neste local: Anuncie \"Thomas e Mary se casaram.\"\n[action][action] Se \"As Indústrias Corrigan foram fundadas:\" Coloque 1 recurso <i>(da reserva de fichas)</i> nas Indústrias Corrigan, como uma cápsula do tempo. (Limite de grupo de uma vez por jogo).",
+        "traits": "Arkham. Passado.",
+        "back_flavor": "Nascido e criado em uma casinha pequena, mas confortável, construída em 1858 por seu pai, Thomas Corrigan e seu amor pelas ciências cresceram tão rápido quanto passavam as estações da Nova Inglaterra."
     },
     {
         "code": "87012",
-        "flavor": "Ever since he was a toddler exploring the woods and creek near his home, Thomas has had an abundance of curiosity and the drive to satiate it.",
+        "flavor": "Desde que era uma criancinha explorando o bosque e o riacho perto de casa, não faltava a Thomas curiosidade e o desejo de saciá-la.",
         "name": "Thomas Corrigan",
-        "subname": "Physics Student",
-        "text": "[reaction] When you initiate a skill test, exhaust Thomas Corrigan: If you succeed, draw 1 card.",
-        "traits": "Scientist. Ally. Past."
+        "subname": "Estudante de Física",
+        "text": "[reaction] Quando você iniciar um teste de perícia, esgote Thomas Corrigan: Se você tiver sucesso, compre 1 carta.",
+        "traits": "Cientista. Aliado. Passado."
     },
     {
         "code": "87013",
-        "flavor": "Born in Warsaw, Poland, Mary's intense passion for the Sciences led her across the world to Miskatonic University.",
+        "flavor": "Nascida em Varsóvia, Polônia, a intensa paixão de Mary pelas Ciências a levou para o outro lado do mundo, para a Universidade Miskatonic.",
         "name": "Mary Zielinski",
-        "subname": "Chemistry Student",
-        "text": "[action] Exhaust Mary Zielinski: <b>Investigate</b>. If you succeed, instead of discovering a clue at your location, gain 1 clue <i>(from the token pool)</i>.",
-        "traits": "Scientist. Ally. Past."
+        "subname": "Estudante de Química",
+        "text": "[action] Esgote Mary Zielinski: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir uma pista em seu local, ganhe 1 pista <i>(da reserva de fichas)</i>.",
+        "traits": "Cientista. Aliado. Passado."
     },
     {
         "code": "87014",
-        "flavor": "The high-voltage demonstrations performed by Tesla throughout America and Europe were truly awe-inspiring.",
+        "flavor": "A demonstração de alta-voltagem apresentada por Tesla ao redor da América e da Europa era realmente assombrosa.",
         "name": "Nikola Tesla",
-        "subname": "Renowned Inventor",
-        "text": "[fast] Exhaust Nikola Tesla: <b>Parley.</b> Test [intellect] (1). If you succeed, either gain 1 clue <i>(from the token pool)</i>, draw 2 cards, or gain 3 resources. (Max once per game per option.)",
-        "traits": "Scientist. Ally. Past.",
+        "subname": "Inventor Renomado",
+        "text": "[fast] Esgote Nikola Tesla: <b>Negociata.</b> Teste [intellect] (1). Se você tiver sucesso, escolha entre ganhar 1 pista <i>(da reserva de fichas)</i>, comprar 2 cartas ou ganhar 3 recursos. (Máximo de uma vez por jogo por opção.)",
+        "traits": "Cientista. Aliado. Passado.",
         "slot": "Ally"
     },
     {
         "code": "87015",
-        "flavor": "When funding is reached and construction is completed, Miskatonic University's newest building, the Gerald Warren Astronomical Observatory, will sit high atop Crane Hill. The facility will feature state-of-the-art equipment, such as a high-powered telescope, that will be able to explore the depths of the universe. The new data it provides could be invaluable to the research of Thomas and Mary.\nWhile brief, the fortuitous collaboration with a professor of the arcane, Ezra Graves, was vital in steering Thomas and Mary down the right path. You'll have to ensure this chance encounter occurs.",
-        "name": "A Noble Legacy (Present)",
-        "text": "<b>Setup</b>: Place the Ezra Graves asset at the [[Present]] Arkham Advertiser. Flip this story card over.",
-        "back_text": "[action] If you are at the [[Present]] Miskatonic University and \"funding for an observatory has begun:\" Announce \"the observatory is built.\"\n[action] If \"the observatory is built,\" \"Thomas and Mary are inspired by Nikola Tesla,\" and Thomas Corrigan, Mary Zielinski and Ezra Graves are at the [[Present]] Miskatonic University, spend 2 [per_investigator] clues, as a group (4 [per_investigator] clues, as a group, instead if you are playing in <i>Epic Multiplayer Mode</i>): Announce \"teleportation research has begun.\"\n[fast] If \"Thomas and Mary have met\" and Thomas Corrigan and Mary Zielinski are at Ye Olde Magick Shoppe, spend 1 [per_investigator] resources: Announce \"Corrigan Industries has been founded\" and put the set-aside Corrigan Industries location into play in the future era.\n<b>Objective</b> - If all 3 abilities on this story card have been triggered, add it to the victory display <i>(place a resource token over each ability when it is triggered)</i>."
+        "flavor": "Quando o financiamento for alcançado e a construção finalizada, o mais novo edifício da Universidade Miskatonic, o Observatório Astronômico Gerald Warren, poderá ser encontrado no topo da Colina da Garça. A instalação contará com equipamento de ponta, como um telescópio de alta potência, que permitirá a exploração das profundezas do universo. Os novos dados que ele fornecerá poderão ser indispensáveis para a pesquisa de Thomas e Mary.\nEmbora breve, a fortuita colaboração com o professor do arcano, Ezra Graves, foi vital para colocar Thomas e Mary na direção certa. Vocês precisam garantir que esse encontro de sorte ocorra.",
+        "name": "Um Nobre Legado (Presente)",
+        "text": "<b>Preparação</b>: Coloque o ativo Ezra Graves no Anunciante de Arkham do [[Presente]]. Vire esta carta de história para o outro lado."
+    },
+    {
+        "code": "87015b",
+        "name": "Um Nobre Legado (Presente)",
+        "text": "[action] Se você estiver na Universidade Miskatonic do [[Presente]] e \"O observatório começou a ser financiado:\" Anuncie \"O observatório foi construído.\"\n[action] Se \"O observatório foi construído\", \"Thomas e Mary foram inspirados por Nikola Tesla\", e Thomas Corrigan, Mary Zielinski e Ezra Graves estiverem na Universidade Miskatonic do [[Presente]], gaste 2 [per_investigator] pistas, como grupo (4 [per_investigator] pistas, como grupo, em vez disso, se estiver jogando no <i>Modo Épico Multijogador</i>): Anuncie \"Começou a pesquisa sobre teletransporte.\"\n[fast] Se \"Thomas e Mary se conheceram.\" e Thomas Corrigan e Mary Zielinski estiverem em A Vedra Botica de Magia, gaste 1 [per_investigator] recursos: Anuncie \"As Indústrias Corrigan foram fundadas\" e coloque em jogo na era do futuro o local Indústrias Corrigan que foi previamente separado.\n<b>Objetivo</b> - Se todas as 3 habilidades desta carta de história tiverem sido ativadas, adicione esta carta ao painel de vitória <i>(coloque uma ficha de recurso nas habilidades conforme forem sendo ativadas)</i>."
     },
     {
         "code": "87016",
-        "name": "Arkham Advertiser",
-        "text": "[fast] Spend 1 resource: Ready a [[Scientist]] asset at this location. (Limit once per round.)\n[action] Remove 1 newspaper from this location: Place 1 [per_investigator] clues <i>(from the token pool)</i> on this location. Take 4 additional actions this turn.",
-        "traits": "Arkham. Portal. Present.",
-        "back_flavor": "Situated north of the Miskatonic River, the <u>Arkham Advertiser's</u> headquarters is home to a crack team of investigative reporters and photographers committed to uncovering the truth. Readers consider the newspaper a trusted source filled with exclusive stories and information."
+        "name": "Anunciante de Arkham",
+        "text": "[fast] Gaste 1 recurso: Prepare um ativo de [[Cientista]] que esteja neste local. (Limite de uma vez por rodada.)\n[action] Remova 1 jornal deste local: Coloque 1 [per_investigator] pistas <i>(da reserva de fichas)</i> neste local. Realize 4 ações adicionais neste turno.",
+        "traits": "Arkham. Portal. Presente.",
+        "back_flavor": "Situado ao norte do Rio Miskatonic, a sede do <i>Anunciante de Arkham</i> é casa de uma equipe de primeira de repórteres e fotógrafos investigativos dedicados a descobrir a verdade. Os leitores consideram esse jornal uma fonte confiável cheia de matérias e informações exclusivas."
     },
     {
         "code": "87017",
         "name": "Tick-Tock Club",
-        "text": "[action] Remove 1 time from this location: Remove 1 doom from an agenda in any era. If Thomas Corrigan is at this location, you may exhaust him to place 1 resource <i>(from the token pool)</i> on the [[Future]] Tick-Tock Club, as time.",
-        "traits": "Arkham. Portal. Present.",
-        "back_flavor": "Tucked away in the back alley next to an old watch shop, the Tick-Tock Club is a popular speakeasy where jazz, laughter, and drinks flow. It's always midnight at the Tick-Tock Club."
+        "text": "[action] Remova 1 tempo deste local: Remova 1 perdição de uma agenda em qualquer era. Se Thomas Corrigan estiver neste local, você pode esgotá-lo para colocar 1 recurso <i>(da reserva de fichas)</i> no Tick-Tock Club do [[Futuro]], contando como tempo.",
+        "traits": "Arkham. Portal. Presente.",
+        "back_flavor": "Escondido no fundo de um beco ao lado de uma velha relojoaria, o Tick-Tock Club é um speakeasy popular onde fluem o jazz, os risos e as bebidas. É sempre meia-noite no Tick-Tock Club."
     },
     {
         "code": "87018",
-        "name": "River Docks",
-        "text": "[fast] Remove 1 shipment from this location: Gain 4 resources or 1 clue <i>(from the token pool)</i>.\n[action] Spend 3 resources or exhaust 2 [[Scientist]] assets at this location: Place 1 resource <i>(from the token pool)</i> on the [[Future]] River Docks, as a shipment.",
-        "traits": "Arkham. Portal. Present.",
-        "back_flavor": "Whirling with activity at all hours, the River Docks along the banks of the Miskatonic are the heart of the Merchant District. Numerous goods and travelers from around the country pass through the harbor every day, creating ideal circumstances for bootleggers and smugglers to move contraband unnoticed."
+        "name": "Docas do Rio",
+        "text": "[fast] Remova 1 carga deste local: Ganhe 4 recursos ou 1 pista <i>(da reserva de fichas)</i>.\n[action] Gaste 3 recursos ou esgote 2 ativos de [[Cientista]] neste local: Coloque 1 recurso <i>(da reserva de fichas)</i> nas Docas do Rio do [[Futuro]], como carga.",
+        "traits": "Arkham. Portal. Presente.",
+        "back_flavor": "Fervilhando de atividade em todos os instantes, as Docas do Rio ao longo das margens do Miskatonic são o coração do Distrito Comercial. Vários produtos e viajantes de todo o país passam por esse porto todos os dias, criando as circunstâncias ideais para contrabandistas e criminosos transportarem mercadorias clandestinas sem serem notados."
     },
     {
         "code": "87019",
-        "flavor": "The new facilities on campus have attracted additional prominent researchers to Miskatonic University.",
-        "name": "Miskatonic University",
-        "text": "[action] If \"a tree seed has been planted:\" Gain 1 clue <i>(from the token pool)</i> for each [[Scientist]] asset at this location. (Group limit once per game.)",
-        "traits": "Arkham. Portal. Present.",
-        "back_flavor": "An increase in donations has led to the funding of a multitude of projects at Miskatonic University. Most notable among these has been the construction of the state-of-the-art Warren Observatory, perched high atop the eastern hill on campus."
+        "flavor": "As novas instalações do campus atraíram pesquisadores proeminentes à Universidade Miskatonic.",
+        "name": "Universidade Miskatonic",
+        "text": "[action] Se \"a semente de uma árvore foi plantada:\" Ganhe 1 pista <i>(da reserva de fichas)</i> para cada ativo de [[Cientista]] neste local. (Limite de grupo de uma vez por jogo.)",
+        "traits": "Arkham. Portal. Presente.",
+        "back_flavor": "Um aumento nas doações levou ao financiamento de diversos projetos na Universidade Miskatonic. O mais notável entre eles foi a construção do moderno Observatório Warren, encarapitado no topo da colina a leste do campus."
     },
     {
         "code": "87020",
-        "name": "Ye Olde Magick Shoppe",
-        "text": "[fast] If Ezra Graves is at this location, exhaust him and spend 1 clue: Defeat a non-[[Elite]] enemy in any era. (Group limit once per game.)",
-        "traits": "Arkham. Present.",
-        "back_flavor": "Just south of Miskatonic University in Uptown, Miriam Beecher's novelty shop is filled with various arcane oddities the likes of which science cannot explain. After many years of work, Miriam ponders retirement and perhaps the sale of her store."
+        "name": "A Vedra Botica de Magia",
+        "text": "[fast] Se Ezra Graves estiver neste local, esgote-o e gaste 1 pista: Derrote um inimigo não [[Elite]] em qualquer era. (Limite de grupo de uma vez por jogo.)",
+        "traits": "Arkham. Presente.",
+        "back_flavor": "Ao sul da Universidade Miskatonic, em Uptown, a curiosa loja de Miriam Beecher está repleta de diversas estranhezas arcanas do tipo que a ciência não consegue explicar. Após muitos anos de trabalho, Miriam pensa em se aposentar e, talvez, vender a sua loja."
     },
     {
         "code": "87021",
         "name": "Thomas Corrigan",
-        "subname": "Preeminent Astrophysicist",
-        "text": "[fast] Exhaust Thomas Corrigan: You get +2 [willpower] for this skill test.\n[reaction] When you initiate a skill test, exhaust Thomas Corrigan: If you succeed, draw 1 card.",
-        "traits": "Scientist. Ally. Present."
+        "subname": "Astrofísico Proeminente",
+        "text": "[fast] Esgote Thomas Corrigan: Você recebe +2 [willpower] para este teste de perícia.\n[reaction] Quando você iniciar um teste de perícia, esgote Thomas Corrigan: Se você tiver sucesso, compre 1 carta.",
+        "traits": "Cientista. Aliado. Presente."
     },
     {
         "code": "87022",
         "name": "Mary Zielinski",
-        "subname": "Distinguished Chemist",
-        "text": "[fast] Exhaust Mary Zielinski: You get +2 [intellect] for this skill test.\n[action] Exhaust Mary Zielinski: <b>Investigate</b>. If you succeed, instead of discovering a clue at your location, gain 1 clue <i>(from the token pool)</i>.",
-        "traits": "Scientist. Ally. Present."
+        "subname": "Química Distinta",
+        "text": "[fast] Esgote Mary Zielinski: Você recebe +2 [intellect] para este teste de perícia.\n[action] Esgote Mary Zielinski: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir uma pista em seu local, ganhe 1 pista <i>(da reserva de fichas)</i>.",
+        "traits": "Cientista. Aliado. Presente."
     },
     {
         "code": "87023",
         "name": "Ezra Graves",
-        "subname": "Professor of the Arcane",
-        "text": "[fast] During any investigator's turn, exhaust Ezra Graves and spend 1 resource: Immediately take an action as if it were your turn.\n[action]: Choose an [[Ally]] asset in your discard pile and put it into play under your control (Max once per game.)",
-        "traits": "Scientist. Ally. Present.",
+        "subname": "Professor do Arcano",
+        "text": "[fast] Durante o turno de qualquer investigador, esgote Ezra Graves e gaste 1 recurso: realize imediatamente uma ação, como se fosse o seu turno.\n[action]: Escolha um ativo de [[Aliado]] em sua pilha de descarte e coloque-o em jogo sob o seu controle. (Máximo de uma vez por jogo.)",
+        "traits": "Cientista. Aliado. Presente.",
         "slot": "Ally"
     },
     {
         "code": "87024",
-        "flavor": "Once all of the necessary pieces are in place, it could take countless years of researching - if it is possible at all - to make a significant breakthrough on one of the greatest mysteries of the universe: teleportation - the moving of matter from one point to another without traversing the physical space between them. Thomas and Mary believe they are on the verge of sending a human through spacetime.\nSuch a momentous discovery should have occurred - Thomas and Mary's Nobel Prize, their worldwide acclaim, the event at the <u>Arkham Advertiser</u>, the two of them holding up the newspaper celebrating their accomplishments - and yet, there is no trace of such events happening. Unless you intervene...",
-        "name": "A Noble Legacy (Future)",
-        "text": "<b>Setup</b>: Set the Dimensional Beam Machine asset aside, out of play. Flip this story card over.",
-        "back_text": "[action] If Thomas Corrigan and Mary Zielinski are at Corrigan Industries: Put the set-aside Dimensional Beam Machine asset into play under your control <i>(if you are eliminated, set it aside, out of play)</i>.\n[action] If \"teleportation research has begun\" and Thomas Corrigan, Mary Zielinski, and the Dimensional Beam Machine are at the [[Future]] Miskatonic University: Test [intellect] (3). If you succeed, spend 2 [per_investigator] clues, as a group (8 [per_investigator] clues, as a group, instead if you are playing in <i>Epic Multiplayer Mode</i>) and announce \"Thomas and Mary have made a historic discovery.\"\n[action] If \"Thomas and Mary have made a historic discovery\" and Thomas Corrigan and Mary Zielinski are at the [[Future]] Arkham Advertiser: Announce \"Thomas and Mary have won a Nobel Prize.\"\n<b>Objective</b> - If all 3 abilities on this story card have been triggered, add it to the victory display <i>(place a resource token over each ability when it is triggered)</i>."
+        "flavor": "Após todas as peças necessárias estarem no devido lugar, poderia levar inúmeros anos de pesquisa - se for sequer possível - para conseguir um avanço significativo em um dos maiores mistérios do universo: o teletransporte - mover a matéria de um ponto ao outro sem atravessar o espaço físico entre eles. Thomas e Mary acreditam estar prestes a enviar um humano através do espaço-tempo.\nEsse momento grandioso deveria ter acontecido - o Prêmio Nobel de Thomas e Mary, a aclamação mundial que os dois receberam, o evento no <i>Anunciante de Arkham</i>, os dois segurando uma edição do jornal celebrando suas conquistas - e, ainda assim, não há sinal desses eventos terem acontecido. A menos que vocês intervenham...",
+        "name": "Um Nobre Legado (Futuro)",
+        "text": "<b>Preparação</b>: Separe o ativo Máquina de Feixe Dimensional, fora de jogo. Vire esta carta de história para o outro lado."
+    },
+    {
+        "code": "87024b",
+        "name": "Um Nobre Legado (Futuro)",
+        "text": "[action] Se Thomas Corrigan e Mary Zielinski estiverem nas Indústrias Corrigan: coloque em jogo sob seu controle o ativo Máquina de Feixe Dimensional que foi previamente separado <i>(se você for eliminado, separe-o, fora de jogo)</i>.\n[action] Se \"Começou a pesquisa sobre teletransporte\" e Thomas Corrigan, Mary Zielinski e a Máquina de Feixe Dimensional estiverem na Universidade Miskatonic do [[Futuro]]: Teste [intellect] (3). Se você tiver sucesso, gaste 2 [per_investigator] pistas, como grupo (8 [per_investigator] pistas, como grupo, em vez disso, se você estiver jogando no <i>Modo Épico Multijogador</i>) e anuncie \"Thomas e Mary fizeram uma descoberta histórica.\"\n[action] Se \"Thomas e Mary fizeram uma descoberta histórica\" e Thomas Corrigan e Mary Zielinski estiverem no Anunciante de Arkham do [[Futuro]]: Anuncie \"Thomas e Mary ganharam o Prêmio Nobel.\"\n<b>Objetivo</b> - Se todas as 3 habilidades desta carta de história tiverem sido ativadas, adicione esta carta ao painel de vitória <i>(coloque uma ficha de recurso em cada uma das habilidades conforme forem sendo ativadas)</i>."
     },
     {
         "code": "87025",
-        "name": "Arkham Advertiser",
-        "text": "[action]: Place 1 resource <i>(from the token pool)</i> on the Arkham Gazette or on an Arkham Advertiser in any era, as a newspaper. (Group limit twice per game.)\n[fast] Remove 1 newspaper from this location: Place 1 [per_investigator] clues <i>(from the token pool)</i> on this location. Remove 1 [skull], [cultist], [tablet], or [elder_thing] token from the chaos bag for the remainder of the game.",
-        "traits": "Arkham. Portal. Future.",
-        "back_flavor": "As the buildings and factories of Arkham's Northside grow in size over the years, all but one is relatively silent by nightfall: the <u>Arkham Advertiser</u>. Even the witching hour is filled with the constant bustling of reporters, editors, and operators as the latest edition comes off the humming presses."
+        "name": "Anunciante de Arkham",
+        "text": "[action]: Coloque 1 recurso <i>(da reserva de fichas)</i> na Gazeta de Arkham ou em um Anunciante de Arkham de qualquer era, como um jornal. (Limite de grupo de duas vezes por jogo.)\n[fast] Remova 1 jornal deste local: Coloque 1 [per_investigator] pistas <i>(da reserva de fichas)</i> neste local. Remova 1 ficha [skull], [cultist], [tablet] ou [elder_thing] da bolsa de caos pelo restante do jogo.",
+        "traits": "Arkham. Portal. Futuro.",
+        "back_flavor": "Os prédios e fábricas de Northside foram ficando maiores ao longo dos anos, e todos ficam em relativo silêncio durante a noite, com exceção de um: o <i>Anunciante de Arkham</i>. Mesmo nas horas mais escuras, ele segue com o constante movimento dos jornalistas, editores e operadores, conforme a última edição começa a sair das prensas."
     },
     {
         "code": "87026",
         "name": "Tick-Tock Club",
-        "text": "[action] If Thomas Corrigan is at this location, exhaust him and spend 1 [per_investigator] clues: Place 1 resource <i>(from the token pool)</i> on O'Malley's Watch Shop, as time. (Group limit once per game.)\n[action] Remove 1 time from this location: Remove 1 doom from an agenda in any era.",
-        "traits": "Arkham. Portal. Future.",
-        "back_flavor": "Located in the Merchant District, the Tick-Tock Club is a popular nightclub where jazz, rock-n-roll, laughter, and drinks flow. It's always midnight at the Tick-Tock Club."
+        "text": "[action] Se Thomas Corrigan estiver neste local, esgote-o e gaste 1 [per_investigator] pistas: Coloque 1 recurso <i>(da reserva de fichas)</i> na Relojoaria do O'Malley, como tempo. (Limite de grupo de uma vez por jogo.)\n[action] Remova 1 tempo deste local: Remova 1 perdição de uma agenda em qualquer era.",
+        "traits": "Arkham. Portal. Futuro.",
+        "back_flavor": "Situado no Distrito Comercial, o Tick-Tock Club é uma boate popular onde fluem o jazz, o rock-n-roll, os risos e as bebidas. É sempre meia-noite no Tick-Tock Club."
     },
     {
         "code": "87027",
-        "name": "River Docks",
-        "text": "[fast] Remove 1 shipment from this location: Gain 4 resources or 1 clue <i>(from the token pool)</i>.\n[fast] Spend 3 resources or exhaust 2 [[Scientist]] assets at this location: Place 1 resource <i>(from the token pool)</i> on the [[Present]] River Docks, as a shipment. (Limit once per round.)",
-        "traits": "Arkham. Portal. Future.",
-        "back_flavor": "Whirling with activity at all hours, the River Docks along the banks of the Miskatonic are the heart of the Merchant District. Numerous goods and travelers from around the world pass through the harbor every day."
+        "name": "Docas do Rio",
+        "text": "[fast] Remova 1 carga deste local: Ganhe 4 recursos ou 1 pista <i>(da reserva de fichas)</i>.\n[fast] Gaste 3 recursos ou esgote 2 ativos de [[Cientista]] neste local: Coloque 1 recurso <i>(da reserva de fichas)</i> nas Docas do Rio do [[Presente]], como carga. (Limite de uma vez por rodada.)",
+        "traits": "Arkham. Portal. Futuro.",
+        "back_flavor": "Fervilhando de atividade em todos os instantes, as Docas do Rio ao longo das margens do Miskatonic são o coração do Distrito Comercial. Diversos produtos e viajantes vindos de todo o mundo passam por esse porto todos os dias."
     },
     {
         "code": "87028",
-        "name": "Miskatonic University",
-        "text": "[action] If Mary Zielinski is at this location: Place 1 resource <i>(from the token pool)</i> on the [[Past]] Miskatonic University, as a seed. (Group limit once per game.)\n[fast]: If \"a tree seed has been planted:\" Gain 1 clue <i>(from the token pool)</i> for each [[Scientist]] asset at this location. (Group limit once per game.)",
-        "traits": "Arkham. Portal. Future.",
-        "back_flavor": "In time, continued donations and construction have led to a sprawling campus at Miskatonic University, with record-high enrollment. But by twilight, eerie shadows blanket the quiet campus, and rumors mount of late-night taboo experiments within the laboratories."
+        "name": "Universidade Miskatonic",
+        "text": "[action] Se Mary Zielinski estiver neste local: Coloque 1 recurso <i>(da reserva de fichas)</i> na Universidade Miskatonic do [[Passado]], como uma semente. (Limite de grupo de uma vez por jogo.)\n[fast]: Se \"a semente de uma árvore foi plantada:\" Ganhe 1 pista <i>(da reserva de fichas)</i> para cada ativo de [[Cientista]] neste local. (Limite de grupo de uma vez por jogo.)",
+        "traits": "Arkham. Portal. Futuro.",
+        "back_flavor": "Com o tempo, uma série de doações e construções levaram a um campus grande e abrangente na Universidade Miskatonic, com alta taxa de inscrições de estudantes. Mas ao crepúsculo, sombras sinistras cobrem o campus silencioso, e os rumores indicam que experimentos estranhos são conduzidos nos laboratórios durante a calada da noite."
     },
     {
         "code": "87029",
-        "name": "Corrigan Industries",
-        "text": "[action] Remove 1 time capsule from this location: Choose up to 4 cards in your discard pile and add them to your hand.\n[action][action] If \"Thomas and Mary have married:\" Their children inherit Corrigan Industries. Gain 10 resources. (Group limit once per game.)",
-        "traits": "Arkham. Future.",
-        "back_flavor": "Built on the site of Thomas Corrigan's childhood home, Corrigan Industries is a dream come to fruition. Innovation and discovery are the hallmarks of the company as it uses science to improve society."
+        "name": "Indústrias Corrigan",
+        "text": "[action] Remova 1 cápsula do tempo deste local: Escolha até 4 cartas em sua pilha de descarte e adicione-as à sua mão.\n[action][action] Se \"Thomas e Mary se casaram:\" Os filhos deles herdam as Indústrias Corrigan. Ganhe 10 recursos. (Limite de grupo de uma vez por jogo.)",
+        "traits": "Arkham. Futuro.",
+        "back_flavor": "Situada onde antes ficava a casa de infância de Thomas Corrigan, as Indústrias Corrigan são um sonho materializado. Inovação e descoberta são as marcas registradas da companhia, que utiliza a ciência para melhorar a sociedade."
     },
     {
         "code": "87030",
         "name": "Thomas Corrigan",
-        "subname": "Cofounder of Corrigan Industries",
-        "text": "Each investigator at Thomas Corrigan's location gets +1 [willpower].\n[reaction] When you initiate a skill test, exhaust Thomas Corrigan: If you succeed, draw 1 card.",
-        "traits": "Scientist. Ally. Future."
+        "subname": "Cofundador das Indústrias Corrigan",
+        "text": "Cada investigador no local de Thomas Corrigan recebe +1 [willpower].\n[reaction] Quando você iniciar um teste de perícia, esgote Thomas Corrigan: Se você tiver sucesso, compre 1 carta.",
+        "traits": "Cientista. Aliado. Futuro."
     },
     {
         "code": "87031",
         "name": "Mary Zielinski",
-        "subname": "Cofounder of Corrigan Industries",
-        "text": "Each investigator at Mary Zielinski's location gets +1 [intellect].\n[action] Exhaust Mary Zielinski: <b>Investigate</b>. If you succeed, instead of discovering a clue at your location, gain 1 clue <i>(from the token pool)</i>.",
-        "traits": "Scientist. Ally. Future."
+        "subname": "Cofundadora das Indústrias Corrigan",
+        "text": "Cada investigador no local de Mary Zielinski recebe +1 [intellect].\n[action] Esgote Mary Zielinski: <b>Investigue.</b> Se você tiver sucesso, em vez de descobrir uma pista em seu local, ganhe 1 pista <i>(da reserva de fichas)</i>.",
+        "traits": "Cientista. Aliado. Futuro."
     },
     {
         "code": "87032",
-        "name": "Dimensional Beam Machine",
-        "text": "Uses (2 charges).\n[fast] During your turn, exhaust Dimensional Beam Machine and spend 1 charge: Move an investigator or a non-[[Elite]] enemy at your location to any revealed location.",
-        "traits": "Item. Science. Tool. Future."
+        "name": "Máquina de Feixe Dimensional",
+        "text": "Usa (2 cargas).\n[fast] Durante seu turno, esgote Máquina de Feixe Dimensional e gaste 1 carga: Mova um investigador ou um inimigo não [[Elite]] que esteja em seu local para qualquer local revelado.",
+        "traits": "Item. Ciência. Ferramenta. Futuro."
     },
     {
         "code": "87033",
-        "flavor": "There's no sign of Edwin Bennet but you know he could appear anywhere at any moment. Deranged and obsessed, he swears revenge on those who \"betrayed\" him. The fame and glory will be his alone. Nothing will convince him otherwise.",
-        "name": "A Bitter Rivalry",
-        "text": "<b>Setup</b>: Follow the instructions for your relevant era(s), below.<hr><b>Past</b>: Set Thoman Corrigan aside, out of play; he has been abducted. Place Mary Zielinski at Arkham Gazette. Set the Edwin Bennet enemy aside, out of play.<hr><b>Present and Future</b>: Set Thomas Corrigan and Mary Zielinski aside, out of play; they have been abducted. If you are playing in <i>Epic Multiplayer Mode</i>, set the Edwin Bennet enemy aside, out of play.",
-        "traits": "Machination.",
-        "back_text": "[action][action]: Ready and move Edwin Bennet to your location <i>(even if he is in another era)</i>.\n[action] If Edwin Bennet is at your location: <b>Fight</b>/<b>Evade.</b> Either attack or attempt to evade Edwin Bennet. If you succeed, spend X clues as a group, where X is the global number of players. Then, place 1 resource on him, as a target. (Group limit once per round.)\n<b>Objective</b> - If Edwin Bennet has 3 targets on him and he is at Tindalos, the forces of Tindalos seize him. Remove Edwin Bennet from the game and add all copies of this story card in each era to the victory display."
+        "flavor": "Não há nem sinal de Edwin Bennet, mas vocês sabem que ele pode aparecer em qualquer lugar, a qualquer momento. Enlouquecido e obcecado, ele jurou se vingar daqueles que o \"traíram\". A fama e a glória serão apenas dele. Nada o convencerá do contrário.",
+        "name": "Uma Rivalidade Amarga",
+        "text": "<b>Preparação</b>: Siga as instruções para sua(s) respectiva(s) era(s) abaixo.\n<hr><b>Passado</b>: Separe Thomas Corrigan, fora de jogo; ele foi abduzido. Coloque Mary Zielinski na Gazeta de Arkham. Separe o inimigo Edwin Bennet, fora de jogo.\n<hr><b>Presente e Futuro</b>: Separe Thomas Corrigan e Mary Zielinski, fora de jogo; eles foram abduzidos. Se você estiver jogando no <i>Modo Épico Multijogador</i>, separe o inimigo Edwin Bennet, fora de jogo.",
+        "traits": "Maquinação."
+    },
+    {
+        "code": "87033b",
+        "name": "Uma Rivalidade Amarga",
+        "traits": "Maquinação.",
+        "text": "[action][action]: Prepare e mova Edwin Bennet para o seu local <i>(mesmo se ele estiver em outra era)</i>.\n[action] Se Edwin Bennet estiver em seu local: <b>Lute</b>/<b>Evada.</b> Escolha entre atacar ou tentar evadir Edwin Bennet. Se você tiver sucesso, gaste X pistas, como grupo, onde X é a quantidade global de jogadores. Então, coloque 1 recurso nele, como um alvo. (Limite de grupo de uma vez por rodada.)\n<b>Objetivo</b> - Se Edwin Bennet tiver 3 alvos nele e ele estiver em Tíndalos, as forças de Tíndalos o apanham. Remova Edwin Bennet do jogo e adicione todas as cópias desta carta de história em cada era ao painel de vitória."
     },
     {
         "code": "87034",
-        "flavor": "Edwin Bennet's grudge for his former colleagues has spiraled out of control and he must be swiftly subdued. Undaunted, you're determined to restore his sanity and dissolve his vendetta.",
-        "name": "Redeem a Former Colleague",
-        "text": "<b>Setup</b>: Follow the instructions for your relevant era(s), below. Then, flip this story card over.<hr><b>Past</b>: Set Mary Zielinski aside, out of play; she has been abducted. Place Thomas Corrigan at Childhood Home. If you are playing in <i>Epic Multiplayer Mode</i>, set the Edwin Bennet enemy aside, out of play.<hr><b>Present</b>: Set Thomas Corrigan and Mary Zielinsky aside, out of play: they have been abducted. Spawn the Edwin Bennet enemy at Miskatonic University.<hr><b>Future</b>: Set Thomas Corrigan and Mary Zielinski aside, out of play; they have been abducted. If you are playing in <i>Epic Multiplayer Mode</i>, set the Edwin Bennet enemy aside, out of play.",
-        "traits": "Machination.",
-        "back_text": "[action][action]: Ready and move Edwin Bennet to your location <i>(even if he is in another era)</i>.\n[action] If Edwin Bennet is at your location: <b>Parley.</b> Test [willpower] (3) or [intellect] (3). If you succeed, spend X clues, as a group where X is the global number of players. Then, place 1 resource on him, as a redemption.\n<b>Objective</b> - If Edwin Bennet has 3 or more redemption on him and he is at any Miskatonic University with Thomas Corrigan and Mary Zielinski, he is redeemed. Remove all redemption from him and flip him over. Add all copies of this story card in each era to the victory display."
+        "flavor": "O rancor de Edwin Bennet por seus antigos colegas saiu de controle e ele precisa ser subjugado o quanto antes. Destemidos, vocês estão determinados a restaurar a sanidade do cientista e pôr um fim à sua vingança.",
+        "name": "Redimindo um Antigo Colega",
+        "text": "<b>Preparação</b>: Siga as instruções para sua(s) respectiva(s) era(s) abaixo. Então, vire esta carta de história para o outro lado.\n<hr><b>Passado</b>: Separe Mary Zielinski, fora de jogo; ela foi abduzida. Coloque Thomas Corrigan em Casa de Infância. Se você estiver jogando no <i>Modo Épico Multijogador</i>, separe o inimigo Edwin Bennet, fora de jogo.\n<hr><b>Presente</b>: Separe Thomas Corrigan e Mary Zielinski, fora de jogo; eles foram abduzidos. O inimigo Edwin Bennet surge na Universidade Miskatonic.\n<hr><b>Futuro</b>: Separe Thomas Corrigan e Mary Zielinski, fora de jogo; eles foram abduzidos. Se você estiver jogando no <i>Modo Épico Multijogador</i>, separe o inimigo Edwin Bennet, fora de jogo.",
+        "traits": "Maquinação."
+    },
+    {
+        "code": "87034b",
+        "name": "Redimindo um Antigo Colega",
+        "traits": "Maquinação.",
+        "text": "[action][action]: Prepare e mova Edwin Bennet para o seu local <i>(mesmo se ele estiver em outra era)</i>.\n[action] Se Edwin Bennet estiver em seu local: <b>Negociata.</b> Teste [willpower] (3) ou [intellect] (3). Se você tiver sucesso, gaste X pistas, como grupo, onde X é a quantidade global de jogadores. Então, coloque 1 recurso nele, como uma redenção.\n<b>Objetivo</b> - Se Edwin Bennet tiver 3 ou mais de redenção sobre ele e estiver em qualquer Universidade Miskatonic com Thomas Corrigan e Mary Zielinski, ele é redimido. Remova toda a redenção dele e vire-o para o outro lado. Adicione todas as cópias desta carta de história em cada era ao painel de vitória."
     },
     {
         "code": "87035",
-        "flavor": "Nothing in the past appears to be out of the ordinary. You wonder if Edwin Bennet is trustworthy. Surely his vast knowledge could prove extremely useful in aiding you. Reluctantly, you convince yourself the payoff is worth the risk, but it will take a great deal of persuasion to keep Edwin from betraying you.",
-        "name": "Uneasy Alliance",
-        "text": "<b>Setup</b>: Follow the instructions for your relevant era(s), below. Then, flip this story card over.<hr><b>Past</b>: Place Thomas Corrigan at Childhood Home. Place Mary Zielinski at O'Malley's Watch Shop. Place the Edwin Bennet asset at Arkham Gazette with 12 clues on him, then remove 3 [per_investigator] clues from him.<hr><b>Present and Future</b>: Set Thomas Corrigan and Mary Zielinsky aside, out of play: they have been abducted. If you are playing in <i>Epic Multiplayer Mode</i>, set the Edwin Bennet asset aside, out of play.",
-        "traits": "Machination.",
-        "back_text": "[action] If Edwin Bennet is at your location and he is ready: <b>Parley.</b> Place 1 of your clues on him. You may test [intellect] (4). If you succeed, place 1 more of your clues on him. If you fail, exhaust him.\n[action]: Ready and move Edwin Bennet to your loaction <i>(even if he is in another era)</i>.\n<b>Forced</b> - At the end of the round: Remove 1 clue from Edwin Bennet (2 clues instead if you are playing in <i>Epic Multiplayer Mode</i>). If you cannot, place 1 doom on the current agenda. This effect can cause the current agenda to advance.\n<b>Forced</b> - When Edwin Bennet would be abducted: Remove all damage and horror from him and place 2 doom on the current agenda instead.\n<b>Objective</b> - If \"Thomas and Mary have won a Nobel Prize\" and there is no [[Plot]] story card in play in any era, add this story card to the victory display."
+        "flavor": "Nada no passado parece estar fora do comum. Vocês se perguntam se Edwin Bennet é confiável. Com certeza o vasto conhecimento dele se mostrará extremamente útil para ajudá-los. Relutantemente, vocês se convencem de que o risco vale a pena, mas será preciso bastante persuasão para impedir Edwin de traí-los.",
+        "name": "Aliança Instável",
+        "text": "<b>Preparação</b>: Siga as instruções para sua(s) respectiva(s) era(s) abaixo. Então, vire esta carta de história para o outro lado.\n<hr><b>Passado</b>: Coloque Thomas Corrigan em Casa de Infância. Coloque Mary Zielinski na Relojoaria do O'Malley. Coloque o ativo Edwin Bennet na Gazeta de Arkham com 12 pistas sobre ele, então remova 3 [per_investigator] pistas dele.\n<hr><b>Presente e Futuro</b>: Separe Thomas Corrigan e Mary Zielinski, fora de jogo; eles foram abduzidos. Se você estiver jogando no <i>Modo Épico Multijogador</i>, separe o ativo Edwin Bennet, fora de jogo.",
+        "traits": "Maquinação."
+    },
+    {
+        "code": "87035b",
+        "name": "Aliança Instável",
+        "traits": "Maquinação.",
+        "text": "[action] Se Edwin Bennet estiver em seu local e ele estiver preparado: <b>Negociata.</b> Coloque 1 de suas pistas sobre ele. Você pode testar [intellect] (4). Se tiver sucesso, coloque mais 1 de suas pistas sobre ele. Se você falhar, esgote-o.\n[action]: Prepare e mova Edwin Bennet para o seu local <i>(mesmo se ele estiver em outra era)</i>.\n<b>Forçado</b> - Ao final da rodada: Remova 1 pista de Edwin Bennet (2 pistas, em vez disso, se estiver jogando no <i>Modo Épico Multijogador</i>). Se isso não for possível, coloque 1 perdição na agenda atual. Este efeito pode fazer a agenda atual avançar.\n<b>Forçado</b> - Quando Edwin Bennet for ser abduzido: Remova todo o dano e horror dele e coloque 2 perdições na agenda atual em vez disso.\n<b>Objetivo</b> - Se \"Thomas e Mary ganharam o Prêmio Nobel\" e não houver nenhuma carta de história [[Trama]] em jogo em qualquer era, adicione esta carta de história ao painel de vitória."
     },
     {
         "code": "87036a",
         "name": "Edwin Bennet",
-        "subname": "Bitter Adversary",
-        "text": "Patrol (nearest location with a [[Scientist]] asset).\nEdwin Bennet cannot be damaged.\nClues cannot be discovered from Edwin Bennet's location.\n<b>Forced</b> - At the end of the mythos phase: Deal 1 damage to a [[Scientist]] asset at Edwin Bennet's location.",
-        "traits": "Humanoid. Elite."
+        "subname": "Adversário Amargurado",
+        "text": "Patrulha (local mais próximo com um ativo de [[Cientista]]).\nEdwin Bennet não pode receber dano.\nNão é possível descobrir pistas no local de Edwin Bennet.\n<b>Forçado</b> - Ao final da fase do mythos: Cause 1 de dano a um ativo de [[Cientista]] no local de Edwin Bennet.",
+        "traits": "Humanoide. Elite."
     },
     {
         "code": "87036b",
-        "flavor": "A truly brilliant, yet unstable, mastermind.",
+        "flavor": "Um gênio brilhante, embora instável.",
         "name": "Edwin Bennet",
-        "subname": "Astute Associate",
-        "text": "[fast] If it is your turn and you are at a [[Portal]] location, exhaust Edwin Bennet and spend 2 resources: Move to Tindalos.",
-        "traits": "Scientist. Ally."
+        "subname": "Associado Astuto",
+        "text": "[fast] Se for o seu turno e você estiver em um local [[Portal]], esgote Edwin Bennet e gaste 2 recursos: Mova-se para Tíndalos.",
+        "traits": "Cientista. Aliado."
     },
     {
         "code": "87037a",
         "name": "Edwin Bennet",
-        "subname": "Envious Rival",
-        "text": "Patrol (nearest location with a [[Scientist]] asset).\nEdwin Bennet cannot be damaged.\nClues cannot be discovered from Edwin Bennet's location.\n<b>Forced</b> - At the end of the mythos phase: Deal 1 damage to each [[Scientist]] asset at Edwin Bennet's location. Then, choose an investigator to draw the top card of the encounter deck.",
-        "traits": "Humanoid. Elite."
+        "subname": "Rival Invejoso",
+        "text": "Patrulha (local mais próximo com um ativo de [[Cientista]]).\nEdwin Bennet não pode receber dano.\nNão é possível descobrir pistas no local de Edwin Bennet.\n<b>Forçado</b> - Ao final da fase do mythos: Cause 1 de dano a cada ativo de [[Cientista]] no local de Edwin Bennet. Então, escolha um investigador para comprar a carta do topo do baralho de encontros.",
+        "traits": "Humanoide. Elite."
     },
     {
         "code": "87037b",
         "name": "Edwin Bennet",
-        "subname": "Esteemed Colleague",
-        "text": "<b>Forced</b> - After Edwin Bennet exhausts: Choose an investigator to draw the top card of the encounter deck.\n[reaction] When you draw an encounter card, exhaust Edwin Bennet: Cancel all of that card's effects and discard it.",
-        "traits": "Scientist. Ally."
+        "subname": "Colega Estimado",
+        "text": "<b>Forçado</b> - Após Edwin Bennet ser esgotado: escolha um investigador para comprar a carta do topo do baralho de encontros.\n[reaction] Quando você comprar uma carta de encontros, esgote Edwin Bennet: Cancele todos os efeitos da carta e descarte-a.",
+        "traits": "Cientista. Aliado."
     },
     {
         "code": "87038",
-        "flavor": "Seemingly random peculiarities are affecting spacetime. Strange hotspots in Arkham disrupt day-to-day life and terrify residents. Apparently, these aberrations began at Miskatonic University, and some blame the distortions on taboo experiments in the Science Building's laboratories.",
-        "name": "Anomalies in Spacetime",
-        "text": "<b>Setup</b>: Place 1 [per_investigator] horror on each Miskatonic University location, as anomalies. If you are playing in <i>Epic Multiplayer Mode</i>, also place 1 [per_investigator] horror on the following locations, as anomalies: Arkham Gazette, Arkham Advertiser, O'Malley's Watch Shop, and Tick-Tock Club.\nRemove the following enemies from the game: Tyr'thrha, Old Sadie Sheldon, and all 3 copies of Sheldon Gang. Flip this story card over.",
-        "traits": "Plot.",
-        "back_text": "Abilities on locations with an anomaly cannot be triggered.\n[action] Spend any number of clues: Test [willpower] (3) or [agility] (3). You get +3 skill value to this test for each clue spent this way. If you succeed, remove 1 anomaly from your location (2 anomalies instead if you succeed by 3 or more). Then, if you succeed by 4 or more and \"Corrigan Industries has been founded,\" remove 1 anomaly from a location with the same title as your location, in any era.\n<b>Objective</b> - If it is agenda 2a and each location has no anomalies, add this story card to the victory display."
+        "flavor": "Peculiaridades aparentemente aleatórias estão afetando o espaço-tempo. Estranhos pontos de Arkham perturbam a vida cotidiana e aterrorizam os moradores. Aparentemente, essas aberrações começaram na Universidade Miskatonic, e algumas pessoas colocam as distorções na conta de experimentos proibidos sendo realizados nos laboratórios do Prédio de Ciências.",
+        "name": "Anomalias no Espaço-Tempo",
+        "text": "<b>Preparação</b>: Coloque 1 [per_investigator] horror em cada local Universidade Miskatonic, como anomalias. Se estiver jogando no <i>Modo Épico Multijogador</i>, também coloque 1 [per_investigator] horror nos seguintes locais, como anomalias: Gazeta de Arkham, Anunciante de Arkham, Relojoaria do O'Malley e Tick-Tock Club.\nRemova do jogo os seguintes inimigos: Tyr'thrha, Velho Sadie Sheldon e todas as 3 cópias de Gangue de Sheldon. Vire esta carta de história para o outro lado.",
+        "traits": "Trama."
+    },
+    {
+        "code": "87038b",
+        "name": "Anomalias no Espaço-Tempo",
+        "traits": "Trama.",
+        "text": "Habilidades de locais com uma anomalia não podem ser ativadas.\n[action] Gaste qualquer quantidade de pistas: Teste [willpower] (3) ou [agility] (3). Para cada pista gasta dessa forma, você recebe +3 de valor de perícia para este teste. Se você tiver sucesso, remova 1 anomalia de seu local (2 anomalias, em vez disso, se você tiver sucesso por 3 ou mais). Então, se você tiver sucesso por 4 ou mais e \"As Indústrias Corrigan foram fundadas,\" remova 1 anomalia de algum local, de qualquer era, que tenha o mesmo título do local em que você está.\n<b>Objetivo</b> - Se for a agenda 2a e nenhum dos locais tiver anomalias, adicione esta carta de história ao painel de vitória."
     },
     {
         "code": "87039",
-        "flavor": "Desperate times call for desperate measures. Out of options, you go to the infamous crime boss, Old Sadie Sheldon. Notorious for bottlegging large quantities of Canadian whiskey, Sheldon and his gang maintain a vast reserve of cash for those in need of an urgent loan. Just be sure you reimburse the short-tempered kingpin in a timely fashion...",
-        "name": "Mob Troubles",
-        "text": "<b>Setup</b>: Set the Old Sadie Sheldon enemy and all 3 copies of the Sheldon Gang enemy aside, out of play. Remove the Tyr'thrha enemy from the game. You make a deal with Old Sadie Sheldon: each investigator playing the present era gains 2 resources.",
-        "traits": "Plot.",
-        "back_text": "[action] If \"the debt has been paid,\" spend 1 [per_investigator] clues, as a group: Search the play area, encounter deck, or encounter discard pile for a Sheldon Gang enemy and add it to the victory display. If you searched the encounter deck, shuffle it. This action does not cause attacks of opportunity.\n<b>Objective</b> - If all 3 Sheldon Gang enemies are in the victory display, add this story card to the victory display."
+        "flavor": "Tempos desesperados exigem medidas desesperadas. Sem opções, vocês vão até o infame chefão do crime, o Velho Sadie Sheldon. Famoso por contrabandear quantidades imensas de uísque canadense, Sheldon e sua gangue mantêm uma vasta reserva de dinheiro para fazer empréstimos urgentes aos desesperados. Mas é melhor se certificarem de pagar a tempo o que devem a esse irritadiço rei do crime...",
+        "name": "Problemas com a Máfia",
+        "text": "<b>Preparação</b>: Separe o inimigo Velho Sadie Sheldon e todas as 3 cópias de Gangue de Sheldon, fora de jogo. Remova do jogo o inimigo Tyr'thrha. Vocês fazem um acordo com o Velho Sadie Sheldon: Cada investigador jogando na era presente ganha 2 recursos.",
+        "traits": "Trama."
+    },
+    {
+        "code": "87039b",
+        "name": "Problemas com a Máfia",
+        "traits": "Trama.",
+        "text": "[action] Se \"A dívida foi paga\", gaste 1 [per_investigator] pistas, como grupo: Procure na área de jogo, baralho de encontros ou pilha de descarte de encontros por um inimigo Gangue de Sheldon e adicione-o ao painel de vitória. Se você procurar no baralho de encontros, embaralhe-o. Esta ação não causa ataques de oportunidade.\n<b>Objetivo</b> - Se todos os 3 inimigos Gangue de Sheldon estiverem no painel de vitória, adicione esta carta de história ao painel de vitória."
     },
     {
         "code": "87040",
-        "name": "Old Sadie Sheldon",
-        "subname": "Bootlegging Kingpin",
-        "text": "Aloof.\nEach Sheldon Gang enemy gets +1 fight and +1 evade.\n[action]: <b>Parley</b>. Test [intellect] (2). If you succeed, spend 3 [per_investigator] resources, as a group, to add Old Sadie Sheldon to the victory display and announce \"the debt has been paid.\"",
-        "traits": "Humanoid. Criminal. Syndicate."
+        "name": "Velho Sadie Sheldon",
+        "subname": "Rei do Contrabando",
+        "text": "Arredio.\nCada inimigo Gangue de Sheldon recebe +1 de luta e +1 de evasão.\n[action]: <b>Negociata.</b> Teste [intellect] (2). Se você tiver sucesso, gaste 3 [per_investigator] recursos, como grupo, para adicionar Velho Sadie Sheldon ao painel de vitória e anuncie \"a dívida foi paga.\"",
+        "traits": "Humanoide. Criminoso. Sindicato."
     },
     {
         "code": "87041",
-        "name": "Sheldon Gang",
-        "text": "Surge. Hunter. Massive.\nSheldon Gang gets +2 [per_investigator] health.\n<b>Forced</b> - After an investigator at Sheldon Gang's location plays a card: Ready Sheldon Gang and discard the top 3 cards of the encounter deck. Put each [[Criminal]] enemy discarded this way into play at that location.",
-        "traits": "Humanoid. Criminal. Syndicate. Elite."
+        "name": "Gangue de Sheldon",
+        "text": "Ímpeto. Caçador. Massivo.\nGangue de Sheldon recebe +2 [per_investigator] de vida.\n<b>Forçado</b> - Após um investigador no local de Gangue de Sheldon jogar uma carta: Prepare Gangue de Sheldon e descarte as 3 cartas do topo do baralho de encontros. Coloque em jogo nesse local cada inimigo [[Criminoso]] descartado dessa forma.",
+        "traits": "Humanoide. Criminoso. Sindicato. Elite."
     },
     {
         "code": "87042",
-        "flavor": "The extreme warping of spacetime in Tindalos has affected everything within. The satyrs and Hounds of Tindalos aren't the only beings to stalk about the realm of angular time - a being exponentially larger and more powerful twists spacetime itself.\nThose who continually walk the paths of this vast maze are bound to draw the ire of those who call it home, andnothing compares to the wrath of the Arch-Lord of Tindalos.",
-        "name": "Unspeakable Abomination",
-        "text": "<b>Setup</b>: Set the Tyr'thrha enemy aside, out of play. Remove the Old Sadie Sheldon enemy and all 3 copies of the Sheldon Gang enemy from the game.",
-        "traits": "Plot.",
-        "back_text": "[action] If Tyr'thrha is at your location, spend 1 clue: Test [intellect] (3). If you succeed, deal 2 damage to Tyr'thrha (3 damage instead if you succeed by 3 or more). This action does not provoke attacks of opportunity.\n<b>Objective</b> - If Tyr'thrha is defeated, add this story card to the victory display."
+        "flavor": "A enorme distorção espaço-temporal de Tíndalos afetou a tudo. Os sátiros e os Cães de Tíndalos não são as únicas coisas a espreitar pelo reino do tempo angular - uma criatura muito maior e mais poderosa distorce o próprio espaço-tempo.\nQuem continua a trilhar pelos caminhos desse vasto labirinto invariavelmente atrai a ira daqueles que chamam Tíndalos de lar, e nada se compara à fúria de um Arquilorde de Tíndalos.",
+        "name": "Abominação Inominável",
+        "text": "<b>Preparação</b>: Separe o inimigo Tyr'thrha, fora de jogo. Remova do jogo o inimigo Velho Sadie Sheldon e todas as 3 cópias do inimigo Gangue de Sheldon.",
+        "traits": "Trama."
+    },
+    {
+        "code": "87042b",
+        "name": "Abominação Inominável",
+        "traits": "Trama.",
+        "text": "[action] Se Tyr'thrha estiver em seu local, gaste 1 pista: Teste [intellect] (3). Se você tiver sucesso, cause 2 de dano a Tyr'thrha (3 de dano, em vez disso, se você tiver sucesso por 3 ou mais). Esta ação não provoca ataques de oportunidade.\n<b>Objetivo</b> - Se Tyr'thrha for derrotado, adicione esta carta de história ao painel de vitória."
     },
     {
         "code": "87043",
         "name": "Tyr'thrha",
-        "subname": "Arch-Lord of Tindalos",
-        "text": "Massive. Retaliate. Patrol (nearest location with a [[Scientist]] asset).\n*Tyr'thrha has a global health pool of 6 [per_investigator].\n<b>Forced</b> - When Tyr'thrha enters a location: Each [[Scientist]] asset at that location is abducted.",
-        "traits": "Ancient One. Tindalos. Elite."
+        "subname": "Arquilorde de Tíndalos",
+        "text": "Massivo. Retaliação. Patrulha (local mais próximo com um ativo de [[Cientista]]).\n*Tyr'thrha tem uma reserva global de vida de 6 [per_investigator].\n<b>Forçado</b> - Quando Tyr'thrha entra em um local: Cada ativo de [[Cientista]] que estiver no local é abduzido.",
+        "traits": "Ancião. Tíndalos. Elite."
     },
     {
         "code": "87044",
-        "name": "Ghastly Satyr",
-        "text": "Patrol (nearest location with a [[Scientist]] asset).\nGhastly Satyr gets +1 fight while it is at a [[Past]] location and +2 fight while it is at a [[Present]] location.\n<b>Forced</b> - At the end of the enemy phase, if Ghastly Satyr is ready: Deal 1 damage to each [[Scientist]] asset at its location.",
-        "traits": "Monster. Extradimensional. Tindalos."
+        "name": "Sátiro Abominável",
+        "text": "Patrulha (local mais próximo com um ativo de [[Cientista]]).\nSátiro Abominável recebe +1 de luta enquanto estiver em um local [[Passado]] e +2 de luta enquanto estiver em um local [[Presente]].\n<b>Forçado</b> - Ao final da fase dos inimigos, se Sátiro Abominável estiver preparado: Cause 1 de dano a cada ativo de [[Cientista]] no local de Sátiro Abominável.",
+        "traits": "Monstro. Extradimensional. Tíndalos."
     },
     {
         "code": "87045",
-        "name": "Hound of Tindalos",
-        "text": "Patrol (nearest location with a [[Scientist]] asset).\nHound of Tindalos gets +1 health while it is at a [[Present]] location and +2 health while it is at a [[Future]] location.\n<b>Forced</b> - At the end of the enemy phase, if Hound of Tindalos is ready: Deal 1 horror to each [[Scientist]] asset at its location, and move each [[Scientist]] asset and investigator at its location to Tindalos.",
-        "traits": "Monster. Extradimensional. Tindalos."
+        "name": "Cão de Tíndalos",
+        "text": "Patrulha (local mais próximo com um ativo de [[Cientista]]).\nCão de Tíndalos recebe +1 de vida enquanto estiver em um local [[Presente]] e +2 de vida enquanto estiver em um local [[Futuro]].\n<b>Forçado</b> - Ao final da fase dos inimigos, se Cão de Tíndalos estiver preparado: Cause 1 de horror a cada ativo de [[Cientista]] no local de Cão de Tíndalos, e mova para Tíndalos cada investigador e ativo de [[Cientista]] que estiver no local.",
+        "traits": "Monstro. Extradimensional. Tíndalos."
     },
     {
         "code": "87046",
-        "name": "Many-Angled Thing",
-        "text": "<b>Spawn</b> - Tindalos.\nHunter. While Many-Angled Thing is at a...\n- ...[[Past]] location, it gets +1 evade and gains alert.\n- ...[[Present]] location, it gets +1 damage and +1 horror.\n- ...[[Future]] location, it gets +1 fight and gains retaliate.",
-        "traits": "Monster. Extradimensional. Tindalos. Elite."
+        "name": "Coisa Multi-Angulada",
+        "text": "<b>Surgir</b> - Tíndalos.\nCaçador. Enquanto Coisa Multi-Angulada estiver em um...\n- ...Local do [[Passado]], recebe +1 de evasão e ganha alerta.\n- ...Local do [[Presente]], recebe +1 de dano e +1 de horror.\n- ...Local do [[Futuro]], recebe +1 de luta e ganha retaliação.",
+        "traits": "Monstro. Extradimensional. Tíndalos. Elite."
     },
     {
         "code": "87047",
-        "name": "Tindalos Alpha",
-        "text": "Alert. Retaliate.\n<b>Forced</b> - After Tindalos Alpha attacks you: Shuffle a non-story asset you control into your deck, moving all damage and horror from that asset to your investigator. Discard Tindalos Alpha.\n<b>Forced</b> - At the end of the enemy phase: Discard Tindalos Alpha.",
-        "traits": "Monster. Extradimensional. Tindalos."
+        "name": "Alfa de Tíndalos",
+        "text": "Alerta. Retaliação.\n<b>Forçado</b> - Após Alfa de Tíndalos atacar você: Embaralhe em seu baralho um ativo não história que você controla, movendo todo o dano e horror desse ativo para seu investigador. Descarte Alfa de Tíndalos.\n<b>Forçado</b> - Ao final da fase dos inimigos: Descarte Alfa de Tíndalos.",
+        "traits": "Monstro. Extradimensional. Tíndalos."
     },
     {
         "code": "87048",
-        "flavor": "We've been conceptualizing time as if it were a straight line, moving forward from one point to the next. The truth is quite different.",
-        "name": "A Tear in Time",
-        "text": "<b>Revelation</b> - Test [willpower] (3). For each point you fail by, you must either lose 1 action or take 1 horror.",
-        "traits": "Hex."
+        "flavor": "\"Costumamos conceitualizar o tempo como uma linha reta, movendo-se de um ponto ao outro. A verdade é bem diferente.\"",
+        "name": "Uma Fenda no Tempo",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Para cada ponto que você falhar, você deve perder 1 ação ou sofrer 1 de horror.",
+        "traits": "Sortilégio."
     },
     {
         "code": "87049",
-        "flavor": "One risks becoming hunted down when traveling into and out of the domain of the Hounds.",
-        "name": "Abducted",
-        "text": "Peril.\n<b>Revelation</b> - If there are no [[Ally]] assets at your location, Abducted gains surge. Otherwise, test [willpower] (5). If you fail, exhaust all [[Ally]] assets at your location and deal 5 horror to one of them.",
-        "traits": "Scheme."
+        "flavor": "Ao viajar pelos domínios dos Cães, aventureiros arriscam ser caçados pelas criaturas.",
+        "name": "Abduzido",
+        "text": "Perigo.\n<b>Revelação</b> - Se não houver ativos de [[Aliado]] em seu local, Abduzido ganha ímpeto. Caso contrário, teste [willpower] (5). Se você falhar, esgote todos os ativos de [[Aliado]] em seu local e cause 5 de horror a um deles.",
+        "traits": "Esquema."
     },
     {
         "code": "87050",
-        "name": "Broken Space",
-        "text": "<b>Revelation</b> - If you are at a...\n- ...[[Past]] location, lose 3 resources.\n- ...[[Present]] location, place 2 of your clues on it.\n- ...[[Future]] location, lose 1 action.",
-        "traits": "Hex."
+        "name": "Espaço Partido",
+        "text": "<b>Revelação</b> - Se você estiver em um...\n- ...Local do [[Passado]], perca 3 recursos.\n- ...Local do [[Presente]], coloque 2 de suas pistas sobre ele.\n- ...Local do [[Futuro]], perca 1 ação.",
+        "traits": "Sortilégio."
     },
     {
         "code": "87051",
-        "name": "Dimensional Breach",
-        "text": "<b>Revelation</b> - Attach to the nearest [[Portal]] location. Place 1 doom on Dimensional Breach.\nEach enemy at attached location gets +1 fight, +1 evade, and +1 health.\n[action]: Test [willpower] (3). If you succeed, discard Dimensional Breach.",
-        "traits": "Hazard. Power."
+        "name": "Brecha Dimensional",
+        "text": "<b>Revelação</b> - Anexe ao local [[Portal]] mais próximo. Coloque 1 perdição sobre Brecha Dimensional.\nCada inimigo no local anexado recebe +1 de luta, +1 de evasão e +1 de vida.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Brecha Dimensional.",
+        "traits": "Risco. Poder."
     },
     {
         "code": "87052",
-        "name": "From All Angles",
-        "text": "<b>Revelation</b> - Test [agility] (4). If you fail and you are at a...\n- ...[[Past]] location, exhaust all assets at it.\n- ...[[Present]] location, take 1 direct damage. Deal 1 damage to each [[Ally]] asset at your location.\n- ...[[Future]] location, take 1 direct horror. Deal 1 horror to each [[Ally]] asset at your location.",
+        "name": "De Todos os Ângulos",
+        "text": "<b>Revelação</b> - Teste [agility] (4). Se você falhar e estiver em um...\n- ...Local do [[Passado]], esgote todos os ativos que estiverem nesse local.\n- ...Local do [[Presente]], receba 1 de dano direto. Cause 1 de dano a cada ativo de [[Aliado]] em seu local.\n- ...Local do [[Futuro]], receba 1 de horror direto. Cause 1 de horror a cada ativo de [[Aliado]] em seu local.",
         "traits": "Terror."
     },
     {
         "code": "87053",
-        "name": "Lost in Time",
-        "text": "<b>Revelation</b> - Shuffle a non-story asset you control into your deck, moving all damage and horror from that asset to your investigator. If no asset is shuffled into your deck by this effect, choose and discard 3 cards from your hand.",
-        "traits": "Hex."
+        "name": "Perdido no Tempo",
+        "text": "<b>Revelação</b> - Embaralhe em seu baralho um ativo não história que você controla, movendo todo o dano e horror desse ativo para seu investigador. Se nenhum ativo for embaralhado por este efeito, escolha e descarte 3 cartas da sua mão.",
+        "traits": "Sortilégio."
     },
     {
         "code": "87054",
-        "name": "Merging Timelines",
-        "text": "<b>Revelation</b> - Discard the top 5 cards of your deck. For each card in your hand that matches one of the discarded cards <i>(by title)</i>, discard that card from your hand and lose 1 action. Shuffle each weakness discarded by this effect into your deck.",
-        "traits": "Hex."
+        "name": "Linhas do Tempo Embaralhadas",
+        "text": "<b>Revelação</b> - Descarte as 5 cartas do topo do seu baralho. Para cada carta em sua mão que corresponder a uma das cartas descartadas <i>(por título)</i>, descarte essa carta da sua mão e perca 1 ação. Embaralhe em seu baralho todas as fraquezas descartadas por este efeito.",
+        "traits": "Sortilégio."
     },
     {
         "code": "87055",
-        "flavor": "An alluring destination awaits on the other side... or the snarling jaws of a fearsome Hound.",
-        "name": "Open Portal",
-        "text": "<b>Revelation</b> - Take 1 damage. Test [agility] (3). If you fail, take 1 additional damage and move to Tindalos.",
-        "traits": "Hazard."
+        "flavor": "Um destino sedutor aguarda do outro lado... ou então as presas enormes de um temível Cão.",
+        "name": "Portal Aberto",
+        "text": "<b>Revelação</b> - Sofra 1 de dano. Teste [agility] (3). Se você falhar, sofra 1 de dano adicional e mova-se para Tíndalos.",
+        "traits": "Risco."
     },
     {
         "code": "87056",
-        "name": "Temporal Distortion",
-        "text": "<b>Revelation</b> - Attach to the current agenda.\nAbilities on story cards cannot be triggered.\n[action]: If you are at a [[Past]] location, you may test [willpower] (2). If you are at a [[Present]] location, you may test [agility] (3). If you are at a [[Future]] location, you may test [combat] (4). If you succeed at 1 or more of these tests, discard Temporal Distortion.",
-        "traits": "Hazard."
+        "name": "Distorção Temporal",
+        "text": "<b>Revelação</b> - Anexe à agenda atual.\nHabilidades em cartas de história não podem ser ativadas.\n[action]: Se você estiver em um local do [[Passado]], pode testar [willpower] (2). Se você estiver em um local do [[Presente]], pode testar [agility] (3). Se você estiver em um local do [[Futuro]], pode testar [combat] (4). Se você tiver sucesso em 1 ou mais desses testes, descarte Distorção Temporal.",
+        "traits": "Risco."
     },
     {
         "code": "87057",
-        "name": "Vanishing History",
-        "text": "<b>Revelation</b> - You must decide (choose one):\n- Discard a non-story [[Item]] asset you control.\n- Choose and discard 3 non-weakness cards from your hand.",
-        "traits": "Hex."
+        "name": "História Sendo Apagada",
+        "text": "<b>Revelação</b> - Você deve decidir (escolha um):\n- Descarte um ativo de [[Item]] não história que você controla.\n- Escolha e descarte 3 cartas não fraqueza da sua mão.",
+        "traits": "Sortilégio."
     }
 ]

@@ -1,48 +1,48 @@
 [
     {
         "code": "90032",
-        "name": "By the Book",
-        "text": "Easy / Standard\n[skull]: -X. X is the number of [[Cultist]] enemies in the victory display, to a maximum of 5.\n[cultist]: -2. If a [[Cultist]] enemy is engaged with you, reveal an additional chaos token.\n[tablet]: -3. Ready each [[Cultist]] enemy engaged with you.\n[elder_thing]: -4. If you fail, Roland Banks takes 1 damage.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is 1 plus the number of [[Cultist]] enemies in the victory display.\n[cultist]: -3. If a [[Cultist]] enemy is engaged with you, reveal an additional chaos token.\n[tablet]: -4. Ready each [[Cultist]] enemy engaged with you.\n[elder_thing]: -5. If you fail, Roland Banks takes 1 damage."
+        "name": "Conforme as Regras",
+        "text": "Fácil / Médio\n[skull]: -X. X é o número de inimigos [[Cultistas]] no painel de vitórias, até no máximo 5.\n[cultist]: -2. Se um inimigo [[Cultista]] estiver engajado com você, revele uma ficha de caos adicional.\n[tablet]: -3. Prepare cada inimigo [[Cultista]] engajado com você.\n[elder_thing]: -4. Se você falhar, Roland Banks sofre 1 de dano.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é 1 mais o número de inimigos [[Cultistas]] no painel de vitórias.\n[cultist]: -3. Se um inimigo [[Cultista]] estiver engajado com você, revele uma ficha de caos adicional.\n[tablet]: -4. Prepare cada inimigo [[Cultista]] engajado com você.\n[elder_thing]: -5. Se você falhar, Roland Banks sofre 1 de dano."
     },
     {
         "code": "90033a",
-        "flavor": "Mr. Grey is a powerful man with a lot of friends. Getting him behind bars is going to be tricky.",
-        "name": "A Covert Conspiracy",
-        "text": "<b>Forced</b> - When a non-weakness [[Cultist]] enemy would be defeated: Heal damage from that enemy until it has 1 remaining health, instead.\n<b>Forced</b> - If Roland Banks is defeated: Proceed to <b>(→R2)</b>\n[action]: <b>Resign</b>. You don't want to miss your deadline, so you close the case."
+        "flavor": "O Sr. Grey é um homem poderoso e possui muitos amigos. Colocá-lo atrás das grades será um desafio.",
+        "name": "Uma Conspiração Secreta",
+        "text": "<b>Forçado</b> - Quando um inimigo [[Cultista]] não fraqueza for derrotado: em vez disso, cure dano desse inimigo até que ele fique com 1 de vida restante.\n<b>Forçado</b> - Se Roland Banks for derrotado: vá para <b>(→R2)</b>.\n[action]: <b>Renúncia.</b> Você não quer perder o prazo, então você encerra o caso."
     },
     {
         "code": "90033b",
-        "flavor": "\"Take comfort in the idea that your death serves a much greater purpose.\"",
-        "name": "Mr. Grey",
-        "subname": "Corrupt Politician",
-        "text": "<b>Spawn</b> - Engaged with Roland Banks.\nHunter. Mr. Grey gets +2 [per_investigator] health.\n<b>Forced</b> - After Mr. Grey attacks an investigator: That investigator draws the top card of the encounter deck.",
-        "traits": "Humanoid. Cultist. Elite."
+        "flavor": "\"Conforte-se com a ideia de que a sua morte servirá um propósito muito maior.\"",
+        "name": "Sr. Grey",
+        "subname": "Político Corrupto",
+        "text": "<b>Surgir</b> - Engajado com Roland Banks.\nCaçador. O Sr. Grey ganha +2 [per_investigator] de vida.\n<b>Forçado</b> - Após o Sr. Grey atacar um investigador: esse investigador compra a carta do topo do baralho de encontros.",
+        "traits": "Humanoide. Cultista. Elite."
     },
     {
         "code": "90034",
-        "flavor": "Your superiors are pressuring you to drop your investigation. Mr. Grey's influence, no doubt. Meanwhile, he and his lackies are doing everything in their power to quietly remove you from the equation, once and for all.",
-        "name": "Your Deadline Nears",
-        "text": "<b>Forced</b> - When a non-weakness [[Cultist]] enemy would be defeated: Heal damage from that enemy until it has 1 remaining health, instead.\n<b>Forced</b> - If Roland Banks is defeated: Proceed to <b>(→R2)</b>\n[action]: <b>Resign</b>. You don't want to miss your deadline, so you close the case.",
-        "back_name": "Time Has Run Out",
-        "back_flavor": "\"It's not enough,\" your superior scolds you. \"I'm sorry, but it's just too contrived for me to believe. And if I don't believe it, the courts won't, either. I mean, honestly. Cults? Human sacrifices?\"\nYou grit your teeth and slam your hand down on the myriad documents and evidence you've collected. It's all there, you insist.\n\"It's been weeks and you don't have a real case here. Just a lot of circumstantial mumbo-jumbo,\" he deflects. \"And besides, Mr. Grey is a cornerstone of this community. That you would disparage him with these accusations...\" The hint of derision towards you in his voice gives him away. Is he on Grey's payroll? Or worse? Either way, it's clear arguing won't get you anywhere. You know better than to make a fuss. You'll have to keep your head down and do things your own way if you want to make a difference in Arkham.",
-        "back_text": "Remove a [[Cultist]] enemy in the victory display from the game (Mr. Grey, if able).\n<b>(→R1)</b>."
+        "flavor": "Seus superiores estão pressionando para que você desista da investigação. Isso é influência do Sr. Grey, sem dúvidas. Enquanto isso, ele e seus capangas estão fazendo tudo que podem para removê-lo discretamente da equação de uma vez por todas.",
+        "name": "O Prazo Está Acabando",
+        "text": "<b>Forçado</b> - Quando um inimigo [[Cultista]] não fraqueza for derrotado: em vez disso, cure dano desse inimigo até que ele fique com 1 de vida restante.\n<b>Forçado</b> - Se Roland Banks for derrotado: vá para <b>(→R2)</b>.\n[action]: <b>Renúncia.</b> Você não quer perder o prazo, então você encerra o caso.",
+        "back_name": "O Tempo Acabou",
+        "back_flavor": "\"Não é suficiente\", seu chefe repreende. \"Sinto muito, mas me parece forçado demais para acreditar. E se eu não acredito, a corte também não vai acreditar. Digo, sério? Cultos? Sacrifícios humanos?\"\nVocê range os dentes e bate com a mão na pilha de documentos e evidências que coletou. Está tudo aqui, você insiste.\n\"Já se passaram semanas e você não tem um caso de verdade aqui. Somente um monte de baboseiras circunstanciais\", ele responde. \"Além disso, o Sr. Grey é uma das pedras fundamentais desta comunidade, e você aí tentando menosprezá-lo com essas acusações...\" a pitada de escárnio na voz o entrega. Será que Grey o comprou? Ou pior? Seja como for, está claro que discutir não vai levá-lo a lugar algum. É melhor não causar nenhum rebuliço. Você terá que baixar a cabeça e fazer as coisas do seu modo se quiser fazer a diferença em Arkham.",
+        "back_text": "Remova do jogo um inimigo [[Cultista]] no painel de vitórias (o Sr. Grey, se for possível).\n<b>(→R1)</b>"
     },
     {
         "code": "90035",
-        "flavor": "Taking down the culprits behind the sacrifices can only be done with proof, in a court of law. You'll have to do this fair and square.",
-        "name": "Capture the Conspirators",
-        "text": "[fast] The investigators spend 1 [per_investigator] clues, as a group: Flip over a facedown conspirator at your location and put it into play engaged with you.\n[fast] Spend 1 resource: Exhaust a [[Cultist]] enemy engaged with you <i>(it remains engaged)</i>. Only Roland Banks may trigger this ability.]\n<b>Objective</b> - Parley with as many conspirators as you can. If 10 [[Cultist]] enemies are in the victory display, advance.",
-        "back_name": "Secrets Uncovered",
-        "back_flavor": "Mr. Grey paces the length of his cell, glaring at you from behind the bars. \"You're going to regret this, Agent Banks,\" he snarls. \"You'll be begging for my mercy when this is over.\"\nYou politely remind Mr. Grey that threatening a federal agent is a felony.\n\"There are worse things to be afraid of than the likes of you,\" he replies, before slumping into the corner of his cell, defeated.\nThe true culprit is behind bars, but you still don't know what his real purpose was in aiding the conspirators behind the murders. What could possibly compel one to take the lives of so many? You don't know - but you intend to find out.",
-        "back_text": "<b>(→R1)</b>"
+        "flavor": "Derrubar os culpados por trás desses sacrifícios pode ser feito apenas com provas e em um tribunal. Você terá que fazer isso de forma justa.",
+        "name": "Capturando os Conspiradores",
+        "text": "[fast] Gastem 1 [per_investigator] pistas, em grupo: vire um conspirador voltado para baixo em seu local e coloque-o em jogo engajado com você.\n[fast] Gaste 1 recurso: esgote um inimigo [[Cultista]] engajado com você <i>(ele permanece engajado)</i>. Apenas Roland Banks pode ativar esta habilidade.\n<b>Objetivo</b> - Negocie com o máximo de conspiradores que você puder. Se 10 inimigos [[Cultistas]] estiverem no painel de vitórias, avance.",
+        "back_name": "Conspiração Desvendada",
+        "back_flavor": "O Sr. Grey anda de um lado para o outro em sua cela, olhando para você através das grades. \"Você irá se arrepender disso, Agente Banks\", ele rosna. \"Você suplicará por misericórdia quando isso acabar.\"\nVocê educadamente lembra o Sr. Grey que ameaçar um agente federal é crime.\n\"Há coisas muito piores para se temer do que o seu tipinho\", ele responde antes de se encolher no canto da cela, derrotado.\nO verdadeiro culpado está atrás das grades, mas você ainda não sabe qual era o real propósito dele ao ajudar os conspiradores que estão por trás dos assassinatos. O que poderia possivelmente compelir alguém a tirar a vida de tantas pessoas? Você ainda não sabe, mas pretende descobrir.",
+        "back_text": "<b>(→R1)</b>."
     },
     {
         "code": "90036",
-        "name": "Arkham Police Station",
-        "text": "Arkham Police Station is connected to Rivertown, Downtown, and Easttown, and vice versa.\n[fast]: Move to a connecting location.\n[fast] Choose a non-weakness [[Cultist]] enemy at this location and spend clues equal to its remaining health: <b>Parley.</b> Add that enemy to the victory display.",
+        "name": "Delegacia de Polícia de Arkham",
+        "text": "A Delegacia de Polícia de Arkham está conectada a Rivertown, a Downtown e a Easttown, e vice-versa.\n[fast]: Mova-se para um local conectado.\n[fast] Escolha um inimigo [[Cultista]] não fraqueza neste local e gaste um número de pistas igual à vida restante dele: <b>Negocie.</b> Adicione esse inimigo ao painel de vitórias.",
         "traits": "Arkham.",
-        "back_flavor": "With Sheriff Engel and the rest of the officers dismissive of your suspicions, you set off to investigate the murders yourself.",
-        "back_text": "Arkham Police Station is connected to Rivertown, Downtown, and Easttown, and vice versa."
+        "back_flavor": "Com o xerife Engle e o restante dos oficiais dispensando suas suspeitas, você se posta a investigar os assassinatos por conta própria.",
+        "back_text": "A Delegacia de Polícia de Arkham está conectada a Rivertown, a Downtown e a Easttown, e vice-versa."
     }
 ]

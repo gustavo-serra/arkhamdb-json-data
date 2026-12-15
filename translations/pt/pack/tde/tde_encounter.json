@@ -1,533 +1,533 @@
 [
     {
         "code": "06039",
-        "name": "Beyond the Gates of Sleep",
-        "text": "Easy / Standard\n[skull] : -X. X is half the number of cards in your hand (rounded up).\n[cultist]: -X. X is the number of revealed Enchanted Woods locations.\n[tablet]: -2. If you fail and this is an attack or evasion attempt against a swarming enemy, add 1 swarm card to it.",
-        "back_text": "Hard / Expert\n[skull] : -X. X is the number of cards in your hand.\n[cultist]: -X. X is the number of revealed [[Woods]] locations.\n[tablet]: -2. If this is an attack or evasion attempt against a swarming enemy, add 1 swarm card to it."
+        "name": "Além dos Portões do Sono",
+        "text": "Fácil / Médio\n[skull]: -X. X é metade do número de cartas na sua mão (arredondado para cima).\n[cultist]: -X. X é o número de locais de Floresta Encantada revelados.\n[tablet]: -2. Se você falhar e isso for um ataque ou uma tentativa de evasão contra um inimigo em um enxame, adicione 1 carta de enxame a ele.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é o número de cartas na sua mão.\n[cultist]: -X. X é o número de locais de [[Floresta]] revelados.\n[tablet]: -2. Se isso for um ataque ou uma tentativa de evasão contra um inimigo em um enxame, adicione 1 carta de enxame a ele."
     },
     {
         "code": "06040",
-        "flavor": "From your initial dream, you have been drawn into a familiar dreamscape: the same one that Virgil Gray traversed in his story in <u>Tales from Nevermore</u>. Is this real? Or is your mind simply conjuring what it expects to see?",
-        "name": "Journey through the Gates",
-        "text": "<b>Forced</b> - When doom is placed on this agenda during the mythos phase, if any investigator is at a [[Steps]] location: Place 1 additional doom on this agenda.",
-        "back_name": "Trick of the Mind",
-        "back_text": "<b>If it is act 1, 2, or 3, read the following:</b>\n<i><blockquote>The steps begin to twist like a snake uncoiling from its sleep. You try to keep your balance, but there is nothing for you to cling to for safety as the stairs tilt and flip.</i></blockquote>\nEach surviving investigator is defeated and suffers 1 physical trauma. Each of those investigators may test [willpower] (3) before being defeated to remember that this is all a dream. Each investigator who succeeds is defeated and suffers 1 mental trauma, instead.<hr>\n<b>If it is act 4, read the following:</b>\n<i><blockquote>\"Help! Please! Anyone!\" The voice called out from the trees, far from the path. Normally, this sort of trick would not have fooled you, but the voice was too familiar to ignore. A loved one, perhaps, or someone you once failed in a time of need. It doesn't matter. It's too late now. You spin and look for the path, but it is nowhere to be found.</blockquote></i>\nRecord in your Campaign Log <i>the dreamers strayed from the path</i>. Each surviving investigator is defeated and suffers 1 mental trauma."
+        "flavor": "De seu sonho inicial, você foi atraído para uma paisagem onírica familiar: a mesma que Virgil Gray percorreu em sua história em <i>Contos de Nevermore</i>. Isto é real? Ou é apenas a sua mente evocando o que você espera ver?",
+        "name": "Viagem através dos Portões",
+        "text": "<b>Forçado</b> - Quando alguma perdição for colocada nesta agenda durante a fase do mythos, se qualquer investigador estiver em um local de [[Degraus]]: Coloque 1 perdição adicional nesta agenda.",
+        "back_name": "Truque da Mente",
+        "back_text": "<b>Se for o Ato 1, 2 ou 3, leia o texto a seguir:</b>\n<blockquote><i>Os degraus começam a se retorcer como uma serpente se desenrolando ao acordar. Você tenta manter o equilíbrio enquanto a escada se inclina e balança, mas não há nada que possa segurar para se salvar.</i></blockquote>\nCada investigador sobrevivente é derrotado e sofre 1 trauma físico. Cada um desses investigadores pode testar [willpower] (3) antes de ser derrotado para lembrar-se de que é tudo um sonho. Cada investigador que tiver sucesso é derrotado e sofre 1 trauma mental em vez disso.\n<hr><b>Se for o Ato 4, leia o texto a seguir:</b>\n<blockquote><i>\"Socorro! Por favor! Alguém!\" A voz vinha das árvores, afastada do caminho. De costume, este tipo de truque não o teria enganado, mas a voz era familiar demais para ser ignorada. Uma pessoa amada, talvez, ou alguém que você decepcionou em um momento de necessidade. Não importa. É tarde demais agora. Você se vira e busca o caminho, mas não consegue mais encontrá-lo.</i></blockquote>\nAnote no Registro da Campanha que <i>os sonhadores se afastaram do caminho</i>. Cada investigador sobrevivente é derrotado e sofre 1 trauma mental."
     },
     {
         "code": "06041",
-        "flavor": "The door leading out of your initial dream takes you to a stone staircase. Thousands of different stairways join together here, forming an incomprehensible nexus of steps where worlds and stories join together. Where the stairs meet, they form a single spiraling pathway descending deeper into the land of dreams.",
-        "name": "Entering the Dreamlands",
-        "text": "Do not draw cards from the encounter deck during the mythos phase.\n<b>Objective</b> - If an investigator enters The Cavern of Flame, immediately advance.",
-        "back_name": "Priests of the Dreamlands",
-        "back_flavor": "At the center of the cavern is a pillar of flame flanked by two robed, bearded men. You recognize this scene from the writings of Virgil Gray. The priests, the cavern: it is all just as he described. Either you have ventured into the same dreamscape, or you are sharing in his delusions. \"You must be tested,\" one of the priests says enigmatically. \"Your ordeal will be great, and thus, so too will be your trial.\"",
-        "back_text": "Each investigator loses all of their clues.\nPut the set-aside Nasht and Kaman-Thah enemies into play in The Cavern of Flame.\nYour slumber grows deeper. Add 1 [skull] token to the chaos bag for the remainder of the campaign."
+        "flavor": "A porta de saída de seu sonho inicial o leva a uma escadaria de pedra. Milhares de escadas diferentes se juntam aqui, formando uma conexão incompreensível de degraus onde mundos e histórias se unem. No ponto em que as escadas se encontram, elas formam um caminho único espiralado que desce para as profundezas da terra dos sonhos.",
+        "name": "Entrada nas Terras Oníricas",
+        "text": "Não compre cartas do baralho de encontros durante a fase do mythos.\n<b>Objetivo</b> - Se um investigador entrar em A Caverna de Chamas, avance imediatamente.",
+        "back_name": "Sacerdotes das Terras Oníricas",
+        "back_flavor": "No centro da caverna, há um pilar de chamas flanqueado por dois homens barbados vestindo mantos. Você reconhece a cena dos escritos de Virgil Gray. Os sacerdotes, a caverna: tudo exatamente como ele descreveu. Ou você está se aventurando pela mesma paisagem onírica ou está vivenciando as mesmas alucinações que ele. \"Você deve ser testado\", um dos sacerdotes diz de forma enigmática. \"Você enfrentará grandes provações, portanto, seu teste deverá ser equivalente.\"",
+        "back_text": "Cada investigador perde todas as pistas.\nColoque em jogo os inimigos Nasht e Kaman-Thah, previamente separados, em A Caverna de Chamas.\nVocê adormece mais profundamente. Adicione 1 ficha [skull] à bolsa de caos pelo restante da campanha."
     },
     {
         "code": "06042",
-        "flavor": "The barred golden gates beyond will not open for you. Only the priests can judge whether you are worthy to pass through to the steps below. They cross their weapons - a steel halberd and a silver scythe - in front of the gates.",
-        "name": "The Trial of Nasht and Kaman-Thah",
-        "text": "Do not draw cards from the encounter deck during the mythos phase.\n<b>Objective</b> - If neither Nasht nor Kaman-Thah are in play, immediately advance.",
-        "back_name": "Beware the Road Ahead",
-        "back_flavor": "Satisfied that you are worthy to enter the Dreamlands, the priests step aside to let you pass, and the gate beyond opens. Before you step through, one of them grabs you by the wrist and gives you a final warning: \"Your journey shall take you beyond the lands of the gods. The eye of chaos is upon you now. Follow the path, and you shall be safe. But beware!\" He tightens his grip. \"Stray not from the path!\"",
-        "back_text": "Each investigator loses all of their clues.\nPut the set-aside Seven Hundred Steps, Base of the Steps, and The Enchanted Path locations into play.\nYour slumber grows deeper. Add 1 [skull] token to the chaos bag for the remainder of the campaign."
+        "flavor": "Os portões dourados estão bloqueados e não se abrirão para você. Apenas os sacerdotes podem julgar se você é digno para atravessar em direção aos degraus abaixo. Eles cruzam as armas deles - uma alabarda de aço e uma foice de prata - em frente aos portões.",
+        "name": "O Teste de Nasht e Kaman-Thah",
+        "text": "Não compre cartas do baralho de encontros durante a fase do mythos.\n<b>Objetivo</b> - Se tanto Nasht como Kaman-Thah não estiverem em jogo, avance imediatamente.",
+        "back_name": "Cuidado com o Caminho Adiante",
+        "back_flavor": "Após se certificarem de que você é digno de entrar nas Terras Oníricas, os sacerdotes se afastam e permitem que você passe, e o portão se abre. Antes de atravessar, um deles agarra você pelo seu pulso e dá um alerta final: \"Sua viagem o levará além das terras dos deuses. O olho do caos está sobre você agora. Siga o caminho, e estará seguro. Mas cuidado!\" Ele segura com mais força. \"Não se desvie do caminho!\"",
+        "back_text": "Cada investigador perde todas as pistas.\nColoque em jogo os locais Setecentos Degraus, Base dos Degraus e O Caminho Encantado previamente separados.\nVocê adormece mais profundamente. Adicione 1 ficha [skull] à bolsa de caos pelo restante da campanha."
     },
     {
         "code": "06043",
-        "flavor": "Spiraling stairs descend below for what seems like an infinity.",
-        "name": "The Final Descent",
-        "text": "Do not draw cards from the encounter deck during the mythos phase.\n<b>Objective</b> - If each investigator is at The Enchanted Path, immediately advance.",
-        "back_name": "Into Enchantment",
-        "back_flavor": "When you reach the base of the stairway, you find yourself in an otherworldly oak forest. The forest floor is thick with countless years of fallen leaves, and you are surrounded by glowing fungi of all shapes and sorts. The soil is pierced with gnarled roots, and the trees are strangled by invasive vines. A winding dirt path leads deeper into the woods.",
-        "back_text": "Each investigator loses all of their clues.\nYour slumber grows deeper. Add 1 [skull] token to the chaos bag for the remainder of the campaign.\nRemove each [[Steps]] location from the game.\nRandomly choose 6 of the set-aside Enchanted Woods locations to put into play. Remove the other copy from the game.\nShuffle all of the remaining set-aside scenario cards, except for Laboring Gug and Randolph Carter <i>(Expert Dreamer)</i>, to form the encounter deck. <i>(From now on, investigators draw cards from the encounter deck during each mythos phase, as normal.)</i>"
+        "flavor": "Escadas sinuosas parecem descer por uma infinidade.",
+        "name": "A Descida Final",
+        "text": "Não compre cartas do baralho de encontros durante a fase do mythos.\n<b>Objetivo</b> - Se cada investigador estiver em O Caminho Encantado, avance imediatamente.",
+        "back_name": "Encanto Adentro",
+        "back_flavor": "Ao alcançar a base da escada, você chega a uma floresta de carvalhos extraordinária. O chão da floresta está coberto por anos de folhas caídas, e você está cercado por fungos brilhantes de todos os tipos e formatos. O solo é perfurado por raízes retorcidas, e as árvores estão estranguladas por trepadeiras invasivas. Um caminho de terra sinuoso leva para dentro da floresta.",
+        "back_text": "Cada investigador perde todas as pistas.\nVocê adormece mais profundamente. Adicione 1 ficha [skull] à bolsa de caos pelo restante da campanha.\nRemova cada local de [[Degraus]] do jogo.\nEscolha aleatoriamente 6 dos locais de Floresta Encantada previamente separados para colocar em jogo. Remova a outra cópia do jogo.\nEmbaralhe todas as cartas de cenário restantes previamente separadas, exceto Gug Trabalhador e Randolph Carter <i>(Sonhador Experiente)</i>, para formar o baralho de encontros. <i>(De agora em diante, os investigadores compram cartas do baralho de encontros durante cada fase do mythos, como de costume).</i>"
     },
     {
         "code": "06044",
-        "flavor": "All you have to do is stay on the path.",
-        "name": "The Path",
-        "text": "<b>Forced</b> - After the first time any investigator enters an Enchanted Woods location: Record in your Campaign Log <i>the dreamers strayed from the path</i>.\n<b>Objective</b> - Only investigators at The Enchanted Path may spend the requisite number of clues, as a group, to advance.",
-        "back_name": "New Visitors",
-        "back_flavor": "As you near the edge of the wood, more of the rodent-like creatures emerge, swarming out of burrows and honeycombed trees. Soon, the whole forest is alive with them. They surround you and chitter in a language you somehow understand: \"Intruders.\" \"They are with the cats.\" \"New dreamers.\" \"No, they followed the black cat.\" \"But the black cat is not here.\" \"We are many; they are few.\" Several of them emit low growls as they begin to close in. ust then, you hear a human voice call out, \"What is the meaning of all this?\" The owner of the voice is a blond young man with an unfazed expression. He is flanked by a pack of angry cats, each of whom falls into step beside him, save for one scarred old cat who takes the lead. You realize that the man speaks not to you, but to the creatures all around you, who slink backward as they are scolded. Then, to your ever-growing surprise, the scarred cat speaks: \"Your tribute is late!\"",
-        "back_text": "The investigators must decide (choose one):\n- Step back and watch this surreal scene play out. <b>(→R1)</b>\n- Interrupt the scarred cat and handle this yourself. <b>(→R2)</b>"
+        "flavor": "Tudo que você precisa fazer é manter-se no caminho.",
+        "name": "O Caminho",
+        "text": "<b>Forçado</b> - Após a primeira vez que qualquer investigador entrar em um local de Floresta Encantada: Anote no Registro da Campanha que <i>os sonhadores se afastaram do caminho</i>.\n<b>Objetivo</b> - Apenas os investigadores que estiverem em O Caminho Encantado podem gastar a quantidade exigida de pistas, em grupo, para avançar.",
+        "back_name": "Novos Visitantes",
+        "back_flavor": "Conforme você se aproxima da borda da mata, mais criaturas parecidas com roedores surgem em grande quantidade saindo de tocas e árvores repletas de furos. Logo, toda a floresta ganha vida com essas criaturas. Eles o cercam e se comunicam em uma língua que, estranhamente, você consegue entender: \"Intrusos.\" \"Eles estão com os gatos.\" \"Novos sonhadores.\" \"Não, eles seguiram o gato preto.\" \"Mas o gato preto não está aqui.\" \"Nós somos muitos; eles são poucos.\" Diversos deles emitem um rosnado grave conforme começam a se aproximar. Nesse momento, você ouve uma voz humana dizendo, \"O que significa tudo isto?\" A voz é de um jovem loiro com uma expressão despreocupada. Ele está flanqueado por um bando de gatos ferozes; todos acompanham seus passos, exceto um gato velho com uma cicatriz que assume a ponta. Você percebe que o homem não está falando com você, mas com as criaturas ao seu redor, que se esgueiram para trás quando são repreendidas. Em seguida, para sua crescente surpresa, o gato com a cicatriz fala: \"Seu tributo está atrasado!\"",
+        "back_text": "Os investigadores devem decidir (escolha um):\n- Afastar-se e ver esta cena surreal se desenrolar. <b>(→R1)</b>\n- Interromper o gato com a cicatriz e resolver a questão sozinhos. <b>(→R2)</b>"
     },
     {
         "code": "06045",
-        "name": "Seventy Steps",
-        "subname": "Of Lighter Slumber",
-        "text": "<b>Forced</b> - When you leave the Seventy Steps: Take 1 horror for each card in your hand in excess of 5.\n[free]: Choose and discard 1 card from your hand.",
-        "traits": "Steps.",
-        "back_flavor": "You are no longer in your own world.\nA spiral of twisting stone steps hang suspended in the aether with no visible means of support. At the bottom of the steps, there is an island landing, also floating in the void, where a tall, golden gateway leads into a brightly lit cavern."
+        "name": "Setenta Degraus",
+        "subname": "De Sono Mais Leve",
+        "text": "<b>Forçado</b> - Quando você sair de Setenta Degraus: Sofra 1 de horror para cada carta na sua mão além de 5.\n[fast]: Escolha e descarte 1 carta da sua mão.",
+        "traits": "Degraus.",
+        "back_flavor": "Você não está mais em seu próprio mundo.\nUma espiral de degraus de pedra sinuosos está suspensa no éter sem nenhuma forma de suporte aparente. Na base dos degraus, há um patamar como uma ilha, também flutuando no vazio, onde um portão alto e dourado leva a uma caverna acesa com uma luz brilhante."
     },
     {
         "code": "06046",
-        "flavor": "\"In light slumber he descended the seventy steps to the cavern of flame and talked of this design to the bearded priests Nasht and Kaman-Thah. And the priests shook their pshent-bearing heads and vowed it would be the death of his soul.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "The Cavern of Flame",
-        "text": "<b>Forced</b> - At the end of the mythos phase: Each investigator in The Cavern of Flame takes 1 damage.",
-        "traits": "Cave. Steps.",
-        "back_flavor": "\"On this landing, there was a huge gate that spanned the width of the rocky platform. Gold-bronze and glimmering, the gate reached skyward and appeared to go on forever, disappearing into a roiling darkness above that reminded me of storm clouds.\" - Jennifer Brozek, <u>To Fight the Black Wind</u>",
-        "back_text": "You cannot enter The Cavern of Flame unless all of the clues on the Seventy Steps have been discovered."
+        "flavor": "\"Levemente adormecido, ele desceu os setenta degraus rumo à caverna de chamas e falou sobre seu plano com os barbados sacerdotes Nasht e Kaman-Thah. E os sacerdotes balançaram a cabeça adornada por sua coroa pschent e declararam que isso acabaria com a alma dele.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "A Caverna de Chamas",
+        "text": "<b>Forçado</b> - No final da fase do mythos: Cada investigador em A Caverna de Chamas sofre 1 de dano.",
+        "traits": "Caverna. Degraus.",
+        "back_flavor": "\"Neste patamar, havia um grande portão que se expandia pela largura da plataforma rochosa. Reluzente de cobre e ouro, o portão alcançava os céus e parecia continuar eternamente, desaparecendo na escuridão acima, o que me fazia lembrar de nuvens de tempestade.\" - Jennifer Brozek, <i>Combater o Vento Sombrio</i>",
+        "back_text": "Você não pode entrar em A Caverna de Chamas, a menos que todas as pistas em Setenta Degraus tenham sido descobertas."
     },
     {
         "code": "06047",
-        "name": "Seven Hundred Steps",
-        "subname": "Of Deeper Slumber",
-        "text": "<b>Forced</b> - When you leave the Seven Hundred Steps: Take 1 horror for each card in your hand in excess of 3.\n[free]: Choose and discard 1 card from your hand.",
-        "traits": "Steps.",
-        "back_flavor": "\"So asking a farewell blessing of the priests and thinking shrewdly on his course, he boldly descended the seven hundred steps to the Gate of Deeper Slumber.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "name": "Setecentos Degraus",
+        "subname": "De Sono Mais Profundo",
+        "text": "<b>Forçado</b> - Quando você sair de Setecentos Degraus: Sofra 1 de horror para cada carta na sua mão além de 3.\n[fast]: Escolha e descarte 1 carta da sua mão.",
+        "traits": "Degraus.",
+        "back_flavor": "\"Assim, após pedir uma bênção de adeus aos sacerdotes e refletir de forma sensata sobre seu caminho, desceu corajosamente os setecentos degraus até o Portão do Sono Mais Profundo.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "06048",
-        "name": "Base of the Steps",
-        "text": "<b>Forced</b> - After you enter the Base of the Steps, if you have at least 1 card in your hand: Test [willpower] (X). X is the number of cards in your hand <i>(after committing cards to this test)</i>. If you fail, for each card in your hand, you must either take 1 horror or discard that card.",
-        "traits": "Steps. Woods.",
-        "back_flavor": "Eventually, the steps give way to loamy soil. Coiling up the bottom few steps is a bed of glowing fungi whose shapes defy natural convention.",
-        "back_text": "You cannot enter the Base of the Steps unless all of the clues on the Seven Hundred Steps have been discovered."
+        "name": "Base dos Degraus",
+        "text": "<b>Forçado</b> - Após você entrar em Base dos Degraus, se você tiver pelo menos 1 carta na sua mão: Teste [willpower] (X). X é o número de cartas na sua mão <i>(após comprometer cartas neste teste)</i>. Se você falhar, para cada carta na sua mão, você deve sofrer 1 de horror ou descartar essa carta.",
+        "traits": "Degraus. Floresta.",
+        "back_flavor": "Após um tempo, os degraus são substituídos por um solo argiloso. Emaranhados nos últimos degraus, fungos brilham em formatos que desafiam as regras da natureza.",
+        "back_text": "Você não pode entrar em Base dos Degraus, a menos que todas as pistas em Setecentos Degraus tenham sido descobertas."
     },
     {
         "code": "06049",
-        "name": "The Enchanted Path",
-        "text": "The Enchanted Path is connected to each Enchanted Woods location.\nThe Enchanted Path gets +1 shroud for each unrevealed Enchanted Woods location in play.\n[action][action][action]: You do as you were told... but you feel as though you are missing something. Place 1 clue on The Enchanted Path <i>(from the token pool)</i>.",
-        "traits": "Woods.",
-        "back_flavor": "From the base of the steps, a peaceful dirt path winds through the dense forest. Many dozens of eyes watch you with curiosity from the tangled woods surrounding the path.",
-        "back_text": "You cannot enter The Enchanted Path unless all of the clues on the Base of the Steps have been discovered."
+        "name": "O Caminho Encantado",
+        "text": "O Caminho Encantado está conectado a cada um dos locais de Floresta Encantada.\nO Caminho Encantado recebe +1 de véu para cada local não revelado de Floresta Encantada em jogo.\n[action][action][action]: Você faz o que foi pedido... mas tem a sensação de que alguma coisa está faltando. Coloque 1 pista em O Caminho Encantado <i>(da reserva de fichas)</i>.",
+        "traits": "Floresta.",
+        "back_flavor": "A partir da base dos degraus, um caminho de terra tranquilo cruza a floresta densa. Muitas dezenas de olhos observam com curiosidade da floresta emaranhada em torno do caminho.",
+        "back_text": "Você não pode entrar em O Caminho Encantado, a menos que todas as pistas em Base dos Degraus tenham sido descobertas."
     },
     {
         "code": "06050",
-        "flavor": "\"Threading now the low phosphorescent aisles between those gigantic trunks, Carter made fluttering sounds in the manner of the Zoogs, and listened now and then for responses.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "Mystical Forest",
-        "text": "As an additional cost for you to leave this location, you must choose and discard 1 card from your hand for each clue on this location.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"Enquanto atravessava os baixos corredores fosforescentes entre os troncos gigantes, Carter emitia sons agitados como os dos Zoogs e parava de tempos em tempos, aguardando uma resposta.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "Floresta Mística",
+        "text": "Como custo adicional para sair deste local, você deve escolher e descartar 1 carta da sua mão para cada pista neste local.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06051",
-        "flavor": "\"He remembered one particular village of the creatures near the centre of the wood.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "Village of Zoogs",
-        "text": "<b>Forced</b> - After a [[Zoog]] enemy with the swarming X keyword spawns at this location: Add 1 additional swarm card to it.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"Lembrou-se de um vilarejo específico das criaturas, próximo ao centro da floresta.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "Vilarejo dos Zoogs",
+        "text": "<b>Forçado</b> - Após um inimigo [[Zoog]] com a palavra-chave enxame X surgir neste local: Adicione 1 carta de enxame adicional a ele.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06052",
-        "flavor": "\"Finally the greater light of those thicker fungi revealed a sinister green and grey vastness pushing up through the roof of the forest and out of sight.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "Great Stone Circle",
-        "text": "<b>Forced</b> - After this location is revealed: Spawn the set-aside Laboring Gug at this location.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"Por fim, a luz mais intensa daqueles fungos mais densos revelou uma sinistra vastidão verde e cinza que se elevava acima das copas da floresta, além da visão.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "Grande Círculo de Pedra",
+        "text": "<b>Forçado</b> - Após este local ser revelado: Faça surgir neste local o inimigo Gug Trabalhador previamente separado.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06053",
-        "flavor": "\"...at that spot a mighty slab of stone rests on the forest floor; and those who have dared approach it say that it bears an iron ring three feet wide.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "Stone Trapdoor",
-        "text": "While you are investigating this location, it gets +1 shroud for each card in your hand.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"... naquele local, um bloco de pedra jaz no chão da floresta; e aqueles com coragem suficiente para se aproximar, dizem que nele há um anel de ferro de quase meio metro de diâmetro.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "Alçapão de Pedra",
+        "text": "Enquanto você estiver investigando este local, ele recebe +1 de véu para cada carta na sua mão.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06054",
-        "flavor": "\"The Council of Sages, recognising the visitor, offered a gourd of fermented sap from a haunted tree unlike the others...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "The Moon-Tree",
-        "text": "<b>Forced</b> - After you enter this location: You must either take 2 horror or lose all of your remaining actions.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"Após reconhecer o visitante, o Conselho de Sábios ofereceu uma cumbuca de seiva fermentada colhida de uma árvore assombrada e diferente das outras...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "A Árvore da Lua",
+        "text": "<b>Forçado</b> - Após você entrar neste local: Você deve sofrer 2 de horror ou perder todas as suas ações restantes.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06055",
-        "flavor": "\"He traced his way by the grotesque fungi, which always seem better nourished as one approaches the dread circle...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "Fungal Forest",
-        "text": "<b>Forced</b> - When your turn begins, if you are at this location: Reveal a random token from the chaos bag. If you reveal a [skull], [cultist], [tablet], [elder_thing], or [auto_fail] token, take 1 damage and lose 1 action.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"Ele traçou seu caminho pelos fungos grotescos, que aparentavam estar cada vez mais bem nutridos conforme o círculo terrível se aproximava...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "Floresta de Fungos",
+        "text": "<b>Forçado</b> - Quando seu turno começar, se você estiver neste local: Revele uma ficha aleatória da bolsa de caos. Se você revelar uma ficha de [skull], [cultist], [tablet], [elder_thing] ou [auto_fail], sofra 1 de dano e perca 1 ação.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06056",
-        "flavor": "\"In the tunnels of that twisted wood, whose low prodigious oaks twine groping boughs...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Enchanted Woods",
-        "subname": "Lost Woods",
-        "text": "<b>Forced</b> - After you reveal this location: If you do not leave this location before the end of the round, place 1 doom on the current agenda.",
-        "traits": "Woods.",
-        "back_flavor": "Drawn deeper into the lush forest, you stray from the path..."
+        "flavor": "\"Nos túneis daquela floresta retorcida, em que os carvalhos baixos e prodigiosos tinham seus galhos emaranhados...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Floresta Encantada",
+        "subname": "Floresta Perdida",
+        "text": "<b>Forçado</b> - Após você revelar este local: Se você não sair deste local antes do final da rodada, coloque 1 perdição na agenda atual.",
+        "traits": "Floresta.",
+        "back_flavor": "Atraído para dentro da floresta exuberante, você se desvia do caminho..."
     },
     {
         "code": "06057",
         "name": "Kaman-Thah",
-        "subname": "Priest of the Dreamlands",
-        "text": "Aloof. Retaliate.\n[action]: <b>Parley.</b> Test [willpower] or [intellect] (2) to prove that you are worthy to enter the Dreamlands. This test gets +1 [per_investigator] difficulty. If you succeed, flip Kaman-Thah over and resolve the text on his other side. If you fail, Kaman-Thah attacks each investigator at his location.\n<b>Forced</b> - After you defeat Kaman-Thah: Flip him over and resolve the text on his other side.",
-        "traits": "Dreamlands. Warden. Elite."
+        "subname": "Sacerdote das Terras Oníricas",
+        "text": "Arredio. Retaliação.\n[action]: <b>Negociata.</b> Teste [willpower] ou [intellect] (2) para provar que você é digno de entrar nas Terras Oníricas. Este teste recebe +1 [per_investigator] de dificuldade. Se você tiver sucesso, vire Kaman-Thah para o outro lado e resolva seu texto. Se você falhar, Kaman-Thah ataca cada investigador no local dele.\n<b>Forçado</b> - Após você derrotar Kaman-Thah: Vire-o para o outro lado e resolva seu texto.",
+        "traits": "Terras Oníricas. Protetor. Elite."
     },
     {
         "code": "06057b",
-        "name": "The Trial of Kaman-Thah",
-        "text": "<b>If you parleyed with Kaman-Thah, read the following:</b><i><blockquote>\"Your mind is strong,\" the guardian admits, \" but are you ready to shed your concept of truth? Of reality? If so, alter your clothing.\" You protest out of confusion. \"This is a land of wills,\" the priest continues. \"If your resolve is truly strong enough, prove it to me.\" You close your eyes and imagine a different outfit, straining to recall its texture, its color, its smell. Each and every thread of fabric. When you open your eyes, you are wearing it. \"Good,\" Kaman-Thah says, stepping aside.</i></blockquote>\nAdd this card to the victory display.<hr>\n<b>If you defeated Kaman-Thah, read the following:</b><i><blockquote>The priest entertains your silly notion of resistance for a few moments before his eyes turn fiery. He is completely unharmed. \"You are fierce. But ferocity will only get you so far. You may pass, but heed me: Not all problems can be solved with violence.\"</i></blockquote>\nAdd this card to the victory display."
+        "name": "O Teste de Kaman-Thah",
+        "text": "<b>Se você negociou com Kaman-Thah, leia o texto a seguir:</b>\n<blockquote><i>\"Sua mente é forte\", admite o guardião, \"mas você está pronto para abandonar o seu conceito de verdade? De realidade? Se estiver preparado, modifique suas vestimentas.\" Você protesta, confuso. \"Esta é uma terra de vontades\", o sacerdote continua. \"Prove para mim que a sua resolução é realmente forte o suficiente.\" Você fecha os olhos e imagina roupas diferentes, esforçando-se para relembrar a textura, cores e cheiro das peças. Cada um dos fios de tecido. Quando você abre os olhos, você está vestindo as roupas que imaginou. \"Bom\", Kaman-Thah diz, afastando-se.</i></blockquote>\nAdicione esta carta ao painel de vitórias.\n<hr><b>Se você derrotou Kaman-Thah, leia o texto a seguir:</b>\n<blockquote><i>O sacerdote considera a sua tola noção de resistência por alguns instantes, antes dos olhos dele se acenderem. Ele fica sem nenhum ferimento. \"Você é feroz. Mas ferocidade não é tudo. Você pode passar, mas ouça meu aviso: Nem todos os problemas podem ser solucionados com violência.\"</i></blockquote>\nAdicione esta carta ao painel de vitórias."
     },
     {
         "code": "06058",
         "name": "Nasht",
-        "subname": "Priest of the Dreamlands",
-        "text": "Aloof. Retaliate.\n[action]: <b>Parley.</b> Test [combat] or [agility] (2) to prove that you are worthy to enter the Dreamlands. This test gets +1 [per_investigator] difficulty. If you succeed, flip Nasht over and resolve the text on his other side. If you fail, Nasht attacks each investigator at his location.\n<b>Forced</b> - After you defeat Nasht: Flip him over and resolve the text on his other side.",
-        "traits": "Dreamlands. Warden. Elite."
+        "subname": "Sacerdote das Terras Oníricas",
+        "text": "Arredio. Retaliação.\n[action]: <b>Negociata.</b> Teste [combat] ou [agility] (2) para provar que é digno de entrar nas Terras Oníricas. Este teste recebe +1 [per_investigator] de dificuldade. Se você tiver sucesso, vire Nasht para o outro lado e resolva seu texto. Se você falhar, Nasht ataca cada investigador no local dele.\n<b>Forçado</b> - Após você derrotar Nasht: Vire-o para o outro lado e resolva seu texto.",
+        "traits": "Terras Oníricas. Protetor. Elite."
     },
     {
         "code": "06058b",
-        "name": "The Trial of Nasht",
-        "text": "<b>If you parleyed with Nasht, read the following:</b><i><blockquote>\"Your quest will lead to death,\" the priest foretells. \"Prove that you can survive what is to come, and I shall let you pass. Show me your weapon.\" You open your hand and reveal the first weapon that comes to your mind. Nasht slaps it out of your hand. \"That is not a weapon. Show me your true weapon.\" You think for a moment. What weapon could the guardian possibly be referring to? What weapon could help you survive a place like this? Then the answer hits you, plain as day. You point to your temple, and Nasht nods. \"Very well.\"</i></blockquote>\nAdd this card to the victory display.<hr>\n<b>If you defeated Nasht, read the following:</b><i><blockquote>The guardian dismisses you with a gentle wave of his hand, and you are sent hurtling into the wall of the cavern. \"Your eyes mistake me for a feeble old man. This is your lesson: Do not trust your eyes, for they will lie to you.\" He steps aside to let you pass.</i></blockquote>\nAdd this card to the victory display."
+        "name": "O Teste de Nasht",
+        "text": "<b>Se você negociou com Nasht, leia o texto a seguir:</b>\n<blockquote><i>\"Sua busca resultará em morte\", profetiza o sacerdote. \"Prove que é capaz de sobreviver ao que está por vir e o deixarei passar. Mostre-me sua arma.\" Você abre sua mão e revela a primeira arma que vem à sua mente. Nasht bate em sua mão e derruba a arma. \"Isso não é uma arma. Mostre-me a sua arma verdadeira.\" Você reflete por um momento. A qual arma o guardião estaria se referindo? Que arma o ajudaria a sobreviver em um local como este? Então, a resposta se forma em sua mente, tão óbvia. Você aponta para sua têmpora, e Nasht acena com a cabeça. \"Muito bem.\"</i></blockquote>\nAdicione esta carta ao painel de vitórias.\n<hr><b>Se você derrotou Nasht, leia o texto a seguir:</b>\n<blockquote><i>O guardião o dispensa com um leve aceno da mão, e você é arremessado na parede da caverna. \"Você me olha e vê um velho fraco. Aqui está a sua lição: Não confie em seus olhos, eles mentirão para você.\" Ele se afasta e deixa você passar.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
     },
     {
         "code": "06059",
         "name": "Randolph Carter",
-        "subname": "Expert Dreamer",
-        "text": "You get +1 [combat] and +1 [agility].\n[reaction] After a [tablet] symbol is revealed during a skill test at your location, exhaust Randolph Carter: Draw 2 cards.",
-        "traits": "Ally. Dreamer.",
+        "subname": "Sonhador Experiente",
+        "text": "Você recebe +1 [combat] e +1 [agility].\n[reaction] Após um símbolo [tablet] ser revelado durante um teste de perícia em seu local, esgote Randolph Carter: Compre 2 cartas.",
+        "traits": "Aliado. Sonhador.",
         "slot": "Ally"
     },
     {
         "code": "06060",
-        "name": "Laboring Gug",
-        "text": "Hunter.\nLaboring Gug cannot enter The Enchanted Path.",
-        "traits": "Monster. Gug."
+        "name": "Gug Trabalhador",
+        "text": "Caçador.\nGug Trabalhador não pode entrar em O Caminho Encantado.",
+        "traits": "Monstro. Gug."
     },
     {
         "code": "06061",
-        "name": "Ancient Zoog",
-        "text": "<b>Spawn</b> - Any Enchanted Woods location (unrevealed, if able).\nAloof.\n<b>Forced</b> - At the start of the enemy phase, if Ancient Zoog is ready: Add 1 swarm card to each swarming [[Zoog]] enemy in play.",
-        "traits": "Creature. Zoog. Elite."
+        "name": "Zoog Ancião",
+        "text": "<b>Surgir</b> - Qualquer local de Floresta Encantada (não revelado, se possível).\nArredio.\n<b>Forçado</b> - No início da fase dos inimigos, se Zoog Ancião estiver preparado: Adicione 1 carta de enxame a cada inimigo [[Zoog]] em um enxame em jogo.",
+        "traits": "Criatura. Zoog. Elite."
     },
     {
         "code": "06062",
-        "name": "Lost in the Woods",
-        "text": "Surge.\n<b>Revelation</b> - Each investigator at an Enchanted Woods location tests [willpower] (3). Each investigator who fails loses 1 action and takes 1 horror.",
-        "traits": "Blunder."
+        "name": "Perdido na Mata",
+        "text": "Ímpeto.\n<b>Revelação</b> - Cada investigador em um local de Floresta Encantada testa [willpower] (3). Cada investigador que falhar perde 1 ação e sofre 1 de horror.",
+        "traits": "Tropeço."
     },
     {
         "code": "06063",
-        "name": "Waking Nightmare",
-        "text": "Easy / Standard\n[skull]: -1 (-3 instead if you are engaged with a [[Staff]] enemy).\n[cultist]: Reveal another chaos token. If you fail and it is agenda 2 or 3, make an infestation test.\n[elder_thing]: -X. X is the number of infested locations.",
-        "back_text": "Hard / Expert\n[skull]: -2 (-4 instead if you are engaged with a [[Staff]] enemy).\n[cultist]: Reveal another chaos token. If it is agenda 2 or 3, make an infestation test.\n[elder_thing]: -X. X is 1 higher than the number of infested locations."
+        "name": "Pesadelo Acordado",
+        "text": "Fácil / Médio\n[skull]: -1 (-3, em vez disso, se você estiver engajado com um inimigo [[Funcionário]]).\n[cultist]: Revele outra ficha de caos. Se você falhar e for a agenda 2 ou 3, faça um teste de infestação.\n[elder_thing]: -X. X é o número de locais infestados.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4, em vez disso, se você estiver engajado com um inimigo [[Funcionário]]).\n[cultist]: Revele outra ficha de caos. Se for a agenda 2 ou 3, faça um teste de infestação.\n[elder_thing]: -X. X é 1 a mais que o número de locais infestados."
     },
     {
         "code": "06064",
-        "flavor": "A heavy, ominous feeling haunts you as you explore St. Mary’s Hospital. Its halls are eerily dark and empty of everything but the occasional orderly making the late-night rounds. Lights flicker, and shadows seem to dart from corner to corner. The hospital’s maze of corridors has begun to take on an almost dreamlike haziness. You notice yet another spider crawling up your leg and brush it away, wondering what is causing them to appear so often.",
-        "name": "Halls of St. Mary's",
-        "back_name": "Unsettling Developments",
-        "back_flavor": "As you continue to explore the hospital, the oddities you have observed become more and more frequent. Thick, dark cobwebs now cover the corners of every room. Spiders crawl along the walls and the ceilings, emerging from seemingly nowhere and vanishing just as quickly. It's not just your imagination - an infestation of spiders has taken root within the hospital. And not just any spiders: they are larger than average, with long, jagged, barbed legs and great hairy abdomens. Perhaps even more worrying is the complete lack of hospital staff roaming the halls. Aside from several wary and frightened orderlies, you see no other staff members, not even any nurses or doctors. Where has everyone gone?",
-        "back_text": "Shuffle the set-aside <i>Spiders</i> encounter set and each set-aside copy of Outbreak into the encounter deck, along with the encounter discard pile.\nDraw the set-aside The Infestation Begins story card and resolve its text."
+        "flavor": "Uma sensação pesada e terrível o aterroriza enquanto você explora o Hospital St. Mary. Seus corredores estão estranhamente vazios e escuros, exceto por algum assistente ocasional fazendo as rondas da madrugada. Luzes piscam, e sombras parecem pular de um canto para outro. O labirinto de corredores do hospital fica cada vez mais confuso, quase como em um sonho. Você nota mais uma aranha subindo por sua perna e a afasta com a mão, perguntando-se o que está fazendo com que elas apareçam com tanta frequência.",
+        "name": "Corredores do Hospital St. Mary",
+        "back_name": "Desdobramentos Preocupantes",
+        "back_flavor": "Você continua a explorar o hospital, e as estranhezas que tem observado se tornam cada vez mais frequentes. Teias grossas e escuras agora cobrem todos os cantos de cada cômodo. Aranhas rastejam pelas paredes e tetos, saindo não se sabe de onde e desaparecendo com rapidez. Não é apenas a sua imaginação - uma infestação de aranhas tomou conta do hospital. E não é qualquer tipo de aranha: elas são maiores do que a média, com longas patas repletas de espinhos e abdomens grandes e peludos. Talvez o mais preocupante seja a ausência completa de funcionários do hospital passando pelos corredores. Exceto por diversos assistentes assustados e desconfiados, você não vê nenhum outro funcionário, nem mesmo enfermeiros ou médicos. Para onde foram todos?",
+        "back_text": "Embaralhe o conjunto de encontros <i>Aranhas</i> previamente separado e cada cópia de Surto previamente separada no baralho de encontros, junto com a pilha de descarte de encontros.\nCompre a carta de história A Infestação Começa previamente separada e resolva seu texto."
     },
     {
         "code": "06065",
-        "flavor": "A monstrous presence has infested St. Mary’s. It lies inside the walls and watches you from all sides. In mere minutes, it has spun thick, sticky webbing throughout each of the rooms you visit. The lights are either flickering or out across the hospital, and some of the more advanced medical machinery is broken and covered in cobwebs.",
-        "name": "The Infestation Spreads",
-        "text": "<b>Forced</b> - At the end of the mythos phase: Make an infestation test.",
-        "back_name": "Hell Breaks Loose",
-        "back_flavor": "Suddenly, chaos breaks out in the hospital. THe sound of chittering and crashing emerges from the walls. In the darkness, you can barely make out the shapes of bizarre spiderlike creatures scurrying in the distance. As you round a corner, you spot an orderly writhing on the polished floor, convulsing violently as though possessed by an insidious force. You rush to his side and flip him onto his back... and find that nearly all of his face is covered in thick webbing, and his eyes are wide and glazed over. He does not react as you shake him.",
-        "back_text": "Find each Suspicious Orderly enemy in play and replace it with a set-aside Corrupted Orderly enemy <i>(it keeps its game state, all tokens, and all attachments)</i>.\nSearch the encounter deck and discard pile for each copy of Suspicious Orderly and remove them from the game.\nShuffle the set-aside <i>Agents of Atlach-Nacha</i> encounter set, each remaining set-aside Corrupted Orderly enemy, and the encounter discard pile into the encounter deck.\nAdd 1 [skull] token and 1 [cultist] token to the infestation bag."
+        "flavor": "Uma presença monstruosa infestou o Hospital St. Mary. Ela fica dentro das paredes e o observa de todos os lados. Em poucos minutos, ela tece teias grossas e grudentas em cada uma das salas que você visita. As luzes do hospital estão piscando ou apagadas, e alguns dos aparelhos médicos mais avançados estão quebrados e cobertos por teias.",
+        "name": "A Infestação se Alastra",
+        "text": "<b>Forçado</b> - No final da fase do mythos: Faça um teste de infestação.",
+        "back_name": "O Caos se Instaura",
+        "back_flavor": "De repente, o caos irrompe no hospital. Um chiado e som de batidas emergem das paredes. Na escuridão, você mal consegue ver as formas de criaturas bizarras parecidas com aranhas correndo à distância. Conforme você vira uma esquina, você vê um assistente se contorcendo no chão encerado, convulsionando de forma violenta, como se estivesse possuído por uma força insidiosa. Você corre até o lado dele e o vira de barriga para cima... o rosto dele está quase todo coberto por uma teia grossa, e seus olhos estão arregalados e vidrados. Ele não reage quando você o chacoalha.",
+        "back_text": "Encontre cada inimigo Assistente Suspeito em jogo e substitua-o por um inimigo Assistente Corrompido previamente separado <i>(ele mantém o estado de jogo, todas as fichas e todos os anexos dele)</i>.\nProcure cada cópia de Assistente Suspeito no baralho de encontros e na pilha de descarte e remova-as do jogo.\nEmbaralhe o conjunto de encontros <i>Agentes de Atlach-Nacha</i> previamente separado, cada inimigo Assistente Corrompido restante previamente separado e a pilha de descarte de encontros no baralho de encontros.\nAdicione 1 ficha [skull] e 1 ficha [cultist] à bolsa de infestação."
     },
     {
         "code": "06066",
-        "flavor": "The entire building has become infested with a sinister evil - something that does not follow the laws of nature. You need to find some way to either stop it or to escape before it consumes you, too.",
-        "name": "Hospital of Horrors",
-        "text": "<b>Forced</b> - At the end of the mythos phase: Make an infestation test.\nEach [[Spider]] enemy at an infested location gets +1 fight and +1 evade.",
-        "back_name": "Desperate Escape",
-        "back_flavor": "The infestation has claimed the hospital in its entirety. Not a single room has been left untouched. You race through its halls, searching desperately for a way out, and find only web-covered walls, victims wrapped in silken cocoons, and dead hospital staff hanging from the ceiling.",
-        "back_text": "In your Campaign Log, record 8 tally marks next to \"Steps of the Bridge.\"\n<b>(→R4)</b>"
+        "flavor": "O prédio inteiro está infestado por um mal sinistro - algo que não segue as leis da natureza. Você precisa encontrar alguma forma de acabar com isso ou escapar antes que ele consuma você também.",
+        "name": "Hospital dos Horrores",
+        "text": "<b>Forçado</b> - No final da fase do mythos: Faça um teste de infestação.\nCada inimigo [[Aranha]] em um local infestado recebe +1 de luta e +1 de evasão.",
+        "back_name": "Fuga Desesperada",
+        "back_flavor": "A infestação tomou o hospital por inteiro. Não sobrou nenhum cômodo intocado. Você corre pelos corredores, procurando desesperadamente uma saída, e encontra apenas paredes cobertas por teias, vítimas envoltas em casulos de seda e funcionários do hospital mortos pendurados no teto.",
+        "back_text": "Faça 8 marcas ao lado de \"Passos da Ponte\" no Registro da Campanha.\n<b>(→R4)</b>"
     },
     {
         "code": "06067",
-        "flavor": "Something is wrong with your companions, and while medical science has come far, it can’t account for what is happening to them. You’ve decided to take it upon yourself to figure out what is wrong and set things right.",
-        "name": "Looking for Answers",
-        "back_name": "A Promising Lead",
-        "back_flavor": "From hospital records and snippets of hushed conversation, you are able to glean that there was recently another patient in the hospital whose condition closely mirrored that of your friends. After being comatose for weeks, the patient abruptly and inexplicably awakened just this morning. Baffled, the doctors have quarantined the patient somewhere in the basement of the hospital, below the eastern ward.",
-        "back_text": "Put the set-aside Stairwell and Basement Door locations into play.\nCheck the current agenda.\n- If it is agenda 2 or 3, make an infestation test.\n- If it is agenda 1, immediately advance to agenda 2."
+        "flavor": "Há algo errado com seus companheiros e, embora as ciências médicas já tenham avançado bastante, elas não são capazes de entender o que está acontecendo com eles. Você decide assumir a responsabilidade de descobrir qual é o problema e como resolvê-lo.",
+        "name": "Procurando por Respostas",
+        "back_name": "Uma Pista Promissora",
+        "back_flavor": "Juntando as informações dos registros do hospital e de conversas sussurradas, você consegue deduzir que recentemente houve um paciente no hospital com uma condição semelhante àquela de seus amigos. Após ficar em coma por semanas, o paciente de forma abrupta e inexplicável acordou hoje de manhã. Confusos, os médicos colocaram o paciente em quarentena em algum lugar do porão do hospital, embaixo da ala leste.",
+        "back_text": "Coloque em jogo os locais Escada e Porta do Porão previamente separados.\nVerifique a agenda atual.\n- Se for a agenda 2 ou 3, faça um teste de infestação.\n- Se for a agenda 1, avance imediatamente para a agenda 2."
     },
     {
         "code": "06068",
-        "flavor": "You need to learn where this mysterious patient is being kept. If you can find them and speak with them, perhaps they can provide some answers about what is happening to your friends.",
-        "name": "Search for the Patient",
-        "text": "<b>Objective</b> - If an investigator controls Randolph Carter, advance.",
-        "back_name": "Carter's Statement",
-        "back_flavor": "After some persuading, you manage to convince the blond-haired man to listen to your story. Once you explain to him what has happened to your companions, he shakes his head in solemn understanding. \"I knew this Virgil fellow would cause trouble. If only I had convinced him not to write that story...\" You ask him what he means, and he lets out a long sigh before elaborating: \"It's all true. All of it. The Dreamlands is real. And I believe that something is causing it to merge with the waking world. That's where all of this is coming from,\" he explains, motioning to the spiderwebs in the corners of the room. \"With your help, I may be able to temporarily stop the infestation from spreading. Then we can investigate this matter further.\" He rises from his cot and shakes your hand. \"My name is Randolph, by the way. Randolph Carter.\"",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck."
+        "flavor": "Você precisa descobrir onde esse paciente misterioso está sendo mantido. Se você conseguir encontrá-lo e falar com ele, talvez ele possa fornecer algumas respostas sobre o que está acontecendo com seus amigos.",
+        "name": "Busca pelo Paciente",
+        "text": "<b>Objetivo</b> - Se um investigador controlar Randolph Carter, avance.",
+        "back_name": "Relato de Carter",
+        "back_flavor": "Após usar um pouco de persuasão, você consegue convencer o homem loiro a escutar a sua história. Quando você explica a ele o que aconteceu com seus companheiros, ele balança a cabeça demonstrando compreender. \"Sabia que esse tal de Virgil causaria problemas. Se eu tivesse conseguido convencê-lo a não escrever aquela história...\" Você pergunta o que ele quer dizer, e ele exala um suspiro profundo antes de explicar: \"É tudo verdade. Tudo. As Terras Oníricas são reais. E acredito que alguma coisa está fazendo com que elas se fundam com o mundo desperto. É de lá que tudo isso está vindo\", ele explica, apontando para as teias de aranha nos cantos do cômodo. \"Com a sua ajuda, talvez eu seja capaz de parar temporariamente a infestação de se alastrar. Assim poderemos investigar melhor essa questão.\" Ele levanta da cama e aperta sua mão. \"Ah, meu nome é Randolph. Randolph Carter.\"",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "06069",
-        "flavor": "With the aid of Randolph Carter, you must attempt to close the rifts that have opened between the Dreamlands and the waking world.",
-        "name": "Containing the Outbreak",
-        "text": "Each infested location gains: \"[action]: Test [willpower] (X) to attempt to seal the rift. X is this location's shroud. Investigators at this location may spend 1 [per_investigator] clues, as a group, to automatically succeed. If you succeed, replace the damage token on this location with a horror token. For the remainder of the game, this location cannot become infested.\"\n<b>Objective</b> - If there are no infested locations in play, advance.",
-        "back_name": "The Next Step",
-        "back_flavor": "",
-        "back_text": "Check Campaign Log.\n- <i>If Dr. Maheswaran joined the investigation</i> and she was in play when the scenario ended, <b>(→R1)</b>.\n- <i>If Dr. Maheswaran joined the investigation</i> and she was not in play when the scenario ended, <b>(→R2)</b>.\n- <i>If Dr. Maheswaran stayed with her patients</i> , <b>(→R3)</b>."
+        "flavor": "Com a ajuda de Randolph Carter, você deve tentar fechar as fendas abertas entre as Terras Oníricas e o mundo desperto.",
+        "name": "Conter o Surto",
+        "text": "Cada local infestado ganha: \"[action]: Teste [willpower] (X) para tentar selar a fenda. X é o valor de véu deste local. Os investigadores neste local podem gastar 1 [per_investigator] pistas, em grupo, para ter sucesso automaticamente. Se você tiver sucesso, substitua a ficha de dano neste local por uma ficha de horror. Pelo restante do jogo, este local não pode ser infestado.\"\n<b>Objetivo</b> - Se não houver locais infestados em jogo, avance.",
+        "back_name": "O Próximo Passo",
+        "back_flavor": "<blockquote><i>Quando a última fenda é selada, a infestação cessa, e o hospital volta ao normal. \"Bom trabalho,\" parabeniza Randolph. \"Mas acredito que esse assunto ainda deve ser investigado com mais detalhes. Não sabemos o que causou tudo isso.\" Você menciona que ainda há a questão de seus companheiros, que se recusam a acordar. \"Sim, claro - isso também. Venha, vamos para algum lugar mais privado para discutir qual será nosso próximo passo. Infelizmente, acredito que não há nada mais que possamos fazer para ajudar seus amigos aqui.\" Você não sabe se Randolph quis dizer \"aqui\" referindo-se ao \"hospital\" ou \"aqui\" como \"o mundo desperto\", mas de qualquer forma, as coisas não parecem boas para seus companheiros.</i></blockquote>",
+        "back_text": "Verifique o Registro da Campanha.\n- <i>Se a Dra. Maheswaran se juntou à investigação</i> e ela estava em jogo quando o cenário terminou, <b>(→R1)</b>.\n- <i>Se a Dra. Maheswaran se juntou à investigação</i> e ela não estava em jogo quando o cenário terminou, <b>(→R2)</b>.\n- <i>Se a Dra. Maheswaran ficou com os pacientes dela</i>, <b>(→R3)</b>."
     },
     {
         "code": "06070",
-        "flavor": "In the corner of the windows, silken webbing creeps along the glass, spun almost of its own accord. Was that there when you first arrived...?",
-        "name": "Waiting Room",
-        "text": "While Waiting Room is not infested, it gains: \"[action]: <b>Resign.</b> You flee the hospital, leaving your companions behind.\"",
-        "traits": "St Mary's.",
-        "back_flavor": "The hospital’s waiting room is pleasant but boring, with several rows of benches and chairs. Nearby, a short bookshelf is filled with a variety of reading material, most of which you find dreadfully monotonous."
+        "flavor": "No canto das janelas, teias de seda se espalham pelo vidro, tecidas quase como por conta própria. Elas já estavam lá quando você chegou...?",
+        "name": "Sala de Espera",
+        "text": "Enquanto a Sala de Espera não estiver infestada, ela ganha: \"[action]: <b>Renúncia.</b> Você foge do hospital, abandonando seus companheiros.\"",
+        "traits": "Hospital St. Mary.",
+        "back_flavor": "A sala de espera do hospital é agradável, mas tediosa, com diversas fileiras de bancos e cadeiras. Há uma pequena estante repleta de diversos materiais de leitura, em sua maioria, extremamente monótonos para você."
     },
     {
         "code": "06071",
-        "flavor": "This room contains the aftermath of what must have been a gruesome admission. Splatters of dried blood cover the mattress in the center of the room, and medical supplies - bandages, gauze, and syringes - litter the floor.",
-        "name": "Emergency Room",
-        "text": "While you are in the Emergency Room, each of your skill tests gets +1 difficulty for each card committed to it.",
-        "traits": "St Mary's.",
-        "back_flavor": "You peek into the emergency ward and find several other rooms besides the one where your companions are being kept."
+        "flavor": "Esta sala contém o resultado do que deve ter sido uma admissão horrível. Respingos de sangue seco cobrem o colchão no centro do cômodo, e suprimentos médicos - curativos, gaze e seringas - estão espalhados pelo chão.",
+        "name": "Sala de Emergência",
+        "text": "Enquanto você estiver na Sala de Emergência, cada um de seus testes de perícia recebe +1 de dificuldade para cada carta comprometida no teste.",
+        "traits": "Hospital St. Mary.",
+        "back_flavor": "Você espia a ala de emergência e encontra diversos outros quartos além daquele onde estão seus companheiros."
     },
     {
         "code": "06072",
-        "flavor": "This room is filled with beds, each one surrounded by a partition curtain. High-tech machines sit next to each bed, ready to administer all sorts of radical treatments.",
-        "name": "Experimental Therapies Ward",
-        "text": "[reaction] When you investigate Experimental Therapies Ward, take 1 horror: Experimental Therapies Ward gets -2 shroud for this investigation.",
-        "traits": "St Mary's.",
-        "back_flavor": "A sign over this hallway reads \"Experimental Therapies.\" You’re not sure what sorts of remedies the staff at St. Mary’s experiment with, and you’re not sure you want to know."
+        "flavor": "Este cômodo está repleto de camas, cada uma separada por uma cortina. Há máquinas tecnológicas perto de cada leito, prontas para administrar todos os tipos de tratamentos radicais.",
+        "name": "Ala de Terapias Experimentais",
+        "text": "[reaction] Quando você investigar a Ala de Terapias Experimentais, sofra 1 de horror: Ala de Terapias Experimentais recebe -2 de véu nessa investigação.",
+        "traits": "Hospital St. Mary.",
+        "back_flavor": "Há uma placa de \"Terapias Experimentais\" neste corredor. Você não sabe com que medicamentos os funcionários do Hospital St. Mary faziam experimentos, e acha que prefere mesmo não saber."
     },
     {
         "code": "06073",
-        "flavor": "Shelves of folders line the walls of this room, and for some strange reason, they are completely waterlogged. You notice that the ceiling has partially collapsed due to mold and rot, and water drips from the ceiling onto the floor. Webs stick to your shoes with every step you take.",
-        "name": "Records Office",
-        "text": "[action][action][action] If you are not engaged with any enemies: One at a time, take 4 basic investigate actions.",
-        "traits": "St Mary's.",
-        "back_flavor": "A plaque next to the door of this room reads: \"RECORDS.\"\nUnderneath that, another sign warns: \"STAFF ONLY.\""
+        "flavor": "Prateleiras de pastas cobrem as paredes desta sala e, por alguma estranha razão, elas estão completamente ensopadas. Você percebe que parte do teto caiu devido ao mofo e à podridão, e a água pinga do teto para o chão. Teias grudam em seus sapatos a cada passo que você dá.",
+        "name": "Sala de Arquivo",
+        "text": "[action][action][action] Se você não estiver engajado com nenhum inimigo: Uma por vez, realize 4 ações de investigar básicas.",
+        "traits": "Hospital St. Mary.",
+        "back_flavor": "Há uma placa ao lado da porta desta sala: \"ARQUIVO.\"\nEmbaixo dessa placa, há outra alertando: \"APENAS FUNCIONÁRIOS.\""
     },
     {
         "code": "06074",
-        "name": "Stairwell",
-        "text": "[reaction] After you enter Stairwell from a non-[[Basement]] location: Move to a [[Basement]] location. Then, test [agility] (4). If you fail, take 2 damage.\n<b>Forced</b> - After Stairwell becomes infested: Make an infestation test.",
-        "traits": "St Mary's.",
-        "back_flavor": "Through an unmarked door in the hall behind the experimental therapies ward, a dark staircase leads deeper into the hospital."
+        "name": "Escada",
+        "text": "[reaction] Após você entrar na Escada vindo de um local que não seja de [[Porão]]: Mova-se para um local de [[Porão]]. Então, teste [agility] (4). Se você falhar, sofra 2 de dano.\n<b>Forçado</b> - Após a Escada ficar infestada: Faça um teste de infestação.",
+        "traits": "Hospital St. Mary.",
+        "back_flavor": "Por uma porta não identificada no corredor atrás da ala de terapias experimentais, uma escada escura leva para outras áreas do hospital."
     },
     {
         "code": "06075",
-        "flavor": "That doesn't look human.",
-        "name": "Morgue",
-        "text": "[action]: Test [willpower] (3). If you succeed, discover 1 clue at this location. If you fail, take 1 horror.\n<b>Forced</b> - After the last remaining clue is discovered from Morgue: Make an infestation test.",
-        "traits": "St Mary's. Basement.",
-        "back_name": "Basement Door",
-        "back_flavor": "One of several unmarked wooden doors in the cold, musty basement of St. Mary’s Hospital."
+        "flavor": "Isso não parece humano.",
+        "name": "Necrotério",
+        "text": "[action]: Teste [willpower] (3). Se você tiver sucesso, descubra 1 pista neste local. Se você falhar, sofra 1 de horror.\n<b>Forçado</b> - Após a última pista restante ser descoberta no Necrotério: Faça um teste de infestação.",
+        "traits": "Hospital St. Mary. Porão.",
+        "back_name": "Porta do Porão",
+        "back_flavor": "Uma das diversas portas de madeira sem identificação no porão frio e mofado do Hospital St. Mary."
     },
     {
         "code": "06076",
-        "flavor": "This room seems to have been abandoned midsurgery. On the operating table lies a deceased patient completely covered in a thin sheet... save for the spindly, spiderlike legs emerging from the patient's body.",
-        "name": "Operating Room",
-        "text": "[action][action]: Choose an investigator at your location and test [intellect] (4). If you succeed, heal 3 damage from that investigator. If you fail, deal 1 damage to that investigator.",
-        "traits": "St Mary's. Basement.",
-        "back_name": "Basement Door",
-        "back_flavor": "One of several unmarked wooden doors in the cold, musty basement of St. Mary’s Hospital."
+        "flavor": "Parece que esta sala foi abandonada no meio de uma cirurgia. Na mesa de operação, há um paciente morto completamente coberto por um lençol fino... exceto pelas pernas delgadas parecidas com as de uma aranha que emergem do corpo do paciente.",
+        "name": "Sala de Operação",
+        "text": "[action][action]: Escolha um investigador em seu local e teste [intellect] (4). Se você tiver sucesso, cure 3 de dano desse investigador. Se você falhar, cause 1 de dano a esse investigador.",
+        "traits": "Hospital St. Mary. Porão.",
+        "back_name": "Porta do Porão",
+        "back_flavor": "Uma das diversas portas de madeira sem identificação no porão frio e mofado do Hospital St. Mary."
     },
     {
         "code": "06077",
-        "flavor": "The patient you've been looking for sits on a bed in the middle of this dark room. You ask him about his condition, but he merely replies, \"Why should I help you? You'd never believe me, anyway.\"",
-        "name": "Private Room",
-        "text": "[action]: <b>Parley.</b> Test [willpower] (2). If you succeed, test [intellect] (2). If you succeed, investigators at this location may spend 1 [per_investigator] clues as a group to give control of the set-aside Randolph Carter asset to an investigator at this location.",
-        "traits": "St Mary's. Basement.",
-        "back_name": "Basement Door",
-        "back_flavor": "One of several unmarked wooden doors in the cold, musty basement of St. Mary’s Hospital."
+        "flavor": "O paciente que você estava procurando está em uma cama no meio deste quarto escuro. Você pergunta sobre a condição dele, mas ele responde apenas \"Por que eu deveria ajudá-lo? Você nunca acreditaria em mim.\"",
+        "name": "Quarto Privativo",
+        "text": "[action]: <b>Negociata.</b> Teste [willpower] (2). Se você tiver sucesso, teste [intellect] (2). Se você tiver sucesso, os investigadores neste local podem gastar 1 [per_investigator] pistas, em grupo, para dar o controle do ativo Randolph Carter previamente separado a um investigador neste local.",
+        "traits": "Hospital St. Mary. Porão.",
+        "back_name": "Porta do Porão",
+        "back_flavor": "Uma das diversas portas de madeira sem identificação no porão frio e mofado do Hospital St. Mary."
     },
     {
         "code": "06078",
-        "name": "The Infestation Begins...",
-        "text": "Place 1 damage token on the location with the most clues (the 2 locations with the most clues if there are 3 or 4 investigators in the game). For the remainder of the scenario, damage tokens on locations represent the spreading infestation. Each location with a damage token on it is an \"infested\" location.\nCreate a separate bag consisting of the following tokens: [skull], [tablet], [tablet], [tablet], [tablet], [cultist], [cultist]. (If you do not have a second bag, use a cup, bowl, or other opaque container.) This is the infestation bag, and these are infestation tokens. They are not chaos tokens.\nSome abilities will instruct the players to make an infestation test. An infestation test may cause the infestation to spread to other locations or endanger investigators at infested locations. To resolve an infestation test, an investigator must reveal a random infestation token from the infestation bag, and resolve the effects for that token as indicated on the other side of this card.\nFlip this card over and place it next to the scenario reference card.",
-        "back_name": "Infestation Test",
-        "back_text": "<i>Use these results only when revealing infestation tokens from the infestation bag.</i>\n[skull]: Set this token aside. Search the encounter deck and discard pile for a [[Spider]] enemy and spawn it at the infested location nearest to any investigator.\n[tablet]: Set this token aside.\n[cultist]: Set this token aside. Choose a location connected to an infested location. That location becomes infested <i>(place a damage token on it to mark this.)</i>. Then, if there are 2 or more [cultist] tokens set aside, return all set-aside infestation tokens to the infestation bag."
+        "name": "A Infestação Começa",
+        "text": "Coloque 1 ficha de dano no local com mais pistas (os 2 locais com mais pistas, se houver 3 ou 4 investigadores no jogo). Pelo restante do cenário, fichas de dano nos locais representam a infestação se espalhando. Cada local com uma ficha de dano é um local \"infestado\".\nCrie uma bolsa separada com as seguintes fichas: [skull], [tablet], [tablet], [tablet], [tablet], [cultist], [cultist]. (Se você não tiver uma segunda bolsa, use uma xícara, tigela ou qualquer outro recipiente opaco.) Esta será a bolsa de infestação, e estas as fichas de infestação. Elas não são fichas de caos.\nAlgumas habilidades instruirão os jogadores a fazer um teste de infestação. Um teste de infestação pode fazer com que a infestação se espalhe para outros locais ou coloque investigadores em perigo em um local infestado. Para resolver um teste de infestação, um investigador deve revelar uma ficha de infestação aleatória da bolsa de infestação e resolver os efeitos dessa ficha conforme indicado no verso desta carta.\nVire esta carta para o outro lado e coloque-a ao lado da carta de referência de cenário.",
+        "back_name": "Teste de Infestação",
+        "back_text": "<i>Use estes resultados somente ao revelar fichas de infestação da bolsa de infestação.</i>\n[skull]: Separe esta ficha. Procure um inimigo [[Aranha]] no baralho de encontros e na pilha de descarte e faça-o surgir no local infestado mais próximo a um investigador.\n[tablet]: Separe esta ficha.\n[cultist]: Separe esta ficha. Escolha um local conectado a um local infestado. Esse local fica infestado <i>(coloque uma ficha de dano sobre ele para indicar isso)</i>. Então, se houver 2 ou mais fichas [cultist] separadas, devolva todas as fichas de infestação separadas para a bolsa de infestação."
     },
     {
         "code": "06079",
         "name": "Randolph Carter",
-        "subname": "Chained to the Waking World",
-        "text": "You get +1 [willpower] and +1 [intellect].\n[reaction] After an [elder_thing] symbol is revealed during a skill test at your location, exhaust Randolph Carter: Draw 2 cards.",
-        "traits": "Ally. Dreamer.",
+        "subname": "Acorrentado ao Mundo Desperto",
+        "text": "Você recebe +1 [willpower] e +1 [intellect].\n[reaction] Após um símbolo [elder_thing] ser revelado durante um teste de perícia em seu local, esgote Randolph Carter: Compre 2 cartas.",
+        "traits": "Aliado. Sonhador.",
         "slot": "Ally"
     },
     {
         "code": "06080",
-        "name": "Dr. Shivani Maheswaran",
-        "subname": "Emergency Physician",
-        "text": "[free] Exhaust Dr. Shivani Maheswaran: Automatically evade an engaged Suspicious Orderly.\n[reaction] When an investigator reveals a [skull] or [cultist] symbol on an infestation token, remove Dr. Shivani Maheswaran from the game: Cancel that token and return it to the infestation bag.",
-        "traits": "Ally. Medic."
+        "name": "Dra. Shivani Maheswaran",
+        "subname": "Médica de Emergência",
+        "text": "[fast] Esgote Dra. Shivani Maheswaran: Evada automaticamente um Assistente Suspeito engajado.\n[reaction] Quando um investigador revelar um símbolo [skull] ou [cultist] em uma ficha de infestação, remova Dra. Shivani Maheswaran do jogo: Cancele essa ficha e devolva-a para a bolsa de infestação.",
+        "traits": "Aliado. Médico."
     },
     {
         "code": "06081",
-        "name": "Suspicious Orderly",
-        "text": "Hunter.\nSuspicious Orderly cannot attack, be attacked, or be dealt damage.\nWhile Suspicious Orderly is engaged with you, you cannot investigate.",
-        "traits": "Humanoid. Staff."
+        "name": "Assistente Suspeito",
+        "text": "Caçador.\nAssistente Suspeito não pode atacar, ser atacado ou sofrer dano.\nEnquanto Assistente Suspeito estiver engajado com você, você não pode investigar.",
+        "traits": "Humanoide. Funcionário."
     },
     {
         "code": "06082",
-        "name": "Corrupted Orderly",
-        "text": "Hunter.\n<b>Forced</b> - When Corrupted Orderly is dealt 1 or more damage while at an infested location: Cancel 1 of that damage.",
-        "traits": "Humanoid. Staff. Spider."
+        "name": "Assistente Corrompido",
+        "text": "Caçador.\n<b>Forçado</b> - Quando Assistente Corrompido sofrer 1 ou mais de dano enquanto estiver em um local infestado: Cancele 1 desse dano.",
+        "traits": "Humanoide. Funcionário. Aranha."
     },
     {
         "code": "06083",
-        "name": "Outbreak",
-        "text": "<b>Revelation</b> - Perform an infestation test. If you are at an infested location, treat each [tablet] token you reveal as a [skull] token instead.",
-        "traits": "Hazard."
+        "name": "Surto",
+        "text": "<b>Revelação</b> - Realize um teste de infestação. Se você estiver em um local infestado, trate cada ficha [tablet] que você revelar como uma ficha [skull] em vez disso.",
+        "traits": "Risco."
     },
     {
         "code": "06084",
-        "name": "Grey Weaver",
-        "text": "<b>Prey</b> - Lowest [agility].\nHunter.\nWhile Grey Weaver is ready, each investigator at its location cannot take move actions.",
-        "traits": "Monster. Spider."
+        "name": "Tecelã Cinza",
+        "text": "<b>Presa</b> - Menor [agility].\nCaçador.\nEnquanto Tecelã Cinza estiver preparada, cada investigador no local dela não poderá realizar ações de movimento.",
+        "traits": "Monstro. Aranha."
     },
     {
         "code": "06085",
-        "name": "Will of the Spider-Mother",
-        "text": "<b>Revelation</b> - Test [willpower] (3). If there is a [[Spider]] enemy at your location, you cannot commit cards to this skill test. If you fail, you cannot attack or investigate until the end of the round.",
-        "traits": "Power."
+        "name": "Determinação da Aranha Mãe",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Se houver um inimigo [[Aranha]] em seu local, você não poderá comprometer cartas neste teste de perícia. Se você falhar, você não poderá atacar ou investigar até o final da rodada.",
+        "traits": "Poder."
     },
     {
         "code": "06086",
-        "name": "The Crawling Mist",
-        "text": "<b>Prey</b> - Most cards in hand.\nHunter. Massive.\nIncrease the difficulty for you to attack or attempt to evade The Crawling Mist by 1 for each card in your hand with an encounter card back.",
-        "traits": "Monster. Avatar."
+        "name": "A Névoa Rastejante",
+        "text": "<b>Presa</b> - Mais cartas na mão.\nCaçador. Massivo.\nAumente a dificuldade para você atacar ou tentar evadir A Névoa Rastejante em 1 para cada carta na sua mão que tenha o verso de carta de encontro.",
+        "traits": "Monstro. Avatar."
     },
     {
         "code": "06087",
-        "name": "Law of 'Ygiroth",
-        "subname": "Chaos",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\nYou cannot play cards or trigger abilities on player cards with an odd printed resource cost.\n[action] Discard a player card with an even printed resource cost from your hand: Discard this card from your hand.",
+        "name": "Lei de 'Ygiroth",
+        "subname": "Caos",
+        "text": "Perigo. Escondido.\n<b>Revelação</b> - Adicione secretamente esta carta à sua mão.\nVocê não pode jogar cartas ou ativar habilidades em cartas de jogador com um custo de recurso ímpar impresso.\n[action] Descarte uma carta de jogador com um custo de recurso par impresso da sua mão: Descarte esta carta da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "06088",
-        "name": "Law of 'Ygiroth",
-        "subname": "Discord",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\nYou cannot commit cards to skill tests with an odd number of total skill icons on them.\n[action] Discard a player card with an even number of total skill icons from your hand: Discard this card from your hand.",
+        "name": "Lei de 'Ygiroth",
+        "subname": "Discórdia",
+        "text": "Perigo. Escondido.\n<b>Revelação</b> - Adicione secretamente esta carta à sua mão.\nVocê não pode comprometer cartas em testes de perícia com um número ímpar de ícones de perícia totais nelas.\n[action] Descarte uma carta de jogador com um número par de ícones de perícia totais da sua mão: Descarte esta carta da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "06089",
-        "name": "Law of 'Ygiroth",
-        "subname": "Pandemonium",
-        "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add this card to your hand.\nYou cannot play cards or commit cards to skill tests with an odd number of words in their title. <i>(A word is any text separated by spaces.)</i>\n[action] Discard a player card with an even number of words in its title from your hand: Discard this card from your hand.",
+        "name": "Lei de 'Ygiroth",
+        "subname": "Pandemônio",
+        "text": "Perigo. Escondido.\n<b>Revelação</b> - Adicione secretamente esta carta à sua mão.\nVocê não pode jogar cartas ou comprometer cartas em testes de perícia com um número ímpar de palavras no título delas. <i>(Uma palavra é qualquer texto separado por espaços.)</i>\n[action] Descarte uma carta de jogador com um número par de palavras no título dela da sua mão: Descarte esta carta da sua mão.",
         "traits": "Terror."
     },
     {
         "code": "06090",
-        "flavor": "\"...no god or daemon could have aspired to discoveries and conquests like those which we planned in whispers.\" - H. P. Lovecraft, \"Hypnos\"",
-        "name": "Whispers of Hypnos",
-        "text": "Peril.\n<b>Revelation</b> - Choose a skill ([willpower], [intellect], [combat], or [agility]). For the remainder of the round, each investigator gets -2 to the chosen skill. You cannot choose a skill that has already been chosen by a copy of this effect this round.",
+        "flavor": "\"...nenhum deus ou demônio poderia ter almejado descobertas e conquistas como aquelas que planejamos em sussurros.\" - H. P. Lovecraft, \"Hipnos\"",
+        "name": "Sussurros de Hipnos",
+        "text": "Perigo.\n<b>Revelação</b> - Escolha uma perícia ([willpower], [intellect], [combat] ou [agility]). Pelo restante da rodada, cada investigador recebe -2 na perícia escolhida. Você não pode escolher uma perícia que já tenha sido escolhida por uma cópia deste efeito nesta rodada.",
         "traits": "Terror."
     },
     {
         "code": "06091",
-        "name": "Hunting Ghast",
-        "text": "Hunter.\n<b>Prey</b> - Most damage.\n<b>Forced</b> - After Hunting Ghast enters a location with a [[Gug]] enemy: Ready each [[Gug]] enemy at its location and deal 1 damage to Hunting Ghast.",
-        "traits": "Humanoid. Monster. Ghast."
+        "name": "Abantesma Caçador",
+        "text": "Caçador.\n<b>Presa</b> - Mais dano.\n<b>Forçado</b> - Após Abantesma Caçador entrar em um local com um inimigo [[Gug]]: Prepare cada inimigo [[Gug]] no local dele e cause 1 de dano a Abantesma Caçador.",
+        "traits": "Humanoide. Monstro. Abantesma."
     },
     {
         "code": "06092",
-        "name": "Lumbering Gug",
-        "text": "<b>Forced</b> - After Lumbering Gug exhausts: It does not ready during the next upkeep phase.",
-        "traits": "Monster. Gug."
+        "name": "Gug Trôpego",
+        "text": "<b>Forçado</b> - Após Gug Trôpego ser esgotado: Ele não será preparado durante a próxima fase de manutenção.",
+        "traits": "Monstro. Gug."
     },
     {
         "code": "06093",
-        "name": "Dreamer's Curse",
-        "text": "<b>Revelation</b> - Test [willpower] (5). For each point you fail by, take 1 damage, to a maximum of 3 damage. For the purposes of counting icons committed to this skill test, [intellect], [combat], and [agility] icons count as matching icons, and [willpower] and [wild] icons count as 2 matching icons.",
-        "traits": "Curse."
+        "name": "Maldição do Sonhador",
+        "text": "<b>Revelação</b> - Teste [willpower] (5). Para cada ponto que você falhar, sofra 1 de dano, até um máximo de 3 de dano. Para fins de contagem de ícones comprometidos neste teste de perícia, ícones [intellect], [combat] e [agility] contam como ícones correspondentes, e ícones [willpower] e [wild] contam como 2 ícones correspondentes.",
+        "traits": "Maldição."
     },
     {
         "code": "06094",
-        "name": "Somniphobia",
-        "text": "<b>Revelation</b> - Test [willpower] (5). For each point you fail by, take 1 horror, to a maximum of 3 horror. For the purposes of counting icons committed to this skill test, [intellect], [combat], and [agility] icons count as matching icons, and [willpower] and [wild] icons count as 2 matching icons.",
+        "name": "Somnifobia",
+        "text": "<b>Revelação</b> - Teste [willpower] (5). Para cada ponto que você falhar, sofra 1 de horror, até um máximo de 3 de horror. Para fins de contagem de ícones comprometidos neste teste de perícia, ícones [intellect], [combat] e [agility] contam como ícones correspondentes, e ícones [willpower] e [wild] contam como 2 ícones correspondentes.",
         "traits": "Terror."
     },
     {
         "code": "06095",
-        "name": "Deeper Slumber",
-        "text": "<b>Revelation</b> - Put Deeper Slumber into play in your threat area.\nYour maximum hand size is reduced by 3 and is checked after each time you draw 1 or more cards.\n[action][action]: Discard Deeper Slumber.",
-        "traits": "Curse."
+        "name": "Sono Profundo",
+        "text": "<b>Revelação</b> - Coloque Sono Profundo em jogo em sua área de ameaças.\nSeu tamanho de mão máximo é reduzido em 3 e é verificado cada vez que você comprar 1 ou mais cartas.\n[action][action]: Descarte Sono Profundo.",
+        "traits": "Maldição."
     },
     {
         "code": "06096",
-        "name": "Dreamlands Eclipse",
-        "text": "<b>Revelation</b> - Put Dreamlands Eclipse into play next to the agenda deck.\n<b>Forced</b> - When you initiate an investigation: You must either take 1 horror, or your location gets +2 shroud for this investigation.\n<b>Forced</b> - At the end of the round: Discard Dreamlands Eclipse.",
-        "traits": "Power."
+        "name": "Eclipse nas Terras Oníricas",
+        "text": "<b>Revelação</b> - Coloque Eclipse nas Terras Oníricas em jogo, ao lado do baralho de agendas.\n<b>Forçado</b> - Quando você iniciar uma investigação: Você deve sofrer 1 de horror ou seu local recebe +2 de véu nesta investigação.\n<b>Forçado</b> - No final da rodada: Descarte Eclipse nas Terras Oníricas.",
+        "traits": "Poder."
     },
     {
         "code": "06097",
-        "name": "Prismatic Phenomenon",
-        "text": "<b>Revelation</b> - Put Prismatic Phenomenon into play in your threat area.\nThe first time you perform one of the following actions (draw, resource, or play) each round, it costs 1 additional action.\n<b>Forced</b> - After you successfully investigate a location: Instead of discovering clues, discard Prismatic Phenomenon.",
-        "traits": "Power."
+        "name": "Fenômeno Prismático",
+        "text": "<b>Revelação</b> - Coloque Fenômeno Prismático em jogo em sua área de ameaças.\nA primeira vez que você realizar uma das seguintes ações (comprar, recurso ou jogar) em cada rodada, ela custará 1 ação adicional.\n<b>Forçado</b> - Após você investigar com sucesso um local: Em vez de descobrir pistas, descarte Fenômeno Prismático.",
+        "traits": "Poder."
     },
     {
         "code": "06098",
-        "name": "Night Terrors",
-        "text": "<b>Revelation</b> - Put Night Terrors into play in your threat area.\n<b>Forced</b> - After you fail a skill test: Reveal the top 3 cards of your deck. Draw each weakness revealed this way and remove the other cards from the game.\n[action] If Night Terrors is in your threat area: Test [willpower] (4). After this test ends, discard Night Terrors <i>(even if you fail)</i>.",
+        "name": "Terrores Noturnos",
+        "text": "<b>Revelação</b> - Coloque Terrores Noturnos em jogo em sua área de ameaças.\n<b>Forçado</b> - Após você falhar em um teste de perícia: Revele as 3 cartas do topo do seu baralho. Compre cada fraqueza revelada dessa forma e remova as outras cartas do jogo.\n[action] Se Terrores Noturnos estiver em sua área de ameaças: Teste [willpower] (4). Após este teste terminar, descarte Terrores Noturnos <i>(mesmo se você falhar)</i>.",
         "traits": "Terror."
     },
     {
         "code": "06099",
-        "name": "Glimpse of the Underworld",
-        "text": "<b>Revelation</b> - Put Glimpse of the Underworld into play in your threat area.\n<b>Forced</b> - When you would take damage and/or horror: Take 1 additional damage or horror.\n[free]: Discard Glimpse of the Underworld. Then, take 1 damage and 1 horror.",
+        "name": "Vislumbre do Mundo Subterrâneo",
+        "text": "<b>Revelação</b> - Coloque Vislumbre do Mundo Subterrâneo em jogo em sua área de ameaças.\n<b>Forçado</b> - Quando você for sofrer dano e/ou horror: Sofra 1 de dano ou de horror adicional.\n[fast]: Descarte Vislumbre do Mundo Subterrâneo. Então, sofra 1 de dano e 1 de horror.",
         "traits": "Terror."
     },
     {
         "code": "06100",
-        "name": "Threads of Reality",
-        "text": "<b>Revelation</b> - Attach to the non-permanent, non-weakness asset you control with the highest printed cost. Otherwise, Threads of Reality gains surge.\nTreat attached asset as if its printed text box were blank (except for [[Traits]] and forced abilities).\n[action] Discard an asset you control: Discard Threads of Reality.",
-        "traits": "Power."
+        "name": "Fios da Realidade",
+        "text": "<b>Revelação</b> - Anexe ao ativo não permanente e não fraqueza que você controla com o maior custo impresso. Caso contrário, Fios da Realidade ganha ímpeto.\nTrate o ativo anexado como se sua caixa de texto impresso estivesse em branco (exceto as [[Propriedades]] e habilidades forçadas).\n[action] Descarte um ativo que você controla: Descarte Fios da Realidade.",
+        "traits": "Poder."
     },
     {
         "code": "06101",
-        "name": "Spider of Leng",
-        "text": "<b>Forced</b> - When the enemy phase ends: Add 1 swarm card to each Swarm of Spiders enemy in play. If there are no Swarm of Spiders enemies in play, search the encounter deck and discard pile for a Swarm of Spiders enemy and spawn it at Spider of Leng's location with no swarm cards.",
-        "traits": "Monster. Spider."
+        "name": "Aranha de Leng",
+        "text": "<b>Forçado</b> - Quando a fase dos inimigos terminar: Adicione 1 carta de enxame a cada inimigo Enxame de Aranhas em jogo. Se não houver inimigos Enxame de Aranhas em jogo, procure um inimigo Enxame de Aranhas no baralho de encontros e na pilha de descarte e faça-o surgir no local de Aranha de Leng sem cartas de enxame.",
+        "traits": "Monstro. Aranha."
     },
     {
         "code": "06102",
-        "name": "Swarm of Spiders",
-        "text": "Swarming 2.\nX equals the number of Swarm of Spiders enemies at this location <i>(including swarm cards)</i>.",
-        "traits": "Creature. Spider."
+        "name": "Enxame de Aranhas",
+        "text": "Enxame 2.\nX é igual ao número de inimigos Enxame de Aranhas neste local <i>(incluindo cartas de enxame)</i>.",
+        "traits": "Criatura. Aranha."
     },
     {
         "code": "06103",
-        "name": "Sickening Webs",
-        "text": "<b>Revelation</b> - Attach to your location.\nEach [[Spider]] enemy at attached location gains retaliate and alert. Investigators cannot move out of attached location.\n[action]: Test [combat] (3) or [agility] (3). If you succeed, discard Sickening Webs.",
-        "traits": "Obstacle."
+        "name": "Teias Perturbadoras",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\nCada inimigo [[Aranha]] no local anexado ganha retaliação e alerta. Os investigadores não podem se mover para fora do local anexado.\n[action]: Teste [combat] (3) ou [agility] (3). Se você tiver sucesso, descarte Teias Perturbadoras.",
+        "traits": "Obstáculo."
     },
     {
         "code": "06104",
-        "name": "Hunted by Corsairs",
-        "text": "<b>Revelation</b> - Attach Hunted by Corsairs to the current act.\n<b>Forced</b> - When the act advances: Each investigator takes 2 damage.\nAttached act gains: \"[action]: Test [intellect] (4) to outwit the Corsairs or [agility] (4) to sneak past them. If you succeed, discard Hunted by Corsairs.\"",
-        "traits": "Scheme."
+        "name": "Caçado por Corsários",
+        "text": "<b>Revelação</b> - Anexe Caçado por Corsários ao ato atual.\n<b>Forçado</b> - Quando o ato avançar: Cada investigador sofre 2 de dano.\nO ato anexado ganha: \"[action]: Teste [intellect] (4) para enganar os Corsários ou [agility] (4) para escapar furtivamente deles. Se você tiver sucesso, descarte Caçado por Corsários.\"",
+        "traits": "Esquema."
     },
     {
         "code": "06105",
-        "name": "Corsair of Leng",
-        "text": "<b>Spawn</b> - Nearest [[City]] or [[Surface]] location.\nAlert.\n<b>Forced</b> - After Corsair of Leng attacks via its alert keyword: It gets -3 evade for the remainder of the phase.",
-        "traits": "Humanoid. Monster."
+        "name": "Corsário de Leng",
+        "text": "<b>Surgir</b> - Local de [[Cidade]] ou [[Superfície]] mais próximo.\nAlerta.\n<b>Forçado</b> - Após Corsário de Leng atacar por meio da palavra-chave alerta dele: Ele recebe -3 de evasão pelo restante da fase.",
+        "traits": "Humanoide. Monstro."
     },
     {
         "code": "06106",
-        "flavor": "\"...although they live mostly on fungi it is muttered that they have also a slight taste for meat...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Furtive Zoog",
-        "text": "<b>Spawn</b> - Engaged with the investigator at your location with the lowest [combat].\n<b>Prey</b> - Lowest [combat].\nRetaliate. Swarming 1.",
-        "traits": "Creature. Zoog."
+        "flavor": "\"...apesar de terem uma alimentação baseada principalmente em fungos, há boatos de que também gostam de carne...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Zoog Furtivo",
+        "text": "<b>Surgir</b> - Engajado com o investigador em seu local com o menor [combat].\n<b>Presa</b> - Menor [combat].\nRetaliação. Enxame 1.",
+        "traits": "Criatura. Zoog."
     },
     {
         "code": "06107",
-        "flavor": "\"...one sees their weird eyes long before one can discern their small, slippery brown outlines.\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Stealthy Zoog",
-        "text": "<b>Spawn</b> - Engaged with the investigator at your location with the lowest [agility].\n<b>Prey</b> - Lowest [agility].\nAlert. Swarming 1.",
-        "traits": "Creature. Zoog."
+        "flavor": "\"...é possível ver seus estranhos olhos muito antes que se possa distinguir o pequeno contorno de seus corpos marrons traiçoeiros.\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Zoog Sorrateiro",
+        "text": "<b>Surgir</b> - Engajado com o investigador em seu local com a menor [agility].\n<b>Presa</b> - Menor [agility].\nAlerta. Enxame 1.",
+        "traits": "Criatura. Zoog."
     },
     {
         "code": "06108",
-        "flavor": "\"Most of them live in burrows, but some inhabit the trunks of the great trees...\" - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Inconspicuous Zoog",
-        "text": "<b>Spawn</b> - Any connecting location.\nHunter. Swarming 2.\n<b>Forced</b> - When Inconspicuous Zoog is defeated: Cancel all excess damage and move any of its remaining swarm/host cards to a connecting location, exhausted.",
-        "traits": "Creature. Zoog."
+        "flavor": "\"A maioria deles vive em tocas, mas alguns vivem em troncos de grandes árvores...\" - H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Zoog Inconspícuo",
+        "text": "<b>Surgir</b> - Qualquer local conectado.\nCaçador. Enxame 2.\n<b>Forçado</b> - Quando Zoog Inconspícuo for derrotado: Cancele todo o dano excedente e mova todas as cartas de enxame/hospedeiro restantes dele para um local conectado, esgotadas.",
+        "traits": "Criatura. Zoog."
     },
     {
         "code": "06109",
-        "name": "Zoog Burrow",
-        "text": "<b>Revelation</b> - Test [agility] (3). For each point you fail by, add 1 swarm card to the nearest swarming [[Zoog]] enemy. If you fail and there are no such enemies in play, search the encounter deck and discard pile for a [[Zoog]] enemy, draw it, and shuffle the encounter deck.",
-        "traits": "Hazard."
+        "name": "Toca de Zoogs",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Para cada ponto que você falhar, adicione 1 carta de enxame ao inimigo [[Zoog]] com enxame mais próximo. Se você falhar, e não houver nenhum inimigo desse tipo em jogo, procure um inimigo [[Zoog]] no baralho de encontros e na pilha de descarte, compre-o e embaralhe o baralho de encontros.",
+        "traits": "Risco."
     }
 ]

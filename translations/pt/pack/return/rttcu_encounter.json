@@ -1,441 +1,441 @@
 [
     {
         "code": "54016",
-        "name": "Return to Disappearance at the Twilight Estate",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Disappearance at the Twilight Estate</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Put the [[Spectral]] version of the Wine Cellar <i>(card #28)</i> into play.<hr>\nFor the duration of this scenario, the following additional rule applies:\n\"While resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks.\".\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para Desaparecimento na Mansão Crepuscular",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Desaparecimento na Mansão Crepuscular</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Coloque em jogo a versão [[Espectral]] da Adega <i>(carta #28)</i>.\n<hr>Durante este cenário, aplica-se a seguinte regra adicional:\n\"Ao resolver a traição Nas Garras do Observador, O Observador Espectral não se esgota após atacar.\".\nAnexe esta carta à carta de referência do cenário como lembrete."
     },
     {
         "code": "54017",
-        "name": "Return to The Witching Hour",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Witching Hour</i> shown here.\n- Remove Arkham Woods <i>(Quiet Glade)</i> from the game.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- When choosing 5 Witch-Haunted Woods locations to put into play at random, include the 2 new Witch-Haunted Woods included in this encounter set, for a total of 9 possibilities.\n- Set each of the new Arkham Woods locations aside, out of play. (You may optionally gather the Arkham Woods locations included in the <i>Return to The Devourer Below</i> and set those aside, as well, if your collection includes them. This encounter set can be found in the <i>Return to the Night of the Zealot</i> expansion.)\n- When building the act deck, include both versions of act 4. When advancing to act 4a, put both act cards into play; the text on both cards is active."
+        "name": "Retorno para A Hora das Bruxas",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para A Hora das Bruxas</i> como mostrados aqui.\n- Remova Floresta de Arkham <i>(Clareira Silenciosa)</i> do jogo.\n<b>(Continua no verso).</b>",
+        "back_text": "- Ao escolher 5 locais Mata Assombrada por Bruxas para colocar em jogo aleatoriamente, inclua as 2 novas Mata Assombrada por Bruxas deste conjunto de encontros, para um total de 9 possibilidades.\n- Deixe cada um dos novos locais Floresta de Arkham separado, fora de jogo. (Opcionalmente, você pode reunir os locais Floresta de Arkham incluídos em <i>Retorno para O Devorador das Profundezas</i> e deixá-los separados também, caso possua em sua coleção. Este conjunto de encontros pode ser encontrado na expansão <i>Retorno para a Noite do Zelote</i>.)\n- Ao construir o baralho de atos, inclua ambas as versões do ato 4. Ao avançar para o ato 4a, coloque as duas cartas de atos em jogo; o texto em ambas as cartas está ativo."
     },
     {
         "code": "54018",
-        "flavor": "For what purpose have these people gathered? Are they the cause of the disturbances in these woods? And if so, what is their true goal?",
-        "name": "A Circle Unbroken",
-        "text": "<b>Objective</b> - <i>\"Perhaps we can learn more from them...\"</i> If there are more than 1 [per_investigator] exhausted [[Witch]] enemies at the Witches' Circle, investigators at the Witches' Circle may spend the requisite number of clues, as a group, to advance.",
-        "back_name": "A Circle Forged",
-        "back_flavor": "The hooded figures stand down once they realize you are not fighting them or working to disrupt their ritual. \"They are not the ones from before - the interlopers who interfered with our ritual,\" one of them says, pulling off her hood to reveal striking red hair that glows in the firelight. Embers dance around her fingers. \"Are you of the same mind as us, then?\" she asks.\n\"nNo, Erynn,\" the leader of the coven answers for you. \"They are lost.\" She studies you with harsh eyes. \"How came you here?\"\nYou explain how you awoke in the woods, how you were attacked by terrible creatures, and how you came to the center of this circle to discover the truth behind your ordeal.\n\"Anette, I think someone delivered them here,\" the red-haired witch named Erynn whispers, mystified.\n\"We should finish here while the circle remains closed. There may be others in these woods. Come, sisters. Let us continue our work,\" Anette says.",
+        "flavor": "Com que propósito essas pessoas se reuniram? Serão elas a causa dos distúrbios nestas matas? E se sim, qual é o seu verdadeiro objetivo?",
+        "name": "Um Círculo Inviolado",
+        "text": "<b>Objetivo</b> - <i>\"Talvez possamos aprender mais com eles...\"</i> Se houver mais de 1 [per_investigator] inimigos [[Bruxa]] esgotados no Círculo das Bruxas, os investigadores em Círculo das Bruxas podem gastar o número necessário de pistas, como um grupo, para avançar.",
+        "back_name": "Um Círculo Forjado",
+        "back_flavor": "As figuras encapuzadas se afastam quando percebem que você não está lutando contra elas ou trabalhando para interromper seu ritual. \"Eles não são os de antes - os intrusos que interferiram em nosso ritual\", diz uma delas, tirando o capuz para revelar um impressionante cabelo ruivo que brilha à luz do fogo. Brasas dançam em seus dedos. \"Você pensa da mesma forma que nós, então?\" ela pergunta.\n\"Não, Erynn,\" a líder do coven responde por você. \"Eles estão perdidos.\" Ela estuda você com um olhar severo. \"Como você veio parar aqui?\"\nVocê explica como acordou na floresta, como foi atacado por criaturas terríveis e como chegou ao centro deste círculo para descobrir a verdade por trás de sua provação.\n\"Anette, acho que alguém os entregou aqui\", sussurra a bruxa ruiva chamada Erynn, perplexa.\n\"Devíamos terminar aqui enquanto o círculo permanece fechado. Pode haver outros nesta floresta. Venham, irmãs. Vamos continuar nosso trabalho\", diz Anette.",
         "back_text": "<b>(→R5)</b>"
     },
     {
         "code": "54019",
-        "name": "Witch-Haunted Woods",
-        "subname": "Witch Tree",
-        "text": "[free] Take 1 direct damage and 1 direct horror: Choose an investigator at a different Witch-Haunted Woods. That investigator heals 1 damage and 1 horror. (Group limit once per round.)",
-        "traits": "Woods.",
-        "back_flavor": "The frigid wind howls around you as you venture deeper into the haunted woods beyond Arkham."
+        "name": "Mata Assombrada por Bruxas",
+        "subname": "Árvore da Bruxa",
+        "text": "[fast] Sofra 1 de dano direto e 1 de horror direto: Escolha um investigador em uma Mata Assombrada por Bruxas diferente. Esse investigador cura 1 de dano e 1 de horror. (Limite de grupo de uma vez por rodada.)",
+        "traits": "Floresta.",
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "54020",
-        "name": "Witch-Haunted Woods",
-        "subname": "Unmarked Graveyard",
-        "text": "<b>Forced</b> - When you discover the last clue from this location: Draw the topmost [[Hex]] treachery in the encounter discard pile. (If you cannot, instead discard cards from the top of the encounter deck until a [[Hex]] treachery is discarded, and draw it.)",
-        "traits": "Woods.",
-        "back_flavor": "The frigid wind howls around you as you venture deeper into the haunted woods beyond Arkham."
+        "name": "Mata Assombrada por Bruxas",
+        "subname": "Cemitério Não Demarcado",
+        "text": "<b>Forçado</b> - Quando você descobrir a última pista deste local: Compre a traição de [[Sortilégio]] mais acima da pilha de descarte de encontros. (Se não puder, descarte cartas do topo do baralho de encontros até que uma traição de [[Sortilégio]] seja descartada e compre-a.)",
+        "traits": "Floresta.",
+        "back_flavor": "O vento gélido uiva à sua volta enquanto você entra mais fundo na mata assombrada além de Arkham."
     },
     {
         "code": "54021",
-        "name": "Arkham Woods",
-        "subname": "Hidden Path",
-        "text": "During the \"enemy attacks\" step of the enemy phase, instead of their standard attack, each ready [[Witch]] enemy at this location attacks each investigator in play. Attacks made in this way do not cause the enemy to exhaust.",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "name": "Floresta de Arkham",
+        "subname": "Caminho Escondido",
+        "text": "Durante a etapa \"inimigos atacam\" da fase de inimigos, em vez do seu ataque padrão, cada inimigo [[Bruxa]] preparado neste local ataca cada investigador em jogo. Os ataques realizados desta forma não deixam o inimigo esgotado.",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "54022",
-        "name": "Arkham Woods",
-        "subname": "Place of Power",
-        "text": "While you are at this location, you cannot cancel or ignore card or game effects, and each encounter card you draw gains peril.",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "name": "Floresta de Arkham",
+        "subname": "Lugar de Poder",
+        "text": "Enquanto você estiver neste local, você não pode cancelar ou ignorar cartas ou efeitos do jogo, e cada carta de encontro que você comprar ganha perigo.",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "54023",
-        "name": "Arkham Woods",
-        "subname": "Bootlegging Operation",
-        "text": "<b>Forced</b> - After you successfully investigate this location: Discard 1 card from the top of the encounter deck for each point you succeeded by.\n<b>Forced</b> - When the encounter deck runs out of cards: Each investigator at this location takes 2 damage.",
-        "traits": "Woods.",
-        "back_flavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why."
+        "name": "Floresta de Arkham",
+        "subname": "Operação Contrabandista",
+        "text": "<b>Forçado</b> - Após você investigar este local com sucesso: Descarte 1 carta do topo do baralho de encontros para cada ponto que teve sucesso.\n<b>Forçado</b> - Quando o baralho de encontros ficar sem cartas: Cada investigador neste local sofre 2 de dano.",
+        "traits": "Floresta.",
+        "back_flavor": "Quando criança, você sempre foi alertado a ficar longe da floresta à noite. Agora você sabe o porquê."
     },
     {
         "code": "54024",
-        "name": "Return to At Death's Doorstep",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to At Death's Doorstep</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Put the Senator Nathaniel Rhodes enemy into play in the Entry Hall, with 1 [per_investigator] clues on him.\n- Put the Wine Cellar location into play.\n- Set the [[Spectral]] version of the Wine Cellar aside, out of play.\n- Set the <i>Unstable Realm</i> encounter set aside, out of play, instead of the <i>Realm of Death</i> encounter set. Likewise, when act 1b instructs the players to shuffle the <i>Realm of Death</i> encounter set into the encounter deck, shuffle in the <i>Unstable Realm</i> encounter set instead.<hr>\nFor the duration of this scenario, the following additional rule applies:\n\"While resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks.\"\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para Na Soleira da Morte",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Na Soleira da Morte</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Coloque o inimigo do Senador Nathaniel Rhodes em jogo no Saguão de Entrada, com 1 [per_investigator] pistas sobre ele.\n- Coloque em jogo o local Adega.\n- Deixe a versão [[Espectral]] Adega separada, fora de jogo.\n- Deixe o conjunto de encontros <i>Reino Instável</i> separado, fora de jogo, em vez do conjunto de encontros <i>Reino da Morte</i>. Da mesma forma, quando o ato 1b instruir os jogadores a embaralhar o conjunto de encontros <i>Reino da Morte</i> no baralho de encontros, embaralhe o conjunto de encontros <i>Reino Instável</i> ao invés.\n<hr>Durante este cenário, aplica-se a seguinte regra adicional:\n\"Ao resolver a traição Nas Garras do Observador, O Observador Espectral não se esgota após atacar.\".\nAnexe esta carta à carta de referência do cenário como lembrete."
     },
     {
         "code": "54025",
-        "flavor": "\"Change is what the people demand, and change is what I aim to give them!\"",
-        "name": "Senator Nathaniel Rhodes",
-        "subname": "Adept Politician",
-        "text": "Aloof.\n[action]: <b>Parley.</b> Test [willpower] (2) to speak with the Senator. If you succeed, either take control of 1 of his clues, or flip 1 doom on him to its clue side. If you fail, flip one of his clues to its doom side.",
-        "traits": "Humanoid. Cultist. Silver Twilight."
+        "flavor": "\"Mudança é o que as pessoas exigem, e mudança é o que pretendo lhes dar!\"",
+        "name": "Senador Nathaniel Rhodes",
+        "subname": "Político Adepto",
+        "text": "Arredio.\n[action]: <b>Negociata.</b> Teste [willpower] (2) para falar com o Senador. Se você tiver sucesso, assuma o controle de 1 das pistas dele ou vire 1 perdição sobre ele para o lado de pista. Se você falhar, vire uma das pistas dele para o lado da perdição.",
+        "traits": "Humanoide. Cultista. Crepúsculo Prateado."
     },
     {
         "code": "54026",
-        "flavor": "\"Do you understand who you are meddling with?\"",
+        "flavor": "\"Você sabe com quem está se intrometendo?\"",
         "name": "Dmitri Konstantinov",
-        "subname": "Taking the Long View",
-        "text": "<b>Spawn</b> - The location with no other [[Silver Twilight]] enemies farthest from you.\n<b>Forced</b> - After Dmitri Konstantinov enters play: Place 2 doom on him.\n[reaction] After you evade Dmitri Konstantinov: For every 2 points you succeeded by, remove 1 doom from him.",
-        "traits": "Humanoid. Cultist. Silver Twilight."
+        "subname": "Olhando a Longo Prazo",
+        "text": "<b>Surgir</b> - O local sem nenhum outro inimigo [[Crepúsculo Prateado]] mais distante de você.\n<b>Forçado</b> - Após Dmitri Konstantinov entrar em jogo: Coloque 2 perdições nele.\n[reaction] Após você evadir Dmitri Konstantinov: Para cada 2 pontos que você teve sucesso, remova 1 perdição dele.",
+        "traits": "Humanoide. Cultista. Crepúsculo Prateado."
     },
     {
         "code": "54027",
-        "name": "Wine Cellar",
-        "text": "Victorian Halls is connected to Wine Cellar.\n[action]: You disturb the tranquility of this quiet place in search of evidence. Discard cards from the top of the encounter deck until a [[Monster]] enemy is discarded. Set that enemy aside, out of play. Then gain 2 clues <i>(from the token pool)</i>. (Group limit once per game.)",
-        "back_flavor": "A long, darkened stairway leads down into Josef Meiger's cellar. If you're careful, maybe you can take a gander at what he keeps down there...",
-        "back_text": "Victorian Halls is connected to Wine Cellar."
+        "name": "Adega",
+        "text": "Corredores Vitorianos está conectado à Adega.\n[action]: Você perturba a tranquilidade deste lugar silencioso em busca de evidências. Descarte cartas do topo do baralho de encontros até que um inimigo [[Monstro]] seja descartado. Deixe esse inimigo separado, fora de jogo. Em seguida, ganhe 2 pistas <i>(da reserva de fichas)</i>. (Limite de grupo de uma vez por jogo.)",
+        "back_flavor": "Uma escada longa e escura leva ao porão de Josef Meiger. Se você tomar cuidado, talvez possa dar uma olhada no que ele guarda lá embaixo...",
+        "back_text": "Corredores Vitorianos está conectado à Adega."
     },
     {
         "code": "54028",
-        "name": "Wine Cellar",
-        "text": "Victorian Halls is connected to Wine Cellar.\n[reaction] After you successfully investigate the Wine Cellar: Either discover 1 additional clue, or remove 1 doom from a [[Silver Twilight]] enemy in play.\n<b>Haunted</b> - You must either place 1 doom on a [[Silver Twilight]] enemy in play, or take 1 direct horror.",
-        "traits": "Spectral.",
-        "back_flavor": "The stench of blood and decaying wood emanates from behind the door at the bottom of the dark, dank staircase.",
-        "back_text": "Victorian Halls is connected to Wine Cellar."
+        "name": "Adega",
+        "text": "Corredores Vitorianos está conectado à Adega.\n[reaction] Após investigar com sucesso a Adega: Descubra 1 pista adicional ou remova 1 perdição de um inimigo [[Crepúsculo Prateado]] em jogo.\n<b>Assombrado</b> - Você deve colocar 1 perdição em um inimigo [[Crepúsculo Prateado]] em jogo ou sofrer 1 de horror direto.",
+        "traits": "Espectral.",
+        "back_flavor": "O fedor de sangue e madeira em decomposição emana de trás da porta, no fundo da escadaria escura e úmida.",
+        "back_text": "Corredores Vitorianos está conectado à Adega."
     },
     {
         "code": "54029",
-        "name": "Return to The Secret Name",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Secret Name</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Before creating the \"Unknown Places\" deck, add the 4 new Unknown Places locations to the original 7 Unknown Places locations. Set the Witch House Ruins aside and randomly remove 4 Unknown Places locations from the game. Then, continue creating the Unknown Places deck as normal."
+        "name": "Retorno para O Nome Secreto",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para O Nome Secreto</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Antes de criar o baralho \"Lugares Desconhecidos\", adicione os 4 novos locais Lugares Desconhecidos aos 7 locais Lugares Desconhecidos originais. Deixe Ruínas da Casa da Bruxa separada e remova aleatoriamente 4 Lugares Desconhecidos do jogo. Em seguida, continue criando o baralho de Lugares Desconhecidos normalmente."
     },
     {
         "code": "54030",
-        "name": "Temple of R'lyeh",
-        "text": "<b>Forced</b> - After you reveal Temple of R'lyeh: Test [willpower] (3). If you fail, draw the top card of the encounter deck. If you fail by 3 or more, that card gains surge.",
-        "traits": "Extradimensional. Otherworld.",
-        "back_name": "Unknown Places",
-        "back_flavor": "It was also possible that the inhabitants of a given dimensional realm could survive entry to many unknown and incomprehensible realms of additional or indefinitely multiplied dimensions - be they within or outside the given space-time continuum - and that the converse would be likewise true.\n- H. P. Lovecraft, <u>The Dreams in the Witch House</u>"
+        "name": "Templo de R'lyeh",
+        "text": "<b>Forçado</b> - Após você revelar Templo de R'lyeh: Teste [willpower] (3). Se você falhar, compre a carta do topo do baralho de encontros. Se você falhar por 3 ou mais, essa carta ganha ímpeto.",
+        "traits": "Extradimensional. Outro Mundo.",
+        "back_name": "Lugares Desconhecidos",
+        "back_flavor": "Também era possível que os habitantes de um determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "54031",
-        "name": "The Price Manor",
-        "text": "[action]: Test [combat] (5) to topple the strange, eldritch statue. If you succeed, remove 1 doom from Nahab, even if she is out of play. (Group limit one success per game.)\n<b>Haunted</b> - Place 1 doom on Nahab (even if she is out of play).",
+        "name": "A Mansão Price",
+        "text": "[action]: Teste [combat] (5) para derrubar a estátua estranha e sobrenatural. Se tiver sucesso, remova 1 perdição de Nahab, mesmo que ela esteja fora de jogo. (Limite de grupo de um sucesso por jogo.)\n<b>Assombrado</b> - Coloque 1 perdição em Nahab (mesmo que ela esteja fora de jogo).",
         "traits": "Extradimensional.",
-        "back_name": "Unknown Places",
-        "back_flavor": "It was also possible that the inhabitants of a given dimensional realm could survive entry to many unknown and incomprehensible realms of additional or indefinitely multiplied dimensions - be they within or outside the given space-time continuum - and that the converse would be likewise true.\n- H. P. Lovecraft, <u>The Dreams in the Witch House</u>"
+        "back_name": "Lugares Desconhecidos",
+        "back_flavor": "Também era possível que os habitantes de um determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "54032",
-        "name": "The 9th Ward",
-        "text": "[action]: <b>Investigate.</b> Investigate using [agility] instead of [intellect]. If you succeed, after discovering clues, you may move to any [[Extradimensional]] location.\n<b>Haunted</b> - You cannot leave The 9th Ward this round. During your turn, reduce the shroud value of The 9th Ward by 1.",
+        "name": "O 9º Distrito",
+        "text": "[action]: <b>Investigue.</b> Investigue usando [agility] em vez de [intellect]. Se tiver sucesso, após descobrir as pistas, você pode mover-se para qualquer local [[Extradimensional]].\n<b>Assombrado</b> - Você não pode sair de O 9º Distrito nesta rodada. Durante o seu turno, reduza o valor do véu de O 9º Distrito em 1.",
         "traits": "Extradimensional.",
-        "back_name": "Unknown Places",
-        "back_flavor": "It was also possible that the inhabitants of a given dimensional realm could survive entry to many unknown and incomprehensible realms of additional or indefinitely multiplied dimensions - be they within or outside the given space-time continuum - and that the converse would be likewise true.\n- H. P. Lovecraft, <u>The Dreams in the Witch House</u>"
+        "back_name": "Lugares Desconhecidos",
+        "back_flavor": "Também era possível que os habitantes de um determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "54033",
-        "name": "Library of Ebla",
-        "text": "[action]: Test [willpower] (5) to search the library for arcane lore. If you succeed, deal 3 damage to Nahab, even if she is out of play. (Group limit one success per game.)",
+        "name": "Biblioteca de Ebla",
+        "text": "[action]: Teste [willpower] (5) para procurar conhecimento arcano na biblioteca. Se você tiver sucesso, cause 3 de dano a Nahab, mesmo que ela esteja fora de jogo. (Limite de grupo de um sucesso por jogo.)",
         "traits": "Extradimensional.",
-        "back_name": "Unknown Places",
-        "back_flavor": "It was also possible that the inhabitants of a given dimensional realm could survive entry to many unknown and incomprehensible realms of additional or indefinitely multiplied dimensions - be they within or outside the given space-time continuum - and that the converse would be likewise true.\n- H. P. Lovecraft, <u>The Dreams in the Witch House</u>"
+        "back_name": "Lugares Desconhecidos",
+        "back_flavor": "Também era possível que os habitantes de um determinado reino dimensional pudessem sobreviver à entrada em muitos reinos desconhecidos e incompreensíveis de dimensões adicionais ou multiplicadas indefinidamente - estejam elas dentro ou fora do contínuo espaço-tempo -, e que o oposto seria igualmente verdadeiro.\n- H. P. Lovecraft, <i>Os Sonhos na Casa da Bruxa</i>"
     },
     {
         "code": "54034",
-        "name": "Return to The Wages of Sin",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Wages of Sin</i> shown here.\n- Set the Erynn MacAoidh story asset aside, out of play.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Check the Campaign Log. <i>If Erynn wants to meet</i>, when building the act deck, use the new Act 1a - \"In Pursuit of Answers\" instead of the original act 1, and include both versions of act 2. When advancing to act 2a, put both act cards into play; the text on both cards is active.\n- Randomly choose one of the two Hangman's Brook locations to use during this scenario's setup. Remove the other version from the game.\n- When randomly choosing 4 Heretic enemies to set aside, shuffle the 2 new Heretic enemies in with the original 6, for a total of 8 possibilities.<hr>\nFor the duration of this scenario, the following additional rule applies:\n\"While resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks.\"\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para Os Ordenados do Pecado",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Os Ordenados do Pecado</i> como mostrados aqui.\n- Deixe o ativo de história Erynn MacAoidh separado, fora de jogo.\n<b>(Continua no verso).</b>",
+        "back_text": "- Verifique o Registro da Campanha. <i>Se Erynn quer se encontrar</i>, ao construir o baralho de atos, use o novo Ato 1a - \"Em Busca de Respostas\" em vez do ato 1 original e inclua ambas as versões do ato 2. Ao avançar para o ato 2a, coloque ambas as cartas de atos em jogo; o texto em ambas as cartas está ativo.\n- Escolha aleatoriamente um dos dois locais Riacho do Carrasco para usar durante a preparação deste cenário. Remova a outra versão do jogo.\n- Ao escolher aleatoriamente 4 inimigos Herege para separar, embaralhe os 2 novos inimigos Herege com os 6 originais, para um total de 8 possibilidades.\n<hr>Durante este cenário, aplica-se a seguinte regra adicional:\n\"Ao resolver a traição Nas Garras do Observador, O Observador Espectral não se esgota após atacar.\"\nAnexe esta carta à carta de referência do cenário como lembrete."
     },
     {
         "code": "54035",
-        "flavor": "You have come to Hangman's Hill to investigate reports over the last few nights of ghost sightings and strange activities in the woods. The witch named Erynn told you to meet her here...but for what purpose?",
-        "name": "In Pursuit of Answers",
-        "text": "Locations cannot be flipped to their [[Spectral]] side.",
-        "back_name": "The Barrier Crossed",
-        "back_flavor": "Soft chanting guides you to a gloomy clearing near the abandoned chapel. A circle of witchweed surrounds the clearing, swaying gently in the breeze. At the center of the clearing, a cloaked woman kneels before an unmarked grave, far from the rest of the graveyard. You watch in quiet for a few minutes while the woman sings an old, somber melody. It reminds you somewhat of a child's lullaby, with a dark gravity that betrays its purpose. As soon as the song ends, she turns to face you. You recognize Erynn by her crimson red hair and the dark circles that hang beneath her eyes. \"You again.\" She rises. \"Have you come here for answers, as I have?\"",
-        "back_text": "Spawn 1 set-aside Heretic enemy at each of the following locations: The Gallows, Heretics' Graves, Chapel Attic, and Chapel Crypt. Add 2 [per_investigator] clues to each location.\nPut the set-aside Erynn MacAoidh story asset into play at the Haunted Fields, under no player's control.\nEach investigator puts into play 1 set-aside Spectral Web asset, under their control."
+        "flavor": "Você foi até a Colina do Carrasco investigar relatos de avistamentos de fantasmas e atividades estranhas na mata durante as últimas noites. A bruxa chamada Erynn disse para você encontrá-la aqui... mas com que objetivo?",
+        "name": "Em Busca de Respostas",
+        "text": "Os locais não podem ser virados para o lado [[Espectral]].",
+        "back_name": "A Barreira Cruzada",
+        "back_flavor": "Cânticos suaves guiam você até uma clareira sombria perto da capela abandonada. Um círculo de erva-de-bruxa envolve o lugar, balançando gentilmente com a brisa. No centro da clareira, uma mulher encapuzada se ajoelha diante de uma cova anônima, longe do restante do cemitério. Você observa em silêncio por alguns minutos, enquanto a mulher canta uma melodia antiga e triste. O canto lembra um pouco uma canção de ninar - tranquilizante, mas com um peso sombrio que trai o seu propósito. Assim que a canção termina, ela se vira para encarar você. Você reconhece Erynn por seu cabelo ruivo e pelas olheiras que aparecem sob seus olhos. \"Você novamente.\" Ela se levanta. \"Você veio aqui em busca de respostas, como eu?\"",
+        "back_text": "Faça surgir 1 inimigo Herege previamente separado em cada um dos seguintes locais: A Forca, Túmulos dos Hereges, Sótão da Capela e Cripta da Capela. Adicione 2 [per_investigator] pistas em cada um desses locais.\nColoque o ativo de história de Erynn MacAoidh em jogo nos Campos Assombrados, sem o controle de nenhum jogador.\nCada investigador coloca em jogo sob seu controle 1 ativo Teia Espectral, previamente separado."
     },
     {
         "code": "54036",
-        "flavor": "\"The spirits of my kin are restless,\" Erynn explains. \"But the knowledge they possess is too great to ignore. Please, help me learn from them.\"",
-        "name": "In Pursuit of the Beyond",
-        "text": "[reaction] When you would \"banish\" a ghost: You may instead place it beneath Erynn MacAoidh, Heretic side faceup.\n[action] If you are at Erynn MacAoidh's location, spend 1 [per_investigator] clues: <b>Parley.</b> Choose a Heretic beneath her and place it beneath this act.\n<b>Objective</b> - Help Erynn find answers by placing Heretics beneath this act. If there are 3 beneath this act, advance.",
-        "back_name": "Questionable Motives",
-        "back_flavor": "\"I...I do not know what to make of this,\" Erynn says as you ruminate on the discoveries you've made. The spirits were indeed roused by the presence of the creature in the mist, but it almost seemed to be guiding them. Commanding them. You ask Erynn what kind of creature could do such a thing.\n\"She was one of us, once. The greatest of us. And perhaps the most dangerous.\" She sighs. It all makes sense now. There is only one witch you know of who would inspire such reverence and such fear: Keziah Mason.\n\"Now Anette grasps at the forbidden knowledge she once held. This ritual... I am no longer sure we should go through with it. I fear I have been a fool this whole time.\" Her dark gaze meets yours, unwavering. \"Let me come with you. Perhaps together we can put a stop to this.\"",
+        "flavor": "\"Os espíritos dos meus parentes estão inquietos\", explica Erynn. \"Mas o conhecimento que eles possuem é grande demais para ser ignorado. Por favor, ajude-me a aprender com eles.\"",
+        "name": "Em Busca do Além",
+        "text": "[reaction] Quando você for \"banir\" uma fantasma: Em vez disso, você pode colocá-la abaixo de Erynn MacAoidh, com o lado Herege para cima.\n[action] Se você estiver no local de Erynn MacAoidh, gaste 1 [per_investigator] pista: <b>Negociata.</b> Escolha um Herege abaixo dela e coloque-o abaixo deste ato.\n<b>Objetivo</b> - Ajude Erynn a encontrar respostas colocando Hereges sob este ato. Se houver 3 abaixo deste ato, avance.",
+        "back_name": "Motivos Questionáveis",
+        "back_flavor": "\"Eu... eu não sei o que pensar disso\", diz Erynn enquanto você reflete sobre as descobertas que fez. Os espíritos foram realmente despertados pela presença da criatura na névoa, mas parecia que ela os estava guiando. Comandando-os. Você pergunta a Erynn que tipo de criatura poderia fazer uma coisa dessas.\n\"Ela já foi uma de nós. A maior de nós. E talvez a mais perigosa.\" Ela suspira. Tudo faz sentido agora. Há apenas uma bruxa que você conhece que inspiraria tanta reverência e tanto medo: Keziah Mason.\n\"Agora Anette se apega ao conhecimento proibido que ela possuía. Este ritual... não tenho mais certeza se devemos realizá-lo. Temo ter sido uma tola esse tempo todo.\" O olhar sombrio dela encontra o seu, inabalável. \"Deixe-me ir com você. Talvez juntos possamos acabar com isso.\"",
         "back_text": "<b>(→R3)</b>"
     },
     {
         "code": "54037",
-        "flavor": "Originating from a natural spring near the peak of Hangman’s Hill, the narrow, shallow brook fills the surrounding woods with a quiet, peaceful babbling. The brook winds down the hill southward, forming the western border of Arkham's Uptown district.",
-        "name": "Hangman's Brook",
-        "text": "[action]: <b>Resign.</b> \"Whose bright idea was this, anyway?\""
+        "flavor": "Originando-se de um manancial próximo ao pico da Colina do Carrasco, este riacho estreito e raso preenche a mata circundante com um murmurar de água agradável e pacífico. O riacho serpenteia pela colina em direção ao sul, formando a fronteira oeste do distrito Uptown de Arkham.",
+        "name": "Riacho do Carrasco",
+        "text": "[action]: <b>Renúncia.</b> \"De quem foi mesmo essa brilhante ideia?\""
     },
     {
         "code": "54037b",
-        "name": "Hangman's Brook",
-        "text": "[action]: <b>Resign.</b> \"Whose bright idea was this, anyway?\"\n<b>Haunted</b> - Place 1 clue from the supply on Hangman's Brook.",
-        "traits": "Spectral."
+        "name": "Riacho do Carrasco",
+        "text": "[action]: <b>Renúncia.</b> \"De quem foi mesmo essa brilhante ideia?\"\n<b>Assombrado</b> - Coloque 1 pista da reserva em Riacho do Carrasco.",
+        "traits": "Espectral."
     },
     {
         "code": "54038",
-        "name": "Heretic",
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
-        "traits": "Monster. Geist. Witch. Spectral. Elite."
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
     },
     {
         "code": "54038b",
-        "flavor": "AIR... PLEASE, I NEED AIR...",
-        "name": "Unfinished Business",
-        "text": "<blockquote><i>The drowned spirit lunges for you, croaking with the garbled sounds of torment. Sodden weeds are tangled through its hair.</i></blockquote>\nKeep this card in your threat area (this side faceup). If you are eliminated, flip it over.\n<b>Forced</b> - At the end of the round: You must either discard an asset you control or flip this card back to its enemy side.\n[action] If you are at Hangman's Brook and it has no clues on it: Test a skill of your choice (5). If you succeed, the ghost is \"banished\" (resolve the text below).<hr>\n<b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>At the bottom of the riverbank, you find the spirit's remains. You dig a shallow grave beside the brook and there you lay its body to rest, dry and safe at long last.</i></blockquote>\nAdd this card to the victory display."
+        "flavor": "AR... POR FAVOR, PRECISO DE AR...",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>O espírito afogado avança em sua direção, grasnando com os sons distorcidos do tormento. Ervas daninhas encharcadas estão emaranhadas em seus cabelos.</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No final da rodada: Você deve descartar um ativo que você controla ou virar esta carta de volta para o lado inimigo.\n[action] Se você estiver em Riacho do Carrasco e ele não tiver nenhuma pista: Teste uma perícia de sua escolha (5). Se tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo).\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>No fundo da margem do rio você encontra os restos mortais do espírito. Você cava uma cova rasa ao lado do riacho e lá deposita seu corpo para descansar, finalmente seco e seguro.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
     },
     {
         "code": "54039",
-        "name": "Heretic",
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
-        "traits": "Monster. Geist. Witch. Spectral. Elite."
+        "name": "Herege",
+        "text": "Herege recebe +2 [per_investigator] de vida.\nEnquanto Herege estiver em um local não [[Espectral]], ela ganha arredio e não pode ser engajada ou sofrer dano.\n[fast] Gaste 1 pista: <b>Negociata.</b> Olhe o outro lado de Herege <i>(sem resolver seu texto)</i>.\n<b>Forçado</b> - Após Herege ser derrotada: Vire-a para o outro lado e resolva o texto.",
+        "traits": "Monstro. Geist. Bruxa. Espectral. Elite."
     },
     {
         "code": "54039b",
-        "flavor": "IT'S COMING! IT'S COMING FOR US BOTH!",
-        "name": "Unfinished Business",
-        "text": "<blockquote><i>The wraith is in a panic, casting its gaze into the dark woods in search of some enigmatic predator. What could something that is dead possibly fear?</i></blockquote>\nKeep this card in your threat area (this side faceup). If you are eliminated, flip it over.\n<b>Forced</b> - At the start of the enemy phase: If The Spectral Watcher is in play, ready it.\n[action]: <b>Evade.</b> Use only on The Spectral Watcher. Use your lowest skill for this evasion attempt. If you succeed, the ghost is \"banished\" (resolve the text below) <i>(in addition to evading The Spectral Watcher)</i>.<hr>\n<b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>You force the spectral horror back, buying enough time to calm the spirit down. As it dissolves into the night, its gaze never wanders from the watcher's form.</i></blockquote>\nAdd this card to the victory display."
+        "flavor": "ESTÁ VINDO! ESTÁ VINDO POR NÓS DOIS!",
+        "name": "Negócios Inacabados",
+        "text": "<blockquote><i>O espectro está em pânico, lançando seu olhar para a floresta escura em busca de algum predador enigmático. O que algo que está morto poderia temer?</i></blockquote>\nMantenha esta carta em sua área de ameaças (com este lado para cima). Se você for eliminado, vire-a para o outro lado.\n<b>Forçado</b> - No início da fase dos inimigos: Se O Observador Espectral estiver em jogo, prepare-o.\n[action]: <b>Evada.</b> Use apenas no Observador Espectral. Use sua perícia mais baixa para esta tentativa de evasão. Se tiver sucesso, a fantasma é \"banida\" (resolva o texto abaixo) <i>(além de escapar do Observador Espectral)</i>.\n<hr><b>Não leia até esta fantasma ser \"banida.\"</b>\n<blockquote><i>Você força o horror espectral a recuar, ganhando tempo suficiente para acalmar o espírito. À medida que se dissolve na noite, seu olhar nunca se desvia da forma do observador.</i></blockquote>\nAdicione esta carta ao painel de vitórias."
     },
     {
         "code": "54040",
-        "name": "Witchweed",
-        "text": "Peril.\n<b>Revelation</b> - If Witchweed is drawn...\n- ...from the standard encounter deck, shuffle it into the spectral encounter deck.\n- ...from the spectral encounter deck, trigger each haunted ability on your location twice. You may give Witchweed surge to place it in the standard encounter discard pile. Otherwise, place it in the spectral encounter discard pile.",
-        "traits": "Curse."
+        "name": "Erva de Bruxa",
+        "text": "Perigo.\n<b>Revelação</b> - Se Erva de Bruxa for comprada...\n- ...do baralho de encontros padrão, embaralhe-a no baralho de encontros espectral.\n- ...do baralho de encontros espectral, ative cada habilidade assombrado em seu local duas vezes. Você pode dar ímpeto à Erva de Bruxa para colocá-la na pilha de descarte de encontros padrão. Caso contrário, coloque-a na pilha de descarte de encontros espectral.",
+        "traits": "Maldição."
     },
     {
         "code": "54041",
         "name": "Erynn MacAoidh",
-        "subname": "Devoted Enchantress",
-        "text": "Uses (3 secrets).\nYou get +1 [willpower].\n[reaction] When you draw a non-weakness [[Curse]] or [[Power]] treachery, spend 1 secret and exhaust Erynn MacAoidh: Cancel that card's revelation effect.",
-        "traits": "Ally. Witch.",
+        "subname": "Feiticeira Devotada",
+        "text": "Usa (3 segredos).\nVocê recebe +1 [willpower].\n[reaction] Quando você compra uma traição não fraqueza de [[Maldição]] ou [[Poder]], gaste 1 segredo e esgote Erynn MacAoidh: Cancele o efeito de revelação dessa carta.",
+        "traits": "Aliado. Bruxa.",
         "slot": "Ally"
     },
     {
         "code": "54042",
-        "name": "Return to For the Greater Good",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to For the Greater Good</i> shown here.\n- Set the new Hidden Passageway and Sanctum Doorway locations aside, out of play.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Choose 1 of the 2 Lounge locations at random. Put it into play along with the rest of the starting locations. Remove the other version of the Lounge from the game.<hr>\nFor the duration of this scenario, the following additional rules apply:\n\"The <b>Objective</b> on Act 3a is optional.\nAfter all other ([skull]/[cultist]/[tablet]/[elder_thing]) keys have been put into play, if another effect would cause a set-aside key to be put into play, use another unused (+/-) chaos token instead of putting no key into play.\nAt the end of the scenario, add each (+/-) chaos token controlled by an investigator to the victory display. Each one is worth <b>Victory 1</b>.\"\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para Pelo Bem Maior",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Pelo Bem Maior</i> como mostrados aqui.\n- Deixe os novos locais Passagem Escondida e Porta do Sanctum separados, fora de jogo.\n<b>(Continua no verso).</b>",
+        "back_text": "- Escolha 1 dos 2 locais Lounge aleatoriamente. Coloque-o em jogo junto com o restante dos locais iniciais. Remova a outra versão Lounge do jogo.\n<hr>Durante este cenário, aplicam-se as seguintes regras adicionais:\n\"O <b>Objetivo</b> do Ato 3a é opcional.\nApós todas as outras chaves ([skull]/[cultist]/[tablet]/[elder_thing]) serem colocadas em jogo, se outro efeito fizer com que uma chave separada seja colocada em jogo, use outra ficha de caos (+/-) não utilizada em vez de não colocar nenhuma chave em jogo.\nNo final do cenário, adicione cada ficha de caos (+/-) controlada por um investigador ao Painel de Vitórias. Cada uma vale <b>Vitória 1</b>.\"\nAnexe esta carta à carta de referência do cenário como lembrete."
     },
     {
         "code": "54043",
-        "flavor": "The lounge is warm, cozy, and surprisingly empty. There's got to be something else here...right?",
+        "flavor": "O salão é quente, aconchegante e surpreendentemente vazio. Deve haver algo mais aqui... certo?",
         "name": "Lounge",
-        "text": "<b>Forced</b> - After the Lounge is revealed: Put the set-aside Vault and Library locations into play.\n[action] Investigators at the Lounge spend 1 [per_investigator] clues, as a group: Put the set-aside Hidden Passageway location into play.",
-        "traits": "Lodge.",
-        "back_flavor": "As you approach the staircase leading to the second floor of the mansion, you smell burning candle wax. It is quiet enough that you can hear the gentle crinkling of a page being turned."
+        "text": "<b>Forçado</b> - Após o Lounge ser revelado: Coloque em jogo os locais Cofre e Biblioteca previamente separados.\n[action] Os investigadores no Lounge gastam 1 [per_investigator] pista, como um grupo: Coloque em jogo o local Passagem Escondida previamente separado.",
+        "traits": "Loja.",
+        "back_flavor": "Ao se aproximar da escadaria que leva para o segundo andar da mansão, você sente o cheiro de cera de vela queimando. Está tão quieto que você consegue ouvir o gentil farfalhar de páginas sendo viradas."
     },
     {
         "code": "54044",
-        "name": "Relic Storage",
-        "text": "While an investigator controls the [skull] key, Relic Storage is connected to Lodge Catacombs, and vice versa.\n<b>Forced</b> - After Relic Storage is revealed: Place 1 random set-aside key on it.",
-        "traits": "Lodge.",
-        "back_name": "Hidden Passageway",
-        "back_text": "<b>Forced</b> - When you enter Hidden Passageway: Test [agility] (3). If you fail, place 1 doom on the nearest [[Cultist]] enemy as they hear you shifting the bookcase."
+        "name": "Armazém de Relíquias",
+        "text": "Enquanto um investigador controla a chave [skull], Armazém de Relíquias está conectado a Catacumbas da Loja e vice-versa.\n<b>Forçado</b> - Após Armazém de Relíquias ser revelado: Coloque 1 chave aleatória previamente separada nele.",
+        "traits": "Loja.",
+        "back_name": "Passagem Escondida",
+        "back_text": "<b>Forçado</b> - Quando você entrar em Passagem Escondida: Teste [agility] (3). Se você falhar, coloque 1 perdição no inimigo [[Cultista]] mais próximo conforme ele ouve você mexendo na estante de livros."
     },
     {
         "code": "54045",
-        "name": "Shrouded Archive",
-        "text": "[action]: Choose a ([skull]/[cultist]/[tablet]/[elder_thing]) key on a card and test [willpower] or [intellect] (8). Reduce the difficulty of this test by 1 for each [[Silver Twilight]] enemy in play. If you succeed, swap the chosen key with another key in play or with a set-aside ([skull]/[cultist]/[tablet]/[elder_thing]) key.",
-        "traits": "Lodge. Sanctum.",
-        "back_name": "Sanctum Doorway",
-        "back_flavor": "Beyond a stone archway lies an unmarked iron door, mocking you with untold secrets and hidden truths."
+        "name": "Arquivo Encoberto",
+        "text": "[action]: Escolha uma chave ([skull]/[cultist]/[tablet]/[elder_thing]) em uma carta e teste [willpower] ou [intellect] (8). Reduza a dificuldade deste teste em 1 para cada inimigo [[Crepúsculo Prateado]] em jogo. Se você tiver sucesso, troque a chave escolhida por outra chave em jogo ou por uma chave ([skull]/[cultist]/[tablet]/[elder_thing]) separada.",
+        "traits": "Loja. Sanctum.",
+        "back_name": "Porta do Sanctum",
+        "back_flavor": "Além de um arco de pedra está uma porta de ferro sem identificação, zombando de você com segredos inauditos e verdades ocultas."
     },
     {
         "code": "54046",
-        "name": "Return to Union and Disillusion",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Union and Disillusion</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- When choosing which version of Acts 3 and 4 to use during setup, add the following bullet point above all the others:\n- <i>If the investigator sided with the Lodge</i> and <i>Erynn joined the investigators</i>, use the new Act 3 - \"Beyond the Mist (v. V)\" and Act 4 - \"The Binding Rite.\"<hr>\nFor the duration of this scenario, the following additional rule applies:\n\"While resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks.\"\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para União e Desilusão",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para União e Desilusão</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Ao escolher quais versões de Atos 3 e 4 usar durante a preparação, adicione o seguinte marcador acima de todos os outros:\n- <i>Se os investigadores se aliaram à Loja</i> e <i>Erynn se juntou aos investigadores</i>, use o novo Ato 3 - \"Além das Brumas (v. V)\" e o Ato 4 - \"O Rito de Aprisionamento\".\n<hr>Durante este cenário, aplica-se a seguinte regra adicional:\n\"Ao resolver a traição Nas Garras do Observador, O Observador Espectral não se esgota após atacar.\".\nAnexe esta carta à carta de referência do cenário como lembrete."
     },
     {
         "code": "54047",
-        "flavor": "You are close to the site of the binding ritual. You must light all the braziers to find the way. Then, all that is left to do is bait the watcher to the trap and bind it there.",
-        "name": "Beyond the Mist (v. V)",
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is lit, advance.",
-        "back_name": "Erynn's Plot",
-        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the Lodge's ritual site to find it in chaos. Members of the Silver Twilight Lodge, in robes of blue and silver, are embroiled in battle with the witches. Anette turns her attention to you, shocked and angered at your arrival. \"You! What are you doing here?\" She calls to her coven: \"Sisters! We must not let them interfere!\"\n\"No, Anette,\" Erynn replies, standing by your side. \"You have gone too far this time. It is you we must stop.\" Unsure who to follow, the rest of the witches stand down as the two face off.\n\"You must complete the ritual!\" Carl Sanford commands you from across the clearing. \"It is the only way!\"",
-        "back_text": "Reveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nSpawn the set-aside Anette Mason at The Geist-Trap, with 2 [per_investigator] damage on her."
+        "flavor": "Você está perto do local do ritual de aprisionamento. Você deve acender todos os braseiros para encontrar o caminho. Depois, só resta atrair o Observador para a armadilha e aprisioná-lo lá.",
+        "name": "Além das Brumas (v. V)",
+        "text": "[fast] Durante uma ação de <b>círculo</b>, gaste 1 pista: Reduza a dificuldade desse teste de perícia em 2.\n<b>Objetivo</b> - Se cada local Ilha Evitada em jogo estiver revelado e o braseiro de cada um deles estiver aceso, avance.",
+        "back_name": "A Trama de Erynn",
+        "back_flavor": "Depois de quase uma hora procurando através da densa bruma, você finalmente chega ao local do ritual da Loja e o encontra em caos. Membros da Loja do Crepúsculo Prateado, em vestes azuis e prateadas, estão envolvidos em uma batalha contra as bruxas. Anette volta a atenção para você, chocada e irritada com sua chegada. \"Você! O que está fazendo aqui?\" Ela chama seu coven: \"Irmãs! Não devemos deixá-los interferir!\"\n\"Não, Anette\", responde Erynn, ficando ao seu lado. \"Você foi longe demais desta vez. É você que devemos parar.\" Sem saber quem seguir, o resto das bruxas se afasta enquanto as duas se enfrentam.\n\"Você deve completar o ritual!\" Carl Sanford lhe ordena do outro lado da clareira. \"É o único caminho!\"",
+        "back_text": "Revele o local A Armadilha para Geists. Mova cada investigador em um local Ilha Evitada para A Armadilha para Geists.\nFaça surgir Anette Mason previamente separada em A Armadilha para Geists, com 2 [per_investigator] de dano nela."
     },
     {
         "code": "54048",
-        "name": "Brazier Enchantment",
-        "text": "<b>Revelation</b> - Put Brazier Enchantment into play next to the agenda deck.\nIncrease the difficulty of each skill test during <b>circle</b> actions on locations by 2.\n[action]: <b>Circle.</b> Test your lowest skill + your next lowest skill (6). If you succeed, discard Brazier Enchantment. If you fail, resolve each haunted ability on your location.",
-        "traits": "Curse. Hex."
+        "name": "Encantamento do Braseiro",
+        "text": "<b>Revelação</b> - Coloque o Encantamento do Braseiro em jogo próximo ao baralho de agendas.\nAumente em 2 a dificuldade de cada teste de perícia durante ações de <b>círculo</b> em locais.\n[action]: <b>Círculo.</b> Teste sua perícia mais baixa + sua próxima perícia mais baixa (6). Se tiver sucesso, descarte o Encantamento do Braseiro. Se você falhar, resolva cada habilidade assombrado em seu local.",
+        "traits": "Maldição. Sortilégio."
     },
     {
         "code": "54049",
-        "name": "Return to In the Clutches of Chaos",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to In the Clutches of Chaos</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Choose at random one of the three copies of each of the following locations: French Hill, Rivertown, Southside, Uptown, South Church, and Merchant District. Remove the chosen locations from the game. Use the rest throughout setup, as normal."
+        "name": "Retorno para Nas Garras do Caos",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Nas Garras do Caos</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Escolha aleatoriamente uma das três cópias de cada um dos seguintes locais: French Hill, Rivertown, Southside, Uptown, South Church e Merchant District. Remova os locais escolhidos do jogo. Use o restante durante a preparação, normalmente."
     },
     {
         "code": "54050",
         "name": "French Hill",
-        "text": "[action]: Move any number of breaches from French Hill to the current act. Then, test [willpower] (X), where X is the number of breaches moved. For each point you fail by, take 1 horror.",
+        "text": "[action]: Mova qualquer número de fendas de French Hill para o ato atual. Em seguida, teste [willpower] (X), onde X é o número de fendas movidas. Para cada ponto que você falhar, sofra 1 de horror.",
         "traits": "Arkham.",
-        "back_flavor": "One of the richest and most historical neighborhoods in Arkham, the many decaying mansions and estates of French Hill hold a lot of old wealth... and many more secrets."
+        "back_flavor": "Um dos bairros mais ricos e históricos de Arkham, as muitas mansões e casas decadentes de French Hill abrigam bastante dinheiro antigo... e ainda mais segredos."
     },
     {
         "code": "54051",
         "name": "Rivertown",
-        "text": "[action]: Move any number of breaches from Rivertown to the current act. Then, test [intellect] (X), where X is 1 more than the number of breaches moved. For each point you fail by, either take 1 horror or 1 damage.",
+        "text": "[action]: Mova qualquer número de fendas de Rivertown para o ato atual. Em seguida, teste [intellect] (X), onde X é 1 mais o número de fendas movidas. Para cada ponto que você falhar, sofra 1 de horror ou 1 de dano.",
         "traits": "Arkham.",
-        "back_flavor": "These past few weeks, the warehouses and docks of Rivertown have been swathed in grey mist, making an already quiet district even more empty and desolate."
+        "back_flavor": "Nas últimas semanas, os armazéns e docas de Rivertown foram banhados por brumas cinzentas, fazendo com que esse distrito já silencioso ficasse ainda mais vazio e desolado."
     },
     {
         "code": "54052",
         "name": "Southside",
-        "text": "[action]: <b>Evade.</b> Use this ability on any enemy in play or in the encounter discard pile. If you fail, that enemy attacks you <i>(even if it is not in play)</i>. If you succeed, instead of evading the chosen enemy, move all breaches from Southside to the current act.",
+        "text": "[action]: <b>Evada.</b> Use esta habilidade em qualquer inimigo em jogo ou na pilha de descarte de encontros. Se você falhar, esse inimigo ataca você <i>(mesmo que não esteja em jogo)</i>. Se você tiver sucesso, em vez de evadir do inimigo escolhido, mova todas as fendas de Southside para o ato atual.",
         "traits": "Arkham. Central.",
-        "back_flavor": "If you didn’t know any better, you would think Southside was a ghost town. All of the residents have retreated into their homes and locked their doors. The only light you see seems to be coming from the Catholic church to the south."
+        "back_flavor": "Se você não conhecesse o lugar, pensaria que Southside é uma cidade fantasma. Todos os moradores se abrigaram em suas casas e trancaram as portas. A única luz que você vê parece vir da igreja católica ao sul."
     },
     {
         "code": "54053",
         "name": "Uptown",
-        "text": "[action]: Move any number of breaches from Uptown to the current act. Then, test [agility] (X), where X is the number of breaches moved. For each point you fail by, take 1 damage.",
+        "text": "[action]: Mova qualquer número de fendas de Uptown para o ato atual. Em seguida, teste [agility] (X), onde X é o número de fendas movidas. Para cada ponto que você falhar, sofra 1 de dano.",
         "traits": "Arkham.",
-        "back_flavor": "Typically a safe neighborhood, the cobbled streets of Uptown have taken a very different mood this night. Tendrils of mist reach out from the woods that border the town, stretching over Hangman’s Brook and crawling through the streets."
+        "back_flavor": "Geralmente uma vizinhança segura, as ruas de paralelepípedos de Uptown adquiriram um tom bastante diferente esta noite. Tentáculos de brumas se estendem da mata que faz fronteira com a cidade, espalhando-se do Riacho do Carrasco e rastejando pelas ruas."
     },
     {
         "code": "54054",
-        "flavor": "Many fearful citizens are seated at the church's wooden pews, praying and whispering amongst themselves.",
+        "flavor": "Muitos cidadãos apavorados estão sentados nos bancos de madeira da igreja, rezando e sussurrando entre si.",
         "name": "South Church",
-        "text": "[action][action]: Move all breaches from South Church to the current act.\n[action]: <b>Resign.</b> You hide through the night.",
+        "text": "[action][action]: Mova todas as fendas de South Church para o ato atual.\n[action]: <b>Renúncia.</b> Você se esconde pelo restante da noite.",
         "traits": "Arkham.",
-        "back_flavor": "The massive Romanesque building towers over the rest of Uptown, light shining from within its stained glass windows. Father Michael has made it a point to keep the church open at all hours, and despite the strange happenings throughout town, tonight is no different."
+        "back_flavor": "Esta enorme edificação romanesca se eleva sobre o restante de Uptown, lançando luz através de seus vitrais. Padre Michael faz questão de manter a igreja aberta o tempo todo e, apesar dos estranhos acontecimentos pela cidade, esta noite não é diferente."
     },
     {
         "code": "54055",
         "name": "Merchant District",
-        "text": "[action]: Move 1 breach from Merchant District to the current act. You may spend any number of charges, secrets, supplies, or ammo from any assets you control to move that many additional breaches.",
+        "text": "[action]: Mova 1 fenda do Merchant District para o ato atual. Você pode gastar qualquer quantidade de cargas, segredos, suprimentos ou munições de quaisquer ativos que você controla para mover essa mesma quantidade de fendas adicionais.",
         "traits": "Arkham.",
-        "back_flavor": "The commercial center of Arkham, the Merchant District is usually bustling at all hours. But tonight, the dockhands and sailors have vanished, leaving you with a sense of unease. The mist over the dark waters of the Miskatonic River seems to take unnatural shapes as you watch from afar."
+        "back_flavor": "O centro comercial de Arkham, o Merchant District, costuma ser movimentado a qualquer hora. Mas esta noite, os estivadores e marinheiros desapareceram, deixando você com uma sensação de angústia. As brumas sobre as águas escuras do Rio Miskatonic parecem assumir formas estranhas enquanto você as observa ao longe."
     },
     {
         "code": "54056",
-        "name": "Return to Before the Black Throne",
-        "text": "Perform the setup as indicated in <i>The Circle Undone</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Before the Black Throne</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- When building the act deck, replace the original version of act 3 with the new version included in this encounter set. Remove the original version from the game.\n- When building the Cosmos, include the 3 new Cosmos locations included in the <i>Return to Before the Black Throne</i> encounter set.\n- When the game begins, the investigators may remove 2 resources from the scenario reference card to have each investigator begin the game with a Nightgaunt Steed story asset in play. Remove each remaining Nightgaunt Steed from the game."
+        "name": "Retorno para Diante do Trono Negro",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Círculo Desfeito</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Diante do Trono Negro</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Ao construir o baralho de atos, substitua a versão original do ato 3 pela nova versão incluída neste conjunto de encontros. Remova a versão original do jogo.\n- Ao construir o Cosmos, inclua os 3 novos locais Cosmos do conjunto de encontros <i>Retorno para Diante do Trono Negro</i>.\n- Quando o jogo começar, os investigadores podem remover 2 recursos da carta de referência do cenário para que cada investigador comece o jogo com um ativo de história Corcel Noctétrico em jogo. Remova cada Corcel Noctétrico restante do jogo."
     },
     {
         "code": "54057",
-        "flavor": "You are close now. You can feel the churning and twisting of aeons in the emptiness around you. Here, in the nucleus of all things - the very center of chaos itself - your objective, and your ultimate fate, lie at hand.",
-        "name": "What Must Be Done (v. II)",
-        "text": "[action] Spend X clues: Draw the top X cards of the Cosmos. Choose one to put into play using its \"<b>Cosmos</b> -\" instructions, and move to it. Shuffle the rest back into the Cosmos.\n<b>Objective</b> - If the lead investigator is a The Black Throne and there are no clues on it, advance.",
-        "back_name": "The End",
-        "back_flavor": "You stand on a precipice before the Black Throne and gaze up at the blind, voiceless monstrosity that is Azathoth. The mere sight of it causes your vision to blur and your body to shake uncontrollably. The monotonous piping is so loud now, it rattles your bones and causes blood to drip from your eyes and ears. Should Azathoth awaken, it will devour every world that ever was.",
-        "back_text": "Check the Campaign Log.\n- If at least two of the following are true, you may proceed to <b>(→R2)</b>: <i>You accepted your fate</i>, <i>Mesmerizing Flute</i> is listed under \"Mementos Discovered,\" and <i>Ritual Components</i> is listed under \"Mementos Discovered.\"\n- If at least two of the following are true, you may proceed to <b>(→R3)</b>: <i>You rejected your fate</i>, <i>Scrap of Torn Shadow</i> is listed under \"Mementos Discovered,\" and <i>Wisp of Spectral Mist</i> is listed under \"Mementos Discovered.\"\n- If <i>Strange Incantation</i> and <i>Bloody Tree Carvings</i> are listed under \"Mementos Discovered,\" you may proceed to <b>(→R6)</b>\n- Otherwise, <b>(→R4)</b>."
+        "flavor": "Você está próximo agora. Você pode sentir a agitação e a distorção dos éons no vazio ao seu redor. Aqui, no núcleo de todas as coisas - o próprio centro do caos -, o seu objetivo e o seu destino final estão a seu alcance.",
+        "name": "O Que Deve Ser Feito (v. II)",
+        "text": "[action] Gaste X pistas: Compre as X cartas do topo do Cosmos. Escolha uma para colocar em jogo, usando suas instruções de \"<b>Cosmos</b> -\" e mova-se para esse local. Embaralhe o restante de volta no Cosmos.\n<b>Objetivo</b> - Se o investigador líder estiver em O Trono Negro e não houver pistas nesse local, avance.",
+        "back_name": "O Fim",
+        "back_flavor": "Você está no precipício diante do Trono Negro e encara a monstruosidade cega e sem voz que é Azathoth. O mero vislumbre da entidade faz sua visão borrar e seu corpo tremer incontrolavelmente. O flauteio monótono é tão alto agora que faz seus ossos chacoalharem e o sangue escorrer de seus olhos e ouvidos. Se Azathoth despertar, ele devorará todos os mundos que já existiram.",
+        "back_text": "Verifique o Registro da Campanha.\n- Se pelo menos dois dos itens a seguir forem verdadeiros, você pode avançar para <b>(→R2)</b>: <i>Você aceitou o seu destino</i>, <i>Flauta Hipnótica</i> está listado em \"Lembranças Descobertas,\" e <i>Componentes de Ritual</i> está listado em \"Lembranças Descobertas.\"\n- Se pelo menos dois dos itens a seguir forem verdadeiros, você pode avançar para <b>(→R3)</b>: <i>Você rejeitou o seu destino</i>, <i>Retalho de Sombra</i> está listado em \"Lembranças Descobertas,\" e <i>Vestígio de Bruma Espectral</i> está listado em \"Lembranças Descobertas.\"\n- Se <i>Encantamento Estranho</i> e <i>Entalhes Sangrentos nas Árvores</i> estiverem listados em \"Lembranças Descobertas\", você pode prosseguir para <b>(→R6)</b>.\n- Caso contrário, <b>(→R4)</b>."
     },
     {
         "code": "54058",
-        "name": "Nightmare Breach",
-        "text": "<b>Cosmos</b> - Connect in a direction of your choice, but only onto a spot where an empty space exists. Remove that empty space from the game instead of shuffling it back into its owner's deck. Then, discard each other copy of that card from play and from each investigator's hand.",
-        "traits": "Otherworld. Void.",
+        "name": "Fenda do Pesadelo",
+        "text": "<b>Cosmos</b> - Conecte em uma direção à sua escolha, mas apenas em um local onde exista um espaço vazio. Remova esse espaço vazio do jogo em vez de embaralhá-lo de volta no baralho de seu dono. Em seguida, descarte cada outra cópia daquela carta do jogo e da mão de cada investigador.",
+        "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "The stars danced mockingly, almost shifting now and then to form pale signs of doom that one might wonder one had not seen and feared before; and ever the winds of aether howled of vague blackness and loneliness beyond the cosmos.\n- H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "54059",
-        "name": "Interstellar Abyss",
-        "text": "<b>Cosmos</b> - Connect in the direction nearest to The Black Throne (or any direction if The Black Throne is not in play).\nWhile you are at Interstellar Abyss, you cannot spend clues.",
-        "traits": "Otherworld. Void.",
+        "name": "Abismo Interestelar",
+        "text": "<b>Cosmos</b> - Conecte na direção mais próxima de O Trono Negro (ou em qualquer direção se O Trono Negro não estiver em jogo).\nEnquanto estiver em Abismo Interestelar, você não pode gastar pistas.",
+        "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "The stars danced mockingly, almost shifting now and then to form pale signs of doom that one might wonder one had not seen and feared before; and ever the winds of aether howled of vague blackness and loneliness beyond the cosmos.\n- H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "54060",
-        "name": "Winding Gulf",
-        "text": "<b>Cosmos</b> - Connect to the leftmost revealed location in a direction of your choice. You may choose not to move to Winding Gulf and instead place 1 doom on Azathoth.\n<b>Haunted</b> - Take 1 damage and 1 horror.",
-        "traits": "Otherworld. Void.",
+        "name": "Golfo Sinuoso",
+        "text": "<b>Cosmos</b> - Conecte ao local revelado mais à esquerda na direção de sua escolha. Você pode escolher não mover-se para Golfo Sinuoso e colocar 1 perdição em Azathoth.\n<b>Assombrado</b> - Sofra 1 de dano e 1 de horror.",
+        "traits": "Outro Mundo. Vazio.",
         "back_name": "Cosmos",
-        "back_flavor": "The stars danced mockingly, almost shifting now and then to form pale signs of doom that one might wonder one had not seen and feared before; and ever the winds of aether howled of vague blackness and loneliness beyond the cosmos.\n- H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>"
+        "back_flavor": "As estrelas dançavam zombeteiras, quase movendo-se aqui e ali para formar pálidos sinais de perdição que o espectador poderia se perguntar se já não havia visto e temido anteriormente, e os eternos ventos do éter uivavam sobre o vago negrume e solidão de além do cosmos.\n- H. P. Lovecraft, <i>À Procura de Kadath</i>"
     },
     {
         "code": "54061",
-        "name": "Nightgaunt Steed",
-        "text": "While you control Nightgaunt Steed, you may enter empty space as if it were a location.\n<b>Forced</b> - After you enter empty space, Nightgaunt Steed takes 1 direct damage.\n<b>Forced</b> - If Nightgaunt Steed leaves play, remove it from the game and move to the nearest revealed location.",
-        "traits": "Monster. Nightgaunt."
+        "name": "Corcel Noctétrico",
+        "text": "Enquanto você controlar Corcel Noctétrico, você pode entrar em um espaço vazio como se fosse um local.\n<b>Forçado</b> - Após você entrar em um espaço vazio, Corcel Noctétrico sofre 1 de dano direto.\n<b>Forçado</b> - Se Corcel Noctétrico sair do jogo, remova-o do jogo e mova-se para o local revelado mais próximo.",
+        "traits": "Monstro. Noctétrico."
     },
     {
         "code": "54062",
-        "name": "Trespasser!",
-        "text": "<b>Revelation</b> - Test [willpower] (2). This test gets +1 difficulty for each non-weakness treachery in your threat area. If you fail, take 2 damage or 2 horror.",
-        "traits": "Curse."
+        "name": "Invasor!",
+        "text": "<b>Revelação</b> - Teste [willpower] (2). Este teste recebe +1 de dificuldade para cada traição não fraqueza em sua área de ameaça. Se falhar, sofra 2 de dano ou 2 de horror.",
+        "traits": "Maldição."
     },
     {
         "code": "54063",
-        "name": "Despoiled",
-        "text": "<b>Revelation</b> - Put Despoiled into play in your threat area.\n<b>Forced</b> - After you succeed at a skill test during your turn: Increase the difficulty of each subsequent test you perform this turn by 1.\n[action]: Test [willpower] (3). If you succeed, discard Despoiled. If there is an exhausted [[Witch]] enemy at your location, this test is automatically successful.",
-        "traits": "Hex."
+        "name": "Despojado",
+        "text": "<b>Revelação</b> - Coloque Despojado em jogo em sua área de ameaça.\n<b>Forçado</b> - Após você ser bem-sucedido em um teste de perícia durante seu turno: Aumente a dificuldade de cada teste subsequente que você realizar neste turno em 1.\n[action]: Teste [willpower] (3). Se tiver sucesso, descarte Despojado. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
+        "traits": "Sortilégio."
     },
     {
         "code": "54064",
-        "name": "Maligned",
-        "text": "<b>Revelation</b> - Put Maligned into play in your threat area.\nIncrease the cost of each card you play by 1.\n[action]: Test [willpower] (3). If you succeed, discard Maligned. If there is an exhausted [[Witch]] enemy at your location, this test is automatically successful.",
-        "traits": "Hex."
+        "name": "Difamado",
+        "text": "<b>Revelação</b> - Coloque Difamado em jogo em sua área de ameaça.\nAumente o custo de cada carta que você jogar em 1.\n[action]: Teste [willpower] (3). Se tiver sucesso, descarte Difamado. Se houver um inimigo [[Bruxa]] esgotado em seu local, este teste é automaticamente bem-sucedido.",
+        "traits": "Sortilégio."
     },
     {
         "code": "54065",
-        "name": "Impending Evils",
-        "text": "Peril.\n<b>Revelation</b> - You must either take 1 damage and 1 horror, or put Impending Evils into play next to the agenda deck and it gains surge.\nIf there are 3 copies of Impending Evils next to the agenda deck, discard them and advance the current agenda.",
-        "traits": "Omen."
+        "name": "Males Iminentes",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve sofrer 1 de dano e 1 de horror, ou colocar Males Iminentes em jogo próximo ao baralho de agendas e ele ganha ímpeto.\nSe houver 3 cópias de Males Iminentes próximas ao baralho de agendas, descarte-as e avance a agenda atual.",
+        "traits": "Presságio."
     },
     {
         "code": "54066",
-        "name": "Unavoidable Demise",
-        "text": "<b>Revelation</b> - Test [agility] (2). If you fail, take 2 damage. If you succeed, put Unavoidable Demise into play next to the agenda deck.\nWhile Unavoidable Demise is next to the agenda deck, each other copy of Unavoidable Demise gets +1 difficulty and deals +1 damage if its test is failed.",
-        "traits": "Hazard. Spectral."
+        "name": "Morte Inevitável",
+        "text": "<b>Revelação</b> - Teste [agility] (2). Se falhar, sofra 2 de dano. Se você tiver sucesso, coloque Morte Inevitável em jogo próximo ao baralho de agendas.\nEnquanto Morte Inevitável estiver próxima ao baralho de agendas, cada outra cópia de Morte Inevitável recebe +1 de dificuldade e causa +1 de dano se seu teste falhar.",
+        "traits": "Risco. Espectral."
     },
     {
         "code": "54067",
-        "name": "Fate of All Fools",
-        "text": "<b>Revelation</b> - If there is no other copy of Fate of All Fools in play, put Fate of All Fools into play in your threat area. Otherwise, an investigator with another copy of Fate of All Fools in their threat area draws the top card of the encounter deck. That card gains peril, its effects cannot be canceled, and cards cannot be committed to skill tests while resolving its revelation effect.",
-        "traits": "Omen. Spectral."
+        "name": "O Destino de Todos os Tolos",
+        "text": "<b>Revelação</b> - Se não houver outra cópia de O Destino de Todos os Tolos em jogo, coloque O Destino de Todos os Tolos em jogo na sua área de ameaça. Caso contrário, um investigador com outra cópia de O Destino de Todos os Tolos em sua área de ameaça compra a carta do topo do baralho de encontros. Essa carta ganha perigo, seus efeitos não podem ser cancelados e cartas não podem ser comprometidas a testes de perícia enquanto resolvem seu efeito de revelação.",
+        "traits": "Presságio. Espectral."
     },
     {
         "code": "54068",
-        "name": "Unstable Energies",
-        "text": "<b>Revelation</b> - Attach to your location.\n<b>Forced</b> - After you leave attached location: Resolve each haunted ability on it.\n<b>Forced</b> - At the end of the round: If there are no investigators at attached location, discard Unstable Energies.",
-        "traits": "Hazard. Spectral."
+        "name": "Energias Instáveis",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\n<b>Forçado</b> - Após você sair do local anexado: Resolva cada habilidade assombrado nele.\n<b>Forçado</b> - No final da rodada: Se não houver investigadores no local anexado, descarte Energias Instáveis.",
+        "traits": "Risco. Espectral."
     },
     {
         "code": "54069",
-        "name": "From the Other Side",
-        "text": "<b>Revelation</b> - Test [agility] (3). If you fail, resolve each haunted ability on your location (if you fail by 3 or more, resolve each of them twice, instead).",
-        "traits": "Terror. Spectral."
+        "name": "Do Outro Lado",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Se falhar, resolva cada habilidade assombrado em seu local (se falhar por 3 ou mais, resolva cada uma delas duas vezes).",
+        "traits": "Terror. Espectral."
     },
     {
         "code": "54070",
-        "name": "Vice and Villainy",
-        "text": "<b>Revelation</b> - Attach Vice and Villainy to a non-permanent asset you control. Limit 1 per asset.\n<b>Forced</b> - When the encounter deck runs out of cards: Discard attached asset.\n<b>Forced</b> - When attached asset leaves play: Test [willpower] (3). If you fail, attach Vice and Villainy to a different non-permanent asset you control.",
-        "traits": "Curse."
+        "name": "Depravação e Vilania",
+        "text": "<b>Revelação</b> - Anexe Depravação e Vilania a um ativo não permanente que você controla. Limite de 1 por ativo.\n<b>Forçado</b> - Quando o baralho de encontros ficar sem cartas: Descarte o ativo anexado.\n<b>Forçado</b> - Quando o ativo anexado sair de jogo: Teste [willpower] (3). Se você falhar, anexe Depravação e Vilania a um ativo não permanente diferente que você controla.",
+        "traits": "Maldição."
     },
     {
         "code": "54071",
-        "name": "Unhallowed Land",
-        "text": "<b>Revelation</b> - Test [agility] (5). For each point you fail by, discard the top card of the encounter deck. If a [[Curse]] treachery is discarded by this effect, deal 1 direct horror to your investigator and to each of your [[Ally]] assets.",
-        "traits": "Curse."
+        "name": "Terra Profana",
+        "text": "<b>Revelação</b> - Teste [agility] (5). Para cada ponto que você falhar, descarte a carta do topo do baralho de encontros. Se uma traição [[Maldição]] for descartada por este efeito, cause 1 de horror direto ao seu investigador e a cada um dos seus ativos de [[Aliado]].",
+        "traits": "Maldição."
     },
     {
         "code": "54072",
-        "name": "Supernatural Tempest",
-        "text": "<b>Revelation</b> - Test [agility] (5). If you fail, choose and discard cards from your play area and/or from your hand with a total printed resource cost of at least X, where X is the amount you failed by.",
-        "traits": "Hazard."
+        "name": "Tempestade Sobrenatural",
+        "text": "<b>Revelação</b> - Teste [agility] (5). Se você falhar, escolha e descarte cartas da sua área de jogo e/ou da sua mão com um custo total de recurso impresso de pelo menos X, onde X é a quantidade pela qual você falhou.",
+        "traits": "Risco."
     },
     {
         "code": "54073",
-        "name": "Mists from Beyond",
-        "text": "<b>Revelation</b> - Attach to your location.\nAttached location gets +1 shroud.\nForced - At the end of the round, if there are no clues on attached location: Move Mists from Beyond once towards the nearest location with 1 or more clues.",
-        "traits": "Hazard."
+        "name": "Brumas do Além",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\nO local anexado recebe +1 véu.\n<b>Forçado</b> - No final da rodada, se não houver pistas no local anexado: Mova Brumas do Além uma vez em direção ao local mais próximo com 1 ou mais pistas.",
+        "traits": "Risco."
     },
     {
         "code": "54074",
-        "name": "Screeching Banshee",
-        "text": "Hunter.\n<b>Forced</b> - When you deal 1 or more damage to Screeching Banshee (except from a [[Spell]] or [[Relic]]): Resolve each haunted ability at its location.",
-        "traits": "Monster. Geist. Spectral."
+        "name": "Banshee Gritante",
+        "text": "Caçador.\n<b>Forçado</b> - Quando você causa 1 ou mais de dano a Banshee Gritante (exceto de uma [[Magia]] ou [[Relíquia]]): Resolva cada habilidade assombrado no local dela.",
+        "traits": "Monstro. Geist. Espectral."
     },
     {
         "code": "54075",
-        "name": "Bloodthirsty Spirits",
-        "text": "<b>Revelation</b> - Put Bloodthirsty Spirits into play in your threat area.\nWhile your location is haunted, as an additional cost for you to commit 1 or more cards to a skill test, you must resolve each haunted ability on your location.\n<b>Forced</b> - At the end of your turn: Test [willpower] (3). If you succeed, discard Bloodthirsty Spirits.",
-        "traits": "Terror. Spectral."
+        "name": "Espíritos Sanguinários",
+        "text": "<b>Revelação</b> - Coloque Espíritos Sanguinários em jogo em sua área de ameaça.\nEnquanto seu local estiver assombrado, como custo adicional para você comprometer 1 ou mais cartas em um teste de perícia, você deve resolver cada habilidade assombrado em seu local.\n<b>Forçado</b> - No final do seu turno: Teste [willpower] (3). Se tiver sucesso, descarte Espíritos Sanguinários.",
+        "traits": "Terror. Espectral."
     }
 ]

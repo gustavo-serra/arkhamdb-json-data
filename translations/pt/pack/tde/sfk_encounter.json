@@ -1,356 +1,356 @@
 [
     {
         "code": "06119",
-        "name": "The Search for Kadath",
-        "text": "Easy / Standard\n[skull]: -X. X is the number of Signs of the Gods the investigators have uncovered.\n[cultist]: Reveal another token. If this token is revealed during an investigation and this skill test fails, increase that location's shroud by 1 for the remainder of the round.\n[tablet]: -2. If you fail, either take 1 damage and 1 horror, or place 1 doom on the current agenda.\n[elder_thing]: +2. The black cat points you in the right direction. If this token is revealed during an investigation and you succeed, discover 1 additional clue.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is 1 more than the number of Signs of the Gods the investigators have uncovered.\n[cultist]: Reveal another token. If this token is revealed during an investigation and this skill test fails, increase that location's shroud by 2 for the remainder of the round.\n[tablet]: -3. If you fail, either take 1 damage and 1 horror, or place 1 doom on the current agenda.\n[elder_thing]: +1. The black cat points you in the right direction. If this token is revealed during an investigation and you succeed, discover 1 additional clue."
+        "name": "A Busca por Kadath",
+        "text": "Fácil / Médio\n[skull]: -X. X é o número de Sinais dos Deuses que os investigadores descobriram.\n[cultist]: Revele outra ficha. Se essa ficha for revelada durante uma investigação e este teste de perícia falhar, aumente o véu desse local em 1 pelo restante da rodada.\n[tablet]: -2. Se você falhar, sofra 1 de dano e 1 de horror, ou coloque 1 perdição na agenda atual.\n[elder_thing]: +2. O gato preto coloca você na direção certa. Se esta ficha for revelada durante uma investigação e você tiver sucesso, descubra 1 pista adicional.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é 1 mais o número de Sinais dos Deuses que os investigadores descobriram.\n[cultist]: Revele outra ficha. Se essa ficha for revelada durante uma investigação e este teste de perícia falhar, aumente o véu desse local em 2 pelo restante da rodada.\n[tablet]: -3. Se você falhar, sofra 1 de dano e 1 de horror, ou coloque 1 perdição na agenda atual.\n[elder_thing]: +1. O gato preto coloca você na direção certa. Se esta ficha for revelada durante uma investigação e você tiver sucesso, descubra 1 pista adicional."
     },
     {
         "code": "06120",
-        "flavor": "Despite the advice of the Dreamlands' inhabitants, you and your companions seek unknown Kadath, where the gods dwell.",
-        "name": "Journey Across the Dreamlands",
-        "text": "[action] If you are at a [[Port]] location: <b>Resign.</b> Venturing into the unknown has become too dangerous, so you return to safety with the information you've gathered.",
-        "back_name": "The Corsair's Pursuit",
-        "back_flavor": "Months have passed since you first set forth from Ulthar. Along the way, you have seen many fabulous places and met many strange and interesting people. Some have been helpful, giving you sage advice or pointing you in the right direction. Most, however, have regarded you with suspicion and wariness. Perhaps it is because you are a dreamer from the outside world, or perhaps it is because you are foolish and accursed enough to seek the forbidden places of the Dreamlands.\nBut it is the Corsairs who truly frighten you. Throughout your travels, you spot them pursuing you time and time again. \"Men of Leng,\" the inhabitants of the Dreamlands call them: satyr-like creatures with hooves instead of feet and great curved horns protruding from their foreheads. They sail on long, black galleys with black sails. You know not why they hunt for you relentlessly, and you are not keen to find out.",
-        "back_text": "Shuffle both set-aside Corsair of Leng enemies into the encounter deck, along with the encounter discard pile."
+        "flavor": "Apesar do aviso dos moradores das Terras Oníricas, você e seus companheiros estão em busca da desconhecida Kadath, onde os deuses vivem.",
+        "name": "Viagem pelas Terras Oníricas",
+        "text": "[action] Se você estiver em um local de [[Porto]]: <b>Renúncia.</b> Aventurar-se no desconhecido tornou-se perigoso demais, sendo assim, você retorna com as informações que coletou.",
+        "back_name": "A Perseguição dos Corsários",
+        "back_flavor": "Meses se passaram desde que você partiu de Ulthar. No caminho, você viu muitos lugares fabulosos e conheceu diversas pessoas estranhas e interessantes. Algumas ajudaram, dando conselhos sábios ou apontando a direção certa. A maioria, entretanto, o observou com suspeita e desconfiança. Talvez por você ser um sonhador do mundo exterior ou talvez por você ser tolo e amaldiçoado o suficiente para procurar os lugares proibidos das Terras Oníricas.\nMas são os Corsários que realmente o apavoram. Em suas viagens, você nota que eles estão sempre perseguindo você. \"Homens de Leng\", é assim que são chamados pelos moradores das Terras Oníricas: criaturas parecidas como sátiros com cascos em vez de pés e enormes chifres curvos saindo da testa. Eles navegam em longos navios sombrios com velas escuras. Você não sabe por que eles estão caçando você de forma tão implacável, e não pretende descobrir.",
+        "back_text": "Embaralhe no baralho de encontros ambos os inimigos Corsário de Leng previamente separados, junto com a pilha de descarte de encontros."
     },
     {
         "code": "06121",
-        "flavor": "Perhaps seeking Kadath is an accursed venture after all. Even so, curiosity gnaws at your mind. What proof could the resting place of the gods hold for you?",
-        "name": "Agents of the Outer Gods",
-        "text": "[action] If you are at a [[Port]] location: <b>Resign.</b> Venturing into the unknown has become too dangerous, so you return to safety with the information you've gathered.",
-        "back_name": "Captured!",
-        "back_flavor": "You have evaded the Corsairs for weeks since their pursuit began. Each time they appear, you are able to slip through their grasp, but the noose grows tighter and tighter with each escape. Even so, you persist in the hope you can find Kadath before your luck runs out.\nHowever, even with all of the information you have uncovered, Kadath eludes you still, and the Corsairs are hot on your trail. You try to make your way to safety, but you have underestimated the lengths these creatures will go to in order to capture you. They have cut off all of your escape routes and have taken away all of your safe havens. There is nowhere left for you to run. Like pack hunters, they surround you...",
-        "back_text": "Each surviving investigator is defeated."
+        "flavor": "Talvez buscar Kadath seja mesmo uma empreitada amaldiçoada. Ainda assim, a curiosidade consome a sua mente. Que provas o local de descanso dos deuses poderia ter para você?",
+        "name": "Agentes dos Deuses Exteriores",
+        "text": "[action] Se você estiver em um local de [[Porto]]: <b>Renúncia.</b> Aventurar-se no desconhecido tornou-se perigoso demais, sendo assim, você retorna com as informações que coletou.",
+        "back_name": "Capturado!",
+        "back_flavor": "Você tem conseguido escapar dos Corsários por semanas desde que a perseguição começou. Cada vez que eles aparecem, você consegue se esquivar, mas o nó se aperta cada vez mais após cada fuga. Mesmo assim, você persiste com a esperança de encontrar Kadath antes que sua sorte acabe.\nEntretanto, mesmo com todas as informações que você descobriu, ainda não conseguiu localizar Kadath, e os Corsários estão na sua cola. Você tenta se safar, mas subestimou os esforços que essas criaturas farão para capturá-lo. Eles bloquearam todas as suas rotas de fuga e acabaram com todos os seus locais seguros. Não há mais para onde fugir. Como caçadores de bando, eles o cercam...",
+        "back_text": "Cada investigador sobrevivente é derrotado."
     },
     {
         "code": "06122",
-        "flavor": "\"Over fertile plains rolling down to the Skai he saw the smoke of cottage chimneys, and on every hand were the hedges and ploughed fields and thatched roofs of a peaceful land.\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Kingdom of the Skai",
-        "text": "<b>Objective</b> - At the end of the round, investigators at a [[Port]] location may spend the requisite number of clues, as a group, to advance.",
-        "back_name": "To the Sea!",
-        "back_flavor": "You find a captain willing to grant you passage to the remote regions of the Dreamlands, wherein you may find signs from the gods to point you in the direction of Kadath.",
-        "back_text": "Search the encounter deck, discard pile, and all play areas for Cats of Ulthar, each Pack of Vooniths, and each card from the <i>Zoogs</i> encounter set, and remove them from the game.\nShuffle each set-aside copy of Priest of a Thousand Masks into the encounter deck, along with the encounter discard pile.\nThe investigators must decide (choose one):\n- Visit the isle of Oriab to the south. Resolve <b>Oriab Setup</b> in the Campaign Guide.\n- Visit the ancient land of Mnar to the west. Resolve <b>Mnar Setup</b> in the Campaign Guide.\n- Visit the Forbidden Lands to the north. Resolve <b>Forbidden Lands Setup</b> in the Campaign Guide.\n- Visit the kingdom of the Timeless Realm to the east. Resolve <b>Timeless Realm Setup</b> in the Campaign Guide."
+        "flavor": "\"Nas planícies férteis que descem até o Skai, ele viu a fumaça saindo das chaminés das cabanas, e por todos os lados espalhavam-se as sebes, e os campos arados, e os telhados de palha de uma terra tranquila.\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Reino do Skai",
+        "text": "<b>Objetivo</b> - No final da rodada, os investigadores em um local de [[Porto]] podem, em grupo, gastar o número necessário de pistas para avançar.",
+        "back_name": "Ao Mar!",
+        "back_flavor": "Você encontra um capitão disposto a levá-lo às regiões remotas das Terras Oníricas, onde talvez você possa encontrar sinais dos deuses para direcioná-lo para Kadath.",
+        "back_text": "Procure Gatos de Ulthar, cada Bando de Vooniths e cada carta do conjunto de encontros <i>Zoogs</i> no baralho de encontros, na pilha de descarte e em todas as áreas de jogo e remova essas cartas do jogo.\nEmbaralhe no baralho de encontros cada cópia de Sacerdote de Mil Máscaras previamente separada, junto com a pilha de descarte de encontros.\nOs investigadores devem decidir (escolha um):\n- Visitar a ilha de Oriab ao sul. Resolva a <b>Preparação de Oriab</b> no Guia de Campanha.\n- Visitar a terra antiga de Mnar a oeste. Resolva a <b>Preparação de Mnar</b> no Guia de Campanha.\n- Visitar as Terras Proibidas ao norte. Resolva a <b>Preparação de Terras Proibidas</b> no Guia de Campanha.\n- Visitar as terras do Reino Atemporal a leste. Resolva a <b>Preparação do Reino Atemporal</b> no Guia de Campanha."
     },
     {
         "code": "06123",
-        "flavor": "To the south lies the small but thriving volcanic island of Oriab, dominated by the dormant volcano called Ngranek. The Bay of Baharna, marked by twin lighthouses, Thon and Thal, overlooks the Southern Sea.",
-        "name": "The Isle of Oriab",
-        "text": "<b>Objective</b> - Find and uncover as many Signs of the Gods in this region as you can. At the end of the round, if each investigator is at the same [[Port]] location, you may move to another region by advancing this act.\n<b>Objective</b> - If the investigators have uncovered 10 Signs of the Gods, proceed to <b>(→R1)</b>.",
-        "back_name": "Where to?",
-        "back_flavor": "As you board your ship once again, you find the crew loading barrels of trade goods: furs, ore, exotic spices, and the like. \"We'll make a killing with these back on the mainland,\" the captain says, clapping your shoulder. \"Hope you found what you were looking for, too. Where do you want to head next?\"",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck.\nThe investigators must decide (choose one). You cannot choose a place you have already visited. If you have already visited each of the listed areas, proceed to <b>(→R1)</b>.\n- Visit the ancient land of Mnar to the west. Resolve <b>Mnar Setup</b> in the Campaign Guide.\n- Visit the Forbidden Lands to the north. Resolve <b>Forbidden Lands Setup</b> in the Campaign Guide.\n- Visit the kingdom of the Timeless Realm to the east. Resolve <b>Timeless Realm Setup</b> in the Campaign Guide."
+        "flavor": "Ao sul, está a pequena mas próspera ilha vulcânica de Oriab, dominada pelo vulcão dormente chamado Ngranek. A Baía de Baharna, marcada pelos faróis gêmeos, Thon e Thal, tem vista para o Mar do Sul.",
+        "name": "A Ilha de Oriab",
+        "text": "<b>Objetivo</b> - Localize e descubra o máximo possível de Sinais dos Deuses nesta região. No final da rodada, se cada investigador estiver no mesmo local de [[Porto]], você poderá se mover para outra região ao avançar este ato.\n<b>Objetivo</b> - Se os investigadores descobriram 10 Sinais dos Deuses, avance para <b>(→R1)</b>.",
+        "back_name": "Para onde?",
+        "back_flavor": "Você embarca novamente em seu navio e encontra a tripulação carregando barris de mercadorias: peles, minérios, temperos exóticos e outros produtos semelhantes. \"Vamos faturar com esses produtos no continente\", o capitão diz, batendo em seu ombro. \"Espero que tenha encontrado o que estava buscando também. Para onde quer ir agora?\"",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros.\nOs investigadores devem decidir (escolha um). Você não pode escolher um lugar que já tenha visitado. Se você já visitou todas as áreas listadas, avance para <b>(→R1)</b>.\n- Visitar a terra antiga de Mnar a oeste. Resolva a <b>Preparação de Mnar</b> no Guia de Campanha.\n- Visitar as Terras Proibidas ao norte. Resolva a <b>Preparação de Terras Proibidas</b> no Guia de Campanha.\n- Visitar as terras do Reino Atemporal a leste. Resolva a <b>Preparação do Reino Atemporal</b> no Guia de Campanha."
     },
     {
         "code": "06124",
-        "flavor": "The ancient, fabled land of Mnar is one of the oldest regions in the Dreamlands, where wandering nomadic tribes settled city-states that grew in size and power over untold ages, until they became the metropolises that stand today.",
-        "name": "The Doom That Came Before",
-        "text": "<b>Objective</b> - Find and uncover as many Signs of the Gods in this region as you can. At the end of the round, if each investigator is at the same [[Port]] location, you may move to another region by advancing this act.\n<b>Objective</b> - If the investigators have uncovered 10 Signs of the Gods, proceed to <b>(→R1)</b>.",
-        "back_name": "Where to?",
-        "back_flavor": "Your options in this region exhausted, you make your way back to your ship. The captain orders the crew to get ready to leave port. \"Wasn't sure if you'd be back in time, but here you are,\" the captain says with a grin. \"Well? Where to?\"",
-        "back_text": "Search the encounter deck, discard pile, and all play areas for the Beings of Ib enemy and remove it from the game.\nShuffle the encounter discard pile into the encounter deck.\nThe investigators must decide (choose one). You cannot choose a place you have already visited. If you have already visited each of the listed areas, proceed to <b>(→R1)</b>.\n- Visit the isle of Oriab to the south. Resolve <b>Oriab Setup</b> in the Campaign Guide.\n- Visit the Forbidden Lands to the north. Resolve <b>Forbidden Lands Setup</b> in the Campaign Guide.\n- Visit the kingdom of the Timeless Realm to the east. Resolve <b>Timeless Realm Setup</b> in the Campaign Guide."
+        "flavor": "A lendária terra de Mnar é uma das regiões mais antigas das Terras Oníricas, onde tribos nômades errantes estabeleceram cidades-estados que cresceram de tamanho e poder durante inúmeras gerações, até se tornarem as metrópoles atuais.",
+        "name": "A Ruína Prévia",
+        "text": "<b>Objetivo</b> - Localize e descubra o máximo possível de Sinais dos Deuses nesta região. No final da rodada, se cada investigador estiver no mesmo local de [[Porto]], você poderá se mover para outra região ao avançar este ato.\n<b>Objetivo</b> - Se os investigadores descobriram 10 Sinais dos Deuses, avance para <b>(→R1)</b>.",
+        "back_name": "Para onde?",
+        "back_flavor": "Com suas opções nesta região esgotadas, você retorna ao navio. O capitão ordena que a tripulação se prepare para partir do porto. \"Não sabia se você retornaria a tempo, mas aqui está você\", o capitão fala com um sorriso. \"Então? Para onde?\"",
+        "back_text": "Procure o inimigo Seres de Ib no baralho de encontros, na pilha de descarte e em todas as áreas de jogo e remova-o do jogo.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros.\nOs investigadores devem decidir (escolha um). Você não pode escolher um lugar que já tenha visitado. Se você já visitou todas as áreas listadas, avance para <b>(→R1)</b>.\n- Visitar a ilha de Oriab ao sul. Resolva a <b>Preparação de Oriab</b> no Guia de Campanha.\n- Visitar as Terras Proibidas ao norte. Resolva a <b>Preparação de Terras Proibidas</b> no Guia de Campanha.\n- Visitar as terras do Reino Atemporal a leste. Resolva a <b>Preparação do Reino Atemporal</b> no Guia de Campanha."
     },
     {
         "code": "06125",
-        "flavor": "From the relative safety of the fabulous city of Ilek-Vad, you may cross into the hellish and bizarre landscape of the Forbidden Lands. East of this barren and blasted landscape lie the lands which have been ravaged by the hordes of Night.",
-        "name": "Seek Out the Night",
-        "text": "<b>Objective</b> - Find and uncover as many Signs of the Gods in this region as you can. At the end of the round, if each investigator is at the same [[Port]] location, you may move to another region by advancing this act.\n<b>Objective</b> - If the investigators have uncovered 10 Signs of the Gods, proceed to <b>(→R1)</b>.",
-        "back_name": "Where to?",
-        "back_flavor": "You finally return to your ship, ready to leave this accursed land behind. \"Let's not tarry in this godsforsaken place any longer,\" the captain says, barking orders to his crew. \"Ilek-Vad may be a jewel, but the lands beyond are frought with danger. Pick a heading. Any heading. Just so long as it is far away from here.\"",
-        "back_text": "Search the encounter deck, discard pile, and all play areas for the Horde of Night and Stalking Manticore enemies and remove each of them from the game.\nShuffle the encounter discard pile into the encounter deck.\nThe investigators must decide (choose one). You cannot choose a place you have already visited. If you have already visited each of the listed areas, proceed to <b>(→R1)</b>.\n- Visit the isle of Oriab to the south. Resolve <b>Oriab Setup</b> in the Campaign Guide.\n- Visit the ancient land of Mnar to the west. Resolve <b>Mnar Setup</b> in the Campaign Guide.\n- Visit the kingdom of the Timeless Realm to the east. Resolve <b>Timeless Realm Setup</b> in the Campaign Guide."
+        "flavor": "Partindo da relativa segurança da fabulosa cidade de Ilek-Vad, é possível cruzar para a paisagem bizarra e infernal das Terras Proibidas. A leste dessa paisagem estéril e maldita estão as terras que foram arrasadas pelas hordas da Noite.",
+        "name": "Em Busca da Noite",
+        "text": "<b>Objetivo</b> - Localize e descubra o máximo possível de Sinais dos Deuses nesta região. No final da rodada, se cada investigador estiver no mesmo local de [[Porto]], você poderá se mover para outra região ao avançar este ato.\n<b>Objetivo</b> - Se os investigadores descobriram 10 Sinais dos Deuses, avance para <b>(→R1)</b>.",
+        "back_name": "Para onde?",
+        "back_flavor": "Finalmente você retorna ao navio, pronto para deixar esta terra maldita para trás. \"Não vamos nos demorar mais neste lugar abominável\", o capitão diz, dando ordens à tripulação. \"Ilek-Vad pode ser uma joia, mas as terras além dela são repletas de perigo. Escolha um destino. Qualquer destino. Desde que seja bem longe daqui.\"",
+        "back_text": "Procure os inimigos Horda da Noite e Manticora à Espreita no baralho de encontros, na pilha de descarte e em todas as áreas de jogo e remova-os do jogo.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros.\nOs investigadores devem decidir (escolha um). Você não pode escolher um lugar que já tenha visitado. Se você já visitou todas as áreas listadas, avance para <b>(→R1)</b>.\n- Visitar a ilha de Oriab ao sul. Resolva a <b>Preparação de Oriab</b> no Guia de Campanha.\n- Visitar a terra antiga de Mnar a oeste. Resolva a <b>Preparação de Mnar</b> no Guia de Campanha.\n- Visitar as terras do Reino Atemporal a leste. Resolva a <b>Preparação do Reino Atemporal</b> no Guia de Campanha."
     },
     {
         "code": "06126",
-        "flavor": "Much of the valley realm of Ooth-Nargai, ruled by the dreamer Kuranes, eludes the grasp of time. Nothing here ages or falls into disrepair. It is a realm of wonders and marvels - how many years might pass here before you even noticed?",
-        "name": "The King's Decree",
-        "text": "<b>Objective</b> - Find and uncover as many Signs of the Gods in this region as you can. At the end of the round, if each investigator is at the same [[Port]] location, you may move to another region by advancing this act.\n<b>Objective</b> - If the investigators have uncovered 10 Signs of the Gods, proceed to <b>(→R1)</b>.",
-        "back_name": "Where to?",
-        "back_flavor": "Your ship's crew grumbles in protest when you announce your intention to leave. \"Can you blame them?\" the captain leans in and says quietly as the crew prepares for the voyage. \"They would stay in port here forever if they could. But alas, the sea calls. So, where are we headed next?\"",
-        "back_text": "Search the encounter deck, discard pile, and all play areas for The Crawling Mist enemy and remove it from the game.\nShuffle the encounter discard pile into the encounter deck.\nThe investigators must decide (choose one). You cannot choose a place you have already visited. If you have already visited each of the listed areas, proceed to <b>(→R1)</b>.\n- Visit the isle of Oriab to the south. Resolve <b>Oriab Setup</b> in the Campaign Guide.\n- Visit the ancient land of Mnar to the west. Resolve <b>Mnar Setup</b> in the Campaign Guide.\n- Visit the Forbidden Lands to the north. Resolve <b>Forbidden Lands Setup</b> in the Campaign Guide."
+        "flavor": "Boa parte do reino do vale de Ooth-Nargai, governado pelo sonhador Kuranes, não está sujeita ao poder do tempo. Nada aqui envelhece nem se degrada. É um reino de maravilhas - quantos anos poderiam passar aqui antes de você notar?",
+        "name": "O Decreto do Rei",
+        "text": "<b>Objetivo</b> - Localize e descubra o máximo possível de Sinais dos Deuses nesta região. No final da rodada, se cada investigador estiver no mesmo local de [[Porto]], você poderá se mover para outra região ao avançar este ato.\n<b>Objetivo</b> - Se os investigadores descobriram 10 Sinais dos Deuses, avance para <b>(→R1)</b>.",
+        "back_name": "Para onde?",
+        "back_flavor": "A tripulação do navio rosna em protesto quando você anuncia sua intenção de partir. \"Podemos culpá-los?\" o capitão se inclina e diz em voz baixa conforme a tripulação se prepara para a viagem. \"Eles ficariam aqui atracados para sempre se pudessem. Mas o mar chama. Então, para onde vamos agora?\"",
+        "back_text": "Procure o inimigo A Névoa Rastejante no baralho de encontros, na pilha de descarte e em todas as áreas de jogo e remova-o do jogo.\nEmbaralhe a pilha de descarte de encontros no baralho de encontros.\nOs investigadores devem decidir (escolha um). Você não pode escolher um lugar que já tenha visitado. Se você já visitou todas as áreas listadas, avance para <b>(→R1)</b>.\n- Visitar a ilha de Oriab ao sul. Resolva a <b>Preparação de Oriab</b> no Guia de Campanha.\n- Visitar a terra antiga de Mnar a oeste. Resolva a <b>Preparação de Mnar</b> no Guia de Campanha.\n- Visitar as Terras Proibidas ao norte. Resolva a <b>Preparação de Terras Proibidas</b> no Guia de Campanha."
     },
     {
         "code": "06127",
-        "flavor": "\"Very pleasant were the suburbs of Ulthar, with their little green cottages and neatly fenced farms; and still pleasanter was the quaint town itself...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
+        "flavor": "\"Muito agradáveis eram os subúrbios de Ulthar, com suas pequenas cabanas verdes e fazendas com cercas bem-cuidadas; e ainda mais agradável era a própria vila pitoresca...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "Ulthar",
-        "text": "Veiled.",
-        "traits": "Skai. City."
+        "text": "Velado.",
+        "traits": "Skai. Cidade."
     },
     {
         "code": "06127b",
-        "flavor": "As you walk the streets of the town, a horde of cats slowly congregates around you, following you everywhere you go.",
-        "name": "Cryptic Souls",
-        "text": "<b><hr>Check Campaign Log. <i>If the cats collected their tribute from the Zoogs</i>, read the following:</b>\n<blockquote><i>One by one, the cats demand a tribute in the form of physical affection. Despite the urgency of your task, they rub against your legs, leap onto your lap, and do not leave until they are thoroughly adored.</i></blockquote>\nLose all of your remaining actions and end your turn.\n<hr><b><i>If the investigators forced their way into the temple</i>, read the following:</b>\n<blockquote><i>The next thing you know, the cats have you completely surrounded. They hiss and growl, closing in from all sides.</i></blockquote>\nSpawn the Cats of Ulthar enemy engaged with you.\n<hr><b>Regardless:</b>\nFlip this card back over."
+        "flavor": "Andando pelas ruas da cidade, uma horda de gatos se aproxima de você aos poucos, seguindo você para todos os lugares.",
+        "name": "Almas Enigmáticas",
+        "text": "<hr><b>Verifique o Registro da Campanha. <i>Se os gatos coletaram seu tributo dos Zoogs</i>, leia o texto a seguir:</b>\n<blockquote><i>Um por um, os gatos demandam um tributo na forma de afeição física. Apesar da urgência de sua tarefa, eles se esfregam em suas pernas, pulam em seu colo e não vão embora até serem propriamente adorados.</i></blockquote>\nPerca todas as suas ações restantes e encerre seu turno.\n<hr><b><i>Se os investigadores forçaram sua entrada no templo</i>, leia o texto a seguir:</b>\n<blockquote><i>Quando você percebe, os gatos o cercaram completamente. Eles miam e rosnam, vindo de todos os lados.</i></blockquote>\nFaça o inimigo Gatos de Ulthar surgir engajado com você.\n<hr><b>Independentemente:</b>\nVire esta carta para o outro lado."
     },
     {
         "code": "06128",
-        "flavor": "\"...soon afterward he came to the great stone bridge across the Skai, into whose central pier the masons had sealed a living human sacrifice...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Skai River",
-        "text": "<b>Forced</b> - When you attempt to leave Skai River, if it has not yet been flipped over: Test [willpower] (2) or [agility] (2). If you fail, flip this card over and resolve the text on its other side.",
-        "traits": "Skai. City."
+        "flavor": "\"...logo em seguida ele chegou à grande ponte de pedra sobre o Skai; em seu píer central, os pedreiros haviam emparedado um sacrifício humano vivo...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Rio Skai",
+        "text": "<b>Forçado</b> - Quando você tentar sair do Rio Skai, se ele ainda não foi virado: Teste [willpower] (2) ou [agility] (2). Se você falhar, vire esta carta e resolva o texto do outro lado.",
+        "traits": "Skai. Cidade."
     },
     {
         "code": "06128b",
-        "flavor": "The wilds of the Skai region may appear peaceful, but they are far from safe. You are compelled to travel slowly and take in the beauty and tranquility of this realm, but your dawdling makes you a target for the vicious creatures that call the wetlands home.",
-        "name": "Dreamlike Horrors",
-        "text": "Cancel the effects of the move.\nIf there are no [[Creature]] enemies at Skai River, discard cards from the top of the encounter deck until a [[Creature]] enemy is discarded, and spawn that enemy engaged with you.\nOtherwise, add 1 swarm card to a [[Creature]] enemy at Skai River.\nFlip this card back over."
+        "flavor": "A região selvagem do Skai pode parecer pacata, mas está longe de ser segura. Você é forçado a viajar devagar e aproveitar a beleza e tranquilidade desse reino, mas essa lentidão faz de você um alvo para as criaturas ferozes que habitam os pântanos.",
+        "name": "Horrores Oníricos",
+        "text": "Cancele os efeitos do movimento.\nSe não houver inimigos [[Criaturas]] no Rio Skai, descarte cartas do topo do baralho de encontros até que um inimigo [[Criatura]] seja descartado e faça esse inimigo surgir engajado com você.\nCaso contrário, adicione 1 carta de enxame a um inimigo [[Criatura]] no Rio Skai.\nVire esta carta para o outro lado."
     },
     {
         "code": "06129",
-        "flavor": "\"Dylath-Leen with its thin angular towers looks in the distance like a bit of the Giants' Causeway, and its streets are dark and uninviting.\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
+        "flavor": "\"Dylath-Leen com suas torres finas e angulares, à distância, lembra um pouco uma Passagem de Gigantes, e suas ruas são escuras e nada convidativas.\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "Dylath-Leen",
-        "text": "Veiled.\n[action] Spend 1 resource: Search the top 6 cards of your deck for an [[Item]] asset and draw it. Shuffle your deck.",
-        "traits": "Skai. City. Port."
+        "text": "Velado.\n[action] Gaste 1 recurso: Procure um ativo de [[Item]] nas 6 cartas do topo do seu baralho e compre-o. Embaralhe o seu baralho.",
+        "traits": "Skai. Cidade. Porto."
     },
     {
         "code": "06129b",
-        "flavor": "In the port city of Dylath-Leen, you consult with the elders of the city. They believe that the truth of Kadath was hidden for a reason, and they call you a fool for searching for it. Even so, they tell you what little they know of the forsaken peak. Though you are far from finding Kadath, it is clear now that it cannot be in this region. \"We'll need to find a ship captain,\" Randolph muses. \"This journey will be much longer still. The isle of Oriab lies to the south, and I have heard of a great mountain there. To the west lies the ancient land of Mnar, where many secrets lie hidden. To the east is the Timeless Realm ruled by the wise King Kuranes. North of there is a forbidden land where none dare tread...\"",
-        "name": "Endless Secrets",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card to indicate this)</i>. For the remainder of the scenario, resources on the scenario reference card represent Signs of the Gods the investigators have uncovered. Your quest is to uncover as many of these signs as you can in order to discern the location of Kadath.\nFlip this card back over."
+        "flavor": "Na cidade portuária de Dylath-Leen, você consulta os anciões da cidade. Eles acreditam que a verdade sobre Kadath foi ocultada por alguma razão e o chamam de tolo por procurá-la. Mesmo assim, eles contam o pouco que sabem sobre o pico abandonado. Embora você ainda esteja longe de localizar Kadath, agora está claro que ela não está nesta região. \"Precisaremos encontrar um capitão de navio\", Randolph reflete. \"Esta viagem ainda será muito longa. A ilha de Oriab fica no sul, e ouvi que há uma grande montanha lá. A oeste fica a terra antiga de Mnar, onde muitos segredos permanecem ocultos. A leste, está o Reino Atemporal governado pelo sábio Rei Kuranes. A norte, há uma terra proibida onde ninguém ousa pisar...\"",
+        "name": "Segredos Sem Fim",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário para indicar isso)</i>. Pelo restante do cenário, os recursos na carta de referência de cenário representam Sinais dos Deuses que os investigadores descobriram. A sua missão é descobrir o máximo possível desses sinais para discernir a localização de Kadath.\nVire esta carta para o outro lado."
     },
     {
         "code": "06130",
-        "flavor": "It is said that the history of this land is written upon the famed cylinders of this ancient city: great brick pillars that rise into the sky, studied by sages, sorcerers, and scholars alike. Perhaps here you can find answers.",
+        "flavor": "É dito que a história desta terra está escrita nos famosos cilindros desta antiga cidade: enormes pilares de tijolos que se estendem aos céus, estudados tanto por sábios e feiticeiros como por acadêmicos. Talvez aqui você consiga encontrar respostas.",
         "name": "Kadatheron",
-        "text": "Veiled.\n[action][action][action]: Draw 5 cards.",
-        "traits": "Mnar. Ancient. City. Port."
+        "text": "Velado.\n[action][action][action]: Compre 5 cartas.",
+        "traits": "Mnar. Remoto. Cidade. Porto."
     },
     {
         "code": "06130b",
-        "flavor": "You study the pillars within Kadatheron for many hours, losing yourself in the vast, storied histories of the Dreamlands. What was first a focused search for the whereabouts of the castle of the gods soon becomes an obsession with all things inscribed upon the cylinders. Hours, days, weeks; who knows how much time you lose to your research. Though you learn much, the time you spend here is a boon to those who pursue you. You are only able to pry yourself free from the cylinders when you feel the ominous gaze of something sinister watching you from afar...",
-        "name": "Cylinders of Kadatheron",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nShuffle 1 set-aside copy of Tenebrous Nightgaunt into the encounter deck, if able.\nFlip this card back over."
+        "flavor": "Você estuda os pilares dentro de Kadatheron por muitas horas, perdendo-se nas vastas e lendárias histórias das Terras Oníricas. O que, no início, era uma busca focada pelo paradeiro do castelo dos deuses logo se torna uma obsessão pelas informações inscritas nos cilindros. Horas, dias, semanas; quem sabe quanto tempo você perdeu nessa pesquisa. Apesar de ter aprendido muito, o tempo gasto aqui é uma vantagem para aqueles que o perseguem. Você só é capaz de se liberar dos cilindros ao sentir um olhar sinistro de algo terrível que o observa de longe...",
+        "name": "Cilindros de Kadatheron",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nEmbaralhe no baralho de encontros 1 cópia de Noctétrico Tenebroso previamente separada, se possível.\nVire esta carta para o outro lado."
     },
     {
         "code": "06131",
-        "flavor": "\"Not even the mines of precious metal remained. DOOM had come to Sarnath.\"\n - H. P. Lovecraft, \"The Doom That Came to Sarnath\"",
+        "flavor": "\"Nem mesmo as minas de metais preciosos sobraram. Uma MALDIÇÃO tomou conta de Sarnath.\"\n- H. P. Lovecraft, \"A Maldição de Sarnath\"",
         "name": "Sarnath",
-        "text": "Veiled. Sarnath cannot be flipped over unless the investigators \"know what happened to Ib.\"\n<b>Forced</b> - After you successfully investigate Sarnath by 1 or less: Take 1 horror.",
-        "traits": "Mnar. Ancient. Ruins."
+        "text": "Velado. Sarnath não pode ser virada, a menos que os investigadores \"saibam o que aconteceu com Ib.\"\n<b>Forçado</b> - Após você investigar Sarnath com sucesso por 1 ou menos: Sofra 1 de horror.",
+        "traits": "Mnar. Remoto. Ruínas."
     },
     {
         "code": "06131b",
-        "flavor": "Although this city-state was founded ages ago and stood for over a thousand years, it is no more. The tales tell of a single night in which Sarnath fell. Now very little of it remains: only a vast marsh where the city once stood tall and proud. Among the ruins you find no standing buildings, but rubble of marble, brick, and chalcedony. But as you approach the remains, lightning splits the sky. There is a blinding flash. As you blink your eyes, everything changes. Where before no city stood, now there looms a ghostly image of Sarnath as it once was. Near the lake, where the lightning struck, you find a curious and ancient idol of green stone. It is coated with seaweed and chiseled in the likeness of a great water lizard. One of the gods of this realm, perhaps?",
-        "name": "The Doom of Sarnath",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nFlip this card back over."
+        "flavor": "Embora a cidade-estado tenha sido fundada há muito tempo e tenha permanecido de pé por mais de mil anos, ela não existe mais. As histórias contam que Sarnath caiu em uma única noite. Pouca coisa sobrou: somente um vasto pântano onde outrora a cidade se erguia orgulhosa. Entre as ruínas, você não encontra nenhum edifício de pé, apenas vestígios de mármore, tijolos e calcedônia. Mas, conforme você se aproxima das ruínas, um raio corta o céu. Há um brilho ofuscante. Quando você pisca os olhos, tudo muda. Onde antes não havia uma cidade, agora lá está a imagem fantasmagórica de Sarnath como era antes. Perto do lago, onde o raio caiu, você encontra um estranho ídolo antigo de pedra verde. Ele está coberto por algas marinhas e esculpido no formato de um grande lagarto-de-água. Talvez um dos deuses deste reino?",
+        "name": "A Maldição de Sarnath",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nVire esta carta para o outro lado."
     },
     {
         "code": "06132",
-        "flavor": "\"Not far from the gray city of Ib did the wandering tribes lay the first stones of Sarnath...\"\n - H. P. Lovecraft, \"The Doom That Came to Sarnath\"",
-        "name": "Ruins of Ib",
-        "traits": "Mnar. Ancient. Ruins.",
-        "back_text": "Veiled.\n<b>Forced</b> - After you reveal a [skull] or [cultist] token while investigating Ruins of Ib: Discard an asset you control."
+        "flavor": "\"Não muito longe da cidade cinzenta de Ib as tribos errantes assentaram as primeiras pedras de Sarnath...\"\n- H. P. Lovecraft, \"A Maldição de Sarnath\"",
+        "name": "Ruínas de Ib",
+        "traits": "Mnar. Remoto. Ruínas.",
+        "text": "Velado.\n<b>Forçado</b> - Após você revelar uma ficha [skull] ou [cultist] enquanto investiga Ruínas de Ib: Descarte um ativo que você controla."
     },
     {
         "code": "06132b",
-        "flavor": "It is said that the people of Sarnath were the ones who destroyed the city of Ib thousands of years ago. From what you can gather, the inhabitants of Ib had committed no crime other than possessing a disturbing appearance and carving strange sculptures upon the grey monoliths within their city. However, the retribution Sarnath faced was far greater than their own sin. Even now, long after the destruction of Ib, creatures resembling the city's inhabitants still haunt the Nameless Lake, hunting down intruders like the warriors of Sarnath who destroyed their civilization so long ago. Intruders such as yourself.",
-        "name": "Ghosts of the Dead",
-        "text": "Remember that the investigators \"know what happened to Ib.\"\nFlip this card back over."
+        "flavor": "As pessoas contam que foram os próprios habitantes de Sarnath que destruíram a cidade de Ib há milhares de anos. Com base nas informações que você conseguiu, os moradores não haviam cometido nenhum crime, apenas tinham uma aparência perturbadora e esculpiam esculturas estranhas em monolitos acinzentados dentro da cidade. Entretanto, o castigo enfrentado por Sarnath foi muito maior do que seu próprio pecado. Mesmo hoje, tanto tempo após a destruição de Ib, criaturas parecidas com os moradores da cidade ainda assombram o Lago sem Nome, caçando intrusos como os guerreiros de Sarnath que destruíram a civilização deles há muitos anos. Intrusos como você.",
+        "name": "Fantasmas dos Mortos",
+        "text": "Lembre-se de que os investigadores \"sabem o que aconteceu com Ib.\"\nVire esta carta para o outro lado."
     },
     {
         "code": "06133",
-        "flavor": "Beyond the Forbidden Lands, perched atop hollow cliffs of glass, is the rich and powerful city-state of Ilek-Vad.",
+        "flavor": "Além das Terras Proibidas, erguida sobre penhascos ocos de vidro, está a rica e poderosa cidade-estado de Ilek-Vad.",
         "name": "Ilek-Vad",
-        "text": "Veiled.\nWhile you are at Ilek-Vad, reduce the cost of the first [[Spell]], [[Ritual]], or [[Relic]] card you play each round by 1.",
-        "traits": "Forbidden. City. Port."
+        "text": "Velado.\nEnquanto você estiver em Ilek-Vad, reduza em 1 o custo da primeira carta de [[Magia]], [[Ritual]] ou [[Relíquia]] que você jogar em cada rodada.",
+        "traits": "Proibido. Cidade. Porto."
     },
     {
         "code": "06133b",
-        "flavor": "High above the walls of Ilek-Vad stands the marvelous Palace of Rainbows, its towers faceted so the sunlight forms bright rainbows when it strikes the palace each dawn. You are surprised to learn that the citizenry of Ilek-Vad - people of all stations and, indeed, even outsiders such as yourself - are free to visit the palace grounds and walk its smooth glass streets lined with fragrant gardens. You are able to meet with the king of Ilek-Vad, who is said to know the music of the Moon, and he is happy to share with you his knowledge of the Dreamlands. You never, ever want to leave.",
-        "name": "The Palace of Rainbows",
-        "text": "Each investigator at Ilek-Vad heals 2 horror and draws 2 cards.\nFlip this card back over."
+        "flavor": "Bem acima dos muros de Ilek-Vad, está o maravilhoso Palácio dos Arcos-Íris, suas torres facetadas de tal forma que a luz do sol forma brilhantes arcos-íris quando bate no palácio a cada alvorecer. Você se surpreende ao descobrir que os cidadãos de Ilek-Vad - pessoas de todas as classes e, até mesmo, estrangeiros como você - podem visitar a área do palácio e andar em suas lisas ruas de vidro cercadas por jardins perfumados. Você consegue um encontro com o rei de Ilek-Vad, que dizem conhecer a música da Lua, e ele compartilha com você os conhecimentos que ele tem sobre as Terras Oníricas. Você não quer ir embora nunca.",
+        "name": "O Palácio dos Arcos-Íris",
+        "text": "Cada investigador em Ilek-Vad cura 2 de horror e compra 2 cartas.\nVire esta carta para o outro lado."
     },
     {
         "code": "06134",
-        "name": "Forbidden Lands",
-        "text": "[action]: Test [combat] (1). If you succeed, test [agility] (2). If you succeed, test [willpower] (3). If you succeed, flip this card over. If you fail any of these tests, take 1 damage.",
-        "traits": "Forbidden. Wastes."
+        "name": "Terras Proibidas",
+        "text": "[action]: Teste [combat] (1). Se você tiver sucesso, teste [agility] (2). Se você tiver sucesso, teste [willpower] (3). Se você tiver sucesso, vire esta carta para o outro lado. Se você falhar em qualquer um desses testes, sofra 1 de dano.",
+        "traits": "Proibido. Agreste."
     },
     {
         "code": "06134b",
-        "flavor": "Throughout these perilous and hellish lands, you are beset by nameless beasts, hazardous terrain, and creatures too bizarre to describe. Even so, you press onward in the hope that you might learn something of the gods in this forsaken place. On the third evening you spend here, you find a shrine beside a lake of fire. Tucked away among a range of volcanoes, the shrine bears a statue carved in the face of the volcanic rock, long forgotten by ancient dreamers and outsiders alike. A mark of the Dreamlands' gods, perhaps? You draw the statue's likeness in your journal and hope that it might hold some significance.",
-        "name": "A Shrine to the Gods",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nShuffle 1 set-aside copy of Tenebrous Nightgaunt into the encounter deck, if able.\nFlip this card back over."
+        "flavor": "Nessas terras perigosas e infernais, você está rodeado por animais inomináveis, terrenos perigosos e criaturas bizarras demais para descrever. Mesmo assim, você prossegue na esperança de conseguir aprender algo sobre os deuses neste lugar esquecido. Na terceira noite que passa aqui, você encontra um santuário ao lado de um lago de fogo. Escondido entre uma cadeia de vulcões, no santuário há uma estátua esculpida na face da rocha vulcânica, há muito esquecida por antigos sonhadores e forasteiros. Uma marca dos deuses das Terras Oníricas, talvez? Você desenha a estátua em seu diário e espera que ela tenha algum significado.",
+        "name": "Um Santuário para os Deuses",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nEmbaralhe no baralho de encontros 1 cópia de Noctétrico Tenebroso previamente separada, se possível.\nVire esta carta para o outro lado."
     },
     {
         "code": "06135",
-        "flavor": "It is said that Zulan-Thek, once a mighty city, feared their dead and the Night alike. It was both which rose up to destroy the city in the end.",
+        "flavor": "Dizem que Zulan-Thek, outrora uma cidade poderosa, temia tanto seus mortos quanto a Noite. No fim, foram os dois que se ergueram para destruir a cidade.",
         "name": "Zulan-Thek",
-        "text": "Veiled.\n<b>Forced</b> - At the end of the round: Add 1 swarm card to Horde of Night for each investigator in Zulan-Thek.",
-        "traits": "Forbidden. City."
+        "text": "Velado.\n<b>Forçado</b> - No final da rodada: Adicione 1 carta de enxame à Horda da Noite para cada investigador em Zulan-Thek.",
+        "traits": "Proibido. Cidade."
     },
     {
         "code": "06135b",
-        "flavor": "The greatest structure within the ruined city is its crypt. Beyond its massive stone door lies a labyrinth of lightless passages wherein sleep the dead of Zulan-Thek: decaying bones of those both important and inconsequential, from simple farmers and laborers to wizards, witches, and necromancers executed for practicing their magical arts. As you traverse the shrouded halls, the only signs of life you come across are a sobbing voice whose owner you cannot ever seem to find, and the scraping of claws along the inside of a sealed stone door that you dare not open. You cannot wait to leave this ominous pit, and yet you know there may be many secrets hidden within.",
-        "name": "The Crypt of Zulan-Thek",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nAdd Horde of Night to the victory display.\nFlip this card back over."
+        "flavor": "A maior estrutura dentro da cidade arruinada é sua cripta. Atrás de suas portas enormes de pedra há um labirinto de passagens escuras onde dormem os mortos de Zulan-Thek: ossos em decomposição daqueles que foram importantes, e também de pessoas comuns, de simples fazendeiros e trabalhadores a magos, bruxas e necromantes executados por praticarem suas artes mágicas. Conforme você atravessa os corredores envoltos na escuridão, os únicos sinais de vida que encontra são uma voz chorosa de alguém que você nunca consegue localizar, e garras raspando dentro de uma porta de pedra selada que você não ousa abrir. Você não vê a hora de sair dessa cova sinistra, mas, ao mesmo tempo, sabe que há muitos segredos ocultos aqui.",
+        "name": "A Cripta de Zulan-Thek",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nAdicione Horda da Noite ao painel de vitórias.\nVire esta carta para o outro lado."
     },
     {
         "code": "06136",
-        "flavor": "\"The wharves of Baharna are of porphyry, and the city rises in great stone terraces behind them...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
+        "flavor": "\"Os cais de Baharna são feitos de pórfiro, e a cidade se ergue sobre grandes plataformas de pedra atrás deles...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "Baharna",
-        "text": "Veiled.",
-        "traits": "Oriab. City. Port."
+        "text": "Velado.",
+        "traits": "Oriab. Cidade. Porto."
     },
     {
         "code": "06136b",
-        "flavor": "The city of Baharna is a thriving and bustling harbor where you can find all manner of trade goods, provisions, and other wares. In the marketplace, you find supplies that may aid you in your expedition to lands farther south, as well as beasts of burden to carry your belongings. It should not surprise you that the most common of these creatures are zebras, and yet you are stunned nonetheless. You could spend days perusing the bazaar and still find oddities to spark your imagination. Truly this is a land of wonders.",
-        "name": "Wares of Baharna",
-        "text": "Each investigator at Baharna may return an [[Item]] or [[Supply]] card from their discard pile to their hand.\nRemember that the investigators have \"obtained supplies from Baharna.\"\nFlip this card back over."
+        "flavor": "A cidade de Baharna é um porto vibrante e próspero onde é possível encontrar todos os tipos de mercadorias, provisões e outros artigos. No mercado, você encontra suprimentos para ajudá-lo em sua expedição às terras mais ao sul, bem como animais de carga para carregar suas posses. Você não deveria se surpreender que, em sua maioria, essas criaturas são zebras, mas, ainda assim, você fica atordoado. Você poderia passar dias examinando o bazar e ainda encontraria itens extravagantes para despertar a sua imaginação. Realmente, esta é uma terra de maravilhas.",
+        "name": "Mercadorias de Baharna",
+        "text": "Cada investigador em Baharna pode devolver uma carta de [[Item]] ou de [[Suprimento]] da própria pilha de descarte para a própria mão.\nLembre-se de que os investigadores \"obtiveram suprimentos de Baharna.\"\nVire esta carta para o outro lado."
     },
     {
         "code": "06137",
-        "name": "Mt. Ngranek",
-        "text": "Veiled.\n<b>Forced</b> - After you enter Mt. Ngranek or discover 1 or more clues at Mt. Ngranek, if the investigators have not \"obtained supplies from Baharna\": Test [combat] (3) or [agility] (3). If you fail, lose your remaining actions and immediately end your turn.",
-        "traits": "Oriab. Mountain."
+        "name": "Monte Ngranek",
+        "text": "Velado.\n<b>Forçado</b> - Após você entrar em Monte Ngranek ou descobrir 1 ou mais pistas em Monte Ngranek, se os investigadores não \"obtiveram suprimentos de Baharna\": Teste [combat] (3) ou [agility] (3). Se você falhar, perca as suas ações restantes e encerre seu turno imediatamente.",
+        "traits": "Oriab. Montanha."
     },
     {
         "code": "06137b",
-        "flavor": "As you begin your perilous climb, you realize that you are the only ones who dare to scale the mountain. Although woodsmen and lava gatherers explore its lower slopes, few brave the cliffs higher up on the northern face, and certainly none along the southern face of the mountain, which cannot be seen from the city below.\nYou eventually reach a valley of still lava, solid as rock. At the far end, a twisting, narrow path ascends the southern slope. When you reach the top, you find what you have been searching for: a face carved into the side of the mountain, hundreds of feet tall: the face of one of the Great Ones, or so it is told.",
-        "name": "The Likeness of Old",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nShuffle 1 set-aside copy of Tenebrous Nightgaunt into the encounter deck, if able.\nFlip this card back over."
+        "flavor": "Você começa a sua perigosa escalada e percebe que é o único que ousa subir a montanha. Embora lenhadores e coletores de lava explorem suas encostas mais baixas, poucos têm coragem de escalar mais alto na face norte e, com certeza, ninguém na face sul da montanha, que não pode ser vista da cidade abaixo.\nVocê chega a um vale de lava sedimentada, sólida como rocha. Ao longe, um caminho curvo e estreito sobe pela encosta sul. Ao alcançar o topo, você encontra o que estava procurando: um rosto esculpido na lateral da montanha, com centenas de metros de altura - a face de um dos Grandes Deuses, ou pelo menos é o que dizem.",
+        "name": "A Face do Passado",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nEmbaralhe no baralho de encontros 1 cópia de Noctétrico Tenebroso previamente separada, se possível.\nVire esta carta para o outro lado."
     },
     {
         "code": "06138",
-        "flavor": "\"By evening he was near the nameless ancient ruins on Yath's farther shore...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Nameless Ruins",
-        "text": "Veiled.\n<b>Forced</b> - After you end your turn at Nameless Ruins: Deal 1 direct damage to an [[Ally]] asset you control.",
-        "traits": "Oriab. Ancient. Ruins."
+        "flavor": "\"À noite, ele estava perto das antigas ruínas inomináveis na costa mais distante de Yath...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Ruínas Inomináveis",
+        "text": "Velado.\n<b>Forçado</b> - Após você encerrar seu turno em Ruínas Inomináveis: Cause 1 de dano direto a um ativo de [[Aliado]] que você controla.",
+        "traits": "Oriab. Remoto. Ruínas."
     },
     {
         "code": "06138b",
-        "flavor": "The ruins of this settlement are vast, but it is the caverns that lie beneath that draw your interest. Deep underground, you become lost in a forbidden maze of wildly complex corridors, impossible to map. For days you scour the maze, unable to find the path to its core. Finally, you notice a dark shape, like a hazy shadow, watching you from around a corner. You pursue it until it leads you to a tomb in the center of the gargantuan cavern, surrounded by ancient tapestries depicting the once great kingdom of Tyrrhia. You wonder about the intentions of the shadow that led you here. Was it aiding you, or manipulating you? You record the story of Tyrrhia's fall before fleeing to the surface. You have no wish to stay any longer.",
-        "name": "What Remains of Tyrrhia",
-        "text": "You have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nFlip this card back over."
+        "flavor": "As ruínas do assentamento são vastas, mas são as cavernas abaixo que despertam o seu interesse. Nas profundezas do subterrâneo, você se perde em um labirinto proibido de corredores extremamente complexos, impossíveis de mapear. Você vasculha o labirinto por dias, incapaz de encontrar o caminho até o centro. Finalmente, você nota uma forma escura, como uma sombra enevoada, observando você de uma esquina. Você a persegue até ser levado a uma tumba no centro da caverna gigantesca, cercada de tapeçarias antigas que retratam o outrora grande reino de Tyrrhia. Você se pergunta sobre as intenções da sombra que o trouxe até aqui. Ela estava ajudando ou manipulando você? Você registra a história da queda de Tyrrhia antes de fugir para a superfície. Você não quer mais permanecer aqui.",
+        "name": "O Que Resta de Tyrrhia",
+        "text": "Você descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nVire esta carta para o outro lado."
     },
     {
         "code": "06139",
-        "flavor": "\"...Carter knew that they were come to the land of Ooth-Nargai and the marvellous city of Celephaïs. Swiftly there came into sight the glittering minarets of that fabulous town, and the untarnished marble walls with their bronze statues, and the great stone bridge where Naraxa joins the sea.\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
+        "flavor": "\"...Carter sabia que haviam chegado à terra de Ooth-Nargai e à maravilhosa cidade de Celephaïs. Logo tornaram-se visíveis os minaretes cintilantes da fabulosa cidade, e os imaculados muros de mármore com estátuas de bronze, e a grande ponte de pedra onde o Naraxa se junta ao mar.\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "Celephaïs",
-        "text": "Veiled.",
-        "traits": "Ooth-Nargai. City. Port."
+        "text": "Velado.",
+        "traits": "Ooth-Nargai. Cidade. Porto."
     },
     {
         "code": "06139b",
-        "flavor": "Randolph stops in one of the streets of Celephaïs to meet with the old chief of the city's cats, and you recall that your companion once told you that Ulthar is not the only city of the Dreamlands in which these curious creatures dwell. The cat informs Randolph where he can find \"his old friend,\" and you are surprised when your companion leads you to a rose-crystal palace in the center of the city. Here you meet with King Kuranes, who rules this region. When you tell Kuranes of your quest, he indicates that you may find what you are looking for in the great temple that lies in the center of Hazuth-Kleg, a city beyond his Timeless Realm. But this advice comes with a warning: Once you enter the Temple of Unattainable Desires, you might never leave.",
-        "name": "Advice of the King",
-        "text": "Remember that you have \"beseeched the King.\"\nShuffle 1 set-aside copy of Tenebrous Nightgaunt into the encounter deck, if able.\nFlip this card back over."
+        "flavor": "Randolph para em uma das ruas de Celephaïs para encontrar o velho chefe dos gatos da cidade, e você se lembra que seu companheiro havia dito que Ulthar não é a única cidade das Terras Oníricas em que essas criaturas curiosas vivem. O gato informa a Randolph onde ele pode encontrar \"seu velho amigo\", e você fica surpreso quando seu companheiro o leva até um palácio de cristal rosa no centro da cidade. Aqui você encontrará o Rei Kuranes, que governa esta região. Quando você conta a Kuranes sobre sua missão, ele indica que você pode encontrar o que está buscando no grande templo que fica no centro de Hazuth-Kleg, uma cidade além de seu Reino Atemporal. Mas esse conselho é acompanhado por um aviso: Se você entrar no Templo dos Desejos Inatingíveis, talvez nunca consiga sair.",
+        "name": "Conselho do Rei",
+        "text": "Lembre-se de que você \"suplicou ao rei.\"\nEmbaralhe no baralho de encontros 1 cópia de Noctétrico Tenebroso previamente separada, se possível.\nVire esta carta para o outro lado."
     },
     {
         "code": "06140",
-        "flavor": "\"...the marble cloud-city of Serannian, that lies in ethereal space beyond where the sea meets the sky...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
+        "flavor": "\"...a cidade de mármore nas nuvens de Serannian, que fica no espaço etéreo além de onde o mar encontra o céu...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
         "name": "Serannian",
-        "text": "Veiled.\nAs an additional cost for you to enter or leave Serannian, you must choose and discard a card from your hand.",
-        "traits": "Ooth-Nargai. City. Port."
+        "text": "Velado.\nComo custo adicional para você entrar ou sair de Serannian, você deve escolher e descartar uma carta da sua mão.",
+        "traits": "Ooth-Nargai. Cidade. Porto."
     },
     {
         "code": "06140b",
-        "flavor": "The beautiful city of Serannian is a refuge from all the world's ills. In these turreted cloud-castles that hang in a heavenly sky, time slows to a halt. The allure of this city is ageless. You could lose yourself for years within its marbled streets and perfect gardens and never notice the difference. It is so peaceful that you nearly forget your quest, as well as the fact that your physical body still sleeps in the real world. Even so, you cannot help but wonder: Would it be better to simply stay in this tranquil realm and let your mind remain at peace, even while your body ages and withers away?",
-        "name": "Timeless Beauty",
-        "text": "Each investigator at Serannian heals 2 damage and gains 2 resources.\nYou have uncovered a Sign of the Gods <i>(place 1 resource on the scenario reference card)</i>.\nFlip this card back over."
+        "flavor": "A linda cidade de Serannian é um refúgio contra todas as aflições do mundo. Nesses castelos nas nuvens guarnecidos de torres que pairam em um céu divino, o tempo para. O encanto desta cidade é atemporal. Você poderia se perder por anos em suas ruas de mármore e jardins perfeitos, sem nunca notar a diferença. É tão tranquila que você quase se esquece de sua missão, bem como do fato de que o seu corpo físico ainda está adormecido no mundo real. Mesmo assim, você não deixa de se perguntar: Não seria melhor apenas ficar neste reino tranquilo e deixar sua mente permanecer em paz, mesmo enquanto o seu corpo envelhece e definha?",
+        "name": "Beleza Eterna",
+        "text": "Cada investigador em Serannian cura 2 de dano e ganha 2 recursos.\nVocê descobriu um Sinal dos Deuses <i>(coloque 1 recurso na carta de referência de cenário)</i>.\nVire esta carta para o outro lado."
     },
     {
         "code": "06141",
-        "flavor": "In stark contrast to the rest of the Timeless Realm, Hazuth-Kleg is a decaying city of dingy, twisting streets and basalt towers that lies outside the reach of the king of Celephaïs. Even simple rules of architecture do not seem to apply here, and though there are gods venerated within the city's many temples, none of them are the reputable sort that you seek.",
+        "flavor": "Em contraste absoluto do restante do Reino Atemporal, Hazuth-Kleg é uma cidade em decadência de ruas sombrias e tortuosas e torres de basalto que ficam fora do alcance do rei de Celephaïs. Mesmo simples regras de arquitetura parecem não se aplicar aqui e, embora haja deuses venerados nos muitos templos da cidade, nenhum deles é do tipo de boa reputação que você procura.",
         "name": "Hazuth-Kleg",
-        "text": "Veiled.",
-        "traits": "Ooth-Nargai. City."
+        "text": "Velado.",
+        "traits": "Ooth-Nargai. Cidade."
     },
     {
         "code": "06141b",
-        "flavor": "Deep within the run-down city of Hazuth-Kleg, along the street of the pantheon, lies the Temple of Unattainable Desires. It is a grand temple of onyx, its iron gate fashioned to look like a mass of twisted and intermingled serpents with amethyst eyes. Lanterns cast a baleful red glow at the entrance. You shudder at the thought of what profane rituals might transpire within its unhallowed halls, and yet, your gut tells you this awful place may hold the answers you seek.",
-        "name": "Unattainable Desires",
-        "text": "Put the set-aside Temple of Unattainable Desires location into play.\nFlip this card back over."
+        "flavor": "Dentro da cidade decadente de Hazuth-Kleg, nas ruas do panteão, fica o Templo dos Desejos Inatingíveis. É um grande templo de ônix, seu portão de ferro foi moldado para parecer diversas serpentes torcidas e entrelaçadas com olhos de ametistas. Lampiões lançam um brilho vermelho sinistro na entrada. Você estremece ao pensar sobre quais rituais profanos podem ter ocorrido em seus salões blasfemos, mas seu instinto o leva a crer que este lugar horrível pode ter as respostas que você procura.",
+        "name": "Desejos Inatingíveis",
+        "text": "Coloque em jogo o local Templo dos Desejos Inatingíveis previamente separado.\nVire esta carta para o outro lado."
     },
     {
         "code": "06142",
-        "flavor": "The interior of the temple is even darker and more twisted than the city in which it dwells. Hooded lanterns bathe its halls in dim crimson light, and no friendly faces greet you within.",
-        "name": "Temple of Unattainable Desires",
-        "text": "Veiled.\nThe way into the temple is barred shut. You cannot enter the Temple of Unattainable Desires unless an investigator has \"beseeched the king.\"",
-        "traits": "Ooth-Nargai. Temple."
+        "flavor": "O interior do templo é ainda mais escuro e mais tortuoso do que a cidade em que ele fica. Lampiões banham seus salões com uma luz vermelha fraca, e nenhum rosto amigável aparece para cumprimentá-lo.",
+        "name": "Templo dos Desejos Inatingíveis",
+        "text": "Velado.\nO caminho para entrar no templo está bloqueado. Você não pode entrar no Templo dos Desejos Inatingíveis, a menos que um investigador tenha \"suplicado ao rei\".",
+        "traits": "Ooth-Nargai. Templo."
     },
     {
         "code": "06142b",
-        "flavor": "In the deepest section of the temple lies its greatest hall and its greatest curse. The moment you pass under its low, narrow doorway, you find yourself in another realm altogether: a twisted, hellish version of the city outside. The streets are lined with tottering houses that lean together so that they almost form tunnels, blotting out what passes for the sky in this nightmare realm. Only a single baleful star shines in the perpetual twilight, visible between the leaning basalt towers and twisted streets.",
-        "name": "The City Inside",
-        "text": "Put the set-aside City-Which-Appears-On-No-Map location into play.\nFlip this card back over."
+        "flavor": "Na seção mais profunda do templo está o maior salão e a maior maldição dele. No momento em que você passa por sua porta baixa e estreita, você se encontra em um reino completamente diferente: uma versão distorcida e infernal da cidade lá fora. As ruas são margeadas por casas precárias apoiadas umas nas outras de forma que quase formam túneis, obscurecendo o que seria o céu desse reino de tormenta. Apenas uma única estrela sinistra brilha no crepúsculo perpétuo, visível entre as torres de basalto inclinadas e ruas tortuosas.",
+        "name": "A Cidade Interna",
+        "text": "Coloque em jogo o local Cidade-Que-Não-Aparece-Em-Nenhum-Mapa previamente separado.\nVire esta carta para o outro lado."
     },
     {
         "code": "06143",
-        "name": "City-Which-Appears-On-No-Map",
-        "text": "Veiled.\nFor each Priest of a Thousand Masks at the City-Which-Appears-On-No-Map, reduce its shroud by 1.\n<b>Forced</b> - After you fail a skill test while investigating the City-Which-Appears-On-No-Map: Search the encounter deck and discard pile for a Priest of a Thousand Masks and spawn it here. Shuffle the encounter deck.",
-        "traits": "City. Otherworld."
+        "name": "Cidade-Que-Não-Aparece-Em-Nenhum-Mapa",
+        "text": "Velado.\nPara cada Sacerdote de Mil Máscaras na Cidade-Que-Não-Aparece-Em-Nenhum-Mapa, reduza o véu dela em 1.\n<b>Forçado</b> - Após você falhar em um teste de perícia enquanto estiver investigando a Cidade-Que-Não-Aparece-Em-Nenhum-Mapa: Procure um Sacerdote de Mil Máscaras no baralho de encontros e na pilha de descarte e faça-o surgir aqui. Embaralhe o baralho de encontros.",
+        "traits": "Cidade. Outro Mundo."
     },
     {
         "code": "06143b",
-        "flavor": "You traverse the tangled streets of this dark, abandoned realm for what seems like many hours. You cannot tell the passage of time, for the star that hangs above you never moves, and the rest of the sky is empty and devoid of all light. Finally you reach the square in the center of town, directly below the baleful star. Its red glare shines down on a statue depicting an otherworldly abomination. The inscription in the stone before the statue is riddled with astrological symbols and strange names, but nothing more. The moment you read one of the names, the city begins to collapse, and you are whisked away by an incomprehensible force. You awaken several hours later, your head spinning. Your arms and legs are covered in thin, bloody incisions.",
-        "name": "The Baleful Star",
-        "text": "You have uncovered two Signs of the Gods <i>(place 2 resources on the scenario reference card)</i>.\nDiscard each enemy here. Move each investigator here to the Temple of Unattainable Desires (cannot be canceled). Flip this card back over and add it to the victory display."
+        "flavor": "Você atravessa as ruas sinuosas deste reino sombrio e abandonado pelo que parecem ser muitas horas. Você não consegue perceber a passagem do tempo, já que a estrela acima de você nunca se move, e o restante do céu está vazio e sem nenhuma luz. Finalmente, você chega à praça do centro da cidade, diretamente abaixo da estrela sinistra. O brilho avermelhado dela ilumina uma estátua de uma abominação de outro mundo. A inscrição na pedra na frente da estátua está repleta de símbolos astrológicos e nomes estranhos, e nada mais. Quando você lê um dos nomes, a cidade começa a colapsar, e você é puxado por uma força incompreensível. Você acorda muitas horas depois, com a cabeça girando. Seus braços e pernas estão cobertos por pequenas incisões ensanguentadas.",
+        "name": "A Estrela Sinistra",
+        "text": "Você descobriu dois Sinais dos Deuses <i>(coloque 2 recursos na carta de referência de cenário)</i>.\nDescarte cada inimigo aqui. Mova cada investigador aqui para o Templo dos Desejos Inatingíveis (não pode ser cancelado). Vire esta carta para o outro lado e adicione-a ao painel de vitórias."
     },
     {
         "code": "06144",
         "name": "Virgil Gray",
-        "subname": "Writer of Strange Tales",
-        "text": "[reaction] After 1 or more Signs of the Gods are uncovered: Either draw 1 card, gain 1 resource, or heal 1 horror from Virgil Gray. If there is more than 1 investigator in the game, give control of Virgil Gray to another investigator.\n<b>Forced</b> - If Virgil Gray leaves play: Remove him from the game.",
-        "traits": "Ally. Dreamer."
+        "subname": "Escritor de Histórias Estranhas",
+        "text": "[reaction] Após 1 ou mais Sinais dos Deuses serem descobertos: Compre 1 carta, ganhe 1 recurso ou cure 1 de horror de Virgil Gray. Se houver mais de 1 investigador no jogo, dê o controle de Virgil Gray a outro investigador.\n<b>Forçado</b> - Se Virgil Gray sair de jogo: Remova-o do jogo.",
+        "traits": "Aliado. Sonhador."
     },
     {
         "code": "06145",
-        "name": "Cats of Ulthar",
-        "text": "Swarming 2.\nWhen you reveal chaos tokens while attempting to evade this enemy, reveal an additional token. (Limit once per test.)\n<b>Forced</b> - The first time an investigator defeats Cats of Ulthar <i>(or one of its swarm cards)</i>: Add 3 swarm cards to the host and record in your Campaign Log <i>(your investigator name) has broken the law of Ulthar</i>.",
-        "traits": "Creature. Elite."
+        "name": "Gatos de Ulthar",
+        "text": "Enxame 2.\nQuando você revelar fichas de caos enquanto estiver tentando evadir este inimigo, revele uma ficha adicional. (Limite de uma vez por teste.)\n<b>Forçado</b> - A primeira vez que um investigador derrotar Gatos de Ulthar <i>(ou uma de suas cartas de enxame)</i>: Adicione 3 cartas de enxame ao hospedeiro e anote no Registro da Campanha que <i>(o nome de seu investigador) violou as leis de Ulthar</i>.",
+        "traits": "Criatura. Elite."
     },
     {
         "code": "06146",
-        "name": "Stalking Manticore",
-        "text": "<b>Forced</b> - If you successfully evade Stalking Manticore: Disengage from it, but do not exhaust it. Until the end of the phase, it cannot engage you.",
-        "traits": "Creature. Monster. Elite."
+        "name": "Manticora à Espreita",
+        "text": "<b>Forçado</b> - Se você evadir Manticora à Espreita com sucesso: Desengaje dela, mas não a esgote. Até o final da fase, ela não pode engajar com você.",
+        "traits": "Criatura. Monstro. Elite."
     },
     {
         "code": "06147",
-        "name": "Horde of Night",
-        "text": "Massive. Swarming 1 [per_investigator].\nHorde of Night's swarm cards cannot attack.\nHorde of Night's host card cannot be defeated. If it would be defeated, exhaust Horde of Night, instead.",
-        "traits": "Monster. Elite."
+        "name": "Horda da Noite",
+        "text": "Massivo. Enxame 1 [per_investigator].\nAs cartas de enxame da Horda da Noite não podem atacar.\nA carta de hospedeiro da Horda da Noite não pode ser derrotada. Se ela for derrotada, esgote Horda da Noite, em vez disso.",
+        "traits": "Monstro. Elite."
     },
     {
         "code": "06148",
-        "name": "Beings of Ib",
-        "text": "<b>Prey</b> - Investigator at a [[Ruins]] location only.\nAloof. Hunter. Swarming 1 [per_investigator].\nDuring the \"enemy attacks\" step of the enemy phase, instead of attacking its engaged investigator, Beings of Ib attacks each investigator at its location <i>(even if it is unengaged)</i>.",
-        "traits": "Monster. Elite."
+        "name": "Seres de Ib",
+        "text": "<b>Presa</b> - Somente o investigador em um local de [[Ruínas]].\nArredio. Caçador. Enxame 1 [per_investigator].\nDurante a etapa \"inimigos atacam\" da fase dos inimigos, em vez de atacar o investigador engajado, Seres de Ib ataca cada investigador no local de Seres de Ib <i>(mesmo se estiver desengajado)</i>.",
+        "traits": "Monstro. Elite."
     },
     {
         "code": "06149",
-        "name": "Priest of a Thousand Masks",
-        "text": "While the investigators have uncovered...\n...2 or more Signs of the Gods, Priest of a Thousand Masks gets +1 fight and +1 evade.\n...4 or more Signs of the Gods, Priest of a Thousand Masks gets +2 health.\n...6 or more Signs of the Gods, Priest of a Thousand Masks gets +1 damage and gains retaliate.",
-        "traits": "Humanoid. Cultist."
+        "name": "Sacerdote de Mil Máscaras",
+        "text": "Enquanto os investigadores tiverem descoberto...\n...2 ou mais Sinais dos Deuses, Sacerdote de Mil Máscaras recebe +1 de luta e +1 de evasão.\n...4 ou mais Sinais dos Deuses, Sacerdote de Mil Máscaras recebe +2 de vida.\n...6 ou mais Sinais dos Deuses, Sacerdote de Mil Máscaras ganha +1 de dano e retaliação.",
+        "traits": "Humanoide. Cultista."
     },
     {
         "code": "06150",
-        "name": "Tenebrous Nightgaunt",
-        "text": "Hunter.\n<b>Forced</b> - When Tenebrous Nightgaunt leaves play as a result of an act's setup: Set it aside (it keeps all tokens and attachments). After resolving the act's setup, put it back into play at any [[City]] location.",
-        "traits": "Monster. Nightgaunt."
+        "name": "Noctétrico Tenebroso",
+        "text": "Caçador.\n<b>Forçado</b> - Quando Noctétrico Tenebroso sair de jogo como resultado da preparação de um ato: Separe-o (ele mantém todas as fichas e anexos). Após resolver a preparação do ato, coloque-o de volta em jogo em qualquer local de [[Cidade]].",
+        "traits": "Monstro. Noctétrico."
     },
     {
         "code": "06151",
-        "name": "Pack of Vooniths",
-        "text": "Swarming 1.\nWhile the host Pack of Vooniths has no attached swarm cards, it gets +2 fight and +2 evade.",
-        "traits": "Creature. Monster."
+        "name": "Bando de Vooniths",
+        "text": "Enxame 1.\nEnquanto o hospedeiro Bando de Vooniths não tiver nenhuma carta de enxame anexada, ele recebe +2 de luta e +2 de evasão.",
+        "traits": "Criatura. Monstro."
     },
     {
         "code": "06152",
-        "name": "Nightriders",
-        "text": "Swarming 1.\nWhile the host Nightriders has no attached swarm cards, it gets -3 evade.\n<b>Forced</b> - After you evade Nightriders: Discard it.",
-        "traits": "Creature. Monster."
+        "name": "Ginetes da Noite",
+        "text": "Enxame 1.\nEnquanto o hospedeiro Ginetes da Noite não tiver nenhuma carta de enxame anexada, ele recebe -3 de evasão.\n<b>Forçado</b> - Após você evadir Ginetes da Noite: Descarte-o.",
+        "traits": "Criatura. Monstro."
     },
     {
         "code": "06153",
-        "name": "Song of the Magah Bird",
-        "text": "<b>Revelation</b> - Attach to your location.\n<b>Forced</b> - After you move out of attached location: Take 1 horror, place 1 doom on the current agenda, and discard Song of the Magah Bird. This effect can cause the current agenda to advance.\n[action]: Test [willpower] (4) to resist the call or [combat] (4) to drive away the birds. If you succeed, discard Song of the Magah Bird.",
-        "traits": "Curse."
+        "name": "Canto do Pássaro Magah",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\n<b>Forçado</b> - Após você se mover para fora do local anexado: Sofra 1 de horror, coloque 1 perdição na agenda atual e descarte Canto do Pássaro Magah. Este efeito pode fazer a agenda atual avançar.\n[action]: Teste [willpower] (4) para resistir ao chamado ou [combat] (4) para afastar os pássaros. Se você tiver sucesso, descarte Canto do Pássaro Magah.",
+        "traits": "Maldição."
     },
     {
         "code": "06154",
-        "name": "Wondrous Lands",
-        "text": "<b>Revelation</b> - If there are no clues on your location, discard Wondrous Lands, and it gains surge. Otherwise, attach Wondrous Lands to your location.\nAttached location gets -2 shroud.\n<b>Forced</b> - After you successfully investigate attached location: Take 1 horror, place 1 doom on the current agenda, and discard Wondrous Lands. This effect can cause the current agenda to advance.",
-        "traits": "Power."
+        "name": "Terras Maravilhosas",
+        "text": "<b>Revelação</b> - Se não houver pistas em seu local, descarte Terras Maravilhosas e ela ganha ímpeto. Caso contrário, anexe Terras Maravilhosas ao seu local.\nO local anexado recebe -2 de véu.\n<b>Forçado</b> - Após você investigar com sucesso o local anexado: Sofra 1 de horror, coloque 1 perdição na agenda atual e descarte Terras Maravilhosas. Este efeito pode fazer a agenda atual avançar.",
+        "traits": "Poder."
     }
 ]

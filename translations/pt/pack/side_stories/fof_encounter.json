@@ -1,610 +1,610 @@
 [
     {
         "code": "88001",
-        "name": "Fortune and Folly",
-        "text": "Easy / Standard\n[skull]: -X. X is half your alarm level (rounded up).\n[cultist]: Reveal another token. If you fail, raise your alarm level by 1.\n[tablet]: -3. If you fail, the nearest enemy moves once toward you.\n[elder_thing]: -5. You may raise your alarm level by 1 to automatically succeed, instead.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is your alarm level.\n[cultist]: Reveal another token. If you fail, raise your alarm level by 1.\n[tablet]: -4. The nearest enemy moves once toward you.\n[elder_thing]: -6. You may raise your alarm level by 1 to automatically succeed, instead."
+        "name": "Fortuna e Loucura",
+        "text": "Fácil / Médio\n[skull]: -X. X é metade do seu nível de alarme (arredondado para cima).\n[cultist]: Revele outra ficha. Se você falhar, aumente seu nível de alarme em 1.\n[tablet]: -3. Se você falhar, o inimigo mais próximo se move uma vez em direção a você.\n[elder_thing]: -5. Você pode aumentar seu nível de alarme em 1 para ter sucesso automaticamente em vez disso.",
+        "back_text": "Difícil / Experiente\n[skull]: -X. X é o seu nível de alarme.\n[cultist]: Revele outra ficha. Se você falhar, aumente seu nível de alarme em 1.\n[tablet]: -4. O inimigo mais próximo se move uma vez em direção a você.\n[elder_thing]: -6. Você pode aumentar seu nível de alarme em 1 para ter sucesso automaticamente em vez disso."
     },
     {
         "code": "88002",
-        "flavor": "You have arrived at Défis de la Roulette. If you are to recover the Wellspring, you must learn all that you can about this casino and the cult that operates it.",
-        "name": "The House Always Watches",
-        "text": "<b>Forced</b> - At the start of the enemy phase: Each investigator who is at the same location as a ready [[Casino]] enemy raises their alarm level by 1.\n<b>Forced</b> - After an investigator defeats a [[Casino]] enemy: Raise that investigator's alarm level by 1.",
-        "back_name": "Worn Out Welcome",
-        "back_flavor": "The stray glances that you have started attracting from the dealers and guards have become more frequent. In a shadowed corner, a group of uniformed security gathers together in conversation. As you watch them, one looks at you and points in your direction. They begin to head your way...",
-        "back_text": "If the investigators, as a group, possess 10 [per_investigator] or more resources, remember that you \"cleaned out the house.\" <b>(→R1)</b>"
+        "flavor": "Você chegou ao Défis de la Roulette. Se você quer recuperar a Fonte, vai precisar descobrir tudo que puder sobre este cassino e o culto que o opera.",
+        "name": "A Casa Está Sempre Olhando",
+        "text": "<b>Forçado</b> - No início da fase dos inimigos: Cada investigador que está no mesmo local que um inimigo [[Cassino]] preparado aumenta seu nível de alarme em 1.\n<b>Forçado</b> - Após um investigador derrotar um inimigo [[Cassino]]: Aumente o nível de alarme desse investigador em 1.",
+        "back_name": "Acabou a Hospitalidade",
+        "back_flavor": "Os olhares esguios que você começou a atrair dos crupiês e guardas se tornaram mais frequentes. Em um canto escuro, um grupo de seguranças uniformizados se reúne, conversando. Enquanto você os observa, um deles olha para você e aponta na sua direção. Eles começam a se aproximar...",
+        "back_text": "Se os investigadores, em grupo, tiverem 10 [per_investigator] ou mais recursos, lembre-se de que você \"quebrou a banca\".\n<b>(→R1)</b>"
     },
     {
         "code": "88003",
-        "flavor": "Défis de la Roulette is bustling on this busy night — the perfect cover for you and your crew. You hope that your long days of planning will pay off.",
-        "name": "Opening Hand",
-        "text": "<b>Forced</b> - At the start of the enemy phase: Each investigator who is at the same location as a ready [[Casino]] enemy raises their alarm level by 1.\n<b>Forced</b> - After an investigator defeats a [[Casino]] enemy: Raise that investigator's alarm level by 1.",
-        "back_name": "Bluff Called",
-        "back_flavor": "A voice from the roulette tables cuts clearly through the din of the entire casino: \"Red 19!\" Someone nearby shouts in excitement. A few moments later, the same voice calls out once more: \"Red 19 hits again!\" You hear murmurings around you. Such an event is highly improbable. For a moment, you feel a small crackling in the air, but you shrug it off. Then, just when normalcy seems to have reasserted itself, the voice calls out once more in disbelief: \"Red 19 a third time!\" The crackling is unmistakable this time and begins to intensify until everything seems to blur for a moment. When your vision clears, a terrible creature beyond all imagining stands in the middle of the crowded casino, towering above the humans surrounding it. With a sinking feeling, you remember Isamara's warning that the relic's presence might invite disaster. If that wasn't bad enough, said disaster will fall on those who are not favored by the bearer of the Wellspring.",
-        "back_text": "Spawn the set-aside Dimensional Shambler at the Roulette Wheel. Shuffle the encounter discard pile and the set-aside <i>Plan in Shambles</i> encounter set into the encounter deck.\nRaise each investigator's alarm level by 1."
+        "flavor": "O Défis de la Roulette está agitado nesta noite movimentada - a cobertura perfeita para você e sua equipe. Você torce para que os longos dias de planejamento compensem.",
+        "name": "Mão Inicial",
+        "text": "<b>Forçado</b> - No início da fase dos inimigos: Cada investigador que está no mesmo local que um inimigo [[Cassino]] preparado aumenta seu nível de alarme em 1.\n<b>Forçado</b> - Após um investigador derrotar um inimigo [[Cassino]]: Aumente o nível de alarme desse investigador em 1.",
+        "back_name": "Pagar para Ver o Blefe",
+        "back_flavor": "Uma voz vinda das mesas de roleta corta os ruídos do cassino: \"Vermelho 19!\" Alguém próximo grita animado. Depois de alguns momentos, a mesma voz soa mais uma vez: \"Vermelho 19 ganha de novo!\" Você ouve murmúrios à sua volta. Um evento desses é altamente improvável. Por um momento, você sente um pequeno estalo no ar, mas desconsidera. Depois, quando a normalidade parece ter se restabelecido, a voz soa mais uma vez, incrédula: \"Vermelho 19 pela terceira vez!\" O estalar é inconfundível dessa vez e começa a se intensificar até que tudo parece ficar borrado por um momento. Quando sua visão clareia, uma terrível criatura além da imaginação está parada no meio do cassino lotado, muito mais alta que os seres humanos à volta dela. Desalentado, você se lembra do alerta de Isamara de que a presença da relíquia poderia causar um desastre. Como se não bastasse, esse desastre se abaterá sobre aqueles que não são apreciados pelo portador da Fonte.",
+        "back_text": "Faça surgir o inimigo separado Trôpego Dimensional na Mesa de Roleta. Embaralhe a pilha de descarte de encontros e o conjunto de encontros separado <i>Tropeço nos Planos</i> no baralho de encontros.\nAumente em 1 o nível de alarme de cada investigador."
     },
     {
         "code": "88004",
-        "flavor": "The heist has become more complicated than you could have ever imagined. Terrifying monsters have appeared on the casino floor. The patrons, however, seem to be in a daze, while the staff continue to watch for suspicious activity. Can they not see the danger they are all in?",
-        "name": "The Turn",
-        "text": "<b>Forced</b> - At the start of the enemy phase: Each investigator who is at the same location as a ready [[Casino]] enemy raises their alarm level by 1.\n<b>Forced</b> - After an investigator defeats a [[Casino]] enemy: Raise that investigator's alarm level by 1.",
-        "back_name": "Improbable Chaos",
-        "back_flavor": "Just when it seems like things couldn't get any worse, there is a strange transformation in the atmosphere of the casino, the calm before a storm. Then, like the last gasp before drowning, the storm of misfortune breaks...",
-        "back_text": "Shuffle the 3 set-aside Fortune's Disfavor story cards and select 1 of them at random, resolving its text.\nRaise each investigator's alarm level by 1."
+        "flavor": "O assalto se tornou mais complicado do que você poderia ter imaginado. Monstros horrendos apareceram no salão do cassino. Os clientes, no entanto, parecem estar em transe, enquanto os funcionários continuam vigiando qualquer atividade suspeita. Eles não veem o perigo que correm?",
+        "name": "A Virada",
+        "text": "<b>Forçado</b> - No início da fase dos inimigos: Cada investigador que está no mesmo local que um inimigo [[Cassino]] preparado aumenta seu nível de alarme em 1.\n<b>Forçado</b> - Após um investigador derrotar um inimigo [[Cassino]]: Aumente o nível de alarme desse investigador em 1.",
+        "back_name": "Caos Improvável",
+        "back_flavor": "Justo quando parecia que as coisas não tinham como piorar, há uma estranha transformação na atmosfera do cassino, a calmaria antes da tempestade. Depois, como a última arfada antes do afogamento, a tempestade de infortúnios irrompe...",
+        "back_text": "Embaralhe as 3 cartas de história separadas Rejeitado Pela Fortuna e selecione 1 aleatoriamente, resolvendo o texto dela.\nAumente em 1 o nível de alarme de cada investigador."
     },
     {
         "code": "88005",
-        "flavor": "The cult is against you. Creatures from beyond time and space are against you. Now fortune itself is against you. No one said this would be easy.",
-        "name": "All Bets Down",
-        "text": "<b>Forced</b> - At the start of the enemy phase: Each investigator who is at the same location as a ready [[Casino]] enemy raises their alarm level by 1.\n<b>Forced</b> - After an investigator defeats a [[Casino]] enemy: Raise that investigator's alarm level by 1.",
-        "back_name": "Cleaned Out",
-        "back_flavor": "You try desperately to escape, but your luck has run out at last. Several cultists wearing familiar coin medallions block your way out. Behind you, the horrifying creatures that were summoned by the Wellspring's power rampage through the casino. Chaos erupts around you. It is only then the crowds and the casino security seem to finally notice the horrible truth lurking within the casino. You try your best to fend off both the creatures and the cultists, and you barely escape with your life.",
-        "back_text": "Each investigator who did not resign is defeated and suffers 1 physical trauma. <b>(→R3)</b>"
+        "flavor": "O culto está contra você. Criaturas de além do tempo e espaço estão contra você. Agora a própria sorte está contra você. Ninguém disse que seria fácil.",
+        "name": "Apostas Encerradas",
+        "text": "<b>Forçado</b> - No início da fase dos inimigos: Cada investigador que está no mesmo local que um inimigo [[Cassino]] preparado aumenta seu nível de alarme em 1.\n<b>Forçado</b> - Após um investigador derrotar um inimigo [[Cassino]]: Aumente o nível de alarme desse investigador em 1.",
+        "back_name": "Quebrado",
+        "back_flavor": "Você tenta desesperadamente escapar, mas sua sorte finalmente se esgotou. Vários cultistas usando medalhões familiares de moedas bloqueiam sua saída. Atrás de você, as criaturas apavorantes que foram invocadas pelo poder da Fonte atacam pelo cassino. O caos irrompe à sua volta. Só então o público e a segurança do cassino parecem finalmente notar a verdade terrível que ronda o local. Fazendo seu melhor para repelir tanto as criaturas quanto os cultistas, você quase não consegue escapar com vida.",
+        "back_text": "Cada investigador que não renunciou é derrotado e sofre 1 trauma físico.\n<b>(→R3)</b>"
     },
     {
         "code": "88006",
-        "flavor": "You must tread carefully, as arousing suspicion may ruin your plans before they have even begun.",
-        "name": "Casing the Joint",
-        "text": "[reaction] After you trigger the [action] ability on a [[Game]] location: Remove 1 clue from The Wellspring of Fortune (2 clues instead if you gained resources from the [[Game]] location's ability).\n<b>Objective</b> - Accomplish as many tasks as you can and get out before you are noticed! If each undefeated investigator has resigned, advance.",
-        "back_name": "Come Back Soon!",
-        "back_flavor": "With one last parting glance, you exit the casino. You're confident that none of the dealers or security suspected you for anything other than what you pretended to be: just another hopeful gambler. Regardless of any money that you made or lost tonight, your real winnings will be the information that you were able to gather. You hope that it will be enough to prepare you for the improbable scheme that you must now concoct and pull off.",
-        "back_text": "Each investigator who was defeated raises their alarm level by 2.\nIf the investigators, as a group, possess 10 [per_investigator] or more resources, remember that you “cleaned out the house.” <b>(→R2)</b>"
+        "flavor": "Você precisa pisar em ovos, pois levantar suspeitas pode arruinar seus planos antes mesmo que eles comecem.",
+        "name": "Examinando a Casa",
+        "text": "[reaction] Após você ativar a habilidade [action] de um local de [[Jogatina]]: Remova 1 pista de A Fonte da Fortuna (2 pistas em vez disso se você ganhou recursos com a habilidade do local de [[Jogatina]]).\n<b>Objetivo</b> - Cumpra o máximo de tarefas possível e saia antes que seja notado! Se todos os investigadores não derrotados renunciaram, avance.",
+        "back_name": "\"Volte Sempre!\"",
+        "back_flavor": "Com um último olhar, você sai do cassino. Você tem certeza de que nenhum dos crupiês nem seguranças suspeitaram que você fosse alguma coisa além do que fingiu ser: só mais um apostador esperançoso. Independentemente de qualquer dinheiro que tenha ganhado ou perdido esta noite, sua maior vitória é a informação que conseguiu reunir. Você torce para que seja o suficiente para prepará-lo para o esquema improvável que agora deve elaborar e executar.",
+        "back_text": "Cada investigador que foi derrotado aumenta seu nível de alarme em 2.\nSe os investigadores, em grupo, tiverem 10 [per_investigator] ou mais recursos, lembre-se de que você \"quebrou a banca\".\n<b>(→R2)</b>"
     },
     {
         "code": "88007",
-        "flavor": "The heist begins. You must open the vault door, locate the Wellspring, make it past the mystical defenses, and find a way to open the container that holds it.",
-        "name": "The Take",
-        "text": "[reaction] After you trigger the [action] ability on a [[Game]] location: Remove 1 clue from The Wellspring of Fortune (2 clues instead if you gained resources from the [[Game]] location's ability).\n<b>Objective</b> - If an investigator controls The Wellspring of Fortune, advance.",
-        "back_name": "Relic Acquired",
-        "back_text": "<b>If Abarran Arrigorriagakoa is still in play...</b>\n<blockquote><i>Just as you are ready to celebrate victory, a voice calls from the door behind you. \"You come into my casino and steal from me?\" Abarran stands there, shaking with fury. \"You'll ruin everything I built. But I won't let you!\" Any front of professionalism has been dropped. The true danger of the man has been revealed.</i></blockquote>\nMove Abarran Arrigorriagakoa <i>(Abarran Unleashed)</i> to Relic Room.<hr><b>If Abarran Arrigorriagakoa is in the victory display...</b><blockquote><i>A ragged voice gasps from behind you. \"I won't let you take it!\" Abarran is somehow still on his feet in the doorway behind you. Although he looks ready to collapse, his eyes burn with hatred. Before you can stop him, he slams his fist against some kind of mechanism on the wall before slumping to the ground. Large sections of the solid steel ceiling begin to fall from above...</i></blockquote>\nEach investigator must test [agility] (3). Each investigator who fails takes 2 damage."
+        "flavor": "O assalto começa. Você precisa abrir a porta do cofre, localizar a Fonte, passar pelas defesas místicas e encontrar uma forma de abrir a redoma que a abriga.",
+        "name": "A Coleta",
+        "text": "[reaction] Após você ativar a habilidade [action] de um local de [[Jogatina]]: Remova 1 pista de A Fonte da Fortuna (2 pistas em vez disso se você ganhou recursos com a habilidade do local de [[Jogatina]]).\n<b>Objetivo</b> - Se um investigador controlar A Fonte da Fortuna, avance.",
+        "back_name": "Relíquia Adquirida",
+        "back_text": "<b>Se Abarran Arrigorriagakoa ainda estiver em jogo...</b>\n<blockquote><i>Justo quando você está pronto para comemorar a vitória, uma voz soa, vinda da porta atrás de você. \"Você vem até o meu cassino e rouba de mim?\" Abarran está ali parado, tremendo de fúria. \"Você arruinará tudo que construí. Mas não permitirei!\" Toda a fachada de profissionalismo foi abandonada. O verdadeiro perigo do homem foi revelado.</i></blockquote>\nMova Abarran Arrigorriagakoa <i>(Abarran Furioso)</i> para a Sala da Relíquia.\n<hr><b>Se Abarran Arrigorriagakoa estiver no painel de vitórias...</b>\n\n<blockquote><i>Você ouve uma voz entrecortada, ofegante, atrás de você. \"Não deixarei você levá-la!\" De alguma forma, Abarran ainda está de pé, na porta atrás de você. Embora ele pareça prestes a cair, seus olhos queimam de ódio. Antes que possa impedi-lo, ele dá um soco em uma espécie de mecanismo na parede antes de cair ao chão. Grandes partes do teto feito de aço maciço começam a despencar...</i></blockquote>\nCada investigador deve testar [agility] (3). Cada investigador que falhar sofre 2 de dano."
     },
     {
         "code": "88008",
-        "flavor": "Getting in was one thing, but now you must make it out with your prize. It feels as if the whole casino stands between you and the world outside.",
-        "name": "The Exit",
-        "text": "Each [[Casino]] enemy loses aloof and patrol.\nEach [[Casino]] enemy gains hunter and \"<b>Prey</b> - Investigator that controls The Wellspring of Fortune.\"\n<b>Objective</b> - If the investigator with The Wellspring of Fortune has resigned, advance. <i>(Beware - any investigator who has not resigned will be left behind!)</i>",
-        "back_name": "Sweet Freedom",
-        "back_flavor": "There were times when you weren't sure whether you would make it out of the casino with your skin and soul intact, but here you stand. It almost feels like a dream, but you can still hear a commotion inside. It's time to leave this place behind and make yourself scarce.",
-        "back_text": "Each investigator who has not resigned is defeated and suffers 1 physical trauma. <b>(→R1)</b>"
+        "flavor": "Entrar foi uma coisa, mas agora você precisa escapar com seu prêmio. Parece que o cassino inteiro está no seu caminho para impedir que saia.",
+        "name": "A Saída",
+        "text": "Cada inimigo [[Cassino]] perde arredio e patrulha.\nCada inimigo [[Cassino]] ganha caçador e \"<b>Presa</b> - Investigador que controla A Fonte da Fortuna\".\n<b>Objetivo</b> - Se o investigador com A Fonte da Fortuna renunciou, avance. <i>(Cuidado - qualquer investigador que não renunciou será deixado para trás!)</i>",
+        "back_name": "Doce Liberdade",
+        "back_flavor": "Em alguns momentos você não teve certeza de que sairia do cassino com sua pele e alma intactas, mas aqui está você. Você sente como se estivesse num sonho, mas ainda ouve uma confusão vinda de dentro. É hora de deixar este lugar para trás e desaparecer.",
+        "back_text": "Cada investigador que não renunciou é derrotado e sofre 1 trauma físico.\n<b>(→R1)</b>"
     },
     {
         "code": "88009",
-        "flavor": "Standing in the center of the casino floor is overwhelming, with its dazzling interior and the clamor of well-to-do patrons.",
-        "name": "Casino Floor",
-        "subname": "Calm Night",
-        "text": "[action]: <b>Resign.</b> It's time to get out of here!\n[action]: Place an asset from your hand or play area facedown beneath Casino Floor, as part of your crew's \"stash for the heist.\" (Limit once per turn.)",
-        "traits": "Public. Casino."
+        "flavor": "Ficar no centro do salão do cassino é opressor, com seu interior deslumbrante e o clamor dos clientes abastados.",
+        "name": "Salão do Cassino",
+        "subname": "Noite Calma",
+        "text": "[action]: <b>Renúncia.</b> É hora de sair daqui!\n[action]: Coloque um ativo da sua mão ou área de jogo, voltado para baixo, embaixo do Salão do Cassino, como parte do \"estoque para o assalto\" de sua equipe. (Limite de uma vez por turno.)",
+        "traits": "Público. Cassino."
     },
     {
         "code": "88009b",
-        "name": "Casino Floor",
-        "subname": "Busy Night",
-        "text": "[action]: <b>Resign.</b> It's time to get out of here!\n[action] If an investigator \"impersonated a high roller\" and your alarm level is 6 or lower, spend 2 resources: You set up a delivery to the vault. Search the encounter deck and discard pile for a [[Casino]] enemy, spawn it here, and attach the set-aside Package Delivery story card to it. (Group limit once per game.)",
-        "traits": "Public. Casino."
+        "name": "Salão do Cassino",
+        "subname": "Noite Movimentada",
+        "text": "[action]: <b>Renúncia.</b> É hora de sair daqui!\n[action] Se um investigador \"fingiu ser um grande apostador\" e seu nível de alarme for 6 ou menos, gaste 2 recursos: Você combina uma entrega para o cofre. Procure um inimigo [[Cassino]] no baralho de encontros e na pilha de descarte, faça-o surgir neste local e anexe a carta de história separada Entrega de Pacote ao inimigo. (Limite de grupo de uma vez por jogo.)",
+        "traits": "Público. Cassino."
     },
     {
         "code": "88010",
-        "flavor": "Omaha 8-or-better, nothing's wild, sky's the limit.",
-        "name": "Poker Table",
-        "text": "[action] Spend 2 resources: Discard the top 5 cards of the encounter deck and check their game icons. You may mulligan once. If all 5 cards have a sequential rank, or if 3 or more of the cards have the same rank, gain 5 resources.",
-        "traits": "Public. Casino. Game.",
-        "back_flavor": "The poker tables are constantly in demand, each game filled with players from around the continent and the world. Clattering fills the air as piles of chips are relentlessly pushed and stacked, each one a bet against destiny. The air is thick with smoke, sweat, and the tension of a good bluff."
+        "flavor": "Pôquer Omaha 8-ou-mais, sem curinga, o céu é o limite.",
+        "name": "Mesa de Pôquer",
+        "text": "[action] Gaste 2 recursos: Descarte as 5 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Você pode fazer um mulligan uma vez. Se todas as 5 cartas tiverem ranking em sequência, ou se 3 ou mais cartas tiverem o mesmo ranking, ganhe 5 recursos.",
+        "traits": "Público. Cassino. Jogatina.",
+        "back_flavor": "As mesas de pôquer estão lotadas, cada partida repleta de jogadores de todo o continente e do mundo. O tilintar preenche o ar conforme várias fichas são incansavelmente empurradas e empilhadas, cada uma delas uma aposta contra o destino. O ar está denso com a fumaça, o suor e a tensão de um bom blefe."
     },
     {
         "code": "88011",
-        "flavor": "Red or black, what tickles your fancy?",
-        "name": "Roulette Wheel",
-        "text": "[action] Spend 1 resource: Name a color and a rank. Then, discard the top card of the encounter deck and check its game icon. If it matches the named color and rank, gain 5 resources.",
-        "traits": "Public. Casino. Game.",
-        "back_flavor": "Roulette seems to be a favorite of many patrons and of the establishment itself. The casino is named after this icon of Monte Carlo gambling, after all."
+        "flavor": "Vermelho ou preto, qual te agrada mais?",
+        "name": "Mesa de Roleta",
+        "text": "[action] Gaste 1 recurso: Nomeie uma cor e um ranking. Então, descarte a carta do topo do baralho de encontros e verifique o ícone de jogo dela. Se corresponder à cor e ao ranking nomeados, ganhe 5 recursos.",
+        "traits": "Público. Cassino. Jogatina.",
+        "back_flavor": "A roleta parece ser uma favorita de muitos clientes e do próprio estabelecimento. O cassino é batizado em homenagem a esse ícone da jogatina de Monte Carlo, afinal."
     },
     {
         "code": "88012",
-        "name": "Baccarat Table",
-        "text": "[action] Spend 2 resources: Name \"player,\" \"banker,\" or \"tie.\" Discard the top 2 cards of the encounter deck and check their game icons. If the combined value of their ranks is higher than 18, the \"player\" wins. If the combined value is lower than 18, the \"banker\" wins. If the combined value is equal to 18, it is a \"tie.\" If this result matches the result you named, gain 4 resources.",
-        "traits": "Public. Casino. Game.",
-        "back_flavor": "Baccarat has been popular among French nobility and aristocrats for over a century, perhaps longer. Even in this casino, this seems to remain true, with the most well-dressed and ostentatious sitting around the baccarat tables."
+        "name": "Mesa de Bacará",
+        "text": "[action] Gaste 2 recursos: Nomeie \"jogador\", \"banca\" ou \"empate\". Descarte as 2 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Se o valor combinado dos rankings delas for maior que 18, o \"jogador\" vence. Se o valor combinado for menor que 18, a \"banca\" vence. Se o valor combinado for igual a 18, há um \"empate\". Se esse resultado corresponder ao que você nomeou, ganhe 4 recursos.",
+        "traits": "Público. Cassino. Jogatina.",
+        "back_flavor": "Bacará é popular entre nobres e aristocratas franceses há mais de um século, talvez mais. Mesmo neste cassino, isso parece continuar sendo verdade, com os mais bem-vestidos e ostentosos sentados às mesas do jogo."
     },
     {
         "code": "88013",
-        "flavor": "\"Jackpot!\"",
-        "name": "Slot Machines",
-        "text": "[action] Spend 1 resource: Discard the top 3 cards of the encounter deck and check their game icons. If all 3 cards have the same suit or same rank, gain 3 resources.",
-        "traits": "Public. Casino. Game.",
-        "back_flavor": "Several rows of machines stand to one side, hooking unwary souls into an endless cycle of spend and pull, spend and pull, spend and pull. No skill or finesse needed here - just raw submission to the whims of fortune."
+        "flavor": "\"Ganhei!\"",
+        "name": "Caça-Níqueis",
+        "text": "[action] Gaste 1 recurso: Descarte as 3 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Se todas as 3 cartas tiverem o mesmo naipe ou o mesmo ranking, ganhe 3 recursos.",
+        "traits": "Público. Cassino. Jogatina.",
+        "back_flavor": "Várias máquinas estão enfileiradas lado a lado, fisgando almas desavisadas para um ciclo interminável de gastar e puxar, gastar e puxar, gastar e puxar. Não é preciso habilidade nem finesse aqui - apenas pura submissão aos caprichos da fortuna."
     },
     {
         "code": "88014",
-        "name": "High Roller's Table",
-        "subname": "Calm Night",
-        "text": "[action] If there are no clues here, spend 4 resources: Remember that you \"impersonated a high roller.\" Discard the top 5 cards of the encounter deck and check their game icons. You may mulligan once. If all 5 cards have the same suit or a sequential rank, or if 4 of the cards have the same rank, gain 8 resources.",
-        "traits": "Public. Casino. Game."
+        "name": "Mesa dos Grandes Apostadores",
+        "subname": "Noite Calma",
+        "text": "[action] Se não houver pistas aqui, gaste 4 recursos: Lembre-se de que você \"fingiu ser um grande apostador\". Descarte as 5 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Você pode fazer um mulligan uma vez. Se todas as 5 cartas tiverem o mesmo naipe ou ranking em sequência, ou se 4 das cartas tiverem o mesmo ranking, ganhe 8 recursos.",
+        "traits": "Público. Cassino. Jogatina."
     },
     {
         "code": "88014b",
-        "name": "High Roller's Table",
-        "subname": "Busy Night",
-        "text": "[action] Spend 4 resources: Discard the top 5 cards of the encounter deck and check their game icons. You may mulligan once. If all 5 cards have the same suit or a sequential rank, or if 4 cards have the same rank, gain 8 resources and remember that you \"won a cultist medallion.\"",
-        "traits": "Public. Casino. Game."
+        "name": "Mesa dos Grandes Apostadores",
+        "subname": "Noite Movimentada",
+        "text": "[action] Gaste 4 recursos: Descarte as 5 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Você pode fazer um mulligan uma vez. Se todas as 5 cartas tiverem o mesmo naipe ou ranking em sequência, ou se 4 das cartas tiverem o mesmo ranking, ganhe 8 recursos e lembre-se de que você \"ganhou um medalhão de cultista\".",
+        "traits": "Público. Cassino. Jogatina."
     },
     {
         "code": "88015",
-        "flavor": "The sumptuous lounge area boasts culinary delights, a stage suitable for all manner of entertainment, and countless tables for conducting business - both legal and illicit.",
-        "name": "Casino Lounge",
-        "subname": "Calm Night",
-        "text": "[action] If there are no clues on Casino Lounge: Test [agility] (3). If you succeed, remember that you \"found a vent.\"",
-        "traits": "Public. Casino."
+        "flavor": "A área suntuosa do lounge ostenta deleites culinários, um palco adequado para todo tipo de entretenimento e incontáveis mesas para condução de negócios - tanto legais quanto ilícitos.",
+        "name": "Lounge do Cassino",
+        "subname": "Noite Calma",
+        "text": "[action] Se não houver pistas no Lounge do Cassino: Teste [agility] (3). Se você tiver sucesso, lembre-se de que você \"encontrou um duto de ventilação\".",
+        "traits": "Público. Cassino."
     },
     {
         "code": "88015b",
-        "name": "Casino Lounge",
-        "subname": "Busy Night",
-        "text": "[action] If you \"found a vent,\" investigators at Casino Lounge spend 2 [per_investigator] clues, as a group: <b>Move.</b> Move to Guard Room. Then, reveal Staff Access Hallway if it has not already been revealed. Remember that \"the vent is open.\" (Group limit once per game.)\nWhile \"the vent is open,\" investigators may move from Casino Lounge to Guard Room as if they were connected, and vice versa.",
-        "traits": "Public. Casino."
+        "name": "Lounge do Cassino",
+        "subname": "Noite Movimentada",
+        "text": "[action] Se você \"encontrou um duto de ventilação\", os investigadores no Lounge do Cassino gastam 2 [per_investigator] pistas, em grupo: <b>Mova-se.</b> Mova-se para a Sala da Guarda. Então, revele o Corredor de Acesso dos Funcionários, se ele ainda não foi revelado. Lembre-se de que \"o duto de ventilação está aberto\". (Limite de grupo de uma vez por jogo.)\nEnquanto \"o duto de ventilação estiver aberto\" os investigadores podem se mover do Lounge do Cassino para a Sala da Guarda e vice-versa, como se eles estivessem conectados.",
+        "traits": "Público. Cassino."
     },
     {
         "code": "88016",
-        "flavor": "\"Is this the way to the bathroom?\"",
-        "name": "Staff Access Hallway",
-        "text": "<b>Forced</b> - When Staff Access Hallway is revealed: Spawn Abarran Arrigorriagakoa <i>(Abarran Unleashed)</i> at Owner's Office. Shuffle the encounter discard pile and the set-aside <i>Fortune's Chosen</i> encounter set into the encounter deck.",
-        "traits": "Restricted. Casino.",
-        "back_flavor": "The door to the restricted section of the casino beckons... but you must find a way through when no one is looking and the entrance is unguarded.",
-        "back_text": "As an additional cost to enter Staff Access Hallway, investigators at a connecting location must spend 4 [per_investigator] clues, as a group."
+        "flavor": "\"É por aqui que fica o banheiro?\"",
+        "name": "Corredor de Acesso dos Funcionários",
+        "text": "<b>Forçado</b> - Quando Corredor de Acesso dos Funcionários for revelado: Faça surgir Abarran Arrigorriagakoa <i>(Abarran Furioso)</i> no Escritório do Proprietário. Embaralhe a pilha de descarte de encontros e o conjunto de encontros separado <i>Escolhidos da Fortuna</i> no baralho de encontros.",
+        "traits": "Restrito. Cassino.",
+        "back_flavor": "A porta para a seção restrita do cassino o chama... mas você precisa encontrar uma forma de atravessar quando ninguém estiver olhando e a entrada estiver desprotegida.",
+        "back_text": "Como custo adicional para entrar no Corredor de Acesso dos Funcionários, os investigadores em um local conectado devem gastar 4 [per_investigator] pistas, em grupo."
     },
     {
         "code": "88017",
-        "name": "Security Office",
-        "text": "[action]: Choose 1, 2, or 3. Discard that many cards from the top of the encounter deck and check their game icons. If an icon matches the rank of an enemy in play, remember that you \"observed the staff.\" If the combined value of the discarded cards is 19 or higher, draw the top card in the encounter discard pile.",
-        "traits": "Restricted. Casino.",
-        "back_flavor": "A sign on the door reads \"Security.\" You've heard from your sources that the staff has some means of monitoring the casino at all times. Perhaps whatever is behind this door provides the answer."
+        "name": "Escritório de Segurança",
+        "text": "[action]: Escolha 1, 2 ou 3. Descarte esse número de cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Se um ícone corresponder ao ranking de um inimigo em jogo, lembre-se de que você \"observou os funcionários\". Se o valor combinado das cartas descartadas for 19 ou mais, compre a carta do topo da pilha de descarte de encontros.",
+        "traits": "Restrito. Cassino.",
+        "back_flavor": "Em uma placa na porta está escrito \"Segurança\". Você soube de suas fontes que os funcionários têm alguma forma de monitorar o cassino a todo momento. Talvez a resposta esteja atrás dessa porta."
     },
     {
         "code": "88018",
-        "name": "Guard Room",
-        "text": "[action] If all of the following are true, remember that you \"impersonated a guard:\"\n- There are no enemies at Guard Room.\n- There are no clues remaining on Guard Room.\n- An investigator \"obtained an employee uniform.\"",
-        "traits": "Restricted. Casino.",
-        "back_flavor": "Through a crack in the door, you see a room filled with security uniforms and equipment."
+        "name": "Sala da Guarda",
+        "text": "[action] Se todas as condições abaixo forem verdadeiras, lembre-se de que você \"fingiu ser um guarda\":\n- Não há inimigos na Sala da Guarda.\n- Não há pistas na Sala da Guarda.\n- Um investigador \"obteve um uniforme de funcionário\".",
+        "traits": "Restrito. Cassino.",
+        "back_flavor": "Pela porta entreaberta, você vê um cômodo cheio de uniformes e equipamentos dos seguranças."
     },
     {
         "code": "88019",
-        "flavor": "Abarran's safe and desk drawers are locked. The far side of the office peers into the main hall of the casino through a false wall.",
-        "name": "Owner's Office",
-        "text": "X is equal to the highest alarm level among investigators at Owner's Office.\n[action] If there are no clues on Owner's Office: Remember that you \"found Abarran's sigil.\"",
-        "traits": "Restricted. Casino.",
-        "back_flavor": "The placard next to the door reads \"Abarran Arrigorriagakoa.\" It's likely that important secrets and materials might be kept here... if only you could get in.",
-        "back_text": "The Owner's Office is locked. As an additional cost to enter Owner's Office, investigators at a connecting location must spend 2 [per_investigator] clues, as a group, unless an investigator \"stole Abarran's keys.\""
+        "flavor": "O cofre e as gavetas da escrivaninha de Abarran estão trancados. Do lado oposto do escritório, é possível ver o salão principal do cassino através de uma parede falsa.",
+        "name": "Escritório do Proprietário",
+        "text": "X é igual ao nível de alarme mais alto entre os investigadores no Escritório do Proprietário.\n[action] Se não houver pistas no Escritório do Proprietário: Lembre-se de que você \"encontrou o selo de Abarran\".",
+        "traits": "Restrito. Cassino.",
+        "back_flavor": "Na placa próxima à porta está escrito \"Abarran Arrigorriagakoa\". É provável que segredos importantes e materiais estejam guardados aqui... seria bom conseguir entrar.",
+        "back_text": "O Escritório do Proprietário está trancado. Como custo adicional para entrar no Escritório do Proprietário, os investigadores em um local conectado devem gastar 2 [per_investigator] pistas, em grupo, a menos que um investigador tenha \"roubado as chaves de Abarran\"."
     },
     {
         "code": "88020",
-        "name": "Counting Room",
-        "text": "[action] Investigators at Counting Room spend 10 [per_investigator] resources, as a group (5 [per_investigator] instead if you \"found a vent\"): Remember that you \"obtained a schematic.\"\n[reaction] After you successfully investigate Counting Room by 2 or more: Gain 2 resources. (Limit once per turn.)",
-        "traits": "Restricted. Casino.",
-        "back_flavor": "The clinking of chips and coins emanates through the doorway of this room. You're not really here for money, though… right?"
+        "name": "Sala de Contagem",
+        "text": "[action] Os investigadores na Sala de Contagem gastam 10 [per_investigator] recursos, em grupo (5 [per_investigator] em vez disso se você \"encontrou um duto de ventilação\"): Lembre-se de que você \"obteve um esquema\".\n[reaction] Após você investigar a Sala de Contagem com sucesso por 2 ou mais: Ganhe 2 recursos. (Limite de uma vez por turno.)",
+        "traits": "Restrito. Cassino.",
+        "back_flavor": "O tilintar de fichas e moedas pode ser ouvido através da porta desta sala. Mas você não está aqui pelo dinheiro... certo?"
     },
     {
         "code": "88021",
-        "name": "Vault Door",
-        "text": "[action] <b>Move.</b> Discard the top card of the encounter deck and check its game icon (if an investigator \"obtained a schematic,\" you may mulligan up to two times):\n- Ifits suit is ♣ or ♠: Move to Guard Room.\n- If its suit is ♥: Move to Casino Lounge.\n- If its suit is ♦: Move to Baccarat Table.",
-        "traits": "Restricted. Casino.",
-        "back_flavor": "A massive steel door looms before you. Miniscule grooves run through it from top to bottom, seemingly acting as channels for the arcane energy that keeps it shut.",
-        "back_text": "The door to the casino vault is locked, guarded, and warded with magic. You cannot enter Vault Door unless you have completed at least 4 of the tasks on The Heist story card."
+        "name": "Porta do Cofre",
+        "text": "[action] <b>Mova-se.</b> Descarte a carta do topo do baralho de encontros e verifique o ícone de jogo dela (se um investigador \"obteve um esquema\", você pode fazer um mulligan até duas vezes):\n- Se o naipe for ♣ ou ♠: Mova-se para a Sala da Guarda.\n- Se o naipe for ♥: Mova-se para o Lounge do Cassino.\n- Se o naipe for ♦: Mova-se para a Mesa de Bacará.",
+        "traits": "Restrito. Cassino.",
+        "back_flavor": "Uma enorme porta de aço ergue-se diante de você. Vãos minúsculos correm por ela de cima a baixo, parecendo agir como canais para a energia arcana que a mantém fechada.",
+        "back_text": "A porta do cofre do cassino está trancada, com guardas e protegida com magia. Você não pode entrar na Porta do Cofre, a menos que tenha cumprido pelo menos 4 tarefas na carta de história O Assalto."
     },
     {
         "code": "88022",
-        "name": "Relic Room",
-        "subname": "Sanctum of Fortune",
-        "text": "<b>Forced</b> - After Relic Room is revealed: Move all clues from The Wellspring of Fortune to Relic Room.\n[action] If there are no clues on Relic Room: Take control of The Wellspring of Fortune and attach it to your investigator card.",
-        "traits": "Restricted. Casino.",
-        "back_text": "You cannot enter Relic Room.\nVault Door gains: \"[action] Take 1 damage and 1 horror unless an investigator \"found Abarran's sigil\": Test [willpower] or [agility] (4). If you succeed, investigators at Vault Door may spend 4 [per_investigator] clues, as a group, to reveal Relic Room."
+        "name": "Sala da Relíquia",
+        "subname": "Sanctum da Fortuna",
+        "text": "<b>Forçado</b> - Após a Sala da Relíquia ser revelada: Mova todas as pistas em A Fonte da Fortuna para a Sala da Relíquia.\n[action] Se não houver pistas na Sala da Relíquia: Assuma o controle de A Fonte da Fortuna e anexe-a à sua carta de investigador.",
+        "traits": "Restrito. Cassino.",
+        "back_text": "Você não pode entrar na Sala da Relíquia.\nA Porta do Cofre ganha: \"[action] Sofra 1 de dano e 1 de horror, a menos que um investigador tenha 'encontrado o selo de Abarran': Teste [willpower] ou [agility] (4). Se você tiver sucesso, os investigadores na Porta do Cofre podem gastar 4 [per_investigator] pistas, em grupo, para revelar a Sala da Relíquia.\""
     },
     {
         "code": "88023",
-        "name": "The Stakeout",
-        "text": "<b>Each of the following is a task that can be completed in <i>Fortune and Folly, Part I</i>:</b>\n □ An investigator \"found a vent.\"\n □ An investigator \"impersonated a high roller.\"\n □ An investigator \"convinced Isamara to participate in the heist.\"\n □ An investigator \"obtained an employee uniform.\"\n □ An investigator \"stole Abarran's keys.\"\n □ An investigator \"cleaned out the house.\"<hr><b>Forced</b> - When an investigator is eliminated <i>(by defeat or resignation)</i>: Place each of that investigator's clues on this story card, instead of placing them at their location.",
-        "back_name": "The Heist",
-        "back_text": "<b>Each of the following is a task that can be completed in <i>Fortune and Folly, Part II</i>:</b>\n □ An investigator \"won a cultist medallion.\"\n □ An investigator \"observed the staff.\"\n □ An investigator \"found Abarran's sigil.\"\n □ An investigator \"obtained a schematic.\"\n □ An investigator \"impersonated a guard.\"\n □ An investigator \"stayed out of sight.\"\n □ An investigator \"delivered a decoy package.\"\n □ \"Isamara mesmerized the guards with her song.\"\n<i>Hint: You must complete at least 4 of these tasks to unlock the vault door.</i>"
+        "name": "De Tocaia",
+        "text": "<b>Cada um dos seguintes itens é uma tarefa que pode ser cumprida em <i>Fortuna e Loucura, Parte I</i>:</b>\n□ Um investigador \"encontrou um duto de ventilação\".\n□ Um investigador \"fingiu ser um grande apostador\".\n□ Um investigador \"convenceu Isamara a participar do assalto\".\n□ Um investigador \"obteve um uniforme de funcionário\".\n□ Um investigador \"roubou as chaves de Abarran\".\n□ Um investigador \"quebrou a banca\".\n<hr><b>Forçado</b> - Quando um investigador for eliminado <i>(por derrota ou renúncia)</i>: Coloque cada uma das pistas desse investigador nesta carta de história, em vez de colocá-las no local dele.",
+        "back_name": "O Assalto",
+        "back_text": "<b>Cada um dos seguintes itens é uma tarefa que pode ser cumprida em <i>Fortuna e Loucura, Parte II</i>:</b>\n□ Um investigador \"ganhou um medalhão de cultista\".\n□ Um investigador \"observou os funcionários\".\n□ Um investigador \"encontrou o selo de Abarran\".\n□ Um investigador \"obteve um esquema\".\n□ Um investigador \"fingiu ser um guarda\".\n□ Um investigador \"evitou ser visto\".\n□ Um investigador \"entregou um pacote falso\".\n□ \"Isamara hipnotizou os guardas com seu canto\".\n<i>Dica: Você deve cumprir pelo menos 4 destas tarefas para destrancar a porta do cofre.</i>"
     },
     {
         "code": "88024",
-        "name": "If the Uniform Fits…",
-        "text": "<blockquote><i>This casino employee looks like they are\nwearing a uniform in your size.</i></blockquote>\n[action]: <b>Fight.</b> Perform this attack only on the attached enemy. Test [combat] (3). If you succeed, attached enemy has been knocked out <i>(read the section below)</i>. If you fail, raise your alarm level by 1.\nIf attached enemy leaves play, remove this story card from the game.<hr><b>If attached enemy is knocked out:</b>\nRemember that you \"obtained an employee uniform.\"\nRaise your alarm level by 1 if another enemy is at your location or a connecting location.\nDiscard the attached enemy. Remove this story card from the game.",
-        "back_name": "Package Delivery",
-        "back_text": "<blockquote><i>You pass the package to the employee.</i></blockquote>\nThe attached enemy's patrol location changes to Vault Door. Attached enemy loses the [[Casino]] trait.\nIf attached enemy enters Vault Door, the package has been delivered <i>(read the section below)</i>.\nIf attached enemy leaves play, remove this story card from the game.<hr><b>If the package has been delivered:</b>\nChoose an investigator to search their deck for an [[Ally]] or [[Item]] asset and place it facedown beneath Vault Door. Remember that you \"delivered a decoy package.\"\nDiscard the attached enemy and attach this story card to Vault Door.\n[action]: Put the facedown asset beneath Vault Door into play under your control. Remove this story card from the game."
+        "name": "Se o Uniforme Serviu...",
+        "text": "<blockquote><i>Este funcionário do cassino parece vestir um uniforme do seu tamanho.</i></blockquote>\n[action]: <b>Lute.</b> Realize este ataque apenas contra o inimigo anexado. Teste [combat] (3). Se você tiver sucesso, o inimigo anexado é nocauteado <i>(leia a seção abaixo)</i>. Se você falhar, aumente seu nível de alarme em 1.\nSe o inimigo anexado sair de jogo, remova do jogo esta carta de história.\n<hr><b>Se o inimigo anexado foi nocauteado:</b>\nLembre-se de que você \"obteve um uniforme de funcionário\".\nAumente seu nível de alarme em 1 se houver outro inimigo em seu local ou em um local conectado.\nDescarte o inimigo anexado. Remova do jogo esta carta de história.",
+        "back_name": "Entrega de Pacote",
+        "back_text": "<blockquote><i>Você passa o pacote ao funcionário.</i></blockquote>\nO local de patrulha do inimigo anexado muda para a Porta do Cofre. O inimigo anexado perde a propriedade [[Cassino]].\nSe o inimigo anexado entrar na Porta do Cofre, o pacote foi entregue <i>(leia a seção abaixo)</i>.\nSe o inimigo anexado sair de jogo, remova do jogo esta carta de história.\n<hr><b>Se o pacote foi entregue:</b>\nEscolha um investigador para procurar no próprio baralho um ativo de [[Aliado]] ou de [[Item]] e coloque-o virado para baixo embaixo da Porta do Cofre. Lembre-se de que você \"entregou um pacote falso\".\nDescarte o inimigo anexado e anexe esta carta de história à Porta do Cofre.\n[action]: Coloque em jogo sob seu controle o ativo que está virado para baixo embaixo da Porta do Cofre. Remova do jogo esta carta de história."
     },
     {
         "code": "88025",
-        "name": "Fortune's Disfavor",
-        "text": "<blockquote><i>Isamara warned you that the relic you seek possesses strange abilities that bring misfortune upon those who are not favored by its bearer. Perhaps, then, you should have factored a sudden turn of fortune into your plans. For, at this moment, in the midst of your high-stakes heist, everything is about to be turned upside-down...</i></blockquote>\nFlip this card over and resolve the text on its other side.",
-        "back_name": "Lights Out!",
-        "back_text": "<blockquote><i>Just as you are about to act, there is a sudden pop and a spark, and the casino plunges into total darkness. There are panicked whispers from all around. This seems like an unfortunately timed malfunction of some kind. Now you must find your way forward in the dark unless you can find a way to restore the power.</i></blockquote>\nPut this card into play next to the agenda deck. Place a damage token on each location.\nEach location with a damage token has no lights and gains: \"This location gets +1 shroud. As an additional cost to trigger an ability on this location, you must either spend an additional action or take 1 horror.\"\nWhile an investigator is at Security Office, they may perform the following action:\n[action]: Spend 1 [per_investigator] clues. Choose one -\n- Restore power to the main hall. Remove a damage token from each [[Public]] location.\n- Restore power to the staff area. Remove a damage token from each [[Restricted]] location."
+        "name": "Rejeitado Pela Fortuna",
+        "text": "<blockquote><i>Isamara o avisou de que a relíquia que você procura tem estranhas habilidades que trazem infortúnios para aqueles que não são apreciados pelo portador dela. Talvez, nesse caso, você devesse ter considerado em seus planos uma maré súbita de azar. Já que, neste momento, em meio a seu assalto de alto risco, tudo está prestes a virar de cabeça para baixo...</i></blockquote>\nVire esta carta e resolva o texto do outro lado.",
+        "back_name": "Blecaute!",
+        "back_text": "<blockquote><i>Logo quando você está prestes a sair, há um estalo e uma faísca e o cassino é coberto pela escuridão. Há sussurros nervosos em toda parte. Parece uma espécie de pane, ocorrida em um momento muito inoportuno. Agora você precisa encontrar seu caminho no escuro, a não ser que encontre alguma forma de restabelecer a energia.</i></blockquote>\nColoque esta carta em jogo próxima ao baralho de agendas. Coloque uma ficha de dano em cada local.\nCada local com uma ficha de dano está no escuro e ganha: \"Este local recebe +1 de véu. Como custo adicional para ativar uma habilidade neste local, você deve gastar uma ação adicional ou sofrer 1 de horror.\"\nEnquanto um investigador estiver no Escritório de Segurança, ele pode realizar a seguinte ação:\n[action]: Gaste 1 [per_investigator] pistas. Escolha um -\n- Restabeleça a energia da área principal. Remova uma ficha de dano de cada local [[Público]].\n- Restabeleça a energia da área dos funcionários. Remova uma ficha de dano de cada local [[Restrito]]."
     },
     {
         "code": "88026",
-        "name": "Fortune's Disfavor",
-        "text": "<blockquote><i>Isamara warned you that the relic you seek possesses strange abilities that bring misfortune upon those who are not favored by its bearer. Perhaps, then, you should have factored a sudden turn of fortune into your plans. For, at this moment, in the midst of your high-stakes heist, everything is about to be turned upside-down...</i></blockquote>\nFlip this card over and resolve the text on its other side.",
-        "back_name": "Unlikely Injuries",
-        "back_text": "<blockquote><i>What suddenly strikes the casino can only be described as a series of extremely unlikely and unfortunate mishaps. Glasses shatter, stray dice cause patrons to slip and fall, and chandeliers crash onto skulls.</i></blockquote>\nPut this card into play next to the agenda deck. One at a time, each investigator discards the top card of the encounter deck and checks its game icon. The following injury applies to that investigator for the remainder of the game:\n- If its suit is ♥: You are limited to one move action per turn.\n- If its suit is ♦: You are limited to one investigate action per turn.\n- If its suit is ♣: You are limited to one fight action per turn.\n- If its suit is ♠: You are limited to one activate action per turn.\n[free] Take 1 damage or 1 horror: Ignore the effects of your injury until the end of your turn. Any investigator may trigger this ability. (Limit once per turn.)"
+        "name": "Rejeitado Pela Fortuna",
+        "text": "<blockquote><i>Isamara o avisou de que a relíquia que você procura tem estranhas habilidades que trazem infortúnios para aqueles que não são apreciados pelo portador dela. Talvez, nesse caso, você devesse ter considerado em seus planos uma maré súbita de azar. Já que, neste momento, em meio a seu assalto de alto risco, tudo está prestes a virar de cabeça para baixo...</i></blockquote>\nVire esta carta e resolva o texto do outro lado.",
+        "back_name": "Ferimentos Improváveis",
+        "back_text": "<blockquote><i>O que se abate sobre o cassino só pode ser descrito como uma série de acidentes extremamente improváveis e inoportunos. Vidros estilhaçam, dados perdidos fazem clientes escorregar e cair e lustres desabam esmagando cabeças.</i></blockquote>\nColoque esta carta em jogo próxima ao baralho de agendas. Um de cada vez, cada investigador descarta a carta do topo do baralho de encontros e verifica o ícone de jogo dela. O seguinte ferimento se aplica a esse investigador pelo restante do jogo:\n- Se o naipe for ♥: Você está limitado a uma ação de mover por turno.\n- Se o naipe for ♦: Você está limitado a uma ação de investigar por turno.\n- Se o naipe for ♣: Você está limitado a uma ação de lutar por turno.\n- Se o naipe for ♠: Você está limitado a uma ação de ativar por turno.\n[fast] Sofra 1 de dano ou 1 de horror: Ignore os efeitos de seu ferimento até o final do seu turno. Qualquer investigador pode ativar esta habilidade. (Limite de uma vez por turno.)"
     },
     {
         "code": "88027",
-        "name": "Fortune's Disfavor",
-        "text": "<blockquote><i>Isamara warned you that the relic you seek possesses strange abilities that bring misfortune upon those who are not favored by its bearer. Perhaps, then, you should have factored a sudden turn of fortune into your plans. For, at this moment, in the midst of your high-stakes heist, everything is about to be turned upside-down...</i></blockquote>\nFlip this card over and resolve the text on its other side.",
-        "back_name": "Personal Entanglement",
-        "back_text": "<blockquote><i>You have learned that someone from your past works in this casino - what are the odds? Unfortunately, Abarran has learned of this connection as well. You have to rescue them before it's too late!</i></blockquote>\nAttach this story card to Owner's Office. This story card represents somebody connected to the lead investigator.\n[action] Investigators at Owner's Office spend 1 [per_investigator] clues, as a group: Remove this story card from the game.\n<b>Forced</b> - At the end of the enemy phase: Place 1 horror on this story card (2 horror instead if there is an enemy at Owner's Office).<hr><b>If there is 6 or more horror on this story card:</b>\nYou are too late. The lead investigator suffers 1 mental trauma. Each investigator takes 2 direct horror. Remove this story card from the game."
+        "name": "Rejeitado Pela Fortuna",
+        "text": "<blockquote><i>Isamara o avisou de que a relíquia que você procura tem estranhas habilidades que trazem infortúnios para aqueles que não são apreciados pelo portador dela. Talvez, nesse caso, você devesse ter considerado em seus planos uma maré súbita de azar. Já que, neste momento, em meio a seu assalto de alto risco, tudo está prestes a virar de cabeça para baixo...</i></blockquote>\nVire esta carta e resolva o texto do outro lado.",
+        "back_name": "Envolvimento Pessoal",
+        "back_text": "<blockquote><i>Você descobriu que alguém do seu passado trabalha neste cassino - quais são as chances? Infelizmente, Abarran também descobriu essa conexão. Você precisa resgatar essa pessoa antes que seja tarde demais!</i></blockquote>\nAnexe esta carta de história ao Escritório do Proprietário. Esta carta de história representa alguém com uma conexão com o investigador líder.\n[action] Os investigadores no Escritório do Proprietário gastam 1 [per_investigator] pistas, em grupo: Remova do jogo esta carta de história.\n<b>Forçado</b> - Ao final da fase dos inimigos: Coloque 1 de horror nesta carta de história (2 de horror em vez disso se houver um inimigo no Escritório do Proprietário).\n<hr><b>Se houver 6 ou mais de horror nesta carta de história:</b>\nÉ tarde demais. O investigador líder sofre 1 trauma mental. Cada investigador sofre 2 de horror direto. Remova do jogo esta carta de história."
     },
     {
         "code": "88028",
-        "flavor": "Who needs lockpicks when you have this smile?",
-        "name": "The Face",
-        "text": "Cannot be discarded.\n[action] <b>Parley.</b> Choose a [[Casino]] enemy at your location and test [willpower] or [intellect] (3). If you succeed, exhaust The Face to reduce any investigator's alarm level by 1.",
-        "traits": "Role. Unpracticed."
+        "flavor": "Com um sorriso desses, quem precisa arrombar uma porta?",
+        "name": "O Rosto",
+        "text": "Não pode ser descartado.\n[action]: <b>Negociata.</b> Escolha um inimigo [[Cassino]] em seu local e teste [willpower] ou [intellect] (3). Se você tiver sucesso, esgote O Rosto para reduzir o nível de alarme de qualquer investigador em 1.",
+        "traits": "Papel. Destreinado."
     },
     {
         "code": "88028b",
-        "name": "The Face",
-        "text": "Cannot be discarded.\n[action] <b>Parley.</b> Choose a [[Casino]] enemy at your location or a connecting location and test [willpower] or [intellect] (2). If you succeed, exhaust The Face to reduce any investigator's alarm level by 1.",
-        "traits": "Role. Practiced."
+        "name": "O Rosto",
+        "text": "Não pode ser descartado.\n[action]: <b>Negociata.</b> Escolha um inimigo [[Cassino]] em seu local ou em um local conectado e teste [willpower] ou [intellect] (2). Se você tiver sucesso, esgote O Rosto para reduzir o nível de alarme de qualquer investigador em 1.",
+        "traits": "Papel. Treinado."
     },
     {
         "code": "88029",
-        "name": "The Muscle",
-        "text": "Cannot be discarded.\n[reaction] After you defeat a [[Casino]] enemy, exhaust The Muscle: Reduce your alarm level by 1 (2 instead if there are no other [[Casino]] enemies at your location or a connecting location).",
-        "traits": "Role. Unpracticed."
+        "name": "Os Músculos",
+        "text": "Não pode ser descartado.\n[reaction] Após você derrotar um inimigo [[Cassino]], esgote Os Músculos: Reduza seu nível de alarme em 1 (2 em vez disso se não houver outros inimigos [[Cassino]] em seu local ou em um local conectado).",
+        "traits": "Papel. Destreinado."
     },
     {
         "code": "88029b",
-        "flavor": "Shh. Shhhhh. Go to sleep.",
-        "name": "The Muscle",
-        "text": "Cannot be discarded.\n[reaction] After you defeat a [[Casino]] enemy, exhaust The Muscle: Reduce your alarm level by 1 (2 instead if there are no other [[Casino]] enemies at your location).",
-        "traits": "Role. Practiced."
+        "flavor": "Shh. Shhhhh. Durma.",
+        "name": "Os Músculos",
+        "text": "Não pode ser descartado.\n[reaction] Após você derrotar um inimigo [[Cassino]], esgote Os Músculos: Reduza seu nível de alarme em 1 (2 em vez disso se não houver outros inimigos [[Cassino]] em seu local).",
+        "traits": "Papel. Treinado."
     },
     {
         "code": "88030",
-        "name": "The Thief",
-        "text": "Cannot be discarded.\n[reaction] When a [[Casino]] enemy at a connecting location resolves its patrol keyword, exhaust The Thief: Change the patrol location of that enemy from \"clockwise\" to \"counterclockwise,\" or vice versa, for this move.",
-        "traits": "Role. Unpracticed."
+        "name": "O Ladrão",
+        "text": "Não pode ser descartado.\n[reaction] Quando um inimigo [[Cassino]] em um local conectado resolver sua palavra-chave patrulha, esgote O Ladrão: Mude o local de patrulha desse inimigo de \"sentido horário\" para \"sentido anti-horário\" ou vice-versa, para esse movimento.",
+        "traits": "Papel. Destreinado."
     },
     {
         "code": "88030b",
-        "name": "The Thief",
-        "text": "Cannot be discarded.\n[reaction] When a Casino enemy up to 2 locations away resolves its patrol keyword, exhaust The Thief: Change the patrol location of that enemy from \"clockwise\" to \"counterclockwise,\" or vice versa, for this move.",
-        "traits": "Role. Practiced."
+        "name": "O Ladrão",
+        "text": "Não pode ser descartado.\n[reaction] Quando um inimigo [[Cassino]] a até 2 locais de distância resolver sua palavra-chave patrulha, esgote O Ladrão: Mude o local de patrulha desse inimigo de \"sentido horário\" para \"sentido anti-horário\" ou vice-versa, para esse movimento.",
+        "traits": "Papel. Treinado."
     },
     {
         "code": "88031",
-        "name": "The Grifter",
-        "text": "Cannot be discarded.\n[reaction]\nWhen you check game icons while resolving an ability on a [[Game]] location, exhaust The Grifter: Choose one -\n- Raise your alarm level by 1 to change the rank, suit, or color of a discarded game icon <i>(to anything)</i>.\n- Reduce your alarm level by 1.",
-        "traits": "Role. Unpracticed."
+        "name": "O Trapaceiro",
+        "text": "Não pode ser descartado.\n[reaction] Ao verificar ícones de jogo na resolução de uma habilidade em um local de [[Jogatina]], esgote O Trapaceiro: Escolha um -\n- Aumente seu nível de alarme em 1 para mudar o ranking, naipe ou cor de um ícone de jogo descartado <i>(para qualquer outro)</i>.\n- Reduza em 1 o seu nível de alarme.",
+        "traits": "Papel. Destreinado."
     },
     {
         "code": "88031b",
-        "name": "The Grifter",
-        "text": "Cannot be discarded.\n[reaction]\nWhen you check game icons while resolving an ability on a [[Game]] location, exhaust The Grifter: Choose one -\n- Raise your alarm level by 1 to change the rank, suit, or color of up to 2 discarded game icons <i>(to anything)</i>.\n- Reduce your alarm level by 1.",
-        "traits": "Role. Practiced."
+        "name": "O Trapaceiro",
+        "text": "Não pode ser descartado.\n[reaction] Ao verificar ícones de jogo na resolução de uma habilidade em um local de [[Jogatina]], esgote O Trapaceiro: Escolha um -\n- Aumente seu nível de alarme em 1 para mudar o ranking, naipe ou cor de até 2 ícones de jogo descartados <i>(para quaisquer outros)</i>.\n- Reduza em 1 o seu nível de alarme.",
+        "traits": "Papel. Treinado."
     },
     {
         "code": "88032",
         "name": "Isamara Ordoñez",
-        "subname": "Lounge Singer",
-        "text": "[action]: <b>Parley.</b> Test [willpower] (X), where X is the highest alarm level among the investigators. If you succeed, place 1 clue <i>(from the token pool)</i> on Isamara Ordoñez. Then, if there are 1 [per_investigator] clues on her, remember that you \"convinced Isamara to participate in the heist.\"",
-        "traits": "Ally. Casino. Inconspicuous."
+        "subname": "Cantora do Lounge",
+        "text": "[action]: <b>Negociata.</b> Teste [willpower] (X), onde X é o nível de alarme mais alto entre os investigadores. Se você tiver sucesso, coloque 1 pista <i>(da reserva de fichas)</i> em Isamara Ordoñez. Então, se houver 1 [per_investigator] pistas nela, lembre-se de que você \"convenceu Isamara a participar do assalto\".",
+        "traits": "Aliado. Cassino. Inconspícuo."
     },
     {
         "code": "88032b",
         "name": "Isamara Ordoñez",
-        "subname": "Lounge Singer",
-        "text": "[action]: <b>Parley.</b> Take control of Isamara Ordoñez.\n[action]: If you control Isamara Ordoñez: <b>Parley.</b> Automatically evade all [[Casino]] enemies at your location. Then, test [willpower] (3). If you fail, lose 2 actions. If at least 1 enemy at a [[Restricted]] location was evaded by this effect, remember that \"Isamara mesmerized the guards with her song.\" (Group limit once per game.)",
-        "traits": "Ally. Casino. Crew."
+        "subname": "Cantora do Lounge",
+        "text": "[action]: <b>Negociata.</b> Assuma o controle de Isamara Ordoñez.\n[action]: Se você controlar Isamara Ordoñez: <b>Negociata.</b> Evada automaticamente todos os inimigos [[Cassino]] em seu local. Então, teste [willpower] (3). Se você falhar, perca 2 ações. Se pelo menos 1 inimigo em um local [[Restrito]] foi evadido por este efeito, lembre-se de que \"Isamara hipnotizou os guardas com seu canto\". (Limite de grupo de uma vez por jogo.)",
+        "traits": "Aliado. Cassino. Equipe."
     },
     {
         "code": "88033",
-        "name": "Cash Cart",
-        "text": "[free]: Move Cash Cart to a connecting location.\n[reaction] When an enemy would engage you or enter your location: Deal 1 damage to Cash Cart. Until the end of the round, enemies at this location cannot engage you.\n<b>Forced</b> - When Cash Cart is defeated: Remember that you \"stayed out of sight.\" Remove Cash Cart from the game.",
-        "traits": "Casino."
+        "name": "Carrinho de Dinheiro",
+        "text": "[fast]: Mova o Carrinho de Dinheiro para um local conectado.\n[reaction] Quando um inimigo for engajar com você ou entrar em seu local: Cause 1 de dano ao Carrinho de Dinheiro. Até o final da rodada, os inimigos nesse local não podem engajar com você.\n<b>Forçado</b> - Quando o Carrinho de Dinheiro for derrotado: Lembre-se de que você \"evitou ser visto\". Remova o Carrinho de Dinheiro do jogo.",
+        "traits": "Cassino."
     },
     {
         "code": "88034a",
         "name": "Abarran Arrigorriagakoa",
-        "subname": "The Man with the Ruby Ring",
-        "text": "Aloof. Patrol (clockwise).\n<b>Forced</b> - When you engage Abarran Arrigorriagakoa: Immediately advance the agenda.\n[action]: Test [agility](3). If you fail, raise your alarm level by 1. If you succeed, discard the top card of the encounter deck and check its game icon. If its color is red, remember that you \"stole Abarran's keys.\"",
-        "traits": "Humanoid. Casino. Coterie. Elite."
+        "subname": "O Homem do Anel de Rubi",
+        "text": "Arredio. Patrulha (sentido horário).\n<b>Forçado</b> - Quando você engajar com Abarran Arrigorriagakoa: Avance imediatamente a agenda.\n[action]: Teste [agility] (3). Se você falhar, aumente seu nível de alarme em 1. Se você tiver sucesso, descarte a carta do topo do baralho de encontros e verifique o ícone de jogo dela. Se a cor dela for vermelha, lembre-se de que você \"roubou as chaves de Abarran\".\n♦A",
+        "traits": "Humanoide. Cassino. Confraria. Elite."
     },
     {
         "code": "88034b",
         "name": "Abarran Arrigorriagakoa",
-        "subname": "Abarran Unleashed",
-        "text": "While an investigator's alarm level is 5 or higher, Abarran Arrigorriagakoa gains hunter.\n<b>Forced</b> - When you deal 1 or more damage to Abarran Arrigorriagakoa, if he is ready: Discard the top card of the encounter deck and check its game icon. If its suit is ♦, Abarran attacks you.",
-        "traits": "Humanoid. Casino. Coterie. Elite."
+        "subname": "Abarran Furioso",
+        "text": "Enquanto o nível de alarme de algum investigador for 5 ou mais, Abarran Arrigorriagakoa ganha caçador.\n<b>Forçado</b> - Quando você causar 1 ou mais de dano a Abarran Arrigorriagakoa, se ele estiver preparado: Descarte a carta do topo do baralho de encontros e verifique o ícone de jogo dela. Se o naipe dela for ♦, Abarran ataca você.\n♦A",
+        "traits": "Humanoide. Cassino. Confraria. Elite."
     },
     {
         "code": "88035a",
-        "flavor": "I need to talk to you for a moment.",
-        "name": "Casino Guard",
-        "text": "Aloof. Patrol (counterclockwise).\n<b>Spawn</b> - High Roller's Table or Guard Room (whichever is nearest to you).\n<b>Forced</b> - After you raise your alarm level while at Casino Guard's location: Take 1 damage.\n♣Q",
-        "traits": "Humanoid. Casino."
+        "flavor": "\"Preciso falar com você um momento...\"",
+        "name": "Guarda do Cassino",
+        "text": "Arredio. Patrulha (sentido anti-horário).\n<b>Surgir</b> - Mesa dos Grandes Apostadores ou Sala da Guarda (o que estiver mais próximo de você).\n<b>Forçado</b> - Após você aumentar seu nível de alarme enquanto estiver no local do Guarda do Cassino: Sofra 1 de dano.\n♣Q",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88035b",
-        "flavor": "I need to talk to you for a moment.",
-        "name": "Casino Guard",
-        "text": "Aloof. Patrol (counterclockwise).\n<b>Spawn</b> - High Roller's Table or Guard Room (whichever is nearest to you).\n<b>Forced</b> - After you raise your alarm level while at Casino Guard's location: Take 1 damage.\n♣J",
-        "traits": "Humanoid. Casino."
+        "flavor": "\"Preciso falar com você um momento...\"",
+        "name": "Guarda do Cassino",
+        "text": "Arredio. Patrulha (sentido anti-horário).\n<b>Surgir</b> - Mesa dos Grandes Apostadores ou Sala da Guarda (o que estiver mais próximo de você).\n<b>Forçado</b> - Após você aumentar seu nível de alarme enquanto estiver no local do Guarda do Cassino: Sofra 1 de dano.\n♣J",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88035c",
-        "flavor": "I need to talk to you for a moment.",
-        "name": "Casino Guard",
-        "text": "Aloof. Patrol (clockwise).\n<b>Spawn</b> - High Roller's Table or Guard Room (whichever is nearest to you).\n<b>Forced</b> - After you raise your alarm level while at Casino Guard's location: Take 1 damage.\n♥10",
-        "traits": "Humanoid. Casino."
+        "flavor": "\"Preciso falar com você um momento...\"",
+        "name": "Guarda do Cassino",
+        "text": "Arredio. Patrulha (sentido horário).\n<b>Surgir</b> - Mesa dos Grandes Apostadores ou Sala da Guarda (o que estiver mais próximo de você).\n<b>Forçado</b> - Após você aumentar seu nível de alarme enquanto estiver no local do Guarda do Cassino: Sofra 1 de dano.\n♥10",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88036a",
-        "flavor": "Would you like to stay or hit?",
-        "name": "House Dealer",
-        "text": "Aloof. Patrol (clockwise).\nWhile House Dealer is ready, each ability on its location costs an additional action to trigger.\n♥9",
-        "traits": "Humanoid. Casino."
+        "flavor": "\"O senhor deseja parar ou aumentar?\"",
+        "name": "Crupiê",
+        "text": "Arredio. Patrulha (sentido horário).\nEnquanto Crupiê estiver preparado, cada habilidade no local dele custa uma ação adicional para ativar.\n♥9",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88036b",
-        "flavor": "Would you like to stay or hit?",
-        "name": "House Dealer",
-        "text": "Aloof. Patrol (counterclockwise).\nWhile House Dealer is ready, each ability on its location costs an additional action to trigger.\n♣9",
-        "traits": "Humanoid. Casino."
+        "flavor": "\"O senhor deseja parar ou aumentar?\"",
+        "name": "Crupiê",
+        "text": "Arredio. Patrulha (sentido anti-horário).\nEnquanto Crupiê estiver preparado, cada habilidade no local dele custa uma ação adicional para ativar.\n♣9",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88037a",
-        "name": "Security Patrol",
-        "text": "Aloof. Patrol (clockwise).\n<b>Spawn</b> - Casino Lounge or Security Office (whichever is nearest to you).\n<b>Forced</b> - After Security Patrol moves to your location during the enemy phase: Raise your alarm level by 1.\n♥Q",
-        "traits": "Humanoid. Casino."
+        "name": "Patrulha de Segurança",
+        "text": "Arredio. Patrulha (sentido horário).\n<b>Surgir</b> - Lounge do Cassino ou Escritório de Segurança (o que estiver mais perto de você).\n<b>Forçado</b> - Após Patrulha de Segurança se mover para seu local durante a fase dos inimigos: Aumente seu nível de alarme em 1.\n♥Q",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88037b",
-        "name": "Security Patrol",
-        "text": "Aloof. Patrol (clockwise).\n<b>Spawn</b> - Casino Lounge or Security Office (whichever is nearest to you).\n<b>Forced</b> - After Security Patrol moves to your location during the enemy phase: Raise your alarm level by 1.\n♥J",
-        "traits": "Humanoid. Casino."
+        "name": "Patrulha de Segurança",
+        "text": "Arredio. Patrulha (sentido horário).\n<b>Surgir</b> - Lounge do Cassino ou Escritório de Segurança (o que estiver mais perto de você).\n<b>Forçado</b> - Após Patrulha de Segurança se mover para seu local durante a fase dos inimigos: Aumente seu nível de alarme em 1.\n♥J",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88037c",
-        "name": "Security Patrol",
-        "text": "Aloof. Patrol (counterclockwise).\n<b>Spawn</b> - Casino Lounge or Security Office (whichever is nearest to you).\n<b>Forced</b> - After Security Patrol moves to your location during the enemy phase: Raise your alarm level by 1.\n♣10",
-        "traits": "Humanoid. Casino."
+        "name": "Patrulha de Segurança",
+        "text": "Arredio. Patrulha (sentido anti-horário).\n<b>Surgir</b> - Lounge do Cassino ou Escritório de Segurança (o que estiver mais perto de você).\n<b>Forçado</b> - Após Patrulha de Segurança se mover para seu local durante a fase dos inimigos: Aumente seu nível de alarme em 1.\n♣10",
+        "traits": "Humanoide. Cassino."
     },
     {
         "code": "88038a",
-        "name": "Inconvenient Questioning",
-        "text": "<b>Revelation</b> - If there are no non-unique [[Casino]] enemies in play, Inconvenient Questioning gains surge. Otherwise, the nearest non-unique [[Casino]] enemy moves once toward you, and you test [intellect] (3). If you fail, raise your alarm level by 1 and each non-unique [[Casino]] enemy at your location loses aloof until the end of this round.\n♠9",
-        "traits": "Scheme."
+        "name": "Interrogatório Inconveniente",
+        "text": "<b>Revelação</b> - Se não houver nenhum inimigo [[Cassino]] não único em jogo, Interrogatório Inconveniente ganha ímpeto. Caso contrário, o inimigo [[Cassino]] não único mais próximo se move uma vez em direção a você, e você testa [intellect] (3). Se você falhar, aumente seu nível de alarme em 1 e cada inimigo [[Cassino]] não único em seu local perde arredio até o final desta rodada.\n♠9",
+        "traits": "Esquema."
     },
     {
         "code": "88038b",
-        "name": "Inconvenient Questioning",
-        "text": "<b>Revelation</b> - If there are no non-unique [[Casino]] enemies in play, Inconvenient Questioning gains surge. Otherwise, the nearest non-unique [[Casino]] enemy moves once toward you, and you test [intellect] (3). If you fail, raise your alarm level by 1 and each non-unique [[Casino]] enemy at your location loses aloof until the end of this round.\n♦9",
-        "traits": "Scheme."
+        "name": "Interrogatório Inconveniente",
+        "text": "<b>Revelação</b> - Se não houver nenhum inimigo [[Cassino]] não único em jogo, Interrogatório Inconveniente ganha ímpeto. Caso contrário, o inimigo [[Cassino]] não único mais próximo se move uma vez em direção a você, e você testa [intellect] (3). Se você falhar, aumente seu nível de alarme em 1 e cada inimigo [[Cassino]] não único em seu local perde arredio até o final desta rodada.\n♦9",
+        "traits": "Esquema."
     },
     {
         "code": "88038c",
-        "name": "Inconvenient Questioning",
-        "text": "<b>Revelation</b> - If there are no non-unique [[Casino]] enemies in play, Inconvenient Questioning gains surge. Otherwise, the nearest non-unique [[Casino]] enemy moves once toward you, and you test [intellect] (3). If you fail, raise your alarm level by 1 and each non-unique [[Casino]] enemy at your location loses aloof until the end of this round.\n♠8",
-        "traits": "Scheme."
+        "name": "Interrogatório Inconveniente",
+        "text": "<b>Revelação</b> - Se não houver nenhum inimigo [[Cassino]] não único em jogo, Interrogatório Inconveniente ganha ímpeto. Caso contrário, o inimigo [[Cassino]] não único mais próximo se move uma vez em direção a você, e você testa [intellect] (3). Se você falhar, aumente seu nível de alarme em 1 e cada inimigo [[Cassino]] não único em seu local perde arredio até o final desta rodada.\n♠8",
+        "traits": "Esquema."
     },
     {
         "code": "88038d",
-        "name": "Inconvenient Questioning",
-        "text": "<b>Revelation</b> - If there are no non-unique [[Casino]] enemies in play, Inconvenient Questioning gains surge. Otherwise, the nearest non-unique [[Casino]] enemy moves once toward you, and you test [intellect] (3). If you fail, raise your alarm level by 1 and each non-unique [[Casino]] enemy at your location loses aloof until the end of this round.\n♦8",
-        "traits": "Scheme."
+        "name": "Interrogatório Inconveniente",
+        "text": "<b>Revelação</b> - Se não houver nenhum inimigo [[Cassino]] não único em jogo, Interrogatório Inconveniente ganha ímpeto. Caso contrário, o inimigo [[Cassino]] não único mais próximo se move uma vez em direção a você, e você testa [intellect] (3). Se você falhar, aumente seu nível de alarme em 1 e cada inimigo [[Cassino]] não único em seu local perde arredio até o final desta rodada.\n♦8",
+        "traits": "Esquema."
     },
     {
         "code": "88039a",
-        "name": "Arcane Spotlight",
-        "text": "<b>Revelation</b> - Attach to the nearest location without a copy of Arcane Spotlight attached.\n<b>Forced</b> - After you enter attached location: Raise your alarm level by 1.\n<b>Forced</b> - At the end of the round: Each investigator at attached location raises their alarm level by 1. Discard Arcane Spotlight.\n♠Q",
-        "traits": "Hex. Obstacle."
+        "name": "Holofote Arcano",
+        "text": "<b>Revelação</b> - Anexe ao local mais próximo sem uma cópia de Holofote Arcano anexada.\n<b>Forçado</b> - Após você entrar no local anexado: Aumente seu nível de alarme em 1.\n<b>Forçado</b> - Ao final da rodada: Cada investigador no local anexado aumenta seu nível de alarme em 1. Descarte Holofote Arcano.\n♠Q",
+        "traits": "Sortilégio. Obstáculo."
     },
     {
         "code": "88039b",
-        "name": "Arcane Spotlight",
-        "text": "<b>Revelation</b> - Attach to the nearest location without a copy of Arcane Spotlight attached.\n<b>Forced</b> - After you enter attached location: Raise your alarm level by 1.\n<b>Forced</b> - At the end of the round: Each investigator at attached location raises their alarm level by 1. Discard Arcane Spotlight.\n♠J",
-        "traits": "Hex. Obstacle."
+        "name": "Holofote Arcano",
+        "text": "<b>Revelação</b> - Anexe ao local mais próximo sem uma cópia de Holofote Arcano anexada.\n<b>Forçado</b> - Após você entrar no local anexado: Aumente seu nível de alarme em 1.\n<b>Forçado</b> - Ao final da rodada: Cada investigador no local anexado aumenta seu nível de alarme em 1. Descarte Holofote Arcano.\n♠J",
+        "traits": "Sortilégio. Obstáculo."
     },
     {
         "code": "88039c",
-        "name": "Arcane Spotlight",
-        "text": "<b>Revelation</b> - Attach to the nearest location without a copy of Arcane Spotlight attached.\n<b>Forced</b> - After you enter attached location: Raise your alarm level by 1.\n<b>Forced</b> - At the end of the round: Each investigator at attached location raises their alarm level by 1. Discard Arcane Spotlight.\n♠10",
-        "traits": "Hex. Obstacle."
+        "name": "Holofote Arcano",
+        "text": "<b>Revelação</b> - Anexe ao local mais próximo sem uma cópia de Holofote Arcano anexada.\n<b>Forçado</b> - Após você entrar no local anexado: Aumente seu nível de alarme em 1.\n<b>Forçado</b> - Ao final da rodada: Cada investigador no local anexado aumenta seu nível de alarme em 1. Descarte Holofote Arcano.\n♠10",
+        "traits": "Sortilégio. Obstáculo."
     },
     {
         "code": "88040a",
-        "name": "Avarice Calls",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Take 2 horror.\n- Test [willpower] (X), where X is half your alarm level (rounded up). If you succeed, gain 2 resources. If you fail, take 2 horror and raise your alarm level by 1.\n♦Q",
-        "traits": "Curse."
+        "name": "Chamado da Avareza",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Sofra 2 de horror.\n- Teste [willpower] (X), onde X é metade do seu nível de alarme (arredondado para cima). Se você tiver sucesso, ganhe 2 recursos. Se você falhar, sofra 2 de horror e aumente seu nível de alarme em 1.\n♦Q",
+        "traits": "Maldição."
     },
     {
         "code": "88040b",
-        "name": "Avarice Calls",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Take 2 horror.\n- Test [willpower] (X), where X is half your alarm level (rounded up). If you succeed, gain 2 resources. If you fail, take 2 horror and raise your alarm level by 1.\n♦J",
-        "traits": "Curse."
+        "name": "Chamado da Avareza",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Sofra 2 de horror.\n- Teste [willpower] (X), onde X é metade do seu nível de alarme (arredondado para cima). Se você tiver sucesso, ganhe 2 recursos. Se você falhar, sofra 2 de horror e aumente seu nível de alarme em 1.\n♦J",
+        "traits": "Maldição."
     },
     {
         "code": "88040c",
-        "name": "Avarice Calls",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Take 2 horror.\n- Test [willpower] (X), where X is half your alarm level (rounded up). If you succeed, gain 2 resources. If you fail, take 2 horror and raise your alarm level by 1.\n♦10",
-        "traits": "Curse."
+        "name": "Chamado da Avareza",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Sofra 2 de horror.\n- Teste [willpower] (X), onde X é metade do seu nível de alarme (arredondado para cima). Se você tiver sucesso, ganhe 2 recursos. Se você falhar, sofra 2 de horror e aumente seu nível de alarme em 1.\n♦10",
+        "traits": "Maldição."
     },
     {
         "code": "88041a",
-        "flavor": "Are they watching you or somebody else? All the same, might be better to get lost in the crowd.",
-        "name": "Suspicious Gaze",
-        "text": "<b>Revelation</b> - Test [agility] (3). If you fail, you must either take damage equal to half your alarm level (rounded up), or raise your alarm level by 1.\n♣8",
-        "traits": "Scheme."
+        "flavor": "Eles estão observando você ou outra pessoa? De qualquer forma, é melhor se mesclar com a multidão.",
+        "name": "Olhar de Suspeita",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Se você falhar, você deve sofrer dano igual à metade do seu nível de alarme (arredondado para cima) ou aumentar seu nível de alarme em 1.\n♣8",
+        "traits": "Esquema."
     },
     {
         "code": "88041b",
-        "flavor": "Are they watching you or somebody else? All the same, might be better to get lost in the crowd.",
-        "name": "Suspicious Gaze",
-        "text": "<b>Revelation</b> - Test [agility] (3). If you fail, you must either take damage equal to half your alarm level (rounded up), or raise your alarm level by 1.\n♠7",
-        "traits": "Scheme."
+        "flavor": "Eles estão observando você ou outra pessoa? De qualquer forma, é melhor se mesclar com a multidão.",
+        "name": "Olhar de Suspeita",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Se você falhar, você deve sofrer dano igual à metade do seu nível de alarme (arredondado para cima) ou aumentar seu nível de alarme em 1.\n♠7",
+        "traits": "Esquema."
     },
     {
         "code": "88041c",
-        "flavor": "Are they watching you or somebody else? All the same, might be better to get lost in the crowd.",
-        "name": "Suspicious Gaze",
-        "text": "<b>Revelation</b> - Test [agility] (3). If you fail, you must either take damage equal to half your alarm level (rounded up), or raise your alarm level by 1.\n♣7",
-        "traits": "Scheme."
+        "flavor": "Eles estão observando você ou outra pessoa? De qualquer forma, é melhor se mesclar com a multidão.",
+        "name": "Olhar de Suspeita",
+        "text": "<b>Revelação</b> - Teste [agility] (3). Se você falhar, você deve sofrer dano igual à metade do seu nível de alarme (arredondado para cima) ou aumentar seu nível de alarme em 1.\n♣7",
+        "traits": "Esquema."
     },
     {
         "code": "88042a",
-        "name": "Obsessed Gambler",
-        "text": "<b>Revelation</b> - Put Obsessed Gambler into play in your threat area. Limit 1 per investigator.\n<b>Forced</b> - At the end of your turn: Take 1 horror if you did not gain resources this turn. Test [willpower] (3). If you succeed, discard Obsessed Gambler.\n♥8",
+        "name": "Apostador Obcecado",
+        "text": "<b>Revelação</b> - Coloque Apostador Obcecado em jogo na sua área de ameaças. Limite de 1 por investigador.\n<b>Forçado</b> - Ao final do seu turno: Sofra 1 de horror se você não ganhou recursos neste turno. Teste [willpower] (3). Se você tiver sucesso, descarte Apostador Obcecado.\n♥8",
         "traits": "Terror."
     },
     {
         "code": "88042b",
-        "name": "Obsessed Gambler",
-        "text": "<b>Revelation</b> - Put Obsessed Gambler into play in your threat area. Limit 1 per investigator.\n<b>Forced</b> - At the end of your turn: Take 1 horror if you did not gain resources this turn. Test [willpower] (3). If you succeed, discard Obsessed Gambler.\n♦7",
+        "name": "Apostador Obcecado",
+        "text": "<b>Revelação</b> - Coloque Apostador Obcecado em jogo na sua área de ameaças. Limite de 1 por investigador.\n<b>Forçado</b> - Ao final do seu turno: Sofra 1 de horror se você não ganhou recursos neste turno. Teste [willpower] (3). Se você tiver sucesso, descarte Apostador Obcecado.\n♦7",
         "traits": "Terror."
     },
     {
         "code": "88042c",
-        "name": "Obsessed Gambler",
-        "text": "<b>Revelation</b> - Put Obsessed Gambler into play in your threat area. Limit 1 per investigator.\n<b>Forced</b> - At the end of your turn: Take 1 horror if you did not gain resources this turn. Test [willpower] (3). If you succeed, discard Obsessed Gambler.\n♥7",
+        "name": "Apostador Obcecado",
+        "text": "<b>Revelação</b> - Coloque Apostador Obcecado em jogo na sua área de ameaças. Limite de 1 por investigador.\n<b>Forçado</b> - Ao final do seu turno: Sofra 1 de horror se você não ganhou recursos neste turno. Teste [willpower] (3). Se você tiver sucesso, descarte Apostador Obcecado.\n♥7",
         "traits": "Terror."
     },
     {
         "code": "88043",
-        "name": "Deck of Possibilities",
-        "subname": "Tychokinetic Implement",
-        "text": "Permanent.\n[action]: Draw the top card of the possibilities deck. Flip this card over and consult the list on its other side to resolve its effect. Remove the drawn card from the possibilities deck for the remainder of the campaign. (Limit once per game.)",
-        "traits": "Item. Relic."
+        "name": "Baralho das Possibilidades",
+        "subname": "Apetrecho Ticocinético",
+        "text": "Permanente.\n[action]: Compre a carta do topo do baralho de possibilidades. Vire esta carta e consulte a lista no verso para resolver seu efeito. Remova a carta comprada do baralho de possibilidades pelo restante da campanha. (Limite de uma vez por jogo.)",
+        "traits": "Item. Relíquia."
     },
     {
         "code": "88043b",
-        "name": "Deck of Possibilities",
-        "text": "- J♠: <b>The Prayer.</b> Nothing happens.\n- J♥: <b>The Wind.</b> You may take an additional 3 actions this turn.\n- J♦: <b>The Chest.</b> Gain 10 resources.\n- J♣: <b>The Tome.</b> Choose 2 different skills. You get +1 to each of those skills for the remainder of the game.\n- Q♦: <b>The Champion.</b> Select an [[Ally]] asset from among your collection and put it into play <i>(for the remainder of the game)</i>.\n- Q♠: <b>The Sword.</b> Select an [[Item]] asset from among your collection and put it into play <i>(for the remainder of the game)</i>.\n- K♥: <b>The Lifeblood.</b> Heal all damage and horror on your investigator.\n- K♣: <b>The Lamp.</b> Choose a non-[[Elite]] enemy or treachery in play. That card ceases to exist (remove it from the game).\n- A♠: <b>The Evil Eye.</b> For the remainder of the game, treat each [elder_sign] you reveal on a chaos token as an [auto_fail]."
+        "name": "Baralho das Possibilidades",
+        "text": "- J♠: <b>A Prece.</b> Nada acontece.\n- J♥: <b>O Vento.</b> Você pode fazer 3 ações adicionais neste turno.\n- J♦: <b>O Baú.</b> Ganhe 10 recursos.\n- J♣: <b>O Tomo.</b> Escolha duas perícias diferentes. Você recebe +1 em cada uma dessas duas perícias pelo restante do jogo.\n- Q♦: <b>O Campeão.</b> Escolha um ativo de [[Aliado]] da sua coleção e coloque-o em jogo <i>(pelo restante do jogo)</i>.\n- Q♠: <b>A Espada.</b> Escolha um ativo de [[Item]] da sua coleção e coloque-o em jogo <i>(pelo restante do jogo)</i>.\n- K♥: <b>O Sangue Vital.</b> Cure todo o dano e horror do seu investigador.\n- K♣: <b>A Lâmpada.</b> Escolha um inimigo não [[Elite]] ou traição em jogo. Essa carta deixa de existir (remova-a do jogo).\n- A♠: <b>O Mau Olhado.</b> Pelo restante do jogo, trate cada [elder_sign] que você revelar em uma ficha de caos como um [auto_fail]."
     },
     {
         "code": "88044",
         "name": "Isamara Ordoñez",
-        "subname": "The Torch Singer",
-        "text": "You get +1 [willpower].\nDuring the upkeep phase, you may choose to not ready Isamara Ordoñez.\n[fast] Exhaust Isamara Ordoñez and deal 1 horror to her: Choose a non-[[Elite]] enemy at your location or a connecting location. That enemy cannot move until Isamara Ordoñez readies or leaves play.",
-        "traits": "Ally. Performer.",
+        "subname": "A Cantora Trágica",
+        "text": "Você recebe +1 [willpower].\nDurante a fase de manutenção, você pode escolher não preparar Isamara Ordoñez.\n[fast] Esgote Isamara Ordoñez e cause 1 de horror a ela: Escolha um inimigo não [[Elite]] em seu local ou em um local conectado. Esse inimigo não pode se mover até que Isamara Ordoñez seja preparada ou saia do jogo.",
+        "traits": "Aliado. Intérprete.",
         "slot": "Ally"
     },
     {
         "code": "88045",
-        "flavor": "File #93-♠ / Subject Class: Yellow / Subject appears as small coin, 34 mm in diameter, of unidentified metal.",
-        "name": "Wellspring of Fortune",
-        "subname": "Symbol of Providence",
-        "text": "<b>Shift</b> - During the next skill test performed this round, the performing investigator reveals an additional chaos token, chooses one to resolve, and ignores the other. Flip this key to its [[Unstable]] side.",
-        "traits": "Stable."
+        "flavor": "Arquivo #93-♠ / Classe do Objeto: Amarela / O objeto aparece como uma pequena moeda, com 34 mm de diâmetro, de um metal não identificado.",
+        "name": "A Fonte da Fortuna",
+        "subname": "Símbolo da Providência",
+        "text": "<b>Mudar</b> - Durante o próximo teste de perícia realizado nesta rodada, o investigador que está realizando o teste revela uma ficha de caos adicional, escolhe uma para resolver e ignora a outra. Vire esta chave para o lado [[Instável]].",
+        "traits": "Estável."
     },
     {
         "code": "88045b",
-        "flavor": "... pertains to no known civilization or currency.",
-        "name": "Wellspring of Fortune",
-        "subname": "Symbol of Providence",
-        "text": "<b>Shift</b> - During the next skill test performed this round, the performing investigator reveals an additional chaos token <i>(resolve both)</i>. Then, if an investigator triggered this ability, flip this key to its [[Stable]] side.",
-        "traits": "Unstable."
+        "flavor": "... não pertence a nenhuma civilização nem numerário conhecido.",
+        "name": "A Fonte da Fortuna",
+        "subname": "Símbolo da Providência",
+        "text": "<b>Mudar</b> - Durante o próximo teste de perícia realizado nesta rodada, o investigador que está realizando o teste revela uma ficha de caos adicional <i>(resolva as duas)</i>. Então, se um investigador ativou esta habilidade, vire esta chave para o lado [[Estável]].",
+        "traits": "Instável."
     },
     {
         "code": "88046a",
-        "name": "Fortune's Shield",
-        "text": "Patrol (counterclockwise). Retaliate.\n<b>Forced</b> - When you would deal 1 or more damage to Fortune's Shield: Discard the top card of the encounter deck and check its game icon. If its suit is ♥, cancel 1 of that damage.\n♠K",
-        "traits": "Humanoid. Casino. Cultist."
+        "name": "Escudo da Fortuna",
+        "text": "Patrulha (sentido anti-horário). Retaliação.\n<b>Forçado</b> - Quando você for causar 1 ou mais de dano ao Escudo da Fortuna: Descarte a carta do topo do baralho de encontros e verifique o ícone de jogo dela. Se o naipe for ♥, cancele 1 desse dano.\n♠K",
+        "traits": "Humanoide. Cassino. Cultista."
     },
     {
         "code": "88046b",
-        "name": "Fortune's Shield",
-        "text": "Patrol (clockwise). Retaliate.\n<b>Forced</b> - When you would deal 1 or more damage to Fortune's Shield: Discard the top card of the encounter deck and check its game icon. If its suit is ♥, cancel 1 of that damage.\n♥K",
-        "traits": "Humanoid. Casino. Cultist."
+        "name": "Escudo da Fortuna",
+        "text": "Patrulha (sentido horário). Retaliação.\n<b>Forçado</b> - Quando você for causar 1 ou mais de dano ao Escudo da Fortuna: Descarte a carta do topo do baralho de encontros e verifique o ícone de jogo dela. Se o naipe for ♥, cancele 1 desse dano.\n♥K",
+        "traits": "Humanoide. Cassino. Cultista."
     },
     {
         "code": "88047a",
-        "name": "Fortune's Dagger",
-        "text": "Patrol (counterclockwise). Retaliate.\n<b>Forced</b> - When Fortune's Dagger attacks you: Discard the top 2 cards of the encounter deck and check their game icons. For each card that has the ♣ suit, this attack deals +1 damage.\n♣K",
-        "traits": "Humanoid. Casino. Cultist."
+        "name": "Adaga da Fortuna",
+        "text": "Patrulha (sentido anti-horário). Retaliação.\n<b>Forçado</b> - Quando Adaga da Fortuna atacar você: Descarte as 2 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Para cada carta que tenha o naipe ♣, esse ataque causa +1 de dano.\n♣K",
+        "traits": "Humanoide. Cassino. Cultista."
     },
     {
         "code": "88047b",
-        "name": "Fortune's Dagger",
-        "text": "Patrol (clockwise). Retaliate.\n<b>Forced</b> - When Fortune's Dagger attacks you: Discard the top 2 cards of the encounter deck and check their game icons. For each card that has the ♣ suit, this attack deals +1 damage.\n♦K",
-        "traits": "Humanoid. Casino. Cultist."
+        "name": "Adaga da Fortuna",
+        "text": "Patrulha (sentido horário). Retaliação.\n<b>Forçado</b> - Quando Adaga da Fortuna atacar você: Descarte as 2 cartas do topo do baralho de encontros e verifique os ícones de jogo delas. Para cada carta que tenha o naipe ♣, esse ataque causa +1 de dano.\n♦K",
+        "traits": "Humanoide. Cassino. Cultista."
     },
     {
         "code": "88048",
-        "name": "Dimensional Shambler",
-        "subname": "Hunter from Beyond",
-        "text": "Hunter.\n<b>Forced</b> - After any investigator performs the same type of action twice in a row during the same phase, if Dimensional Shambler is ready and unengaged: Move it once toward that investigator. (Limit once per turn.)\n♠A",
-        "traits": "Monster. Extradimensional. Elite."
+        "name": "Trôpego Dimensional",
+        "subname": "Caçador do Além",
+        "text": "Caçador.\n<b>Forçado</b> - Após qualquer investigador realizar o mesmo tipo de ação duas vezes seguidas na mesma fase, se Trôpego Dimensional estiver preparado e desengajado: Mova-o uma vez em direção a esse investigador. (Limite de uma vez por turno.)\n♠A",
+        "traits": "Monstro. Extradimensional. Elite."
     },
     {
         "code": "88049a",
-        "name": "Dimensional Duplicator",
-        "text": "Hunter.\n<b>Forced</b> - After you deal 1 or more damage to Dimensional Duplicator: Put the top card of your deck into play facedown, engaged with you. Treat this card as an [[Extradimensional]] enemy with 1 fight, 1 health, 1 evade, 1 damage, and 1 horror. If that enemy disengages from you, discard it.\n♠6",
-        "traits": "Monster. Extradimensional."
+        "name": "Duplicador Dimensional",
+        "text": "Caçador.\n<b>Forçado</b> - Após você causar 1 ou mais de dano a Duplicador Dimensional: Coloque a carta do topo do seu baralho em jogo, virada para baixo, engajada com você. Trate essa carta como um inimigo [[Extradimensional]] com 1 de luta, 1 de vida, 1 de evasão, 1 de dano e 1 de horror. Se esse inimigo desengajar de você, descarte-o.\n♠6",
+        "traits": "Monstro. Extradimensional."
     },
     {
         "code": "88049b",
-        "name": "Dimensional Duplicator",
-        "text": "Hunter.\n<b>Forced</b> - After you deal 1 or more damage to Dimensional Duplicator: Put the top card of your deck into play facedown, engaged with you. Treat this card as an [[Extradimensional]] enemy with 1 fight, 1 health, 1 evade, 1 damage, and 1 horror. If that enemy disengages from you, discard it.\n♣6",
-        "traits": "Monster. Extradimensional."
+        "name": "Duplicador Dimensional",
+        "text": "Caçador.\n<b>Forçado</b> - Após você causar 1 ou mais de dano a Duplicador Dimensional: Coloque a carta do topo do seu baralho em jogo, virada para baixo, engajada com você. Trate essa carta como um inimigo [[Extradimensional]] com 1 de luta, 1 de vida, 1 de evasão, 1 de dano e 1 de horror. Se esse inimigo desengajar de você, descarte-o.\n♣6",
+        "traits": "Monstro. Extradimensional."
     },
     {
         "code": "88050a",
-        "name": "Dimensional Displacer",
-        "text": "Hunter. Retaliate.\n<b>Spawn</b> - Discard the nearest non-unique [[Casino]] enemy without an encounter card attached to it. Spawn Dimensional Displacer at that location. (If there are no such enemies in play, instead discard Dimensional Displacer and it gains surge.)\n♦6",
-        "traits": "Monster. Extradimensional."
+        "name": "Deslocador Dimensional",
+        "text": "Caçador. Retaliação.\n<b>Surgir</b> - Descarte o inimigo [[Cassino]] não único mais próximo sem uma carta de encontro anexada a ele. Faça surgir Deslocador Dimensional nesse local. (Se não houver nenhum inimigo nessas condições em jogo, em vez disso descarte Deslocador Dimensional e ele ganha ímpeto.)\n♦6",
+        "traits": "Monstro. Extradimensional."
     },
     {
         "code": "88050b",
-        "name": "Dimensional Displacer",
-        "text": "Hunter. Retaliate.\n<b>Spawn</b> - Discard the nearest non-unique [[Casino]] enemy without an encounter card attached to it. Spawn Dimensional Displacer at that location. (If there are no such enemies in play, instead discard Dimensional Displacer and it gains surge.)\n♥6",
-        "traits": "Monster. Extradimensional."
+        "name": "Deslocador Dimensional",
+        "text": "Caçador. Retaliação.\n<b>Surgir</b> - Descarte o inimigo [[Cassino]] não único mais próximo sem uma carta de encontro anexada a ele. Faça surgir Deslocador Dimensional nesse local. (Se não houver nenhum inimigo nessas condições em jogo, em vez disso descarte Deslocador Dimensional e ele ganha ímpeto.)\n♥6",
+        "traits": "Monstro. Extradimensional."
     },
     {
         "code": "88051a",
-        "name": "Dimensional Hypnosis",
-        "text": "<b>Revelation</b> - Attach to the nearest location without a copy of Dimensional Hypnosis attached.\nAs an additional cost for you to leave attached location, test [willpower] (3). If you fail, cancel the effects of the move, move the nearest [[Extradimensional]] enemy once toward you, and discard Dimensional Hypnosis.\n♠5",
+        "name": "Hipnose Dimensional",
+        "text": "<b>Revelação</b> - Anexe ao local mais próximo sem uma cópia de Hipnose Dimensional anexada.\nComo custo adicional para você sair do local anexado, teste [willpower] (3). Se você falhar, cancele os efeitos do movimento, mova o inimigo [[Extradimensional]] mais próximo uma vez em sua direção e descarte Hipnose Dimensional.\n♠5",
         "traits": "Terror."
     },
     {
         "code": "88051b",
-        "name": "Dimensional Hypnosis",
-        "text": "<b>Revelation</b> - Attach to the nearest location without a copy of Dimensional Hypnosis attached.\nAs an additional cost for you to leave attached location, test [willpower] (3). If you fail, cancel the effects of the move, move the nearest [[Extradimensional]] enemy once toward you, and discard Dimensional Hypnosis.\n♣5",
+        "name": "Hipnose Dimensional",
+        "text": "<b>Revelação</b> - Anexe ao local mais próximo sem uma cópia de Hipnose Dimensional anexada.\nComo custo adicional para você sair do local anexado, teste [willpower] (3). Se você falhar, cancele os efeitos do movimento, mova o inimigo [[Extradimensional]] mais próximo uma vez em sua direção e descarte Hipnose Dimensional.\n♣5",
         "traits": "Terror."
     },
     {
         "code": "88051c",
-        "name": "Dimensional Hypnosis",
-        "text": "<b>Revelation</b> - Attach to the nearest location without a copy of Dimensional Hypnosis attached.\nAs an additional cost for you to leave attached location, test [willpower] (3). If you fail, cancel the effects of the move, move the nearest [[Extradimensional]] enemy once toward you, and discard Dimensional Hypnosis.\n♠4",
+        "name": "Hipnose Dimensional",
+        "text": "<b>Revelação</b> - Anexe ao local mais próximo sem uma cópia de Hipnose Dimensional anexada.\nComo custo adicional para você sair do local anexado, teste [willpower] (3). Se você falhar, cancele os efeitos do movimento, mova o inimigo [[Extradimensional]] mais próximo uma vez em sua direção e descarte Hipnose Dimensional.\n♠4",
         "traits": "Terror."
     },
     {
         "code": "88052a",
-        "name": "Grip of the Beyond",
-        "text": "<b>Revelation</b> - Put Grip of the Beyond into play in your threat area.\n<b>Forced</b> - At the end of your turn: Take 2 damage. Reduce this damage by 1 for each time you moved this turn. Discard Grip of the Beyond.\n♦5",
-        "traits": "Hazard."
+        "name": "Nas Garras do Além",
+        "text": "<b>Revelação</b> - Coloque Nas Garras do Além em jogo na sua área de ameaças.\n<b>Forçado</b> - Ao final do seu turno: Sofra 2 de dano. Reduza esse dano em 1 para cada vez que você se moveu neste turno. Descarte Nas Garras do Além.\n♦5",
+        "traits": "Risco."
     },
     {
         "code": "88052b",
-        "name": "Grip of the Beyond",
-        "text": "<b>Revelation</b> - Put Grip of the Beyond into play in your threat area.\n<b>Forced</b> - At the end of your turn: Take 2 damage. Reduce this damage by 1 for each time you moved this turn. Discard Grip of the Beyond.\n♥5",
-        "traits": "Hazard."
+        "name": "Nas Garras do Além",
+        "text": "<b>Revelação</b> - Coloque Nas Garras do Além em jogo na sua área de ameaças.\n<b>Forçado</b> - Ao final do seu turno: Sofra 2 de dano. Reduza esse dano em 1 para cada vez que você se moveu neste turno. Descarte Nas Garras do Além.\n♥5",
+        "traits": "Risco."
     },
     {
         "code": "88052c",
-        "name": "Grip of the Beyond",
-        "text": "<b>Revelation</b> - Put Grip of the Beyond into play in your threat area.\n<b>Forced</b> - At the end of your turn: Take 2 damage. Reduce this damage by 1 for each time you moved this turn. Discard Grip of the Beyond.\n♦4",
-        "traits": "Hazard."
+        "name": "Nas Garras do Além",
+        "text": "<b>Revelação</b> - Coloque Nas Garras do Além em jogo na sua área de ameaças.\n<b>Forçado</b> - Ao final do seu turno: Sofra 2 de dano. Reduza esse dano em 1 para cada vez que você se moveu neste turno. Descarte Nas Garras do Além.\n♦4",
+        "traits": "Risco."
     },
     {
         "code": "88053a",
-        "name": "Hunter's Hunger",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Discard an [[Ally]] asset you control. Each other investigator takes 1 horror.\n- Test [agility] (3). If you fail, take 1 direct damage and 1 direct horror.\n♣4",
-        "traits": "Hazard."
+        "name": "Fome do Caçador",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Descarte um ativo de [[Aliado]] que você controla. Cada outro investigador sofre 1 de horror.\n- Teste [agility] (3). Se você falhar, sofra 1 de dano direto e 1 de horror direto.\n♣4",
+        "traits": "Risco."
     },
     {
         "code": "88053b",
-        "name": "Hunter's Hunger",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Discard an [[Ally]] asset you control. Each other investigator takes 1 horror.\n- Test [agility] (3). If you fail, take 1 direct damage and 1 direct horror.\n♥4",
-        "traits": "Hazard."
+        "name": "Fome do Caçador",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Descarte um ativo de [[Aliado]] que você controla. Cada outro investigador sofre 1 de horror.\n- Teste [agility] (3). Se você falhar, sofra 1 de dano direto e 1 de horror direto.\n♥4",
+        "traits": "Risco."
     }
 ]

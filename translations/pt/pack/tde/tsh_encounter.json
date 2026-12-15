@@ -1,205 +1,205 @@
 [
     {
         "code": "06168",
-        "name": "A Thousand Shapes of Horror",
-        "text": "Easy / Standard\n[skull]: -1 (-3 instead if you are at a [[Graveyard]] location).\n[cultist]: Reveal another token. If you fail and The Unnamable is in play, it attacks you (regardless of its current location).\n[tablet]: +2. The black cat causes a distraction. If this test is successful, choose and evade an enemy at any location with a fight value of X or lower, where X is the amount you succeeded by.\n[elder_thing]: -2. If you fail, you must either place 1 of your clues on your location or take 1 damage.",
-        "back_text": "Hard / Expert\n[skull]: -2 (-4 instead if you are at a [[Graveyard]] location).\n[cultist]: Reveal another token. If you fail and The Unnamable is in play, it attacks you (regardless of its current location).\n[tablet]: +1. The black cat causes a distraction. If this test is successful, choose and evade an enemy at any location with a fight value of X or lower, where X is the amount you succeeded by.\n[elder_thing]: -3. If you fail, you must either place 1 of your clues on your location or take 1 damage."
+        "name": "Mil Formas de Horror",
+        "text": "Fácil / Médio\n[skull]: -1 (-3, em vez disso, se você estiver em um local de [[Cemitério]]).\n[cultist]: Revele outra ficha. Se você falhar e A Inominável estiver em jogo, ela atacará você (independentemente do local em que ela esteja).\n[tablet]: +2. O gato preto causa uma distração. Se este teste for bem-sucedido, escolha e evada um inimigo em qualquer local com um valor de luta de X ou menos, onde X é a sua margem de sucesso.\n[elder_thing]: -2. Se você falhar, você deverá colocar 1 de suas pistas em seu local ou sofrer 1 de dano.",
+        "back_text": "Difícil / Experiente\n[skull]: -2 (-4, em vez disso, se você estiver em um local de [[Cemitério]]).\n[cultist]: Revele outra ficha. Se você falhar e A Inominável estiver em jogo, ela atacará você (independentemente do local em que ela esteja).\n[tablet]: +1. O gato preto causa uma distração. Se este teste for bem-sucedido, escolha e evada um inimigo em qualquer local com um valor de luta de X ou menos, onde X é a sua margem de sucesso.\n[elder_thing]: -3. Se você falhar, você deverá colocar 1 de suas pistas em seu local ou sofrer 1 de dano."
     },
     {
         "code": "06169a",
-        "flavor": "The house that Randolph calls \"The Unnamable\" is not much to look at. The run-down seventeenth-century building has been abandoned for decades and has fallen into disrepair. Its door is scratched and pitted, most of the windowpanes are shattered, and rats crawl around the foundations.",
-        "name": "The House with No Name"
+        "flavor": "A casa que Randolph chama de \"A Inominável\" não aparenta ser grande coisa. O edifício decadente do século dezessete foi abandonado há décadas e está em degradação. A porta dela está arranhada e esburacada, a maioria das janelas está estilhaçada, e os ratos rastejam pelas fundações.",
+        "name": "A Casa Sem Nome"
     },
     {
         "code": "06169b",
-        "name": "The Unnamable",
-        "subname": "The Ultimate Abomination",
-        "text": "<b>Spawn</b> - Attic or Upstairs Hallway.\nAloof. Hunter. Cannot be defeated.\nFor each of the following which are true, The Unnamable gets -1 fight and -1 evade (the investigators \"found a cracked mirror,\" \"studied a desecrated portrait,\" or \"noticed the missing bones\").",
-        "traits": "Monster. Abomination. Elite."
+        "name": "A Inominável",
+        "subname": "A Abominação Suprema",
+        "text": "<b>Surgir</b> - Sótão ou Corredor do Andar Superior.\nArredio. Caçador. Não pode ser derrotado.\nPara cada uma das opções a seguir que forem verdadeiras, A Inominável recebe -1 de luta e -1 de evasão (os investigadores \"encontraram um espelho quebrado\", \"estudaram um retrato profanado\" ou \"notaram ossos faltantes\").",
+        "traits": "Monstro. Abominação. Elite."
     },
     {
         "code": "06170",
-        "flavor": "You’ve felt an evil presence lurking here ever since you arrived. The entity defies all description. At times it appears formless; at others, it embodies myriad shapes and features. You can sometimes pick out a particular aspect - an eye, a horn, a blemish - but it disappears as soon as you focus on it.",
-        "name": "The Thing with No Name",
-        "text": "Each Swarm of Rats gains swarming 1.\n<b>Forced</b> - At the start of your turn, if The Unnamable is ready and at your location: Test [willpower] (2). If you fail, it attacks you <i>(even if it is not engaged)</i>.",
-        "back_name": "It Grows Bolder",
-        "back_flavor": "Time is running short. The entity, which before had seemed content to loom and observe you from afar, now swells with power and pursues you with relentless ferocity. It writhes and thrashes, seemingly everywhere at once. You have to hurry and confront your fears, or you will never find your way into the Dreamlands.",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck."
+        "flavor": "Você sente uma presença maligna aqui desde que chegou. É impossível descrever a entidade. Às vezes, ela parece não ter forma, em outras, ela incorpora uma série de formas e características. Algumas vezes, você consegue identificar um aspecto particular - um olho, um chifre, uma marca - mas tudo desaparece assim que você se concentra na criatura.",
+        "name": "A Coisa Sem Nome",
+        "text": "Cada Enxame de Ratos ganha Enxame 1.\n<b>Forçado</b> - No início de seu turno, se A Inominável estiver preparada e em seu local: Teste [willpower] (2). Se você falhar, ela atacará você <i>(mesmo se ela não estiver engajada)</i>.",
+        "back_name": "Ela se Torna mais Ousada",
+        "back_flavor": "O tempo está acabando. A entidade, que antes parecia satisfeita em observá-lo de longe, agora se infla poderosa e o persegue com ferocidade implacável. Ela se contorce e se agita com violência, parecendo estar em todos os lugares ao mesmo tempo. Você precisa se apressar e confrontar seus medos, ou nunca encontrará o caminho para as Terras Oníricas.",
+        "back_text": "Embaralhe a pilha de descarte de encontros no baralho de encontros."
     },
     {
         "code": "06171",
-        "flavor": "\"There was a vortex of withering, ice-cold wind, and then the rattle of loose bricks and plaster; but I had mercifully fainted before I could learn what it meant.\"\n - H. P. Lovecraft, \"The Unnamable\"",
-        "name": "The Dead with No Name",
-        "text": "Each Swarm of Rats gains swarming 2.\nThe Unnamable loses aloof and gains massive.\n<b>Forced</b> - At the start of your turn, if The Unnamable is ready and at your location: Test [willpower] (2). If you fail, it attacks you <i>(even if it is not engaged)</i>.",
-        "back_name": "It Is Real",
-        "back_flavor": "To your surprise, the most dreadful sound - the one that will forever burn in your memory of the night's events - is not the echoing, despondent cries of the unnamable monstrosity or the papery crunch of dry corpses being devoured in the graveyard. It is the simple creaking of a lattice window.\nRandolph turns rigid and pale. You realize the implication just after he recalls the sound. All of the window frames in the house had fallen long ago - all save for one. It was the attic window that kept hidden the accursed demonic darkness: the thing with no name. It reaches out for you.",
+        "flavor": "\"Um vórtice de vento gelado paralisante se formou e, em seguida, ouvi um barulho de tijolos e reboco soltos, mas, por sorte, desmaiei antes de compreender o que aquilo significava.\"\n- H. P. Lovecraft, \"O Inominável\"",
+        "name": "O Morto sem Nome",
+        "text": "Cada Enxame de Ratos ganha Enxame 2.\nA Inominável perde arredio e ganha massivo.\n<b>Forçado</b> - No início de seu turno, se A Inominável estiver preparada e em seu local: Teste [willpower] (2). Se você falhar, ela atacará você <i>(mesmo se ela não estiver engajada)</i>.",
+        "back_name": "Ela é Real",
+        "back_flavor": "Para sua surpresa, o som mais aterrorizador - aquele que ficará para sempre marcado em sua memória dos eventos dessa noite - não vem dos gritos abatidos que ecoam da monstruosidade inominável ou do barulho parecido com papel sendo amassado de corpos secos sendo devorados no cemitério. É o simples ranger de uma janela de treliça.\nRandolph fica rígido e pálido. Você percebe a implicação logo após ele relembrar o som. Todas as molduras das janelas da casa caíram há muitos anos, exceto uma. Era a janela do sótão que mantinha escondida a maldita escuridão demoníaca: a coisa sem nome. Ela vai em sua direção.",
         "back_text": "<b>(→R2)</b>"
     },
     {
         "code": "06172",
-        "flavor": "You're still not sure exactly what you're meant to find inside the old house, but Randolph insists that you need to locate the \"key.\" Seems like you have no choice but to search the house and see what you can turn up.",
-        "name": "Searching the Unnamable",
-        "text": "<b>Objective</b> - Explore the house to find a way into the Dreamlands. <i>(Find and complete an objective on another scenario card to advance.)</i>",
-        "back_name": "Into the Depths",
-        "back_flavor": "The tomb opens into a staircase that stretches deep underground before disappearing into darkness.",
-        "back_text": "Set The Unnamable aside. It keeps all tokens and attachments.\nRemove each location from the game (or place it in the victory display if it has <b>Victory X</b> and no clues on it). Investigators are not defeated during this process. <i>(Other enemies and attachments at those locations are discarded.)</i>\nShuffle the set-aside Mysterious Stairs locations and put 5 of them into play in a vertical line. Remove the remaining Mysterious Stairs location from the game.\nPlace each investigator and the set-aside The Unnamable enemy at the topmost Mysterious Stairs location, revealing it.\nSearch the encounter deck and discard pile for both copies of Locked Door and both copies of Secrets in the Attic, and remove them from the game.\nShuffle each set-aside copy of Endless Descent into the encounter deck, along with the encounter discard pile."
+        "flavor": "Você ainda não tem certeza do que deveria encontrar dentro da velha casa, mas Randolph insiste que você deve localizar a \"chave\". Parece que você não tem escolha a não ser vasculhar a casa e ver o que consegue encontrar.",
+        "name": "Em Busca da Inominável",
+        "text": "<b>Objetivo</b> - Explore a casa em busca de um caminho para as Terras Oníricas. <i>(Encontre e complete um objetivo em outra carta de cenário para avançar.)</i>",
+        "back_name": "Nas Profundezas",
+        "back_flavor": "A tumba dá em uma escada que se estende pelo subterrâneo antes de desaparecer na escuridão.",
+        "back_text": "Separe A Inominável. Ela mantém todas as fichas e anexos.\nRemova cada local do jogo (ou coloque-os no painel de vitórias se eles tiverem <b>Vitória X</b> e não houver nenhuma pista neles). Os investigadores não são derrotados durante este processo. <i>(Outros inimigos e anexos nesses locais são descartados.)</i>\nEmbaralhe os locais Escadas Misteriosas previamente separados e coloque 5 deles em jogo em uma linha vertical. Remova do jogo o local Escadas Misteriosas restante.\nColoque cada investigador e o inimigo A Inominável previamente separado no local Escadas Misteriosas mais acima, revelando-o.\nProcure ambas as cópias de Porta Trancada e ambas as cópias de Segredos no Sótão no baralho de encontros e na pilha de descarte e remova-as do jogo.\nEmbaralhe cada cópia de Descida Interminável previamente separada no baralho de encontros, junto com a pilha de descarte de encontros."
     },
     {
         "code": "06173",
-        "flavor": "The steps seem to descend forever. Every time you think you're nearing the end, you round another corner and see hundreds more.",
-        "name": "The Endless Stairs",
-        "text": "While the bottommost Mysterious Stairs location is revealed, it gains: \"[action]: <b>Resign.</b>\"\n<b>Objective</b> - Reach the bottom of the stairs. If each undefeated investigator has resigned, advance.",
-        "back_name": "Forced Entry",
-        "back_flavor": "The forlorn cries of the unnamable creature - whatever it is or once was - echo throughout the unnatural cavern from far above you. \"It cannot reach us down here,\" Randolph says, letting out a sigh of relief. It was a harrowing descent, but you are finally safe from the indescribable thing. Even so, your safety is fleeting. The stairway coils below you with no end in sight. Windows in the spire's stone wall overlook an endless landscape of rocky crags and barren peaks, dimly lit by a grey phosphorous light. You are still many miles above the floor of this subterranean world, and who knows what horrors you may find once you arrive?\n\"This is only the beginning,\" Randolph warns you. \"There is no turning back now. Are you ready to proceed?\"",
+        "flavor": "Os degraus parecem descer para sempre. Toda vez que você acha que está próximo do fim, você vira outro canto e vê mais centenas deles.",
+        "name": "As Escadas Intermináveis",
+        "text": "Enquanto o local Escadas Misteriosas mais abaixo estiver revelado, ele ganha: \"[action]: <b>Renúncia.</b>\"\n<b>Objetivo</b> - Chegue ao fim das escadas. Se cada investigador não derrotado renunciou, avance.",
+        "back_name": "Entrada Forçada",
+        "back_flavor": "Os gritos de lamento da criatura inominável - seja lá o que for ou outrora fora - ecoam pela estranha caverna vindo bem de cima de onde você está. \"Ela não consegue nos alcançar aqui embaixo\", explica Randolph, dando um suspiro de alívio. Foi uma descida agonizante, mas você finalmente está livre da criatura indescritível. Porém, sua segurança é passageira. As escadas serpenteiam sem fim aparente. As janelas na parede de pedra do pináculo dão para uma paisagem interminável de penhascos rochosos e picos desolados, iluminados por uma fraca luz fosforosa cinza. Você ainda está a muitos quilômetros acima da superfície deste mundo subterrâneo, e quem sabe os horrores que encontrará quando finalmente chegar?\n\"É apenas o começo\", Randolph alerta. \"Não há mais como voltar agora. Você está pronto para prosseguir?\"",
         "back_text": "<b>(→R1)</b>"
     },
     {
         "code": "06174",
-        "name": "Burial Ground",
-        "text": "Each [[Ghoul]] enemy drawn spawns at Burial Ground instead of at its normal location.\n[free] Investigators in the Burial Ground spend 1 [per_investigator] clues, as a group: Remember that the investigators \"noticed the missing bones.\"",
-        "traits": "Graveyard.",
-        "back_flavor": "\"Looking toward the giant willow in the centre of the cemetery, whose trunk has nearly engulfed an ancient, illegible slab, I had made a fantastic remark about the spectral and unmentionable nourishment which the colossal roots must be sucking in from that hoary, charnel earth...”\n - H. P. Lovecraft, \"The Unnamable\""
+        "name": "Necrópole",
+        "text": "Cada inimigo [[Carniçal]] comprado surge na Necrópole em vez de em seu local normal.\n[fast] Os investigadores na Necrópole gastam 1 [per_investigator] pistas, em grupo: Lembre-se de que os investigadores \"notaram ossos faltantes\".",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Observando o salgueiro gigante no centro do cemitério, cujo tronco havia praticamente engolido uma lápide velha e ilegível, fiz um comentário fantástico sobre os nutrientes espectrais e impronunciáveis que as raízes colossais deviam estar absorvendo daquela terra sepulcral antiga...\"\n- H. P. Lovecraft, \"O Inominável\""
     },
     {
         "code": "06175",
-        "name": "Entryway",
-        "text": "[free] Investigators in the Entryway spend 1 [per_investigator] clues, as a group: Reveal the Upstairs Hallway.\n[free] If The Unnamable has 1 [per_investigator] or more damage on it: Smoke trails off of the creature, leading to a tomb near the center of the cemetery outside. Put the set-aside Unmarked Tomb location into play.",
-        "back_name": "Front Porch",
-        "back_flavor": "\"I'd like to see that house, Carter. Where is it? Glass or no glass, I must explore it a little. And the tomb where you put those bones, and the other grave without an inscription - the whole thing must be a bit terrible.”\n - H. P. Lovecraft, \"The Unnamable\""
+        "name": "Entrada",
+        "text": "[fast] Os investigadores na Entrada gastam 1 [per_investigator] pistas, em grupo: Revele o Corredor do Andar Superior.\n[fast] Se A Inominável tiver 1 [per_investigator] ou mais de dano nela: Fumaça emana da criatura, levando até uma sepultura próxima ao centro do cemitério lá fora. Coloque em jogo o local Sepultura sem Marcação previamente separado.",
+        "back_name": "Entrada da Frente",
+        "back_flavor": "\"Gostaria de conhecer essa casa, Carter. Onde ela fica? Com ou sem óculos, preciso explorá-la um pouco. E a tumba onde você colocou aqueles ossos, e a outra sepultura sem inscrição. A coisa toda deve ser horrível.\"\n- H. P. Lovecraft, \"O Inominável\""
     },
     {
         "code": "06176",
-        "name": "Den",
-        "text": "[reaction] After you successfully investigate the Den, discard 1 card from your hand: Discover an additional clue at this location.\n[free] Investigators in the Den spend 1 [per_investigator] clues, as a group: Remember that the investigators \"studied a desecrated portrait.\"",
-        "back_name": "Downstairs Doorway",
-        "back_flavor": "This doorway was not open before. You only turned for a moment, but you thought you saw something. But what, exactly? A blur? A figure?"
+        "name": "Refúgio",
+        "text": "[reaction] Após você investigar com sucesso o Refúgio, descarte 1 carta da sua mão: Descubra uma pista adicional neste local.\n[fast] Os investigadores no Refúgio gastam 1 [per_investigator] pistas, em grupo: Lembre-se de que os investigadores \"estudaram um retrato profanado\".",
+        "back_name": "Porta do Andar Inferior",
+        "back_flavor": "Esta porta não estava aberta antes. Você se virou apenas por um instante, mas acredita ter visto alguma coisa. Porém, o que exatamente? Um borrão? Uma silhueta?"
     },
     {
         "code": "06177",
-        "name": "Parlor",
-        "text": "For each investigator at the Parlor, it gets +1 shroud.\n[free] If The Unnamable has 2 [per_investigator] or more damage on it: The mirror gleams unnaturally, revealing a glint of silver. Remember that the investigators \"recovered a strange key.\"",
-        "back_name": "Downstairs Doorway",
-        "back_flavor": "This doorway was not open before. You only turned for a moment, but you thought you saw something. But what, exactly? A blur? A figure?"
+        "name": "Sala de Visitas",
+        "text": "Para cada investigador na Sala de Visitas, ela recebe +1 de véu.\n[fast] Se A Inominável tiver 2 [per_investigator] ou mais de dano nela: O espelho brilha de forma estranha, revelando um reflexo prateado. Lembre-se de que os investigadores \"recuperaram uma chave estranha\".",
+        "back_name": "Porta do Andar Inferior",
+        "back_flavor": "Esta porta não estava aberta antes. Você se virou apenas por um instante, mas acredita ter visto alguma coisa. Porém, o que exatamente? Um borrão? Uma silhueta?"
     },
     {
         "code": "06178",
-        "name": "Upstairs Hallway",
-        "text": "[free] Investigators in the Upstairs Hallway spend 1 [per_investigator] clues, as a group: Put the set-aside Attic location into play.",
-        "back_flavor": "\"There! I was just trying to track my progress, and you can see it. Those little glints are eyes! They have to be! Something was watching me.\" - Annie VanderMeer Mitsoda, <u>The Investigators of Arkham Horror</u>",
-        "back_text": "A malodorous presence prevents you from venturing upstairs. You cannot enter the Upstairs Hallway."
+        "name": "Corredor do Andar Superior",
+        "text": "[fast] Os investigadores no Corredor do Andar Superior gastam 1 [per_investigator] pistas, em grupo: Coloque em jogo o local Sótão previamente separado.",
+        "back_flavor": "\"Lá! Eu estava apenas tentando monitorar o meu progresso, e você consegue ver. Aqueles pequenos brilhos são olhos! Com certeza, são! Algo estava me observando.\" - Annie VanderMeer Mitsoda, <i>Os Investigadores de Arkham Horror</i>",
+        "back_text": "Uma presença fétida impede que você explore o andar superior. Você não pode entrar no Corredor do Andar Superior."
     },
     {
         "code": "06179",
-        "name": "Library",
-        "text": "As an additional cost to investigate the Library, you must either lose 1 action or take 1 horror.\n[free] Investigators in the Library spend 1 [per_investigator] clues, as a group: You read a strange journal entry regarding one of the graves in the burial ground outside. Put the set-aside Unmarked Tomb location into play.",
-        "back_name": "Upstairs Doorway",
-        "back_flavor": "Something scratches at the wood on the other side. Rats? Your imagination? No, something else. Something unnatural."
+        "name": "Biblioteca",
+        "text": "Como custo adicional para investigar a Biblioteca, você deve perder 1 ação ou sofrer 1 de horror.\n[fast] Os investigadores na Biblioteca gastam 1 [per_investigator] pistas, em grupo: Você lê uma entrada estranha em um diário sobre um dos túmulos na necrópole lá fora. Coloque em jogo o local Sepultura sem Marcação previamente separado.",
+        "back_name": "Porta do Andar Superior",
+        "back_flavor": "Alguma coisa arranha a madeira do outro lado. Ratos? A sua imaginação? Não, uma outra coisa. Algo que não é natural."
     },
     {
         "code": "06180",
-        "name": "Bedroom",
-        "text": "[action][action]: Discard all non-weakness treachery cards from your threat area.\n[free] Investigators in the Bedroom spend 1 [per_investigator] clues, as a group: Remember that the investigators \"found a cracked mirror.\"",
-        "back_name": "Upstairs Doorway",
-        "back_flavor": "Something scratches at the wood on the other side. Rats? Your imagination? No, something else. Something unnatural."
+        "name": "Quarto",
+        "text": "[action][action]: Descarte todas as cartas de traição não fraqueza de sua área de ameaças.\n[fast] Os investigadores no Quarto gastam 1 [per_investigator] pistas, em grupo: Lembre-se de que os investigadores \"encontraram um espelho quebrado\".",
+        "back_name": "Porta do Andar Superior",
+        "back_flavor": "Alguma coisa arranha a madeira do outro lado. Ratos? A sua imaginação? Não, uma outra coisa. Algo que não é natural."
     },
     {
         "code": "06181",
-        "name": "Attic",
-        "text": "[free] Investigators in the Attic spend 1 [per_investigator] clues, as a group: Deep within a pile of monstrous bones, you see a glint of silver. Remember that the investigators \"recovered a strange key.\"",
-        "back_flavor": "\"They never unlocked that attic door, but left the whole house as it was, dreaded and deserted. When noises came from it, they whispered and shivered; and hoped that the lock on that attic door was strong.\"\n - H. P. Lovecraft, \"The Unnamable\""
+        "name": "Sótão",
+        "text": "[fast] Os investigadores no Sótão gastam 1 [per_investigator] pistas, em grupo: No meio de uma pilha de ossos monstruosos, você nota um brilho prateado. Lembre-se de que os investigadores \"recuperaram uma chave estranha\".",
+        "back_flavor": "\"Nunca destrancaram aquela porta do sótão, deixaram a casa toda como estava: terrível e deserta. Quando ouviram barulhos vindos de lá, eles sussurraram e estremeceram, torcendo para que a fechadura da porta do sótão fosse forte o suficiente.\"\n- H. P. Lovecraft, \"O Inominável\""
     },
     {
         "code": "06182",
-        "name": "Unmarked Tomb",
-        "text": "<b>Objective</b> - At the end of the round, if each undefeated investigator is at Unmarked Tomb and the investigators \"recovered a strange key,\" advance the act.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"...from the tomb came such a stifled uproar of gasping and whirring that my fancy peopled the rayless gloom with Miltonic legions of the misshapen damned.\"\n - H. P. Lovecraft, \"The Unnamable\""
+        "name": "Sepultura sem Marcação",
+        "text": "<b>Objetivo</b> - No final da rodada, se cada investigador não derrotado estiver na Sepultura sem Marcação e os investigadores \"recuperaram uma chave estranha\", avance o ato.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"...da sepultura vinha um tumulto abafado de suspiros e chiados que fez minha imaginação povoar a escuridão profunda com legiões miltonianas de criaturas desformes malditas.\"\n- H. P. Lovecraft, \"O Inominável\""
     },
     {
         "code": "06183",
-        "name": "Mysterious Stairs",
-        "text": "Mysterious Stairs is connected to the locations above and below it.\n<b>Forced</b> - After you enter this location: Lose 1 action.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"So worn and narrow were the steps, and so greasy with the ooze of inner earth, that the climber never quite knew when to expect a breathless fall and hurtling down to the ultimate pits...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "back_text": "Mysterious Stairs is connected to the locations above and below it."
+        "name": "Escadas Misteriosas",
+        "text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela.\n<b>Forçado</b> - Após você entrar neste local: Perca 1 ação.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Tão desgastados e estreitos eram os degraus, e tão escorregadios por causa da gosma do interior da terra, que o explorador não sabia quando viria uma queda súbita e apavorante rumo aos abismos supremos...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "back_text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela."
     },
     {
         "code": "06184",
-        "name": "Mysterious Stairs",
-        "text": "Mysterious Stairs is connected to the locations above and below it.\nWhile there are clues on this location, investigators at this location cannot move or resign.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"So worn and narrow were the steps, and so greasy with the ooze of inner earth, that the climber never quite knew when to expect a breathless fall and hurtling down to the ultimate pits...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "back_text": "Mysterious Stairs is connected to the locations above and below it."
+        "name": "Escadas Misteriosas",
+        "text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela.\nEnquanto houver pistas neste local, os investigadores neste local não poderão se mover ou renunciar.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Tão desgastados e estreitos eram os degraus, e tão escorregadios por causa da gosma do interior da terra, que o explorador não sabia quando viria uma queda súbita e apavorante rumo aos abismos supremos...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "back_text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela."
     },
     {
         "code": "06185",
-        "name": "Mysterious Stairs",
-        "text": "Mysterious Stairs is connected to the locations above and below it.\nWhile there is a ready enemy at this location, investigators at this location cannot move or resign.\n<b>Forced</b> - When this location is revealed: Search the encounter deck and discard pile for a [[Ghoul]] enemy and spawn it at this location. Shuffle the encounter deck.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"So worn and narrow were the steps, and so greasy with the ooze of inner earth, that the climber never quite knew when to expect a breathless fall and hurtling down to the ultimate pits...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "back_text": "Mysterious Stairs is connected to the locations above and below it."
+        "name": "Escadas Misteriosas",
+        "text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela.\nEnquanto houver um inimigo preparado neste local, os investigadores neste local não poderão se mover ou renunciar.\n<b>Forçado</b> - Quando este local for revelado: Procure um inimigo [[Carniçal]] no baralho de encontros e na pilha de descarte e faça-o surgir neste local. Embaralhe o baralho de encontros.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Tão desgastados e estreitos eram os degraus, e tão escorregadios por causa da gosma do interior da terra, que o explorador não sabia quando viria uma queda súbita e apavorante rumo aos abismos supremos...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "back_text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela."
     },
     {
         "code": "06186",
-        "name": "Mysterious Stairs",
-        "text": "Mysterious Stairs is connected to the locations above and below it.\n<b>Forced</b> - When this location is revealed: Place 1 [per_investigator] resources on it. While there are resources on this location, investigators at this location cannot move or resign.\n[action]: Test your lowest skill (2). If successful, discard 1 resource from this location.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"So worn and narrow were the steps, and so greasy with the ooze of inner earth, that the climber never quite knew when to expect a breathless fall and hurtling down to the ultimate pits...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "back_text": "Mysterious Stairs is connected to the locations above and below it."
+        "name": "Escadas Misteriosas",
+        "text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela.\n<b>Forçado</b> - Quando este local for revelado: Coloque 1 [per_investigator] recursos nele. Enquanto houver recursos neste local, os investigadores neste local não poderão se mover ou renunciar.\n[action]: Teste a sua menor perícia (2). Se bem-sucedido, descarte 1 recurso deste local.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Tão desgastados e estreitos eram os degraus, e tão escorregadios por causa da gosma do interior da terra, que o explorador não sabia quando viria uma queda súbita e apavorante rumo aos abismos supremos...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "back_text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela."
     },
     {
         "code": "06187",
-        "name": "Mysterious Stairs",
-        "text": "Mysterious Stairs is connected to the locations above and below it.\n<b>Forced</b> - When this location is revealed: Move The Unnamable to it.\nWhile The Unnamable is at this location and has fewer than 1 [per_investigator] damage on it, investigators at this location cannot move or resign.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"So worn and narrow were the steps, and so greasy with the ooze of inner earth, that the climber never quite knew when to expect a breathless fall and hurtling down to the ultimate pits...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "back_text": "Mysterious Stairs is connected to the locations above and below it."
+        "name": "Escadas Misteriosas",
+        "text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela.\n<b>Forçado</b> - Quando este local for revelado: Mova A Inominável para ele.\nEnquanto A Inominável estiver neste local e tiver menos de 1 [per_investigator] de dano nela, os investigadores neste local não poderão se mover ou renunciar.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Tão desgastados e estreitos eram os degraus, e tão escorregadios por causa da gosma do interior da terra, que o explorador não sabia quando viria uma queda súbita e apavorante rumo aos abismos supremos...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "back_text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela."
     },
     {
         "code": "06188",
-        "name": "Mysterious Stairs",
-        "text": "Mysterious Stairs is connected to the locations above and below it.\nAs an additional cost for you to move or resign at this location, you must discard 1 or more cards from your hand with at least 2 instances of the same skill icon among them.",
-        "traits": "Graveyard.",
-        "back_flavor": "\"So worn and narrow were the steps, and so greasy with the ooze of inner earth, that the climber never quite knew when to expect a breathless fall and hurtling down to the ultimate pits...\"\n - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "back_text": "Mysterious Stairs is connected to the locations above and below it."
+        "name": "Escadas Misteriosas",
+        "text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela.\nComo custo adicional para você se mover ou renunciar neste local, você deve descartar 1 ou mais cartas da sua mão com pelo menos 2 instâncias do mesmo ícone de perícia entre elas.",
+        "traits": "Cemitério.",
+        "back_flavor": "\"Tão desgastados e estreitos eram os degraus, e tão escorregadios por causa da gosma do interior da terra, que o explorador não sabia quando viria uma queda súbita e apavorante rumo aos abismos supremos...\"\n- H. P. Lovecraft, <i>À Procura de Kadath</i>",
+        "back_text": "A carta Escadas Misteriosas está conectada aos locais acima e abaixo dela."
     },
     {
         "code": "06189",
-        "flavor": "\"Inside, wrapped in a discoloured parchment, was a huge key of tarnished silver covered with cryptical arabesques; but of any legible explanation there was none.\"\n - H. P. Lovecraft, \"The Silver Key\"",
-        "name": "The Silver Key",
-        "subname": "Key to the Gate of Dreams",
-        "text": "[reaction] When you would take horror, exhaust The Silver Key: Cancel 1 of that horror.",
-        "traits": "Item. Charm. Relic.",
+        "flavor": "\"Lá dentro, envolta em um pergaminho descolorido, estava uma enorme chave de prata manchada, coberta de arabescos enigmáticos, mas não havia nenhuma explicação legível.\"\n- H. P. Lovecraft, \"A Chave de Prata\"",
+        "name": "A Chave de Prata",
+        "subname": "Chave para o Portão dos Sonhos",
+        "text": "[reaction] Quando você for sofrer horror, esgote A Chave de Prata: Cancele 1 desse horror.",
+        "traits": "Item. Talismã. Relíquia.",
         "slot": "Accessory"
     },
     {
         "code": "06190",
-        "name": "Endless Descent",
-        "text": "<b>Revelation</b> - Move each investigator and enemy at the topmost location to the location below it. Flip the topmost location to its unrevealed side, discard all tokens and attachments from it, and place it below the bottommost location. Shuffle the positions of each unrevealed location so you cannot tell which is which. Add this card to the victory display.",
-        "traits": "Curse."
+        "name": "Descida Interminável",
+        "text": "<b>Revelação</b> - Mova cada investigador e inimigo no local mais acima para o local abaixo dele. Vire o local mais acima para o lado não revelado dele, descarte todas as fichas e anexos dele e coloque-o embaixo do local mais abaixo. Embaralhe as posições de cada local não revelado para que você não saiba qual é qual. Adicione esta carta ao painel de vitórias.",
+        "traits": "Maldição."
     },
     {
         "code": "06191",
-        "name": "Indescribable Apparition",
-        "text": "<b>Revelation</b> - Put Indescribable Apparition into play in your threat area.\nYou get -1 to each of your skills while The Unnamable is at your location.\n[action][action]: Discard Indescribable Apparition.",
-        "traits": "Curse."
+        "name": "Aparição Indescritível",
+        "text": "<b>Revelação</b> - Coloque Aparição Indescritível em jogo em sua área de ameaças.\nVocê recebe -1 em cada uma de suas perícias enquanto A Inominável estiver em seu local.\n[action][action]: Descarte Aparição Indescritível.",
+        "traits": "Maldição."
     },
     {
         "code": "06192",
-        "name": "Glowing Eyes",
-        "text": "<b>Revelation</b> - Put Glowing Eyes into play in your threat area.\n<b>Forced</b> - At the end of the round: Take 1 horror for each card in your threat area, to a maximum of 3 horror. Discard Glowing Eyes.",
+        "name": "Olhos Brilhantes",
+        "text": "<b>Revelação</b> - Coloque Olhos Brilhantes em jogo em sua área de ameaças.\n<b>Forçado</b> - No final da rodada: Sofra 1 de horror para cada carta em sua área de ameaças, até um máximo de 3 de horror. Descarte Olhos Brilhantes.",
         "traits": "Terror."
     },
     {
         "code": "06193",
-        "name": "Deceptive Memories",
-        "text": "<b>Revelation</b> - Put Deceptive Memories into play in your threat area.\n<b>Forced</b> - After another card enters your threat area: Choose and discard 1 card from your hand.\n[action]: Test [willpower] (3). If you succeed, discard Deceptive Memories.",
+        "name": "Memórias Enganosas",
+        "text": "<b>Revelação</b> - Coloque Memórias Enganosas em jogo em sua área de ameaças.\n<b>Forçado</b> - Após outra carta entrar em sua área de ameaças: Escolha e descarte 1 carta da sua mão.\n[action]: Teste [willpower] (3). Se você tiver sucesso, descarte Memórias Enganosas.",
         "traits": "Terror."
     },
     {
         "code": "06194",
-        "name": "Secrets in the Attic",
-        "text": "<b>Revelation</b> - Test [willpower] (3). If you fail, take 1 horror and put Secrets in the Attic into play next to the agenda deck.\n[free] abilities on locations cannot be triggered.\n<b>Forced</b> - At the end of the round: Discard 1 copy of Secrets in the Attic from play. (Max once per round.)",
-        "traits": "Scheme."
+        "name": "Segredos no Sótão",
+        "text": "<b>Revelação</b> - Teste [willpower] (3). Se você falhar, sofra 1 de horror e coloque Segredos no Sótão em jogo, ao lado do baralho de agendas.\nHabilidades [fast] em locais não podem ser ativadas.\n<b>Forçado</b> - No final da rodada: Descarte 1 cópia de Segredos no Sótão do jogo. (Máximo de uma vez por rodada.)",
+        "traits": "Esquema."
     }
 ]

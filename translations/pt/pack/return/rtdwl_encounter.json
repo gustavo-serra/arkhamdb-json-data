@@ -1,426 +1,426 @@
 [
     {
         "code": "51012",
-        "name": "Return to Extracurricular Activities",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Extracurricular Activities</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Randomly choose between Orne Library and Warren Observatory. Put the chosen location into play, along with the rest of the starting locations. Remove the other location from the game.\n- If you have completed <i>Return to The House Always Wins</i>, search the encounter sets for 1 copy of Enthralled Security Guard, and spawn it at the Administration Building."
+        "name": "Retorno para Atividade Extracurricular",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Atividade Extracurricular</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Escolha aleatoriamente entre a Biblioteca Orne e o Observatório Warren. Coloque o local escolhido em jogo, juntamente com o restante dos locais iniciais. Remova o outro local do jogo.\n- Se você concluiu <i>Retorno para A Casa Sempre Vence</i>, procure nos conjuntos de encontros por 1 cópia de Segurança Enfeitiçado e faça-o surgir no Prédio de Administração."
     },
     {
         "code": "51013",
-        "flavor": "As you traverse the observatory's new halls, you wonder whether its state-of-the-art astronomical equipment will offer answers about the universe or will only raise more questions.",
-        "name": "Warren Observatory",
-        "text": "<b>Forced</b> - After you discover 1 or more clues at Warren Observatory: Discard 3 cards from the top of your deck for each clue just discovered.",
+        "flavor": "Ao percorrer os novos salões do observatório, você se pergunta se o seu equipamento astronômico de última geração oferecerá respostas sobre o universo ou apenas suscitará mais perguntas.",
+        "name": "Observatório Warren",
+        "text": "<b>Forçado</b> - Após você descobrir 1 ou mais pistas no Observatório Warren: Descarte 3 cartas do topo do seu baralho para cada pista descoberta.",
         "traits": "Miskatonic.",
-        "back_flavor": "The latest addition to the Miskatonic University campus is the Gerald Warren Astronomical Observatory, which sits high atop Crane Hill and overlooks all of Arkham. Built in the latest Art Nouveau style, the observatory stands out distinctly from the rest of the buildings of the university."
+        "back_flavor": "A mais recente adição ao campus da Universidade Miskatonic é o Observatório Astronômico Gerald Warren, que fica no alto da Colina Crane e tem vista para Arkham. Construído no mais recente estilo Art Nouveau, o observatório se destaca distintamente dos demais edifícios da universidade."
     },
     {
         "code": "51014",
-        "name": "Enthralled Security Guard",
-        "text": "Hunter. Retaliate.\n<b>Forced</b> - After Enthralled Security Guard attacks you: Discard the top 2 cards of your deck.\n<b>Forced</b> - After Enthralled Security Guard is evaded: It is defeated.",
-        "traits": "Humanoid. Abomination."
+        "name": "Segurança Enfeitiçado",
+        "text": "Caçador. Retaliação.\n<b>Forçado</b> - Após Segurança Enfeitiçado atacar você: Descarte as 2 cartas do topo do seu baralho.\n<b>Forçado</b> - Após Segurança Enfeitiçado ser evadido: Ele é derrotado.",
+        "traits": "Humanoide. Abominação."
     },
     {
         "code": "51015",
-        "name": "Return to The House Always Wins",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The House Always Win</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Set the Clover Club Stage aside, out of play.\n- Choose one of the two Clover Club Lounge locations at random. Put the chosen location into play along with the rest of the starting locations. Remove the other version of Clover Club Lounge from the game."
+        "name": "Retorno para A Casa Sempre Vence",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para A Casa Sempre Vence</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Deixe o Palco do Clover Club separado, fora de jogo.\n- Escolha um dos dois locais do Lounge do Clover Club aleatoriamente. Coloque o local escolhido em jogo junto com o restante dos locais iniciais. Remova a outra versão do Lounge do Clover Club do jogo."
     },
     {
         "code": "51016",
-        "name": "Clover Club Lounge",
-        "text": "<b>Forced</b> - After Clover Club Lounge is revealed: Put the set-aside Clover Club Stage into play.\nWhile it is Act 1, Clover Club Lounge gains: \"[action]: Look at the top card of your deck. If it is an [[Ally]] asset, you may put it into play. Otherwise, draw it. (Limit once per round.)\"",
+        "name": "Lounge do Clover Club",
+        "text": "<b>Forçado</b> - Após Lounge do Clover Club for revelado: Coloque Palco do Clover Club separado em jogo.\nEnquanto estiver no Ato 1, Lounge do Clover Club ganha: \"[action]: Olhe a carta do topo do seu baralho. Se for um ativo [[Aliado]], você pode colocá-lo em jogo. Caso contrário, compre-a. (Limite de uma vez por rodada).\"",
         "traits": "Clover Club.",
-        "back_flavor": "Comfortable leather couches, mahogany furniture, and an array of beautiful art greets gamblers, tempting them into the life of the would-be affluent."
+        "back_flavor": "Poltronas de couro confortáveis, móveis de mogno e diversas belas obras de arte recebem os apostadores, tentando-os a querer viver a vida dos abastados."
     },
     {
         "code": "51017",
-        "name": "Clover Club Stage",
-        "text": "Clover Club Bar is connected to Clover Club Stage.\nWhile it is Act 1, Clover Club Stage gains: \"[action] Spend 1 resource: Place that resource on Clover Club Stage.\n[free] If there are 1 [per_investigator] resources on Clover Club Stage: Gain 1 [per_investigator] clues from the token pool. (Group limit once per game.)\"",
+        "name": "Palco do Clover Club",
+        "text": "Bar do Clover Club está conectado ao Palco do Clover Club.\nEnquanto estiver no Ato 1, Palco do Clover Club ganha: \"[action] Gaste 1 recurso: Coloque esse recurso no Palco do Clover Club.\n[fast] Se houver 1 [per_investigator] recursos no Palco do Clover Club: Ganhe 1 [per_investigator] pistas da reserva de fichas. (Limite de grupo de uma vez por jogo)\".",
         "traits": "Clover Club.",
-        "back_flavor": "The mesmerizing melody of a torch singer and her band grows louder as you approach the stage near the club's lounge. Mobsters and business-types chatter quietly over the music, wheeling and dealing the night away.",
-        "back_text": "Clover Club Bar is connected to Clover Club Stage."
+        "back_flavor": "A melodia hipnotizante de uma cantora e sua banda aumenta cada vez mais conforme você se aproxima do palco perto do lounge do clube. Mafiosos e empresários conversam baixinho sobre a música, negociando a noite toda.",
+        "back_text": "Bar do Clover Club está conectado ao Palco do Clover Club."
     },
     {
         "code": "51018",
-        "flavor": "\"Think you can pull one over us, eh?\"",
-        "name": "Caught Cheating",
-        "text": "Surge.\n<b>Revelation</b> - Each player who has \"cheated\" must lose 2 resources and take 1 damage.",
-        "traits": "Illicit."
+        "flavor": "\"Não achou que podia se dar bem em cima de nós, né?\"",
+        "name": "Pego Trapaceando",
+        "text": "Ímpeto.\n<b>Revelação</b> - Cada jogador que \"trapaceou\" deve perder 2 recursos e sofrer 1 de dano.",
+        "traits": "Ilícito."
     },
     {
         "code": "51019",
-        "name": "Raise the Stakes",
-        "text": "<b>Revelation</b> - You must (choose one):\n- Remember that you have \"cheated.\"\n- Lose 5 resources.\n- Put Raise the Stakes into play in your threat area. It gains: \"Each [[Criminal]] enemy at your location loses aloof. If it is Act 2 or 3, each [[Criminal]] enemy engaged with you gets +1 fight and +1 evade.\"",
-        "traits": "Illicit."
+        "name": "Aumente as Apostas",
+        "text": "<b>Revelação</b> - Você deve (escolha uma):\n- Lembre-se de que você \"trapaceou\".\n- Perder 5 recursos.\n- Coloque Aumente as Apostas em jogo em sua área de ameaça. Ela ganha: \"Cada inimigo [[Criminoso]] no seu local perde Arredio. Se for o Ato 2 ou 3, cada inimigo [[Criminoso]] engajado com você recebe +1 de luta e +1 de evasão\".",
+        "traits": "Ilícito."
     },
     {
         "code": "51020",
-        "name": "Return to The Miskatonic Museum",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Miskatonic Museum</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Before creating the \"Exhibit Deck,\" add the 2 new Exhibit Hall locations to the original 6 Exhibit Hall locations. Set Exhibit Hall <i>(Restricted Hall)</i> aside and randomly remove 2 Exhibit Hall locations from the game. Then, continue creating the Exhibit Deck as normal.\n<hr>For the duration of this scenario, the following additional rule applies:\n\"While an investigator is resolving the text on agenda 1b and agenda 2b, the <b>Forced</b> ability on the next agenda in the agenda deck is considered to be active.\"\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para O Museu Miskatonic",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para O Museu Miskatonic</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Antes de criar o \"Baralho de Exposições\", adicione os 2 novos locais Salão de Exposição aos 6 locais originais Salão de Exposição. Separe o Salão de Exposição <i>(Salão Restrito)</i> e remova aleatoriamente 2 locais Salão de Exposição do jogo. Então, continue criando o baralho de Exposições normalmente.\n<hr>Durante todo esse cenário, a seguinte regra adicional se aplica:\n\"Enquanto um investigador está resolvendo o texto da agenda 1b e da agenda 2b, a habilidade <b>Forçado</b> na próxima agenda no baralho de agenda é considerada ativa.\"\nAnexe esta carta à carta de referência do cenário como um lembrete."
     },
     {
         "code": "51021",
-        "flavor": "Rows of armor line the hall, while instruments of war and torture hang from the walls. You should watch your step in here…",
-        "name": "Exhibit Hall",
-        "subname": "Medieval Exhibit",
-        "text": "<b>Forced</b> - After you fail a skill test while investigating this location: Take 1 damage.",
-        "traits": "Miskatonic. Exhibit.",
-        "back_flavor": "What alluring artifacts are displayed inside?\nDo they, too, hold a sinister secret?"
+        "flavor": "Fileiras de armaduras alinham-se no salão, enquanto instrumentos de guerra e tortura estão pendurados nas paredes. Você deveria ir com calma aqui...",
+        "name": "Salão de Exposição",
+        "subname": "Exposição Medieval",
+        "text": "<b>Forçado</b> - Após você falhar em um teste de perícia ao investigar este local: Sofra 1 de dano.",
+        "traits": "Miskatonic. Exposição.",
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "51022",
-        "name": "Exhibit Hall",
-        "subname": "The Archives",
-        "text": "[action][action]: Gain 2 clues <i>(from the token bank).</i> Then, if Hunting Horror is in play, place 1 resource on Shadow-spawned. Otherwise, search the encounter deck, discard pile, and the void for Hunting Horror and spawn it in the Museum Halls. Shuffle the encounter deck.",
-        "traits": "Miskatonic. Exhibit.",
-        "back_flavor": "What alluring artifacts are displayed inside?\nDo they, too, hold a sinister secret?"
+        "name": "Salão de Exposição",
+        "subname": "Os Arquivos",
+        "text": "[action][action]: Recebe 2 pistas <i>(da reserva de fichas).</i> Então, se Horror Caçador estiver em jogo, coloque 1 recurso em Surgido das Sombras. Caso contrário, procure no baralho de encontros, na pilha de descarte e no vazio por Horror Caçador e faça-o surgir em Salões do Museu. Embaralhe o baralho de encontros.",
+        "traits": "Miskatonic. Exposição.",
+        "back_flavor": "Que artefatos interessantes estariam expostos lá dentro?\nSerá que eles também escondem um segredo sinistro?"
     },
     {
         "code": "51023",
-        "name": "Dark Bidding",
-        "text": "<b>Revelation</b> - Attach Dark Bidding to Hunting Horror, even if it is out of play. Dark Bidding remains attached to Hunting Horror if it enters the void.\n<b>Forced</b> - When Hunting Horror attacks an investigator: That investigator must take 1 additional damage and 1 additional horror. Heal 2 damage from Hunting Horror. Discard Dark Bidding. (Max once per attack.)",
-        "traits": "Power."
+        "name": "Ligação Sombria",
+        "text": "<b>Revelação</b> - Anexe Ligação Sombria ao Horror Caçador, mesmo que esteja fora de jogo. Ligação Sombria permanece anexada ao Horror Caçador se ele entrar no vazio.\n<b>Forçado</b> - Quando Horror Caçador atacar um investigador: Esse investigador deve sofrer 1 de dano adicional e 1 de horror adicional. Cure 2 de dano do Horror Caçador. Descarte Ligação Sombria. (Máximo de uma vez por ataque).",
+        "traits": "Poder."
     },
     {
         "code": "51024",
-        "flavor": "All was blackness beneath as the fluttering legions surged northward amidst rushing winds and invisible laughter in the aether… - H. P. Lovecraft, <u>The Dream-Quest of Unknown Kadath</u>",
-        "name": "Night Beyond Void",
-        "text": "<b>Revelation</b> - Place 1 resource on Shadow-spawned, even if it is out of play.",
-        "traits": "Power."
+        "flavor": "Abaixo, tudo era escuridão quando a esvoaçante legião se lançava para o norte em meio a ventos impetuosos e invisíveis risadas no éter ... - HP Lovecraft, <i>À Procura de Kadath</i>",
+        "name": "Noite Além do Vazio",
+        "text": "<b>Revelação</b> - Coloque 1 recurso em Surgido das Sombras, mesmo que esteja fora de jogo.",
+        "traits": "Poder."
     },
     {
         "code": "51025",
-        "name": "Return to The Essex County Express",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to The Essex County Express</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Remove Agenda 1a - \"A Tear in Reality,\" from the game and replace it with the new Agenda 0a - \"Where There's Smoke\" and the new agenda 1a - \"A Tear in Reality (v.II).\" (When you construct the agenda deck, agenda 0a should be on top.)\n- When choosing 6 Train Car locations to put into play at random, include the 2 new Train Car locations in this encounter set, for a total of 10 possible cards.\n- When choosing an Engine Car location to put into play at random, include the new Engine Car location in this encounter set, for a total of 4 possible cards.\nSet the Engineer story asset aside, out of play."
+        "name": "Retorno para O Expresso do Condado de Essex",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para o Expresso do Condado de Essex</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Remova a Agenda 1a - \"Uma Fenda na Realidade\", do jogo e substitua-a pela nova Agenda 0a - \"Onde Há Fumaça\" e a nova agenda 1a - \"Uma Fenda na Realidade (v. II)\". (Quando você construir o baralho de agenda, a agenda 0a deve estar no topo.)\n- Ao escolher os 6 locais de Carro do Trem para colocar em jogo aleatoriamente, inclua os 2 novos locais de Carro do Trem nesse conjunto de encontros, para um total de 10 cartas possíveis.\n- Ao escolher um local Locomotiva para colocar em jogo aleatoriamente, inclua o novo local Locomotiva neste conjunto de encontros, para um total de 4 cartas possíveis.\nDeixe o ativo de história Maquinista separado, fora de jogo."
     },
     {
         "code": "51026",
-        "flavor": "As the train to Dunwich comes to a jarring stop, you look out the window behind you and see an immense tear in the sky, like a rip in a piece of cloth. From this tear, a winged beast emerges. It lets out a painful screech and descends upon the train.",
-        "name": "Where There's Smoke"
+        "flavor": "Conforme o trem para Dunwich faz uma parada brusca, vocês olham pela janela de trás e veem uma fenda imensa no céu como um rasgo em um pedaço de tecido. Desta fenda, um animal alado emerge. Ele solta um grito doloroso e desce sobre o trem.",
+        "name": "Onde Há Fumaça"
     },
     {
         "code": "51026b",
-        "name": "The Conductor",
-        "subname": "Beast from beyond the Gate",
-        "text": "<b>Spawn</b> - Leftmost location.\nHunter. Massive.\n<b>Forced</b> - When The Conductor is defeated: Attach it to the current agenda. After you advance the attached agenda, draw The Conductor.\n<b>Forced</b> - When The Conductor's location leaves play: Instead of discarding The Conductor, move it one location to the right.",
-        "traits": "Monster. Elite."
+        "name": "O Condutor",
+        "subname": "Besta do Outro Lado do Portal",
+        "text": "<b>Surgir</b> - Local mais à esquerda.\nCaçador. Massivo.\n<b>Forçado</b> - Quando O Condutor for derrotado: Anexe-o à agenda atual. Após você avançar a agenda anexada, compre O Condutor.\n<b>Forçado</b> - Quando o local de O Condutor sair de jogo: Em vez de descartar O Condutor, mova-o para um local à direita.",
+        "traits": "Monstro. Elite."
     },
     {
         "code": "51027",
-        "flavor": "The force of the gate grows with the presence of the winged beast. Several of the rearmost train cars are pulled backward, and there is a dreadful metallic crunch as they are detached. The train cars topple upward and into the rift in the sky. Nearby passengers are panicking, others are cowering in their seats, and one elderly man has fainted in fear.",
-        "name": "A Tear in Reality (v.II)",
-        "back_name": "Keep Moving!",
-        "back_flavor": "The rearmost car of the train detaches as it is pulled backward. To your horror, it rises off the tracks and is consumed by the gate above you.",
-        "back_text": "Remove the leftmost location from the game (or place it in the victory display if it has Victory X and no clues on it). Each investigator at that location is defeated. Each enemy and asset at that location is discarded.\nDiscard all clues controlled by the investigators."
+        "flavor": "A força do portal cresce com a presença da besta alada. Vários carros do trem mais à retaguarda são puxados para trás, e há um ruído metálico terrível à medida que são separados. Os carros do trem são puxados para cima em direção à fenda no céu. Os passageiros próximos estão entrando em pânico, outros estão encolhidos em seus assentos, e um idoso desmaiou de medo.",
+        "name": "Uma Fenda na Realidade (v. II)",
+        "back_name": "Continuem Andando!",
+        "back_flavor": "O carro traseiro do trem se desconecta e é puxado para trás. Para seu horror, ele é erguido dos trilhos e consumido pelo portal acima.",
+        "back_text": "Remova o local mais à esquerda do jogo (ou coloque-o no Painel de Vitórias caso tenha Vitória X e nenhuma pista). Cada investigador nesse local é derrotado. Cada inimigo e ativo nesse local é descartado.\nDescarte todas as pistas controladas pelos investigadores."
     },
     {
         "code": "51028",
-        "name": "Engine Car",
-        "text": "Engine Car is connected to the location to the left of it.\nEngine Car cannot be investigated.\n<b>Forced</b> - After you reveal Engine Car: Put the set-aside Engineer into play at the Engine Car.",
-        "traits": "Train.",
-        "back_text": "Engine Car is connected to the location to the left of it.\nYou cannot enter Engine Car unless all of the clues on the location to its left have been discovered."
+        "name": "Locomotiva",
+        "text": "Locomotiva está conectada ao local à esquerda dela.\nLocomotiva não pode ser investigada.\n<b>Forçado</b> - Após você revelar Locomotiva: Coloque a carta separada Maquinista em Locomotiva.",
+        "traits": "Trem.",
+        "back_text": "Locomotiva está conectada ao local à esquerda dela.\nVocê não pode entrar em Locomotiva, a menos que todas as pistas no local à esquerda dela tenham sido descobertas."
     },
     {
         "code": "51029",
-        "name": "Freight Car",
-        "text": "Freight Car is connected to the locations to the left and right of it.\n<b>Forced</b> - At the end of the round: Each investigator on the Freight Car must test [agility] (1). Each investigator who fails must test [agility] (1) again. each investigator who fails this second test is pulled into the vortex above and is defeated.",
-        "traits": "Train.",
-        "back_name": "Train Car",
-        "back_text": "Train Car is connected to the locations to the left and right of it.\nYou cannot enter Train Car unless all of the clues on the location to its left have been discovered."
+        "name": "Carro de Carga",
+        "text": "Carro de Carga está conectado aos locais à direita e à esquerda de si.\n<b>Forçado</b> - No final da rodada: Cada investigador no Carro de Carga deve testar [agility] (1). Cada investigador que falhar deve testar [agility] (1) novamente. Cada investigador que falhar neste segundo teste é puxado para o vórtice acima e é derrotado.",
+        "traits": "Trem.",
+        "back_name": "Carro do Trem",
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "51030",
-        "name": "Baggage Car",
-        "text": "Baggage Car is connected to the locations to the left and right of it.\nBaggage Car cannot be investigated.\n[action] Choose and discard a card from your hand: Discover 1 clue in the Baggage Car.",
-        "traits": "Train.",
-        "back_name": "Train Car",
-        "back_text": "Train Car is connected to the locations to the left and right of it.\nYou cannot enter Train Car unless all of the clues on the location to its left have been discovered."
+        "name": "Carro de Bagagem",
+        "text": "Carro de Bagagem está conectado aos locais à direita e à esquerda de si.\nCarro de Bagagem não pode ser investigado.\n[action] Escolha e descarte uma carta da sua mão: Descubra 1 pista em Carro de Bagagem.",
+        "traits": "Trem.",
+        "back_name": "Carro do Trem",
+        "back_text": "Carro do Trem está conectado aos locais à direita e à esquerda de si.\nVocê não pode entrar em Carro do Trem a menos que todas as pistas no local à esquerda dele tenham sido descobertas."
     },
     {
         "code": "51031",
-        "name": "Engineer",
-        "text": "[action] If Engineer is ready: <b>Parley.</b> Test [willpower] or [intellect] (4). If you succeed, take control of Engineer. If you already control Engineer, discover 1 clue from your location instead. Any investigator at Engineer's location may trigger this action.\n<b>Forced</b> - When Engineer would be discarded: Instead, heal all damage and horror from it, lose control of it, and exhaust it.",
-        "traits": "Ally. Bystander."
+        "name": "Maquinista",
+        "text": "[action] Se Maquinista estiver preparado: <b>Negociata.</b> Teste [willpower] ou [intellect] (4). Se você tiver sucesso, assuma o controle do Maquinista. Se você já controla o Maquinista, descubra 1 pista em seu local. Qualquer investigador no local do Maquinista pode usar esta ação.\n<b>Forçado</b> - Quando Maquinista for ser descartado: Em vez disso, cure todo dano e horror dele, perca o controle dele e esgote-o.",
+        "traits": "Aliado. Espectador."
     },
     {
         "code": "51032",
-        "name": "Return to Blood on the Altar",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Blood on the Altar</i> shown here.\n- Set each copy of Hired Gun aside, out of play.\n- Remove the original Village Commons location from the game and replace it with the new Village Commons <i>(Silent Decay)</i>.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Add the new locations to the original locations from the <i>Blood on the Altar</i> encounter set. Remove 1 of the 3 copies of each of these locations from the game at random. Then, choose 1 of the 6 remaining locations at random and remove it from the game as well. Put the remaining locations into play.\n- When placing encounter cards underneath locations, do not include the 6 cards from the <i>Naomi's Crew</i> encounter set.\n- Check Campaign Log. <i>If the O'Bannion gang has a bone to pick with the investigators</i>: Spawn one set-aside Hired Gun at one of the locations not connected to Village Commons. Shuffle the other set-aside Hired Gun into the encounter deck."
+        "name": "Retorno para Sangue no Altar",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Sangue no Altar</i> como mostrados aqui.\n- Deixe cada cópia de Pistoleiro de Aluguel separada, fora de jogo.\n- Remova o local original Ruas do Vilarejo do jogo e substitua-o pela nova Ruas do Vilarejo <i>(Decadência Silenciosa)</i>.\n<b>(Continua no verso).</b>",
+        "back_text": "- Adicione os novos locais aos locais originais do conjunto de encontros de <i>Sangue no Altar</i>. Remova 1 das 3 cópias de cada um desses locais do jogo aleatoriamente. Em seguida, escolha 1 dos 6 locais restantes aleatoriamente e remova-o do jogo. Coloque os locais restantes em jogo.\n- Ao colocar cartas de encontro embaixo de locais, não inclua as 6 cartas do conjunto de encontros <i>Bando de Naomi</i>.\n- Verifique o Registro da Campanha. <i>Se a gangue de O'Bannion quer acertar as contas com os investigadores</i>: Faça surgir um Pistoleiro de Aluguel separado em um dos locais não conectados a Ruas do Vilarejo. Embaralhe a outra carta separada Pistoleiro de Aluguel no baralho de encontros."
     },
     {
         "code": "51033",
-        "name": "Village Commons",
-        "subname": "Silent Decay",
-        "text": "Each investigator at Village Commons cannot take draw or resource actions.\n[action]: <b>Resign.</b> \"This is suicide! We're better off hiding out the night.\"",
+        "name": "Ruas do Vilarejo",
+        "subname": "Decadência Silenciosa",
+        "text": "Cada investigador em Ruas do Vilarejo não pode realizar ações de comprar cartas ou recursos.\n[action]: <b>Renúncia.</b> \"Isso é suicídio! Melhor passarmos a noite escondidos.\"",
         "traits": "Dunwich. Central.",
-        "back_flavor": "…it is hard to prevent the impression of a faint, malign odour about the village street, as of the massed mould and decay of centuries.\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "... é difícil ignorar a impressão de que há um leve odor maligno nas ruas do vilarejo, como se fosse derivado do acúmulo de séculos de mofo e podridão.\n-H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "51034",
-        "name": "Bishop's Brook",
-        "text": "<b>Forced</b> - After you reveal Bishop's Brook: Test [agility] (4). If you fail, take 2 damage.\n[free] If there are no clues here: Draw the encounter card underneath Bishop's Brook. (Group limit once per game.)",
+        "name": "Córrego do Bispo",
+        "text": "<b>Forçado</b> - Após você revelar Córrego do Bispo: Teste [agility] (4). Se você falhar, sofra 2 de dano.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Córrego do Bispo. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "One dreads to trust the tenebrous tunnel of the bridge, yet there is no way to avoid it.\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "É apavorante ter de confiar no tenebroso túnel da ponte, no entanto, não há como evitá-lo.\n-H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "51035",
-        "name": "Burned Ruins",
-        "text": "<b>Forced</b> - After you successfully investigate Burned Ruins: Take 1 damage.\n[free] If there are no clues here: Draw the encounter card underneath Burned Ruins. (Group limit once per game.)",
+        "name": "Ruínas Queimadas",
+        "text": "<b>Forçado</b> - Após você investigar com sucesso Ruínas Queimadas: Sofra 1 de dano.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Ruínas Queimadas. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "It is not reassuring to see, on a closer glance, that most of the houses are deserted and falling to ruin…\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "Não é reconfortante perceber que, olhando mais de perto, a maioria das casas está deserta e em ruínas...\n- H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "51036",
-        "name": "Osborn's General Store",
-        "text": "<b>Forced</b> - After you reveal Osborn's General Store: Gain 2 resources.\n[free] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game.)",
+        "name": "Empório do Osborn",
+        "text": "<b>Forçado</b> - Após você revelar Empório do Osborn: Ganhe 2 recursos.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Empório do Osborn. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "From the air of hushed fright at Osborn’s store they knew something hideous had happened…\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "Pelo ar de abafado pavor que havia na loja de Osborn, eles sabiam que algo de horrendo acontecera ...\n- H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "51037",
-        "name": "Congregational Church",
-        "text": "<b>Forced</b> - After you reveal Congregational Church: Search the encounter deck and discard pile for a copy of Kidnapped! and draw it. Shuffle the encounter deck.\n[free] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game.)",
+        "name": "Igreja Congregacional",
+        "text": "<b>Forçado</b> - Após você revelar Igreja Congregacional: Procure no baralho de encontros e pilha de descarte por uma cópia de Sequestrado! e compre-a. Embaralhe o baralho de encontros.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Igreja Congregacional. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "\"I my self did not more than a Fortnight ago catch a very plain Discourse of evill Powers in the Hill behind my House; wherein there were a Rattling and Rolling, Groaning, Screeching, and Hissing, such as no Things of this Earth cou’d raise up…\"\n-H. P. Lovecraft, \"The Dunwich Horror\""
+        "back_flavor": "\"E num faz mais que uma quinzena que ouvi um danado de um Discurso de Poderes do diabo na Colina atrás de minha Casa; tinha lá um Chacoalhar e um Rolar, uns Gemido, uns Guincho, uns Sibilar, que nem Coisa nenhuma nessa Terra ia fazer... \"\n-H.P. Lovecraft, \"O Horror de Dunwich\""
     },
     {
         "code": "51038",
-        "name": "House in the Reeds",
-        "text": "While you are in the House in the Reeds, you cannot play assets.\n[free] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game.)",
+        "name": "Casa nos Juncos",
+        "text": "Enquanto você estiver em Casa nos Juncos, você não poderá jogar ativos.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Casa nos Juncos. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "Even the locals stay away from this half-sunken hovel."
+        "back_flavor": "Até mesmo os moradores locais ficam longe desse casebre meio afundado."
     },
     {
         "code": "51039",
-        "name": "Schoolhouse",
-        "text": "<b>Forced</b> - After you discover a clue from this location: Search the encounter deck and discard pile for a copy of Servant of Many Mouths and draw it. Shuffle the encounter deck.\n[free] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game.)",
+        "name": "Escola",
+        "text": "<b>Forçado</b> - Após você descobrir uma pista neste local: Procure no baralho de encontros e na pilha de descarte uma cópia de Servo do Muitas Bocas e compre-a. Embaralhe o baralho de encontros.\n[fast] Se não houver pistas aqui: Compre a carta de encontro que está embaixo de Escola. (Limite de grupo de uma vez por jogo).",
         "traits": "Dunwich.",
-        "back_flavor": "With its crumbling rooftop and rat-infested walls, this is hardly even a house, let alone a schoolhouse."
+        "back_flavor": "Com seu teto desabando e paredes infestadas por ratos, mal pode-se afirmar que é uma casa, quanto mais uma escola."
     },
     {
         "code": "51040",
-        "flavor": "\"The O'Bannions send their regards.\"",
-        "name": "Hired Gun",
-        "text": "Each [[Criminal]] enemy <i>(including Hired Gun)</i> gains: \"Hunter. <b>Prey</b> - Most resources.\"\nEach copy of Hunted Down gains peril and surge.",
-        "traits": "Humanoid. Criminal. Syndicate."
+        "flavor": "\"Os O'Bannions mandam seus cumprimentos.\"",
+        "name": "Pistoleiro de Aluguel",
+        "text": "Cada inimigo [[Criminoso]] <i>(incluindo Pistoleiro de Aluguel)</i> ganha: \"Caçador. <b>Presa</b> - Mais recursos\".\nCada cópia de Caçado ganha perigo e ímpeto.",
+        "traits": "Humanoide. Criminoso. Sindicato."
     },
     {
         "code": "51041",
-        "name": "Return to Undimensioned and Unseen",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Undimensioned and Unseen</i> shown here.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Remove 4 copies of Brood of Yog-Sothoth from the original scenario and replace them with the 4 new versions of Brood of Yog-Sothoth from the <i>Return to Undimensioned and Unseen</i> encounter set.\n<hr>For the duration of this scenario, the following additional rule applies:\n\"If a Brood of Yog-Sothoth would be put into play, it is chosen at random from among the set-aside versions of Brood of Yog-Sothoth.\"\nAttach this card to the scenario reference card as a reminder."
+        "name": "Retorno para Imensurável e Invisível",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Imensurável e Invisível</i> como mostrados aqui.\n<b>(Continua no verso).</b>",
+        "back_text": "- Remova 4 cópias de Prole de Yog-Sothoth do cenário original e substitua-as pelas 4 novas versões de Prole de Yog-Sothoth do conjunto de encontros de <i>Retorno para Imensurável e Invisível</i>.\n<hr>Durante esse cenário, a seguinte regra adicional se aplica:\n\"Se uma Prole de Yog-Sothoth for colocada em jogo, ela será escolhida aleatoriamente dentre as versões separadas de Prole de Yog-Sothoth\".\nAnexe esta carta à carta de referência do cenário como um lembrete."
     },
     {
         "code": "51042",
-        "name": "Brood of Yog-Sothoth",
-        "subname": "Charging Beast",
-        "text": "Massive.\nBrood of Yog-Sothoth gets +1 [per_investigator] health and cannot be damaged or attacked except using the ability on Esoteric Formula.\n<b>Forced</b> - After Brood of Yog-Sothoth moves for the first time each round, if it is unengaged: It immediately moves again toward a random location.",
-        "traits": "Monster. Abomination."
+        "name": "Prole de Yog-Sothoth",
+        "subname": "Criatura Marchante",
+        "text": "Massivo.\nProle de Yog-Sothoth recebe +1 [per_investigator] de vida e não pode sofrer dano ou ser atacada, exceto usando a habilidade de Fórmula Esotérica.\n<b>Forçado</b> - Após Prole de Yog-Sothoth se mover pela primeira vez em cada rodada, se não estiver engajada: Ela se move imediatamente novamente em direção a um local aleatório.",
+        "traits": "Monstro. Abominação."
     },
     {
         "code": "51043",
-        "name": "Brood of Yog-Sothoth",
-        "subname": "Swelling Devourer",
-        "text": "Massive.\nBrood of Yog-Sothoth gets +2 [per_investigator] health and cannot be damaged or attacked except using the ability on Esoteric Formula.",
-        "traits": "Monster. Abomination."
+        "name": "Prole de Yog-Sothoth",
+        "subname": "Devorador Crescente",
+        "text": "Massivo.\nProle de Yog-Sothoth recebe +2 [per_investigator] de vida e não pode sofrer dano ou ser atacada, exceto usando a habilidade de Fórmula Esotérica.",
+        "traits": "Monstro. Abominação."
     },
     {
         "code": "51044",
-        "name": "Brood of Yog-Sothoth",
-        "subname": "Thrashing Spawn",
-        "text": "Massive. Retaliate.\nBrood of Yog-Sothoth gets +1 [per_investigator] health and cannot be damaged or attacked except using the ability on Esoteric Formula.",
-        "traits": "Monster. Abomination."
+        "name": "Prole de Yog-Sothoth",
+        "subname": "Prole Debulhante",
+        "text": "Massivo. Retaliação.\nProle de Yog-Sothoth recebe +1 [per_investigator] de vida e não pode sofrer dano ou ser atacada, exceto usando a habilidade de Fórmula Esotérica.",
+        "traits": "Monstro. Abominação."
     },
     {
         "code": "51045",
-        "name": "Brood of Yog-Sothoth",
-        "subname": "Amorphous Terror",
-        "text": "Massive. Retaliate.\nBrood of Yog-Sothoth gets +1 [per_investigator] health and cannot be damaged or attacked except using the ability on Esoteric Formula.\n<b>Forced</b> - After Brood of Yog-Sothoth enters your location, or vice versa: Test [willpower] (3). If you fail, take 1 horror.",
-        "traits": "Monster. Abomination."
+        "name": "Prole de Yog-Sothoth",
+        "subname": "Terror Amorfo",
+        "text": "Massivo. Retaliação.\nProle de Yog-Sothoth recebe +1 [per_investigator] de vida e não pode sofrer dano ou ser atacada, exceto usando a habilidade de Fórmula Esotérica.\n<b>Forçado</b> - Após Prole de Yog-Sothoth entrar em seu local, ou vice-versa: Teste [willpower] (3). Se você falhar, sofra 1 de horror.",
+        "traits": "Monstro. Abominação."
     },
     {
         "code": "51046",
-        "name": "Imperceptible Creature",
-        "text": "Surge.\n<b>Revelation</b> - Attach to a Brood of Yog-Sothoth enemy in play without a copy of Imperceptible Creature attached. Remove 1 clue from that enemy.\nAttached enemy gains [[Elite]].",
-        "traits": "Power."
+        "name": "Criatura Imperceptível",
+        "text": "Ímpeto.\n<b>Revelação</b> - Anexe a um inimigo Prole de Yog-Sothoth em jogo sem uma cópia de Criatura Imperceptível anexada. Remova 1 pista desse inimigo.\nO inimigo anexado recebe [[Elite]].",
+        "traits": "Poder."
     },
     {
         "code": "51047",
-        "name": "Return to Where Doom Awaits",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Where Doom Awaits</i> shown here.\n- Set Naomi O'Bannion aside, out of play.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Replace the original Base of the Hill and Ascending Path with the new Base of the Hill <i>(Warped and Twisted)</i> and Ascending Path <i>(Warped and Twisted)</i>.\n- Add the new Diverging Path and Altered Path to the original Diverging Paths and Altered Paths. Then, randomly remove 1 of each from the game. <i>(You will remove an additional copy of each during standard setup.)</i>\n- Check Campaign Log. <i>If Naomi has your back</i>: Instead of gaining clues from the token bank via the effect from <b>Part 1</b> in the Campaign Guide, the lead investigator may choose an investigator to add the set-aside Naomi O'Bannion to his or her deck. This card does not count toward that investigator's deck size."
+        "name": "Retorno para Onde a Perdição Aguarda",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Onde a Perdição Aguarda</i> como mostrados aqui.\n- Deixe Naomi O'Bannion separada, fora de jogo.\n<b>(Continua no verso).</b>",
+        "back_text": "- Substitua a Base da Colina e Caminho da Subida originais pela nova Base da Colina <i>(Deformada e Distorcida)</i> e o Caminho da Subida <i>(Deformada e Distorcida)</i>.\n- Adicione o novo Caminho Divergente e o Caminho Alterado aos Caminhos Divergentes e aos Caminhos Alterados originais. Em seguida, remova aleatoriamente 1 de cada um do jogo. <i>(Você removerá uma cópia adicional de cada uma durante a preparação normal).</i>\n- Verifique o Registro da Campanha. <i>Se Naomi está dando cobertura</i>: Em vez de obter pistas da reserva de fichas pelo efeito da <b>Parte 1</b> no Guia de Campanha, o investigador líder pode escolher um investigador para adicionar a carta separada de Naomi O'Bannion ao seu baralho. Esta carta não conta para o tamanho do baralho do investigador."
     },
     {
         "code": "51048",
-        "name": "Base of the Hill",
-        "subname": "Warped and Twisted",
-        "text": "Base of the Hill is connected to each copy of Diverging Path.\n<b>Forced</b> - After you discover 1 or more clues from Base of the Hill: Spend those clues and put that many random set-aside Diverging Path locations into play.\n[action]: <b>Resign.</b> \"This is more than I signed up for!\"",
-        "traits": "Dunwich. Sentinel Hill.",
-        "back_flavor": "The long slope of Sentinel Hill rises before you, cresting in the jagged edges of Sentinel Peak."
+        "name": "Base da Colina",
+        "subname": "Deformada e Distorcida",
+        "text": "Base da Colina está conectada a cada cópia do Caminho Divergente.\n<b>Forçado</b> - Após você descobrir 1 ou mais pistas em Base da Colina: Gaste essas pistas e coloque em jogo a mesma quantidade de Caminho Divergente aleatórios previamente separados.\n[action]: <b>Renúncia.</b> \"Isso já é demais para mim!\"",
+        "traits": "Dunwich. Colina Sentinela.",
+        "back_flavor": "A longa encosta da Colina Sentinela ergue-se diante de vocês, formando uma coroa nas bordas entrecortadas do Pico Sentinela."
     },
     {
         "code": "51049",
-        "name": "Ascending Path",
-        "subname": "Warped and Twisted",
-        "text": "Ascending Path is connected to each copy of Altered Path.\n<b>Forced</b> - After you discover 1 or more clues from Ascending Path: Spend those clues and put that many random set-aside Altered Path locations into play.",
-        "traits": "Dunwich. Sentinel Hill.",
-        "back_flavor": "When you try to follow the path leading farther up Sentinel Hill, you somehow end up walking in a perpetual loop. Each time you stop to get your bearings, you find yourself back at the base of the hill again.",
-        "back_text": "The path leading farther up the hill is masked. You cannot move into Ascending Path."
+        "name": "Caminho da Subida",
+        "subname": "Deformada e Distorcida",
+        "text": "Caminho da Subida está conectado a cada cópia de Caminho Alterado.\n<b>Forçado</b> - Após você descobrir 1 ou mais pistas em Caminho da Subida: Gaste essas pistas e coloque em jogo a mesma quantidade de Caminho Alterado aleatórios previamente separados.",
+        "traits": "Dunwich. Colina Sentinela.",
+        "back_flavor": "Quando vocês tentam seguir o caminho que sobe pela Colina Sentinela, de alguma forma acabam andando em um ciclo incessante. Toda vez que param para tentar se situar, percebem que estão na base da colina novamente.",
+        "back_text": "O Caminho que sobe a colina está disfarçado. Você não pode entrar no Caminho da Subida."
     },
     {
         "code": "51050",
-        "flavor": "Someone was definitely here,\nbut there's nothing of any use left…",
-        "name": "Abandoned Camp",
-        "text": "<b>Forced</b> - After you reveal Abandoned Camp: Lose 2 resources for each action you have performed this round <i>(including this one, if applicable)</i>.",
-        "traits": "Dunwich. Woods.",
-        "back_name": "Diverging Path",
-        "back_flavor": "A path off the beaten trail leads deeper into the woods surrounding Sentinel Hill."
+        "flavor": "Alguém definitivamente esteve aqui,<br>mas não resta nada de útil...",
+        "name": "Acampamento Abandonado",
+        "text": "<b>Forçado</b> - Após você revelar Acampamento Abandonado: Perca 2 recursos para cada ação que você realizou nesta rodada <i>(incluindo esta, se aplicável)</i>.",
+        "traits": "Dunwich. Floresta.",
+        "back_name": "Caminho Divergente",
+        "back_flavor": "Um caminho fora da trilha batida leva para as profundezas da mata que circunda a Colina Sentinela."
     },
     {
         "code": "51051",
-        "flavor": "There has to be a bottom…",
-        "name": "Fathomless Lake",
-        "text": "<b>Forced</b> - After you reveal Fathomless Lake: If you have 2 or more actions remaining, place 1 doom on the current agenda.",
-        "traits": "Dunwich. Woods. Altered.",
-        "back_name": "Altered Path",
-        "back_flavor": "A shiver courses up your spine as you step forth onto the path, its route touched by a bizarre arcane power."
+        "flavor": "Tem que haver um fundo...",
+        "name": "Lago Insondável",
+        "text": "<b>Forçado</b> - Após você revelar Lago Insondável: Se você tiver 2 ou mais ações restantes, coloque 1 perdição na agenda atual.",
+        "traits": "Dunwich. Floresta. Alterado.",
+        "back_name": "Caminho Alterado",
+        "back_flavor": "Um calafrio percorre sua espinha quando você avança por este caminho, sua rota tocada por um bizarro poder arcano."
     },
     {
         "code": "51052",
         "name": "Naomi O'Bannion",
-        "subname": "Ruthless Tactician",
-        "text": "You get +1 [intellect] and +1 [combat].\n[reaction] When an investigator at your location reveals a non-[auto_fail] chaos token during an [intellect] or [combat] test, exhaust Naomi O'Bannion: Cancel that chaos token and reveal a new chaos token. For the remainder of this test, if another copy of the canceled chaos token is revealed, cancel it and reveal a new chaos token.",
-        "traits": "Ally. Criminal. Syndicate.",
+        "subname": "Tática Implacável",
+        "text": "Você recebe +1 [intellect] e +1 [combat].\n[reaction] Quando um investigador no seu local revela uma ficha de caos que não seja um [auto_fail] durante um teste de [intellect] ou [combat], esgote Naomi O'Bannion: Cancele essa ficha de caos e revele uma nova ficha. No restante deste teste, se outra cópia da ficha de caos cancelada for revelada, cancele-a e revele uma nova ficha de caos.",
+        "traits": "Aliado. Criminoso. Sindicato.",
         "slot": "Ally"
     },
     {
         "code": "51053",
-        "name": "Return to Lost in Time and Space",
-        "text": "Perform the setup as indicated in <i>The Dunwich Legacy</i> Campaign Guide, with the following exceptions:\n- When gathering encounter sets, also gather the new encounter sets for <i>Return to Lost in Time and Space</i> shown here.\n- Set Seth Bishop <i>(Thrall of Yog-Sothoth)</i> aside, out of play.\n<b>(Continued on reverse side.)</b>",
-        "back_text": "- Check Campaign Log. <i>If the Ritual was completed:</i> Replace Act 2a - \"Into the Beyond\" with the new Act 2a - \"Into the Beyond (v. II)\" included in this encounter set.\n- Replace Agenda 3a - \"Breaking Through\" with the new Agenda 3a - \"Breaking Through (v. II)\" included in this encounter set.\n- Put the single-sided Realms Beyond location into play and spawn Yog-Sothoth there."
+        "name": "Retorno para Perdidos no Tempo e no Espaço",
+        "text": "Faça a preparação conforme indicado no Guia de Campanha de <i>O Legado de Dunwich</i>, com as seguintes exceções:\n- Ao reunir conjuntos de encontros, também reúna os novos conjuntos de encontros do <i>Retorno para Perdidos no Tempo e no Espaço</i> como mostrados aqui.\n- Deixe Seth Bishop <i>(Servo de Yog-Sothoth)</i> separado, fora de jogo.\n<b>(Continua no verso).</b>",
+        "back_text": "- Verifique o Registro da Campanha. <i>Se o Ritual foi completado:</i> Substitua o Ato 2a - \"Rumo ao Além\" pelo novo Ato 2a - \"Rumo ao Além (v. II)\" incluído neste conjunto de encontros.\n- Substitua a Agenda 3a - \"Atravessando\" pela nova Agenda 3a - \"Atravessando (v. II)\" incluída neste conjunto de encontros.\n- Coloque em jogo o local Reinos do Além e faça Yog-Sothoth surgir neste local."
     },
     {
         "code": "51054",
-        "flavor": "Throughout this warped dimension, no matter where you travel, there is a haunting shape in the distance. At first, it appears as a disc, like a black moon with many wriggling arms. But as time passes, you can tell it is growing larger and larger…",
-        "name": "Breaking Through (v. II)",
-        "text": "<b>Forced</b> - After you are moved to a location by an encounter card effect: Take 1 horror.",
-        "back_name": "The Key and the Gate (v. II)",
-        "back_text": "<b>Revelation</b> - Move Yog-Sothoth to The Edge of the Universe (or Another Dimension if The Edge of the Universe is not in play). Remove Realms Beyond from the game and advance to agenda 4a. Ignore the text on Realms Beyond while resolving this ability."
+        "flavor": "Através dessa dimensão distorcida, não importa para onde vocês viajem, sempre há uma forma assombrosa à distância. De início, parece algo como um disco, como uma lua negra de muitos braços espasmódicos. Mas conforme o tempo passa, vocês percebem que está crescendo cada vez mais...",
+        "name": "Atravessando (v. II)",
+        "text": "<b>Forçado</b> - Após você se mover para um local devido a um efeito de carta de encontro: Sofra 1 de horror.",
+        "back_name": "A Chave e o Portão (v. II)",
+        "back_text": "<b>Revelação</b> - Mova Yog-Sothoth para A Fronteira do Universo (ou Outra Dimensão, se A Fronteira do Universo não estiver em jogo). Remova Reinos do Além de jogo e avance para a agenda 4a. Ignore o texto em Reinos do Além enquanto resolve esta habilidade."
     },
     {
         "code": "51055",
-        "flavor": "You continue to follow the wisp of light, though the treacherous landscape makes it a difficult quarry to chase.",
-        "name": "Into the Beyond (v. II)",
-        "text": "[action]: Discard the top 3 cards of the encounter deck. Choose a location discarded by this effect and resolve its 'revelation' ability.\n<b>Objective</b> - If an investigator enters The Edge of the Universe, advance.",
-        "back_name": "The Vessel Awaits",
-        "back_flavor": "You reach an impossibly dense pitch-black void, and realize that this place is where all of reality - all that is and all that ever will be - ends. In its center, you see a minuscule rift, suspended just out of reach. Somehow, you've reached the other side of the gateway above Sentinel Hill.\nJust then, a voice from the darkness beyond calls to you. \"Git out.\" The wisp of light you've been following flits into the darkness. Moments later, the warped, twisted face of Seth Bishop emerges. His skin crawls with an unnatural mutation. His eyes are wide, filled with a wicked malice. \"Git out! I am his vessel now! I'ave the knowledge of the elders! Now, leave… or die!\" He cackles madly as his enthralled, misshapen body limps forward\nYou must find a way to close the rift for good, but first you must deal with Seth - that is, with the creature he has become.",
-        "back_text": "Spawn the set-aside Seth Bishop <i>(Thrall of Yog-Sothoth)</i> enemy at The Edge of the Universe."
+        "flavor": "Vocês continuam a seguir o fio de luz, embora a paisagem traiçoeira torne difícil manter a perseguição.",
+        "name": "Rumo ao Além (v. II)",
+        "text": "[action]: Descarte as 3 cartas do topo do baralho de encontros. Escolha um local descartado por este efeito e resolva sua habilidade de 'revelação'.\n<b>Objetivo</b> - Se um investigador entrar em A Fronteira do Universo, avance.",
+        "back_name": "O Receptáculo Aguarda",
+        "back_flavor": "Você alcança um vazio impossivelmente denso como breu e percebe que este lugar é onde toda a realidade - tudo o que é e tudo o que sempre será - termina. No centro, você vê uma fenda minúscula, suspensa fora de alcance. De alguma forma, você alcançou o outro lado da fenda acima da Colina Sentinela.\nNesse momento, uma voz da escuridão do além chama por você. \"Saia daqui.\" O fio de luz que você tem seguido desaparece na escuridão. Momentos depois, surge o rosto torcido e distorcido de Seth Bishop. Sua pele se arrepia com uma mutação não natural. Seus olhos estão arregalados, perversos e cheios de malícia. \"Saia! Eu sou o receptáculo dele agora! Tenho o conhecimento dos anciões! Agora, vá embora ... ou morra!\" Ele ri loucamente enquanto seu corpo encantado e deformado manca para frente.\nVocê deve encontrar uma maneira de fechar a brecha para sempre, mas primeiro, você deve lidar com Seth - isto é, com a criatura que ele se tornou.",
+        "back_text": "Faça surgir o inimigo separado, Seth Bishop <i>(Servo de Yog-Sothoth)</i> em A Fronteira do Universo."
     },
     {
         "code": "51056",
         "name": "Seth Bishop",
-        "subname": "Thrall of Yog-Sothoth",
-        "text": "Retaliate.\n<b>Forced</b> - When Seth Bishop attacks you during the enemy phase: Either move to Another Dimension after this attack, or Seth Bishop deals +2 damage for this attack.\n<b>Forced</b> - After Yog-Sothoth enters Seth Bishop's location (or vice versa): Seth is devoured whole. Remove Seth Bishop from the game. Heal 6 damage from Yog-Sothoth.",
-        "traits": "Humanoid. Monster. Abomination. Elite."
+        "subname": "Servo de Yog-Sothoth",
+        "text": "Retaliação.\n<b>Forçado</b> - Quando Seth Bishop ataca você durante a fase dos inimigos: Mova-se para Outra Dimensão após este ataque, ou Seth Bishop causa +2 de dano neste ataque.\n<b>Forçado</b> - Após Yog-Sothoth entrar no local de Seth Bishop (ou vice-versa): Seth é devorado por inteiro. Remova Seth Bishop de jogo. Cure 6 de dano de Yog-Sothoth.",
+        "traits": "Humanoide. Monstro. Abominação. Elite."
     },
     {
         "code": "51057",
-        "name": "Realms Beyond",
-        "subname": "All-In-One",
-        "text": "Yog-Sothoth is immune to player card effects, cannot take damage, and cannot leave Realms Beyond.\nAs an additional cost for you to leave Realms Beyond, test [willpower] or [agility] (3). If you fail, cancel the effects of the move.\n<b>Forced</b> - When a forced effect would move an investigator or enemy to Another Dimension: Move them here instead. Cannot be canceled.",
-        "traits": "Otherworld."
+        "name": "Reinos do Além",
+        "subname": "Tudo em Um",
+        "text": "Yog-Sothoth é imune aos efeitos de cartas de jogador, não pode sofrer danos e não pode deixar Reinos do Além.\nComo um custo adicional para você deixar Reinos do Além, teste [willpower] ou [agility] (3). Se você falhar, cancele os efeitos da movimentação.\n<b>Forçado</b> - Quando um efeito forçado for mover um investigador ou inimigo para Outra Dimensão: Ao invés disso, mova-os para cá. Não pode ser cancelado.",
+        "traits": "Outro Mundo."
     },
     {
         "code": "51058",
-        "name": "Indecipherable Stairs",
-        "text": "<b>Revelation</b> - Put Indecipherable Stairs into play and discard the top 3 cards of your deck.\n<b>Forced</b> - After you leave Indecipherable Stairs: You must either take 2 horror, or discard Indecipherable Stairs.",
-        "traits": "Otherworld. Extradimensional."
+        "name": "Escadas Indecifráveis",
+        "text": "<b>Revelação</b> - Coloque Escadas Indecifráveis em jogo e descarte 3 cartas do topo do seu baralho.\n<b>Forçado</b> - Após você sair de Escadas Indecifráveis: Você deve sofrer 2 de horror ou descartar Escadas Indecifráveis.",
+        "traits": "Outro Mundo. Extradimensional."
     },
     {
         "code": "51059",
-        "name": "Towering Luminosity",
-        "text": "<b>Revelation</b> - Put Towering Luminosity into play and either place 1 doom on it or take 2 damage.\n<b>Forced</b> - After you fail a test while at this location: You must either flip 1 clue on Towering Luminosity to its doom side, or discard Towering Luminosity.",
-        "traits": "Otherworld. Extradimensional."
+        "name": "Luminosidade Elevada",
+        "text": "<b>Revelação</b> - Coloque em jogo Luminosidade Elevada e coloque 1 perdição nela ou sofra 2 de dano.\n<b>Forçado</b> - Após você falhar em um teste enquanto estiver neste local: Você deve virar 1 pista na Luminosidade Elevada para o lado da perdição ou descartar a Luminosidade Elevada.",
+        "traits": "Outro Mundo. Extradimensional."
     },
     {
         "code": "51060",
-        "name": "Unstable Vortex",
-        "text": "<b>Revelation</b> - Put Unstable Vortex into play and discard 1 copy of Tear Through Space, if able.\n<b>Forced</b> - At the end of your turn, if you are at Unstable Vortex: You must either draw the top card of the encounter deck, or shuffle Unstable Vortex into the encounter deck.",
-        "traits": "Otherworld. Extradimensional."
+        "name": "Vórtice Instável",
+        "text": "<b>Revelação</b> - Coloque Vórtice Instável em jogo e descarte 1 cópia de Fenda Através do Espaço, se possível.\n<b>Forçado</b> - No final do seu turno, se você estiver no Vórtice Instável: Você deve comprar a carta do topo do baralho de encontros ou embaralhar o Vórtice Instável no baralho de encontros.",
+        "traits": "Outro Mundo. Extradimensional."
     },
     {
         "code": "51061",
-        "name": "Haunting Recollections",
-        "text": "<b>Revelation</b> - For each card in your hand, if there is a copy of that card in your discard pile, take 1 horror (to a maximum of 3 horror). If you take no horror from this effect, discard the top 3 cards of your deck.",
-        "traits": "Hex."
+        "name": "Recordações Assombrosas",
+        "text": "<b>Revelação</b> - Para cada carta em sua mão, se houver uma cópia dessa carta em sua pilha de descarte, sofra 1 de horror (no máximo 3 de horror). Se você não sofrer nenhum horror deste efeito, descarte as 3 cartas do topo do seu baralho.",
+        "traits": "Sortilégio."
     },
     {
         "code": "51062",
-        "name": "A Baleful Welcome",
-        "text": "Peril.\n<b>Revelation</b> - Choose two of the following actions (investigate, fight, evade, move, or play). For the remainder of the round, each investigator cannot perform each chosen action. If this is not the first copy of A Baleful Welcome drawn this phase, choose three of those actions instead.",
-        "traits": "Hex."
+        "name": "Uma Recepção Sinistra",
+        "text": "Perigo.\n<b>Revelação</b> - Escolha duas das seguintes ações (investigar, lutar, evadir, mover-se ou jogar carta). Durante o restante da rodada, cada investigador não pode executar as ações escolhidas. Se essa não é a primeira cópia de Uma Recepção Sinistra nesta fase, escolha três dessas ações.",
+        "traits": "Sortilégio."
     },
     {
         "code": "51063",
-        "name": "Infinite Doorway",
-        "text": "<b>Revelation</b> - Attach to your location.\nAs an additional cost to move into or out of attached location, discard the top card of your deck. If the discarded card is a weakness, draw it. Otherwise, for each copy of the discarded card in your hand or play area, you must either take 1 horror or discard that card.",
-        "traits": "Hex."
+        "name": "Passagem Infinita",
+        "text": "<b>Revelação</b> - Anexe ao seu local.\nComo custo adicional para entrar ou sair do local anexado, descarte a carta do topo do seu baralho. Se a carta descartada for uma fraqueza, compre-a. Caso contrário, para cada cópia na sua mão ou área de jogo da mesma carta descartada, você deve sofrer 1 de horror ou descartar essa carta.",
+        "traits": "Sortilégio."
     },
     {
         "code": "51064",
-        "name": "Resurgent Evils",
-        "text": "Peril.\n<b>Revelation</b> - You must either (choose one):\n- Draw the top 2 cards of the encounter deck.\n- Place 1 doom on the current agenda. This effect can cause the current agenda to advance.",
-        "traits": "Omen."
+        "name": "Males Ressurgentes",
+        "text": "Perigo.\n<b>Revelação</b> - Você deve (escolha um):\n- Compre 2 cartas do topo do baralho de encontros.\n- Coloque 1 perdição na agenda atual. Esse efeito pode fazer com que a agenda atual avance.",
+        "traits": "Presságio."
     },
     {
         "code": "51065",
-        "name": "Secret Door",
-        "text": "<b>Revelation</b> - Attach to the location with the most investigators, and without a Secret Door attached.\nInvestigators cannot leave this location.\n[action]: Test [willpower] (3) to search for the passage or [intellect] (3) to discern the way out. If you succeed, discard Secret Door.",
-        "traits": "Obstacle."
+        "name": "Porta Secreta",
+        "text": "<b>Revelação</b> - Anexe ao local com mais investigadores e sem uma Porta Secreta anexada.\nOs investigadores não podem sair deste local.\n[action]: Teste [willpower] (3) para procurar a passagem ou [intellect] (3) para discernir a saída. Se você for bem-sucedido, descarte Porta Secreta.",
+        "traits": "Obstáculo."
     },
     {
         "code": "51066",
-        "name": "Inexplicable Cold",
-        "text": "<b>Revelation</b> - Test [agility] (4). For each point you fail by, you must either choose and discard 1 card from your play area or from your hand, or take 1 damage.",
-        "traits": "Hazard."
+        "name": "Frio Inexplicável",
+        "text": "<b>Revelação</b> - Teste [agility] (4). Para cada ponto que você falhar, você deve escolher e descartar 1 carta da sua área de jogo ou da sua mão, ou sofrer 1 de dano.",
+        "traits": "Risco."
     },
     {
         "code": "51067",
-        "name": "Oppressive Mists",
-        "text": "<b>Revelation</b> - Attach to your location. Limit 1 per location.\n<b>Forced</b> - After an investigator at this location draws 1 or more cards, that investigator must test [willpower] (3). If that investigator fails, he or she chooses and discards an equal number of cards.\n[action][action]: Discard Oppressive Mists.",
-        "traits": "Hazard."
+        "name": "Névoa Opressiva",
+        "text": "<b>Revelação</b> - Anexe ao seu local. Limite de 1 por local.\n<b>Forçado</b> - Após um investigador neste local comprar 1 ou mais cartas, esse investigador deve testar [willpower] (3). Se esse investigador falhar, ele ou ela escolhe e descarta um número igual de cartas.\n[action][action]: Descarte Névoa Opressiva.",
+        "traits": "Risco."
     },
     {
         "code": "51068",
-        "name": "Violent Commands",
-        "text": "<b>Revelation</b> - Put Violent Commands into play in your threat area.\n[action]: Deal 2 damage to an investigator at your location and discard Violent Commands.\n<b>Forced</b> - At the end of your turn: Test [willpower] (3). If you fail, take 1 horror.",
+        "name": "Comandos Violentos",
+        "text": "<b>Revelação</b> - Coloque Comandos Violentos em jogo em sua área de ameaça.\n[action]: Cause 2 de dano a um investigador em seu local e descarte Comandos Violentos.\n<b>Forçado</b> - No final do seu turno: Teste [willpower] (3). Se você falhar, sofra 1 de horror.",
         "traits": "Terror."
     },
     {
         "code": "51069",
-        "name": "Idle Hands",
-        "text": "<b>Revelation</b> - Put Idle Hands into play in your threat area.\n[free] If Idle Hands is in your threat area, during your turn, take 2 damage and discard Idle Hands: You may take an additional action this turn.\n<b>Forced</b> - At the end of your turn: Take 1 horror.",
+        "name": "Mãos Ociosas",
+        "text": "<b>Revelação</b> - Coloque Mãos Ociosas em jogo em sua área de ameaça.\n[fast] Se Mãos Ociosas estiver em sua área de ameaça, durante o seu turno, sofra 2 de dano e descarte Mãos Ociosas: Você pode executar uma ação adicional neste turno.\n<b>Forçado</b> - No final do seu turno: Sofra 1 de horror.",
         "traits": "Terror."
     },
     {
         "code": "51070",
-        "name": "Need for Knowledge",
-        "text": "<b>Revelation</b> - If you have no clues, Need for Knowledge gains surge. Otherwise, test [intellect] (X), where X equals the number of clues you have (to a maximum of 5). For each point you fail by, you must either take 1 horror or place 1 of your clues on your location.",
+        "name": "Necessidade de Conhecimento",
+        "text": "<b>Revelação</b> - Se você não tiver pistas, Necessidade de Conhecimento ganha ímpeto. Caso contrário, teste [intellect] (X), onde X é igual ao número de pistas que você tem (até um máximo de 5). Para cada ponto em que você falhar, você deve sofrer 1 de horror ou colocar 1 de suas pistas em seu local.",
         "traits": "Terror."
     },
     {
         "code": "51071",
-        "name": "Vassal of the Lurker",
-        "text": "Hunter.\n<b>Forced</b> - At the end of the enemy phase: Each investigator at Vassal of the Lurker's location discards 1 card from the top of his or her deck.",
-        "traits": "Monster. Abomination."
+        "name": "Vassalo do Espreitador",
+        "text": "Caçador.\n<b>Forçado</b> - No final da fase dos inimigos: Cada investigador no local do Vassalo do Espreitador descarta 1 carta do topo do seu baralho.",
+        "traits": "Monstro. Abominação."
     },
     {
         "code": "51072",
-        "name": "Eldritch Accord",
-        "text": "Peril.\n<b>Revelation</b> - You may draw 1 card. You may choose and discard up to 2 cards from your hand. Test [willpower] (X). If you fail, take 2 horror. X equals the number of cards in your hand when this test begins.",
-        "traits": "Pact."
+        "name": "Acordo Sobrenatural",
+        "text": "Perigo.\n<b>Revelação</b> - Você pode comprar 1 carta. Você pode escolher e descartar até 2 cartas da sua mão. Teste [willpower] (X). Se você falhar, sofra 2 de horror. X é igual ao número de cartas na sua mão quando esse teste começa.",
+        "traits": "Pacto."
     }
 ]
